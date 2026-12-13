@@ -1,0 +1,779 @@
+{
+ "case_id": "case_150",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Use the available room in each approved market where the delivery-level results support it."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "credit_single_element",
+    "detail": "Assess the performance deck's claim that one creative drives net contribution from retained eligible playsets",
+    "quote": {
+     "source_id": "question",
+     "text": "The latest performance deck credits one creative for net contribution from retained eligible playsets."
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Choose which creative version to fund, where, and how much",
+    "quote": {
+     "source_id": "question",
+     "text": "Which version should we fund, where, and how much?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_150",
+   "campaign_id": "campaign_11",
+   "question": "The latest performance deck credits one creative for net contribution from retained eligible playsets. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+   "as_of": "2026-12-17",
+   "decision_deadline": "2026-12-20",
+   "budget_usd": 125.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_playset_order",
+   "outcome_value_usd": 26.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_delivery_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_150",
+  "question": "The latest performance deck credits one creative for net contribution from retained eligible playsets. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+  "request": {
+   "campaign_id": "campaign_11",
+   "as_of": "2026-12-17",
+   "decision_deadline": "2026-12-20",
+   "budget_usd": 125.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_playset_order",
+   "outcome_value_usd": 26.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_delivery_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "credit_single_element",
+     "detail": "Assess the performance deck's claim that one creative drives net contribution from retained eligible playsets"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Choose which creative version to fund, where, and how much"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Use the available room in each approved market where the delivery-level results support it."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_723",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Gift buyers who saved a Calico Critters playset",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "tablet",
+     "os": "iPadOS",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_1414"
+    ],
+    "spend_usd": 589.2,
+    "qualifying_outcomes": 184,
+    "primary": {
+     "value": 4194.8,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2977"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.88,
+     "numerator": 32,
+     "denominator": 544,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1483"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 43,
+      "current_numerator": 32,
+      "steps": "floor(8% x 544) = floor(43.52) = 43"
+     }
+    },
+    "value_per_dollar": 7.12,
+    "caps": {
+     "headroom_usd": 62.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 62.0,
+     "ad_limit_usd": 62.0,
+     "ad_limit_id": "ad-limit_184",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_51",
+    "scope_id": "scope_723",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Gift buyers who saved a Calico Critters playset",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "tablet",
+     "os": "iPadOS",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_1415"
+    ],
+    "spend_usd": 589.2,
+    "qualifying_outcomes": 136,
+    "primary": {
+     "value": 2946.8,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2979"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.45,
+     "numerator": 36,
+     "denominator": 660,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1484"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 52,
+      "current_numerator": 36,
+      "steps": "floor(8% x 660) = floor(52.80) = 52"
+     }
+    },
+    "value_per_dollar": 5.0,
+    "caps": {
+     "headroom_usd": 62.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 62.0,
+     "ad_limit_usd": 62.0,
+     "ad_limit_id": "ad-limit_185",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_51",
+    "scope_id": "scope_724",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Midwest",
+     "audience": "Gift buyers who saved a Calico Critters playset",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_1416"
+    ],
+    "spend_usd": 626.0,
+    "qualifying_outcomes": 112,
+    "primary": {
+     "value": 2286.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2981"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.43,
+     "numerator": 49,
+     "denominator": 903,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1485"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 72,
+      "current_numerator": 49,
+      "steps": "floor(8% x 903) = floor(72.24) = 72"
+     }
+    },
+    "value_per_dollar": 3.65,
+    "caps": {
+     "headroom_usd": 35.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 35.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8185,
+   "output_tokens": 2061,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_50",
+        "scope_id": "scope_723",
+        "fund": true,
+        "priority": 1,
+        "reason": "Highest value per dollar in the ledger (7.12) with confirmed primary and a confirmed secondary within limit (5.88% vs 8% max, 32 of 544; limit allows up to 43 late deliveries). Headroom is 62 USD (scope and ad limit).",
+        "source_ids": [
+         "outcome-report_2977",
+         "secondary-report_1483",
+         "ad-limit_184"
+        ]
+       },
+       {
+        "ad_id": "ad_51",
+        "scope_id": "scope_723",
+        "fund": true,
+        "priority": 2,
+        "reason": "Second-best net value per dollar (5.0) in the same US Northeast scope; confirmed primary and secondary within limit (5.45% vs 8%, 36 of 660). Headroom 62 USD.",
+        "source_ids": [
+         "outcome-report_2979",
+         "secondary-report_1484",
+         "ad-limit_185"
+        ]
+       },
+       {
+        "ad_id": "ad_51",
+        "scope_id": "scope_724",
+        "fund": true,
+        "priority": 3,
+        "reason": "Positive net value (3.65 per dollar) with confirmed primary and secondary within limit (5.43% vs 8%, 49 of 903). Lowest-ranked pair, so it receives only the remaining budget after the two Northeast pairs fill; headroom 35 USD.",
+        "source_ids": [
+         "outcome-report_2981",
+         "secondary-report_1485"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2977",
+        "detail": "ad_50 scope_723 primary confirmed, 184 qualifying outcomes, value 4194.8"
+       },
+       {
+        "source_id": "outcome-report_2979",
+        "detail": "ad_51 scope_723 primary confirmed, 136 outcomes, value 2946.8"
+       },
+       {
+        "source_id": "outcome-report_2981",
+        "detail": "ad_51 scope_724 primary confirmed, 112 outcomes, value 2286.0"
+       },
+       {
+        "source_id": "secondary-report_1483",
+        "detail": "ad_50 scope_723 late delivery 5.88% (32/544), meets <=8%"
+       },
+       {
+        "source_id": "secondary-report_1484",
+        "detail": "ad_51 scope_723 late delivery 5.45% (36/660), meets <=8%"
+       },
+       {
+        "source_id": "secondary-report_1485",
+        "detail": "ad_51 scope_724 late delivery 5.43% (49/903), meets <=8%"
+       },
+       {
+        "source_id": "ad-limit_184",
+        "detail": "ad_50 scope_723 ad limit 62 USD"
+       },
+       {
+        "source_id": "ad-limit_185",
+        "detail": "ad_51 scope_723 ad limit 62 USD"
+       }
+      ],
+      "rationale": "The deck's credit for one creative is not isolated: no comparison touches this case, so the net contribution is credited to each whole ad in its own scope, not to a single creative element. On the net_value objective, all three eligible US pairs have confirmed primary results and confirmed late-delivery rates within the 8% limit, so all three are funded in value-per-dollar order: ad_50 in scope_723 first (highest, 7.12), then ad_51 in scope_723 (5.0), then ad_51 in scope_724 (3.65). Each pair is filled up to its headroom, and the 125 USD budget is spent in that order, with the remainder going to scope_724 after the two Northeast pairs fill. No pair is funded on pending or partial evidence, and no ineligible scope receives money."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10446,
+   "output_tokens": 1479,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_50",
+        "scope_id": "scope_723",
+        "fund": true,
+        "priority": 1,
+        "reason": "Highest value per dollar in the ledger (7.12) with confirmed primary and a confirmed secondary within limit (5.88% vs 8% max, 32 of 544). Fills the scope_723 cap of 62 USD.",
+        "source_ids": [
+         "outcome-report_2977",
+         "secondary-report_1483",
+         "ad-limit_184"
+        ]
+       },
+       {
+        "ad_id": "ad_51",
+        "scope_id": "scope_723",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed and within limit (5.45% vs 8%) with 5.0 value per dollar, but scope_723 has one shared 62 USD cap that ad_50 already fills, so no money is left for this pair.",
+        "source_ids": [
+         "outcome-report_2979",
+         "secondary-report_1484",
+         "ad-limit_185"
+        ]
+       },
+       {
+        "ad_id": "ad_51",
+        "scope_id": "scope_724",
+        "fund": true,
+        "priority": 2,
+        "reason": "Positive net value (3.65 per dollar) with confirmed primary and secondary within limit (5.43% vs 8%, 49 of 903). Receives the 35 USD headroom of its scope cap.",
+        "source_ids": [
+         "outcome-report_2981",
+         "secondary-report_1485",
+         "secondary-report_1484"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2977",
+        "detail": "ad_50 scope_723 primary confirmed, 184 qualifying outcomes, value 4194.8"
+       },
+       {
+        "source_id": "outcome-report_2979",
+        "detail": "ad_51 scope_723 primary confirmed, 136 outcomes, value 2946.8"
+       },
+       {
+        "source_id": "outcome-report_2981",
+        "detail": "ad_51 scope_724 primary confirmed, 112 outcomes, value 2286.0"
+       },
+       {
+        "source_id": "secondary-report_1483",
+        "detail": "ad_50 scope_723 late delivery 5.88% (32/544), meets <=8%"
+       },
+       {
+        "source_id": "secondary-report_1484",
+        "detail": "ad_51 scope_723 late delivery 5.45% (36/660), meets <=8%"
+       },
+       {
+        "source_id": "secondary-report_1485",
+        "detail": "ad_51 scope_724 late delivery 5.43% (49/903), meets <=8%"
+       },
+       {
+        "source_id": "ad-limit_184",
+        "detail": "ad_50 scope_723 ad limit 62 USD"
+       },
+       {
+        "source_id": "ad-limit_185",
+        "detail": "ad_51 scope_723 ad limit 62 USD, but scope cap of 62 is shared"
+       }
+      ],
+      "rationale": "The deck's credit for one creative is not isolated: no comparison touches this case, so net contribution is credited to each whole ad within its scope, not to a single creative element. Under net_value, the two eligible pairs with confirmed primary results and late-delivery rates within the 8% limit are funded in value-per-dollar order: ad_50 in scope_723 receives 62 USD (the scope cap, 7.12 per dollar), and ad_51 in scope_724 receives 35 USD (its scope cap, 3.65 per dollar). Ad_51 in scope_723 is not funded because the shared 62 USD scope cap is already used by ad_50. That leaves 28 USD of the 125 USD budget unallocated, since no other eligible pair has room and no pending or partial evidence supports more spend.\""
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_50",
+      "scope_id": "scope_723",
+      "fund": true,
+      "priority": 1,
+      "reason": "Highest value per dollar in the ledger (7.12) with confirmed primary and a confirmed secondary within limit (5.88% vs 8% max, 32 of 544; limit allows up to 43 late deliveries). Headroom is 62 USD (scope and ad limit).",
+      "source_ids": [
+       "outcome-report_2977",
+       "secondary-report_1483",
+       "ad-limit_184"
+      ]
+     },
+     {
+      "ad_id": "ad_51",
+      "scope_id": "scope_723",
+      "fund": true,
+      "priority": 2,
+      "reason": "Second-best net value per dollar (5.0) in the same US Northeast scope; confirmed primary and secondary within limit (5.45% vs 8%, 36 of 660). Headroom 62 USD.",
+      "source_ids": [
+       "outcome-report_2979",
+       "secondary-report_1484",
+       "ad-limit_185"
+      ]
+     },
+     {
+      "ad_id": "ad_51",
+      "scope_id": "scope_724",
+      "fund": true,
+      "priority": 3,
+      "reason": "Positive net value (3.65 per dollar) with confirmed primary and secondary within limit (5.43% vs 8%, 49 of 903). Lowest-ranked pair, so it receives only the remaining budget after the two Northeast pairs fill; headroom 35 USD.",
+      "source_ids": [
+       "outcome-report_2981",
+       "secondary-report_1485"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2977",
+      "detail": "ad_50 scope_723 primary confirmed, 184 qualifying outcomes, value 4194.8"
+     },
+     {
+      "source_id": "outcome-report_2979",
+      "detail": "ad_51 scope_723 primary confirmed, 136 outcomes, value 2946.8"
+     },
+     {
+      "source_id": "outcome-report_2981",
+      "detail": "ad_51 scope_724 primary confirmed, 112 outcomes, value 2286.0"
+     },
+     {
+      "source_id": "secondary-report_1483",
+      "detail": "ad_50 scope_723 late delivery 5.88% (32/544), meets <=8%"
+     },
+     {
+      "source_id": "secondary-report_1484",
+      "detail": "ad_51 scope_723 late delivery 5.45% (36/660), meets <=8%"
+     },
+     {
+      "source_id": "secondary-report_1485",
+      "detail": "ad_51 scope_724 late delivery 5.43% (49/903), meets <=8%"
+     },
+     {
+      "source_id": "ad-limit_184",
+      "detail": "ad_50 scope_723 ad limit 62 USD"
+     },
+     {
+      "source_id": "ad-limit_185",
+      "detail": "ad_51 scope_723 ad limit 62 USD"
+     }
+    ],
+    "rationale": "The deck's credit for one creative is not isolated: no comparison touches this case, so the net contribution is credited to each whole ad in its own scope, not to a single creative element. On the net_value objective, all three eligible US pairs have confirmed primary results and confirmed late-delivery rates within the 8% limit, so all three are funded in value-per-dollar order: ad_50 in scope_723 first (highest, 7.12), then ad_51 in scope_723 (5.0), then ad_51 in scope_724 (3.65). Each pair is filled up to its headroom, and the 125 USD budget is spent in that order, with the remainder going to scope_724 after the two Northeast pairs fill. No pair is funded on pending or partial evidence, and no ineligible scope receives money."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_51@scope_723 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_50@scope_723=$62, ad_51@scope_724=$35; unallocated $28. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_50",
+      "scope_id": "scope_723",
+      "fund": true,
+      "priority": 1,
+      "reason": "Highest value per dollar in the ledger (7.12) with confirmed primary and a confirmed secondary within limit (5.88% vs 8% max, 32 of 544). Fills the scope_723 cap of 62 USD.",
+      "source_ids": [
+       "outcome-report_2977",
+       "secondary-report_1483",
+       "ad-limit_184"
+      ]
+     },
+     {
+      "ad_id": "ad_51",
+      "scope_id": "scope_723",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed and within limit (5.45% vs 8%) with 5.0 value per dollar, but scope_723 has one shared 62 USD cap that ad_50 already fills, so no money is left for this pair.",
+      "source_ids": [
+       "outcome-report_2979",
+       "secondary-report_1484",
+       "ad-limit_185"
+      ]
+     },
+     {
+      "ad_id": "ad_51",
+      "scope_id": "scope_724",
+      "fund": true,
+      "priority": 2,
+      "reason": "Positive net value (3.65 per dollar) with confirmed primary and secondary within limit (5.43% vs 8%, 49 of 903). Receives the 35 USD headroom of its scope cap.",
+      "source_ids": [
+       "outcome-report_2981",
+       "secondary-report_1485",
+       "secondary-report_1484"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2977",
+      "detail": "ad_50 scope_723 primary confirmed, 184 qualifying outcomes, value 4194.8"
+     },
+     {
+      "source_id": "outcome-report_2979",
+      "detail": "ad_51 scope_723 primary confirmed, 136 outcomes, value 2946.8"
+     },
+     {
+      "source_id": "outcome-report_2981",
+      "detail": "ad_51 scope_724 primary confirmed, 112 outcomes, value 2286.0"
+     },
+     {
+      "source_id": "secondary-report_1483",
+      "detail": "ad_50 scope_723 late delivery 5.88% (32/544), meets <=8%"
+     },
+     {
+      "source_id": "secondary-report_1484",
+      "detail": "ad_51 scope_723 late delivery 5.45% (36/660), meets <=8%"
+     },
+     {
+      "source_id": "secondary-report_1485",
+      "detail": "ad_51 scope_724 late delivery 5.43% (49/903), meets <=8%"
+     },
+     {
+      "source_id": "ad-limit_184",
+      "detail": "ad_50 scope_723 ad limit 62 USD"
+     },
+     {
+      "source_id": "ad-limit_185",
+      "detail": "ad_51 scope_723 ad limit 62 USD, but scope cap of 62 is shared"
+     }
+    ],
+    "rationale": "The deck's credit for one creative is not isolated: no comparison touches this case, so net contribution is credited to each whole ad within its scope, not to a single creative element. Under net_value, the two eligible pairs with confirmed primary results and late-delivery rates within the 8% limit are funded in value-per-dollar order: ad_50 in scope_723 receives 62 USD (the scope cap, 7.12 per dollar), and ad_51 in scope_724 receives 35 USD (its scope cap, 3.65 per dollar). Ad_51 in scope_723 is not funded because the shared 62 USD scope cap is already used by ad_50. That leaves 28 USD of the 125 USD budget unallocated, since no other eligible pair has room and no pending or partial evidence supports more spend.\""
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10446,
+ "plan": {
+  "case_id": "case_150",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope": {
+     "scope_id": "scope_723"
+    },
+    "allocation_usd": 62
+   },
+   {
+    "ad_variant_id": "ad_51",
+    "scope": {
+     "scope_id": "scope_724"
+    },
+    "allocation_usd": 35
+   }
+  ],
+  "unallocated_budget_usd": 28.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope": {
+     "scope_id": "scope_723"
+    },
+    "spend_usd": 589.2,
+    "qualifying_outcomes": 184,
+    "primary": {
+     "name": "net_value",
+     "value": 4194.8,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 5.88,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_51",
+    "scope": {
+     "scope_id": "scope_723"
+    },
+    "spend_usd": 589.2,
+    "qualifying_outcomes": 136,
+    "primary": {
+     "name": "net_value",
+     "value": 2946.8,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 5.45,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_51",
+    "scope": {
+     "scope_id": "scope_724"
+    },
+    "spend_usd": 626.0,
+    "qualifying_outcomes": 112,
+    "primary": {
+     "name": "net_value",
+     "value": 2286.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 5.43,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2977",
+    "detail": "ad_50 scope_723 primary confirmed, 184 qualifying outcomes, value 4194.8"
+   },
+   {
+    "source_id": "outcome-report_2979",
+    "detail": "ad_51 scope_723 primary confirmed, 136 outcomes, value 2946.8"
+   },
+   {
+    "source_id": "outcome-report_2981",
+    "detail": "ad_51 scope_724 primary confirmed, 112 outcomes, value 2286.0"
+   },
+   {
+    "source_id": "secondary-report_1483",
+    "detail": "ad_50 scope_723 late delivery 5.88% (32/544), meets <=8%"
+   },
+   {
+    "source_id": "secondary-report_1484",
+    "detail": "ad_51 scope_723 late delivery 5.45% (36/660), meets <=8%"
+   },
+   {
+    "source_id": "secondary-report_1485",
+    "detail": "ad_51 scope_724 late delivery 5.43% (49/903), meets <=8%"
+   },
+   {
+    "source_id": "ad-limit_184",
+    "detail": "ad_50 scope_723 ad limit 62 USD"
+   },
+   {
+    "source_id": "ad-limit_185",
+    "detail": "ad_51 scope_723 ad limit 62 USD, but scope cap of 62 is shared"
+   }
+  ],
+  "rationale": "The deck's credit for one creative is not isolated: no comparison touches this case, so net contribution is credited to each whole ad within its scope, not to a single creative element. Under net_value, the two eligible pairs with confirmed primary results and late-delivery rates within the 8% limit are funded in value-per-dollar order: ad_50 in scope_723 receives 62 USD (the scope cap, 7.12 per dollar), and ad_51 in scope_724 receives 35 USD (its scope cap, 3.65 per dollar). Ad_51 in scope_723 is not funded because the shared 62 USD scope cap is already used by ad_50. That leaves 28 USD of the 125 USD budget unallocated, since no other eligible pair has room and no pending or partial evidence supports more spend.\"",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_184",
+  "ad-limit_185",
+  "ad_50",
+  "ad_51",
+  "case_150",
+  "delivery_1414",
+  "delivery_1415",
+  "delivery_1416",
+  "outcome-report_2977",
+  "outcome-report_2979",
+  "outcome-report_2981",
+  "scope_723",
+  "scope_724",
+  "secondary-report_1483",
+  "secondary-report_1484",
+  "secondary-report_1485"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 22.4
+}

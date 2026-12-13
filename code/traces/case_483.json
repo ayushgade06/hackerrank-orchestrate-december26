@@ -1,0 +1,816 @@
+{
+ "case_id": "case_483",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "benchmark_check",
+    "detail": "Say whether the past campaign report is a usable benchmark for this client",
+    "quote": {
+     "source_id": "question",
+     "text": "Does it give us a usable benchmark for this client"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Allocate spend for fulfilled featured multipack orders",
+    "quote": {
+     "source_id": "question",
+     "text": "where should we spend for fulfilled featured multipack orders"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [
+   "delivery_2282"
+  ],
+  "qualifying_outcome_text": "Count each paid order for the featured multipack once it is fulfilled.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_483",
+   "campaign_id": "campaign_15",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled featured multipack orders? Use delivery_2282 as the reference extract for this review. Count each paid order for the featured multipack once it is fulfilled.",
+   "as_of": "2026-12-20",
+   "decision_deadline": "2026-12-23",
+   "budget_usd": 145.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_featured_multipack_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "stock_related_cancellation_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_483",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled featured multipack orders? Use delivery_2282 as the reference extract for this review. Count each paid order for the featured multipack once it is fulfilled.",
+  "request": {
+   "campaign_id": "campaign_15",
+   "as_of": "2026-12-20",
+   "decision_deadline": "2026-12-23",
+   "budget_usd": 145.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_featured_multipack_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "stock_related_cancellation_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "benchmark_check",
+     "detail": "Say whether the past campaign report is a usable benchmark for this client"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Allocate spend for fulfilled featured multipack orders"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [
+    "delivery_2282"
+   ],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [
+   {
+    "delivery_id": "delivery_2282",
+    "ad_id": "ad_67",
+    "scope_id": "scope_1311",
+    "usable": false,
+    "reasons": [
+     "counts no outcome event, not the client's fulfilled_featured_multipack_order",
+     "window unknown days vs the client's [3]"
+    ],
+    "outcome_report_ids": [
+     "outcome-report_4793"
+    ]
+   }
+  ],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_67",
+    "scope_id": "scope_1311",
+    "eligible": false,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "Hosts checking multipack stock at participating retailers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2282"
+    ],
+    "spend_usd": 944.2,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": []
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": null,
+     "status": "unavailable",
+     "meets_limit": null,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "primary_unavailable",
+     "secondary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_67",
+    "scope_id": "scope_1312",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "Hosts checking multipack stock at participating retailers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2279"
+    ],
+    "spend_usd": 999.8,
+    "qualifying_outcomes": 180,
+    "primary": {
+     "value": 5.55,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4787"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.44,
+     "numerator": 20,
+     "denominator": 450,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2302"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 36,
+      "current_numerator": 20,
+      "steps": "floor(8% x 450) = floor(36.00) = 36"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 145.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 145.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_68",
+    "scope_id": "scope_1312",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "Hosts checking multipack stock at participating retailers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2280"
+    ],
+    "spend_usd": 999.8,
+    "qualifying_outcomes": 140,
+    "primary": {
+     "value": 7.14,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4789"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.38,
+     "numerator": 30,
+     "denominator": 470,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2303"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 37,
+      "current_numerator": 30,
+      "steps": "floor(8% x 470) = floor(37.60) = 37"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 145.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 145.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_68",
+    "scope_id": "scope_1313",
+    "eligible": false,
+    "scope": {
+     "country": "GB",
+     "region": "West Midlands",
+     "audience": "Hosts checking multipack stock at participating retailers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2281"
+    ],
+    "spend_usd": 1177.5,
+    "qualifying_outcomes": 280,
+    "primary": {
+     "value": 4.21,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4791"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.38,
+     "numerator": 45,
+     "denominator": 837,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2304"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 66,
+      "current_numerator": 45,
+      "steps": "floor(8% x 837) = floor(66.96) = 66"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8665,
+   "output_tokens": 2212,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_67",
+        "scope_id": "scope_1312",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope. Lowest cost per fulfilled featured multipack order (primary confirmed, 180 outcomes) and stock-related cancellation rate 4.44% confirmed, within the 8% limit.",
+        "source_ids": [
+         "outcome-report_4787",
+         "secondary-report_2302",
+         "delivery_2279"
+        ]
+       },
+       {
+        "ad_id": "ad_68",
+        "scope_id": "scope_1312",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible scope and qualifies on the secondary (6.38% confirmed, within 8%), but its cost per outcome is higher than ad_67 on the same scope. It only receives money left after ad_67 fills its headroom.",
+        "source_ids": [
+         "outcome-report_4789",
+         "secondary-report_2303",
+         "delivery_2280"
+        ]
+       },
+       {
+        "ad_id": "ad_67",
+        "scope_id": "scope_1311",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; the reference delivery_2282 sits here. No funding.",
+        "source_ids": [
+         "delivery_2282",
+         "outcome-report_4793"
+        ]
+       },
+       {
+        "ad_id": "ad_68",
+        "scope_id": "scope_1313",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (West Midlands, Android). Strong results do not change eligibility.",
+        "source_ids": [
+         "delivery_2281",
+         "secondary-report_2304"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2282",
+        "detail": "Reference extract ad_67 on scope_1311 (ineligible GB Greater London). Counts no outcome event, so it does not measure fulfilled_featured_multipack_order; window unknown versus the client's 3 days. Not a usable benchmark."
+       },
+       {
+        "source_id": "outcome-report_4793",
+        "detail": "Outcome report for the reference extract; no qualifying client outcome event counted."
+       },
+       {
+        "source_id": "outcome-report_4787",
+        "detail": "ad_67 scope_1312: 180 qualifying outcomes, primary cost per outcome 5.55 confirmed."
+       },
+       {
+        "source_id": "secondary-report_2302",
+        "detail": "ad_67 scope_1312: stock-related cancellation 20/450 = 4.44%, confirmed, meets the 8% limit; max within limit 36."
+       },
+       {
+        "source_id": "outcome-report_4789",
+        "detail": "ad_68 scope_1312: 140 qualifying outcomes, primary cost per outcome 7.14 confirmed."
+       },
+       {
+        "source_id": "secondary-report_2303",
+        "detail": "ad_68 scope_1312: cancellation 30/470 = 6.38%, confirmed, meets the 8% limit; max within limit 37."
+       }
+      ],
+      "rationale": "The past campaign report (delivery_2282) is not a usable benchmark: it sits on an ineligible scope, counts no fulfilled featured multipack outcome, and its window does not match the client's 3-day window. Within the eligible scope_1312, ad_67 has the lowest cost per fulfilled multipack order (5.55) with cancellations at 4.44%, inside the 8% limit, so it takes priority and its headroom of 145 USD covers the full budget. ad_68 on the same scope also meets the limit but costs more per outcome (7.14), so it is ranked second and only receives any money left over, which should be none. ad_68 on scope_1313 and ad_67 on scope_1311 are ineligible and receive nothing."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 11029,
+   "output_tokens": 1322,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_67",
+        "scope_id": "scope_1312",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope. Lowest cost per fulfilled featured multipack order (primary confirmed, 180 outcomes) and stock-related cancellation rate 4.44% confirmed, within the 8% limit.",
+        "source_ids": [
+         "outcome-report_4787",
+         "secondary-report_2302",
+         "delivery_2279"
+        ]
+       },
+       {
+        "ad_id": "ad_68",
+        "scope_id": "scope_1312",
+        "fund": false,
+        "priority": null,
+        "reason": "Qualifies on the secondary (6.38% confirmed, within 8%) on an eligible scope, but costs more per outcome (7.14) than ad_67, and the budget is used up by ad_67, so it receives nothing.",
+        "source_ids": [
+         "outcome-report_4789",
+         "secondary-report_2303",
+         "delivery_2280"
+        ]
+       },
+       {
+        "ad_id": "ad_67",
+        "scope_id": "scope_1311",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; the reference delivery_2282 sits here. No funding.",
+        "source_ids": [
+         "delivery_2282",
+         "outcome-report_4793"
+        ]
+       },
+       {
+        "ad_id": "ad_68",
+        "scope_id": "scope_1313",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (West Midlands, Android). Strong results do not change eligibility.",
+        "source_ids": [
+         "delivery_2281",
+         "secondary-report_2304"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2282",
+        "detail": "Reference extract ad_67 on scope_1311 (ineligible GB Greater London). Counts no outcome event, so it does not measure fulfilled_featured_multipack_order; window unknown versus the client's 3 days. Not a usable benchmark."
+       },
+       {
+        "source_id": "outcome-report_4793",
+        "detail": "Outcome report for the reference extract; no qualifying client outcome event counted."
+       },
+       {
+        "source_id": "outcome-report_4787",
+        "detail": "ad_67 scope_1312: 180 qualifying outcomes, primary cost per outcome 5.55 confirmed."
+       },
+       {
+        "source_id": "secondary-report_2302",
+        "detail": "ad_67 scope_1312: stock-related cancellation 20/450 = 4.44%, confirmed, meets the 8% limit; max within limit 36."
+       },
+       {
+        "source_id": "outcome-report_4789",
+        "detail": "ad_68 scope_1312: 140 qualifying outcomes, primary cost per outcome 7.14 confirmed."
+       },
+       {
+        "source_id": "secondary-report_2303",
+        "detail": "ad_68 scope_1312: cancellation 30/470 = 6.38%, confirmed, meets the 8% limit; max within limit 37."
+       }
+      ],
+      "rationale": "The past campaign report (delivery_2282) is not a usable benchmark: it sits on an ineligible scope, counts no fulfilled featured multipack outcome, and its window does not match the client's 3-day window. Within the eligible scope_1312, ad_67 has the lowest cost per fulfilled multipack order (5.55) with cancellations at 4.44%, inside the 8% limit, so it receives the full 145 USD budget. ad_68 on the same scope meets the limit but costs more per outcome (7.14) and gets nothing because the budget is used up. ad_68 on scope_1313 and ad_67 on scope_1311 are ineligible and receive nothing, so the plan leaves 0 USD unallocated."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_67",
+      "scope_id": "scope_1312",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope. Lowest cost per fulfilled featured multipack order (primary confirmed, 180 outcomes) and stock-related cancellation rate 4.44% confirmed, within the 8% limit.",
+      "source_ids": [
+       "outcome-report_4787",
+       "secondary-report_2302",
+       "delivery_2279"
+      ]
+     },
+     {
+      "ad_id": "ad_68",
+      "scope_id": "scope_1312",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible scope and qualifies on the secondary (6.38% confirmed, within 8%), but its cost per outcome is higher than ad_67 on the same scope. It only receives money left after ad_67 fills its headroom.",
+      "source_ids": [
+       "outcome-report_4789",
+       "secondary-report_2303",
+       "delivery_2280"
+      ]
+     },
+     {
+      "ad_id": "ad_67",
+      "scope_id": "scope_1311",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; the reference delivery_2282 sits here. No funding.",
+      "source_ids": [
+       "delivery_2282",
+       "outcome-report_4793"
+      ]
+     },
+     {
+      "ad_id": "ad_68",
+      "scope_id": "scope_1313",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (West Midlands, Android). Strong results do not change eligibility.",
+      "source_ids": [
+       "delivery_2281",
+       "secondary-report_2304"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2282",
+      "detail": "Reference extract ad_67 on scope_1311 (ineligible GB Greater London). Counts no outcome event, so it does not measure fulfilled_featured_multipack_order; window unknown versus the client's 3 days. Not a usable benchmark."
+     },
+     {
+      "source_id": "outcome-report_4793",
+      "detail": "Outcome report for the reference extract; no qualifying client outcome event counted."
+     },
+     {
+      "source_id": "outcome-report_4787",
+      "detail": "ad_67 scope_1312: 180 qualifying outcomes, primary cost per outcome 5.55 confirmed."
+     },
+     {
+      "source_id": "secondary-report_2302",
+      "detail": "ad_67 scope_1312: stock-related cancellation 20/450 = 4.44%, confirmed, meets the 8% limit; max within limit 36."
+     },
+     {
+      "source_id": "outcome-report_4789",
+      "detail": "ad_68 scope_1312: 140 qualifying outcomes, primary cost per outcome 7.14 confirmed."
+     },
+     {
+      "source_id": "secondary-report_2303",
+      "detail": "ad_68 scope_1312: cancellation 30/470 = 6.38%, confirmed, meets the 8% limit; max within limit 37."
+     }
+    ],
+    "rationale": "The past campaign report (delivery_2282) is not a usable benchmark: it sits on an ineligible scope, counts no fulfilled featured multipack outcome, and its window does not match the client's 3-day window. Within the eligible scope_1312, ad_67 has the lowest cost per fulfilled multipack order (5.55) with cancellations at 4.44%, inside the 8% limit, so it takes priority and its headroom of 145 USD covers the full budget. ad_68 on the same scope also meets the limit but costs more per outcome (7.14), so it is ranked second and only receives any money left over, which should be none. ad_68 on scope_1313 and ad_67 on scope_1311 are ineligible and receive nothing."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_68@scope_1312 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_67@scope_1312=$145; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_67",
+      "scope_id": "scope_1312",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope. Lowest cost per fulfilled featured multipack order (primary confirmed, 180 outcomes) and stock-related cancellation rate 4.44% confirmed, within the 8% limit.",
+      "source_ids": [
+       "outcome-report_4787",
+       "secondary-report_2302",
+       "delivery_2279"
+      ]
+     },
+     {
+      "ad_id": "ad_68",
+      "scope_id": "scope_1312",
+      "fund": false,
+      "priority": null,
+      "reason": "Qualifies on the secondary (6.38% confirmed, within 8%) on an eligible scope, but costs more per outcome (7.14) than ad_67, and the budget is used up by ad_67, so it receives nothing.",
+      "source_ids": [
+       "outcome-report_4789",
+       "secondary-report_2303",
+       "delivery_2280"
+      ]
+     },
+     {
+      "ad_id": "ad_67",
+      "scope_id": "scope_1311",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; the reference delivery_2282 sits here. No funding.",
+      "source_ids": [
+       "delivery_2282",
+       "outcome-report_4793"
+      ]
+     },
+     {
+      "ad_id": "ad_68",
+      "scope_id": "scope_1313",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (West Midlands, Android). Strong results do not change eligibility.",
+      "source_ids": [
+       "delivery_2281",
+       "secondary-report_2304"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2282",
+      "detail": "Reference extract ad_67 on scope_1311 (ineligible GB Greater London). Counts no outcome event, so it does not measure fulfilled_featured_multipack_order; window unknown versus the client's 3 days. Not a usable benchmark."
+     },
+     {
+      "source_id": "outcome-report_4793",
+      "detail": "Outcome report for the reference extract; no qualifying client outcome event counted."
+     },
+     {
+      "source_id": "outcome-report_4787",
+      "detail": "ad_67 scope_1312: 180 qualifying outcomes, primary cost per outcome 5.55 confirmed."
+     },
+     {
+      "source_id": "secondary-report_2302",
+      "detail": "ad_67 scope_1312: stock-related cancellation 20/450 = 4.44%, confirmed, meets the 8% limit; max within limit 36."
+     },
+     {
+      "source_id": "outcome-report_4789",
+      "detail": "ad_68 scope_1312: 140 qualifying outcomes, primary cost per outcome 7.14 confirmed."
+     },
+     {
+      "source_id": "secondary-report_2303",
+      "detail": "ad_68 scope_1312: cancellation 30/470 = 6.38%, confirmed, meets the 8% limit; max within limit 37."
+     }
+    ],
+    "rationale": "The past campaign report (delivery_2282) is not a usable benchmark: it sits on an ineligible scope, counts no fulfilled featured multipack outcome, and its window does not match the client's 3-day window. Within the eligible scope_1312, ad_67 has the lowest cost per fulfilled multipack order (5.55) with cancellations at 4.44%, inside the 8% limit, so it receives the full 145 USD budget. ad_68 on the same scope meets the limit but costs more per outcome (7.14) and gets nothing because the budget is used up. ad_68 on scope_1313 and ad_67 on scope_1311 are ineligible and receive nothing, so the plan leaves 0 USD unallocated."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 11029,
+ "plan": {
+  "case_id": "case_483",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_67",
+    "scope": {
+     "scope_id": "scope_1312"
+    },
+    "allocation_usd": 145
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_67",
+    "scope": {
+     "scope_id": "scope_1312"
+    },
+    "spend_usd": 999.8,
+    "qualifying_outcomes": 180,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.55,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "stock_related_cancellation_rate",
+     "value": 4.44,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_68",
+    "scope": {
+     "scope_id": "scope_1312"
+    },
+    "spend_usd": 999.8,
+    "qualifying_outcomes": 140,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.14,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "stock_related_cancellation_rate",
+     "value": 6.38,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_2282",
+    "detail": "Reference extract ad_67 on scope_1311 (ineligible GB Greater London). Counts no outcome event, so it does not measure fulfilled_featured_multipack_order; window unknown versus the client's 3 days. Not a usable benchmark."
+   },
+   {
+    "source_id": "outcome-report_4793",
+    "detail": "Outcome report for the reference extract; no qualifying client outcome event counted."
+   },
+   {
+    "source_id": "outcome-report_4787",
+    "detail": "ad_67 scope_1312: 180 qualifying outcomes, primary cost per outcome 5.55 confirmed."
+   },
+   {
+    "source_id": "secondary-report_2302",
+    "detail": "ad_67 scope_1312: stock-related cancellation 20/450 = 4.44%, confirmed, meets the 8% limit; max within limit 36."
+   },
+   {
+    "source_id": "outcome-report_4789",
+    "detail": "ad_68 scope_1312: 140 qualifying outcomes, primary cost per outcome 7.14 confirmed."
+   },
+   {
+    "source_id": "secondary-report_2303",
+    "detail": "ad_68 scope_1312: cancellation 30/470 = 6.38%, confirmed, meets the 8% limit; max within limit 37."
+   }
+  ],
+  "rationale": "The past campaign report (delivery_2282) is not a usable benchmark: it sits on an ineligible scope, counts no fulfilled featured multipack outcome, and its window does not match the client's 3-day window. Within the eligible scope_1312, ad_67 has the lowest cost per fulfilled multipack order (5.55) with cancellations at 4.44%, inside the 8% limit, so it receives the full 145 USD budget. ad_68 on the same scope meets the limit but costs more per outcome (7.14) and gets nothing because the budget is used up. ad_68 on scope_1313 and ad_67 on scope_1311 are ineligible and receive nothing, so the plan leaves 0 USD unallocated.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_67",
+  "ad_68",
+  "case_483",
+  "delivery_2279",
+  "delivery_2280",
+  "delivery_2281",
+  "delivery_2282",
+  "outcome-report_4787",
+  "outcome-report_4789",
+  "outcome-report_4791",
+  "outcome-report_4793",
+  "scope_1311",
+  "scope_1312",
+  "scope_1313",
+  "secondary-report_2302",
+  "secondary-report_2303",
+  "secondary-report_2304"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 19.2
+}

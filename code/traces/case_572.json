@@ -1,0 +1,907 @@
+{
+ "case_id": "case_572",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Placement approval requires the shipped creative to use first sandbox publish walkthrough copy."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Identify which existing ad can be funded under the placement review",
+    "quote": {
+     "source_id": "question",
+     "text": "Which existing ad can we fund under the placement review"
+    }
+   },
+   {
+    "kind": "creative_brief",
+    "detail": "Decide what content should stay visible and whether draft-to-publish step appears before the high-level benefit",
+    "quote": {
+     "source_id": "question",
+     "text": "what exactly should we keep visible? Should the draft-to-publish step appear before the high-level benefit?"
+    }
+   },
+   {
+    "kind": "placement_check",
+    "detail": "Check placement approval requirement that shipped creative use the first sandbox publish walkthrough copy",
+    "quote": {
+     "source_id": "question",
+     "text": "Placement approval requires the shipped creative to use first sandbox publish walkthrough copy."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_572",
+   "campaign_id": "campaign_28",
+   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the draft-to-publish step appear before the high-level benefit? Placement approval requires the shipped creative to use first sandbox publish walkthrough copy. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+   "as_of": "2026-08-27",
+   "decision_deadline": "2026-08-30",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_sandbox_publish_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_572",
+  "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the draft-to-publish step appear before the high-level benefit? Placement approval requires the shipped creative to use first sandbox publish walkthrough copy. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+  "request": {
+   "campaign_id": "campaign_28",
+   "as_of": "2026-08-27",
+   "decision_deadline": "2026-08-30",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_sandbox_publish_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Identify which existing ad can be funded under the placement review"
+    },
+    {
+     "kind": "creative_brief",
+     "detail": "Decide what content should stay visible and whether draft-to-publish step appears before the high-level benefit"
+    },
+    {
+     "kind": "placement_check",
+     "detail": "Check placement approval requirement that shipped creative use the first sandbox publish walkthrough copy"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Placement approval requires the shipped creative to use first sandbox publish walkthrough copy."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_1337",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "Marketing leads who have yet to publish their first sandbox ad",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "macOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2315"
+    ],
+    "spend_usd": 457.8,
+    "qualifying_outcomes": 54,
+    "primary": {
+     "value": 8.48,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4863"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.84,
+     "numerator": 24,
+     "denominator": 306,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2332"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 30,
+      "current_numerator": 24,
+      "steps": "floor(10% x 306) = floor(30.60) = 30"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_132",
+    "scope_id": "scope_1337",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "Marketing leads who have yet to publish their first sandbox ad",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "macOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2316"
+    ],
+    "spend_usd": 457.8,
+    "qualifying_outcomes": 54,
+    "primary": {
+     "value": 8.48,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4865"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.35,
+     "numerator": 24,
+     "denominator": 378,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2333"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 37,
+      "current_numerator": 24,
+      "steps": "floor(10% x 378) = floor(37.80) = 37"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_134",
+    "scope_id": "scope_1338",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Marketing leads who have yet to publish their first sandbox ad",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "macOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2317"
+    ],
+    "spend_usd": 557.58,
+    "qualifying_outcomes": 90,
+    "primary": {
+     "value": 6.2,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4867"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.75,
+     "numerator": 66,
+     "denominator": 852,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2334"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 85,
+      "current_numerator": 66,
+      "steps": "floor(10% x 852) = floor(85.20) = 85"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8249,
+   "output_tokens": 403,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "inspect_creative",
+     "input": {
+      "ad_id": "ad_131"
+     }
+    },
+    {
+     "name": "inspect_creative",
+     "input": {
+      "ad_id": "ad_132"
+     }
+    },
+    {
+     "name": "get_brief",
+     "input": {}
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9972,
+   "output_tokens": 256,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_ad",
+     "input": {
+      "ad_id": "ad_131"
+     }
+    },
+    {
+     "name": "get_ad",
+     "input": {
+      "ad_id": "ad_132"
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10571,
+   "output_tokens": 3318,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_1337",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; primary cost per outcome 8.48 confirmed; secondary failure rate 7.84% confirmed and within the 10% limit (24 of 306). Its copy is the closest match to the required first sandbox publish walkthrough and it describes draft-to-publish, so it is the only ad that can clear the placement review.",
+        "source_ids": [
+         "delivery_2315",
+         "outcome-report_4863",
+         "secondary-report_2332",
+         "dataset/campaign_briefs/linkedin.md"
+        ]
+       },
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_1337",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary 8.48 ties ad_131 and its secondary 6.35% meets the limit, but its copy ('3M+ views and no conversions? Smells a lot like bullspend.') does not use the required first sandbox publish walkthrough copy, so it fails the placement approval requirement.",
+        "source_ids": [
+         "delivery_2316",
+         "outcome-report_4865",
+         "secondary-report_2333"
+        ]
+       },
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_1338",
+        "fund": false,
+        "priority": null,
+        "reason": "New York scope is ineligible for this campaign (the brief covers Texas and New York eligible organizations only at the scope level as ledgered); no funding regardless of its results.",
+        "source_ids": [
+         "delivery_2317"
+        ]
+       },
+       {
+        "ad_id": "ad_134",
+        "scope_id": "scope_1338",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible, so no funding even though its secondary 7.75% and primary 6.20 are confirmed; its copy is also not part of the placement-approved set.",
+        "source_ids": [
+         "delivery_2317",
+         "outcome-report_4867",
+         "secondary-report_2334"
+        ]
+       },
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_1338",
+        "fund": false,
+        "priority": null,
+        "reason": "Not a row in the ledger for an eligible scope; ad_132 is only ledgered in scope_1337, so nothing is funded here.",
+        "source_ids": [
+         "delivery_2316"
+        ]
+       },
+       {
+        "ad_id": "ad_134",
+        "scope_id": "scope_1337",
+        "fund": false,
+        "priority": null,
+        "reason": "Not a row in the ledger for this scope; ad_134 is only ledgered in ineligible scope_1338, so nothing is funded here.",
+        "source_ids": [
+         "delivery_2317"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_131",
+        "element": "ad copy lead line",
+        "proposed_change": "Keep the draft-to-publish line visible as the lead copy, and ship the exact first sandbox publish walkthrough copy in that line before any high-level benefit wording.",
+        "reference": "Use the sandbox exercise to take your first campaign from draft to published.",
+        "reason": "This is the only shipped copy that describes the draft-to-publish walkthrough, which placement approval requires; it is the closest existing match, but its exact wording must be confirmed against the approved walkthrough copy before shipping.",
+        "source_id": "dataset/campaign_briefs/linkedin.md"
+       },
+       {
+        "ad_variant_id": "ad_131",
+        "element": "image headline and brand mark",
+        "proposed_change": "Review the provocative image headline 'Cut the bull$pend.' and the LinkedIn logo against placement rules before shipping; do not let them displace the walkthrough copy.",
+        "reference": "Cut the bull$pend.",
+        "reason": "The image carries a provocative headline and a LinkedIn brand mark, which the placement review flags as risks; the copy, not the image, is what carries the walkthrough requirement.",
+        "source_id": "ad_131"
+       }
+      ],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_4863",
+        "detail": "ad_131 scope_1337 primary cost per outcome 8.48 confirmed, 54 outcomes"
+       },
+       {
+        "source_id": "secondary-report_2332",
+        "detail": "ad_131 first sandbox publish failure 7.84% (24/306) confirmed, meets <=10%"
+       },
+       {
+        "source_id": "outcome-report_4865",
+        "detail": "ad_132 scope_1337 primary 8.48 confirmed, tied with ad_131, not funded on placement copy"
+       },
+       {
+        "source_id": "secondary-report_2333",
+        "detail": "ad_132 failure 6.35% (24/378) confirmed, but copy lacks walkthrough language"
+       },
+       {
+        "source_id": "dataset/campaign_briefs/linkedin.md",
+        "detail": "Brief: eligible organizations in Texas and New York; success is first campaign published in sandbox"
+       }
+      ],
+      "rationale": "Only ad_131 in scope_1337 can be funded: its primary 8.48 is confirmed and tied with ad_132, its failure rate 7.84% confirmed and within the 10% limit, and its copy already describes the draft-to-publish walkthrough required by placement approval. ad_132 has the same primary and a lower failure rate, but its copy does not use the required walkthrough copy, so it is held back. ad_134 sits in an ineligible New York scope and receives nothing. Funding ad_131 up to its scope headroom of 120 USD and leaving the rest unallocated; the draft-to-publish line should lead the copy, with the exact approved walkthrough wording confirmed before shipping, and the provocative image headline reviewed for placement risk."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 14009,
+   "output_tokens": 1753,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_1337",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; primary cost per outcome 8.48 confirmed; secondary failure rate 7.84% confirmed and within the 10% limit (24 of 306). Its copy is the closest match to the required first sandbox publish walkthrough and describes draft-to-publish, so it is the only ad that can clear the placement review.",
+        "source_ids": [
+         "delivery_2315",
+         "outcome-report_4863",
+         "secondary-report_2332",
+         "dataset/campaign_briefs/linkedin.md"
+        ]
+       },
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_1337",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary 8.48 ties ad_131 and its secondary 6.35% meets the limit, but its copy ('3M+ views and no conversions? Smells a lot like bullspend.') does not use the required first sandbox publish walkthrough copy, so it fails the placement approval requirement.",
+        "source_ids": [
+         "delivery_2316",
+         "outcome-report_4865",
+         "secondary-report_2333"
+        ]
+       },
+       {
+        "ad_id": "ad_134",
+        "scope_id": "scope_1338",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible, so no funding even though its secondary 7.75% and primary 6.20 are confirmed.",
+        "source_ids": [
+         "delivery_2317",
+         "outcome-report_4867",
+         "secondary-report_2334"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_131",
+        "element": "ad copy lead line",
+        "proposed_change": "Keep the draft-to-publish line visible as the lead copy, and ship the exact first sandbox publish walkthrough copy in that line before any high-level benefit wording.",
+        "reference": "Use the sandbox exercise to take your first campaign from draft to published.",
+        "reason": "This is the only shipped copy that describes the draft-to-publish walkthrough, which placement approval requires; it is the closest existing match, but its exact wording must be confirmed against the approved walkthrough copy before shipping.",
+        "source_id": "dataset/campaign_briefs/linkedin.md"
+       },
+       {
+        "ad_variant_id": "ad_131",
+        "element": "image headline and brand mark",
+        "proposed_change": "Review the provocative image headline 'Cut the bull$pend.' and the LinkedIn logo against placement rules before shipping; do not let them displace the walkthrough copy.",
+        "reference": "Cut the bull$pend.",
+        "reason": "The image carries a provocative headline and a LinkedIn brand mark, which the placement review flags as risks; the copy, not the image, carries the walkthrough requirement.",
+        "source_id": "ad_131"
+       }
+      ],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_4863",
+        "detail": "ad_131 scope_1337 primary cost per outcome 8.48 confirmed, 54 outcomes"
+       },
+       {
+        "source_id": "secondary-report_2332",
+        "detail": "ad_131 first sandbox publish failure 7.84% (24/306) confirmed, meets <=10%"
+       },
+       {
+        "source_id": "outcome-report_4865",
+        "detail": "ad_132 scope_1337 primary 8.48 confirmed, tied with ad_131, not funded on placement copy"
+       },
+       {
+        "source_id": "secondary-report_2333",
+        "detail": "ad_132 failure 6.35% (24/378) confirmed, but copy lacks walkthrough language"
+       },
+       {
+        "source_id": "dataset/campaign_briefs/linkedin.md",
+        "detail": "Brief: eligible organizations in Texas and New York; success is first campaign published in sandbox"
+       }
+      ],
+      "rationale": "Only ad_131 in scope_1337 can be funded: its primary 8.48 is confirmed and tied with ad_132, its failure rate 7.84% is confirmed and within the 10% limit, and its copy already describes the draft-to-publish walkthrough that placement approval requires. ad_132 has the same primary and a lower failure rate, but its copy lacks the required walkthrough language, so it is held back. ad_134 sits in an ineligible New York scope and receives nothing. Fund ad_131 up to its scope headroom and leave the rest unallocated; the draft-to-publish line should lead the copy, with the exact approved walkthrough wording confirmed before shipping and the provocative image headline reviewed for placement risk."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "inspect_creative",
+  "inspect_creative",
+  "get_brief",
+  "get_ad",
+  "get_ad",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_1337",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; primary cost per outcome 8.48 confirmed; secondary failure rate 7.84% confirmed and within the 10% limit (24 of 306). Its copy is the closest match to the required first sandbox publish walkthrough and it describes draft-to-publish, so it is the only ad that can clear the placement review.",
+      "source_ids": [
+       "delivery_2315",
+       "outcome-report_4863",
+       "secondary-report_2332",
+       "dataset/campaign_briefs/linkedin.md"
+      ]
+     },
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_1337",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary 8.48 ties ad_131 and its secondary 6.35% meets the limit, but its copy ('3M+ views and no conversions? Smells a lot like bullspend.') does not use the required first sandbox publish walkthrough copy, so it fails the placement approval requirement.",
+      "source_ids": [
+       "delivery_2316",
+       "outcome-report_4865",
+       "secondary-report_2333"
+      ]
+     },
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_1338",
+      "fund": false,
+      "priority": null,
+      "reason": "New York scope is ineligible for this campaign (the brief covers Texas and New York eligible organizations only at the scope level as ledgered); no funding regardless of its results.",
+      "source_ids": [
+       "delivery_2317"
+      ]
+     },
+     {
+      "ad_id": "ad_134",
+      "scope_id": "scope_1338",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible, so no funding even though its secondary 7.75% and primary 6.20 are confirmed; its copy is also not part of the placement-approved set.",
+      "source_ids": [
+       "delivery_2317",
+       "outcome-report_4867",
+       "secondary-report_2334"
+      ]
+     },
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_1338",
+      "fund": false,
+      "priority": null,
+      "reason": "Not a row in the ledger for an eligible scope; ad_132 is only ledgered in scope_1337, so nothing is funded here.",
+      "source_ids": [
+       "delivery_2316"
+      ]
+     },
+     {
+      "ad_id": "ad_134",
+      "scope_id": "scope_1337",
+      "fund": false,
+      "priority": null,
+      "reason": "Not a row in the ledger for this scope; ad_134 is only ledgered in ineligible scope_1338, so nothing is funded here.",
+      "source_ids": [
+       "delivery_2317"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_131",
+      "element": "ad copy lead line",
+      "proposed_change": "Keep the draft-to-publish line visible as the lead copy, and ship the exact first sandbox publish walkthrough copy in that line before any high-level benefit wording.",
+      "reference": "Use the sandbox exercise to take your first campaign from draft to published.",
+      "reason": "This is the only shipped copy that describes the draft-to-publish walkthrough, which placement approval requires; it is the closest existing match, but its exact wording must be confirmed against the approved walkthrough copy before shipping.",
+      "source_id": "dataset/campaign_briefs/linkedin.md"
+     },
+     {
+      "ad_variant_id": "ad_131",
+      "element": "image headline and brand mark",
+      "proposed_change": "Review the provocative image headline 'Cut the bull$pend.' and the LinkedIn logo against placement rules before shipping; do not let them displace the walkthrough copy.",
+      "reference": "Cut the bull$pend.",
+      "reason": "The image carries a provocative headline and a LinkedIn brand mark, which the placement review flags as risks; the copy, not the image, is what carries the walkthrough requirement.",
+      "source_id": "ad_131"
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_4863",
+      "detail": "ad_131 scope_1337 primary cost per outcome 8.48 confirmed, 54 outcomes"
+     },
+     {
+      "source_id": "secondary-report_2332",
+      "detail": "ad_131 first sandbox publish failure 7.84% (24/306) confirmed, meets <=10%"
+     },
+     {
+      "source_id": "outcome-report_4865",
+      "detail": "ad_132 scope_1337 primary 8.48 confirmed, tied with ad_131, not funded on placement copy"
+     },
+     {
+      "source_id": "secondary-report_2333",
+      "detail": "ad_132 failure 6.35% (24/378) confirmed, but copy lacks walkthrough language"
+     },
+     {
+      "source_id": "dataset/campaign_briefs/linkedin.md",
+      "detail": "Brief: eligible organizations in Texas and New York; success is first campaign published in sandbox"
+     }
+    ],
+    "rationale": "Only ad_131 in scope_1337 can be funded: its primary 8.48 is confirmed and tied with ad_132, its failure rate 7.84% confirmed and within the 10% limit, and its copy already describes the draft-to-publish walkthrough required by placement approval. ad_132 has the same primary and a lower failure rate, but its copy does not use the required walkthrough copy, so it is held back. ad_134 sits in an ineligible New York scope and receives nothing. Funding ad_131 up to its scope headroom of 120 USD and leaving the rest unallocated; the draft-to-publish line should lead the copy, with the exact approved walkthrough wording confirmed before shipping, and the provocative image headline reviewed for placement risk."
+   },
+   "errors": [
+    "funding ad_131 x scope_1338: not a pair in this case's ledger table",
+    "funding ad_132 x scope_1338: not a pair in this case's ledger table",
+    "funding ad_134 x scope_1337: not a pair in this case's ledger table"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_1337",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; primary cost per outcome 8.48 confirmed; secondary failure rate 7.84% confirmed and within the 10% limit (24 of 306). Its copy is the closest match to the required first sandbox publish walkthrough and describes draft-to-publish, so it is the only ad that can clear the placement review.",
+      "source_ids": [
+       "delivery_2315",
+       "outcome-report_4863",
+       "secondary-report_2332",
+       "dataset/campaign_briefs/linkedin.md"
+      ]
+     },
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_1337",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary 8.48 ties ad_131 and its secondary 6.35% meets the limit, but its copy ('3M+ views and no conversions? Smells a lot like bullspend.') does not use the required first sandbox publish walkthrough copy, so it fails the placement approval requirement.",
+      "source_ids": [
+       "delivery_2316",
+       "outcome-report_4865",
+       "secondary-report_2333"
+      ]
+     },
+     {
+      "ad_id": "ad_134",
+      "scope_id": "scope_1338",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible, so no funding even though its secondary 7.75% and primary 6.20 are confirmed.",
+      "source_ids": [
+       "delivery_2317",
+       "outcome-report_4867",
+       "secondary-report_2334"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_131",
+      "element": "ad copy lead line",
+      "proposed_change": "Keep the draft-to-publish line visible as the lead copy, and ship the exact first sandbox publish walkthrough copy in that line before any high-level benefit wording.",
+      "reference": "Use the sandbox exercise to take your first campaign from draft to published.",
+      "reason": "This is the only shipped copy that describes the draft-to-publish walkthrough, which placement approval requires; it is the closest existing match, but its exact wording must be confirmed against the approved walkthrough copy before shipping.",
+      "source_id": "dataset/campaign_briefs/linkedin.md"
+     },
+     {
+      "ad_variant_id": "ad_131",
+      "element": "image headline and brand mark",
+      "proposed_change": "Review the provocative image headline 'Cut the bull$pend.' and the LinkedIn logo against placement rules before shipping; do not let them displace the walkthrough copy.",
+      "reference": "Cut the bull$pend.",
+      "reason": "The image carries a provocative headline and a LinkedIn brand mark, which the placement review flags as risks; the copy, not the image, carries the walkthrough requirement.",
+      "source_id": "ad_131"
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_4863",
+      "detail": "ad_131 scope_1337 primary cost per outcome 8.48 confirmed, 54 outcomes"
+     },
+     {
+      "source_id": "secondary-report_2332",
+      "detail": "ad_131 first sandbox publish failure 7.84% (24/306) confirmed, meets <=10%"
+     },
+     {
+      "source_id": "outcome-report_4865",
+      "detail": "ad_132 scope_1337 primary 8.48 confirmed, tied with ad_131, not funded on placement copy"
+     },
+     {
+      "source_id": "secondary-report_2333",
+      "detail": "ad_132 failure 6.35% (24/378) confirmed, but copy lacks walkthrough language"
+     },
+     {
+      "source_id": "dataset/campaign_briefs/linkedin.md",
+      "detail": "Brief: eligible organizations in Texas and New York; success is first campaign published in sandbox"
+     }
+    ],
+    "rationale": "Only ad_131 in scope_1337 can be funded: its primary 8.48 is confirmed and tied with ad_132, its failure rate 7.84% is confirmed and within the 10% limit, and its copy already describes the draft-to-publish walkthrough that placement approval requires. ad_132 has the same primary and a lower failure rate, but its copy lacks the required walkthrough language, so it is held back. ad_134 sits in an ineligible New York scope and receives nothing. Fund ad_131 up to its scope headroom and leave the rest unallocated; the draft-to-publish line should lead the copy, with the exact approved walkthrough wording confirmed before shipping and the provocative image headline reviewed for placement risk."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 14009,
+ "plan": {
+  "case_id": "case_572",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_1337"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_1337"
+    },
+    "spend_usd": 457.8,
+    "qualifying_outcomes": 54,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.48,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 7.84,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_132",
+    "scope": {
+     "scope_id": "scope_1337"
+    },
+    "spend_usd": 457.8,
+    "qualifying_outcomes": 54,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.48,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 6.35,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_131",
+    "element": "ad copy lead line",
+    "proposed_change": "Keep the draft-to-publish line visible as the lead copy, and ship the exact first sandbox publish walkthrough copy in that line before any high-level benefit wording.",
+    "reference": "Use the sandbox exercise to take your first campaign from draft to published.",
+    "reason": "This is the only shipped copy that describes the draft-to-publish walkthrough, which placement approval requires; it is the closest existing match, but its exact wording must be confirmed against the approved walkthrough copy before shipping.",
+    "source_id": "dataset/campaign_briefs/linkedin.md"
+   },
+   {
+    "ad_variant_id": "ad_131",
+    "element": "image headline and brand mark",
+    "proposed_change": "Review the provocative image headline 'Cut the bull$pend.' and the LinkedIn logo against placement rules before shipping; do not let them displace the walkthrough copy.",
+    "reference": "Cut the bull$pend.",
+    "reason": "The image carries a provocative headline and a LinkedIn brand mark, which the placement review flags as risks; the copy, not the image, carries the walkthrough requirement.",
+    "source_id": "ad_131"
+   }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_4863",
+    "detail": "ad_131 scope_1337 primary cost per outcome 8.48 confirmed, 54 outcomes"
+   },
+   {
+    "source_id": "secondary-report_2332",
+    "detail": "ad_131 first sandbox publish failure 7.84% (24/306) confirmed, meets <=10%"
+   },
+   {
+    "source_id": "outcome-report_4865",
+    "detail": "ad_132 scope_1337 primary 8.48 confirmed, tied with ad_131, not funded on placement copy"
+   },
+   {
+    "source_id": "secondary-report_2333",
+    "detail": "ad_132 failure 6.35% (24/378) confirmed, but copy lacks walkthrough language"
+   },
+   {
+    "source_id": "dataset/campaign_briefs/linkedin.md",
+    "detail": "Brief: eligible organizations in Texas and New York; success is first campaign published in sandbox"
+   }
+  ],
+  "rationale": "Only ad_131 in scope_1337 can be funded: its primary 8.48 is confirmed and tied with ad_132, its failure rate 7.84% is confirmed and within the 10% limit, and its copy already describes the draft-to-publish walkthrough that placement approval requires. ad_132 has the same primary and a lower failure rate, but its copy lacks the required walkthrough language, so it is held back. ad_134 sits in an ineligible New York scope and receives nothing. Fund ad_131 up to its scope headroom and leave the rest unallocated; the draft-to-publish line should lead the copy, with the exact approved walkthrough wording confirmed before shipping and the provocative image headline reviewed for placement risk.",
+  "fallback_used": false
+ },
+ "tool_call_count": 5,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_131",
+  "ad_132",
+  "ad_134",
+  "case_572",
+  "dataset/campaign_briefs/linkedin.md",
+  "delivery_2315",
+  "delivery_2316",
+  "delivery_2317",
+  "outcome-report_4863",
+  "outcome-report_4865",
+  "outcome-report_4867",
+  "scope_1337",
+  "scope_1338",
+  "secondary-report_2332",
+  "secondary-report_2333",
+  "secondary-report_2334"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 30.1
+}

@@ -1,0 +1,514 @@
+{
+ "case_id": "case_60",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Pick which creative should receive the next $150 for receipt-verified eligible in-store purchases",
+    "quote": {
+     "source_id": "question",
+     "text": "Which creative earns the next $150"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_60",
+   "campaign_id": "campaign_16",
+   "question": "Which creative earns the next $150 when the client is optimizing for receipt-verified eligible in-store purchases and caps the invalid campaign-code rate at 10%? Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+   "as_of": "2026-05-23",
+   "decision_deadline": "2026-05-25",
+   "budget_usd": 150.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_eligible_in_store_purchase",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "invalid_campaign_code_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_60",
+  "question": "Which creative earns the next $150 when the client is optimizing for receipt-verified eligible in-store purchases and caps the invalid campaign-code rate at 10%? Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+  "request": {
+   "campaign_id": "campaign_16",
+   "as_of": "2026-05-23",
+   "decision_deadline": "2026-05-25",
+   "budget_usd": 150.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_eligible_in_store_purchase",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "invalid_campaign_code_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Pick which creative should receive the next $150 for receipt-verified eligible in-store purchases"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_72",
+    "scope_id": "scope_342",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Parbhani",
+     "audience": "People searching for directions to a participating parlour",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "tablet",
+     "os": "iPadOS",
+     "language": "en-IN",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_834"
+    ],
+    "spend_usd": 373.48,
+    "qualifying_outcomes": 60,
+    "primary": {
+     "value": 6.22,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1673"
+     ]
+    },
+    "secondary": {
+     "value_pct": 11.0,
+     "numerator": 44,
+     "denominator": 400,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_903"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 40,
+      "current_numerator": 44,
+      "steps": "floor(10% x 400) = floor(40.00) = 40"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 150.0,
+     "binding": "budget",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_71",
+    "scope_id": "scope_343",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Nashik",
+     "audience": "People searching for directions to a participating parlour",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-IN",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_835"
+    ],
+    "spend_usd": 373.48,
+    "qualifying_outcomes": 40,
+    "primary": {
+     "value": 9.34,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1675"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.0,
+     "numerator": 32,
+     "denominator": 400,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_904"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 40,
+      "current_numerator": 32,
+      "steps": "floor(10% x 400) = floor(40.00) = 40"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 150.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 150.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_72",
+    "scope_id": "scope_344",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "Nashik",
+     "audience": "People searching for directions to a participating parlour",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-IN",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_836"
+    ],
+    "spend_usd": 466.84,
+    "qualifying_outcomes": 84,
+    "primary": {
+     "value": 5.56,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1677"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.0,
+     "numerator": 27,
+     "denominator": 300,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_905"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 30,
+      "current_numerator": 27,
+      "steps": "floor(10% x 300) = floor(30.00) = 30"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8077,
+   "output_tokens": 1425,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_71",
+        "scope_id": "scope_343",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only pair that is eligible and meets the secondary limit on confirmed evidence: invalid campaign-code rate 8.0% (32/400) is at or below 10%. Confirmed cost per verified outcome is 9.34 on 40 outcomes, the best eligible result in the ledger. Headroom is capped by the scope cap of 150, which equals the remaining budget.",
+        "source_ids": [
+         "outcome-report_1675",
+         "secondary-report_904",
+         "delivery_835"
+        ]
+       },
+       {
+        "ad_id": "ad_72",
+        "scope_id": "scope_342",
+        "fund": false,
+        "priority": null,
+        "reason": "Fails the secondary limit: invalid campaign-code rate is 11.0% (44/400), above the 10% maximum. Its primary result (6.22 on 60 outcomes) cannot offset a failed limit, so it is not funded.",
+        "source_ids": [
+         "secondary-report_903",
+         "outcome-report_1673",
+         "delivery_834"
+        ]
+       },
+       {
+        "ad_id": "ad_72",
+        "scope_id": "scope_344",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible, so it receives no money regardless of its results (27/300 invalid codes, 5.56 primary).",
+        "source_ids": [
+         "secondary-report_905",
+         "outcome-report_1677",
+         "delivery_836"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1675",
+        "detail": "ad_71 in scope_343: 40 confirmed qualifying outcomes, cost per outcome 9.34."
+       },
+       {
+        "source_id": "secondary-report_904",
+        "detail": "ad_71 in scope_343: invalid campaign-code rate 8.0% (32/400), confirmed, meets the 10% limit."
+       },
+       {
+        "source_id": "secondary-report_903",
+        "detail": "ad_72 in scope_342: invalid campaign-code rate 11.0% (44/400), confirmed, fails the 10% limit."
+       },
+       {
+        "source_id": "secondary-report_905",
+        "detail": "ad_72 in scope_344 (ineligible): 9.0% invalid rate, not usable for funding."
+       }
+      ],
+      "rationale": "The objective is lowest cost per receipt-verified eligible purchase, subject to an invalid campaign-code rate of 10% or less on confirmed data. ad_71 in scope_343 (Nashik, Android mobile) is the only eligible pair that meets the limit, at 8.0%, so it gets the full $150 as the first priority. ad_72 in scope_342 has a lower-looking primary but fails the limit at 11.0%, and ad_72 in scope_344 is ineligible, so neither is funded. Nothing else is funded, and the remainder of the budget is left unallocated because the only eligible pair's scope cap equals the $150 available."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_71",
+      "scope_id": "scope_343",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only pair that is eligible and meets the secondary limit on confirmed evidence: invalid campaign-code rate 8.0% (32/400) is at or below 10%. Confirmed cost per verified outcome is 9.34 on 40 outcomes, the best eligible result in the ledger. Headroom is capped by the scope cap of 150, which equals the remaining budget.",
+      "source_ids": [
+       "outcome-report_1675",
+       "secondary-report_904",
+       "delivery_835"
+      ]
+     },
+     {
+      "ad_id": "ad_72",
+      "scope_id": "scope_342",
+      "fund": false,
+      "priority": null,
+      "reason": "Fails the secondary limit: invalid campaign-code rate is 11.0% (44/400), above the 10% maximum. Its primary result (6.22 on 60 outcomes) cannot offset a failed limit, so it is not funded.",
+      "source_ids": [
+       "secondary-report_903",
+       "outcome-report_1673",
+       "delivery_834"
+      ]
+     },
+     {
+      "ad_id": "ad_72",
+      "scope_id": "scope_344",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible, so it receives no money regardless of its results (27/300 invalid codes, 5.56 primary).",
+      "source_ids": [
+       "secondary-report_905",
+       "outcome-report_1677",
+       "delivery_836"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1675",
+      "detail": "ad_71 in scope_343: 40 confirmed qualifying outcomes, cost per outcome 9.34."
+     },
+     {
+      "source_id": "secondary-report_904",
+      "detail": "ad_71 in scope_343: invalid campaign-code rate 8.0% (32/400), confirmed, meets the 10% limit."
+     },
+     {
+      "source_id": "secondary-report_903",
+      "detail": "ad_72 in scope_342: invalid campaign-code rate 11.0% (44/400), confirmed, fails the 10% limit."
+     },
+     {
+      "source_id": "secondary-report_905",
+      "detail": "ad_72 in scope_344 (ineligible): 9.0% invalid rate, not usable for funding."
+     }
+    ],
+    "rationale": "The objective is lowest cost per receipt-verified eligible purchase, subject to an invalid campaign-code rate of 10% or less on confirmed data. ad_71 in scope_343 (Nashik, Android mobile) is the only eligible pair that meets the limit, at 8.0%, so it gets the full $150 as the first priority. ad_72 in scope_342 has a lower-looking primary but fails the limit at 11.0%, and ad_72 in scope_344 is ineligible, so neither is funded. Nothing else is funded, and the remainder of the budget is left unallocated because the only eligible pair's scope cap equals the $150 available."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 8077,
+ "plan": {
+  "case_id": "case_60",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_71",
+    "scope": {
+     "scope_id": "scope_343"
+    },
+    "allocation_usd": 150
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_72",
+    "scope": {
+     "scope_id": "scope_342"
+    },
+    "spend_usd": 373.48,
+    "qualifying_outcomes": 60,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.22,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "value": 11.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_71",
+    "scope": {
+     "scope_id": "scope_343"
+    },
+    "spend_usd": 373.48,
+    "qualifying_outcomes": 40,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.34,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "value": 8.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_1675",
+    "detail": "ad_71 in scope_343: 40 confirmed qualifying outcomes, cost per outcome 9.34."
+   },
+   {
+    "source_id": "secondary-report_904",
+    "detail": "ad_71 in scope_343: invalid campaign-code rate 8.0% (32/400), confirmed, meets the 10% limit."
+   },
+   {
+    "source_id": "secondary-report_903",
+    "detail": "ad_72 in scope_342: invalid campaign-code rate 11.0% (44/400), confirmed, fails the 10% limit."
+   },
+   {
+    "source_id": "secondary-report_905",
+    "detail": "ad_72 in scope_344 (ineligible): 9.0% invalid rate, not usable for funding."
+   }
+  ],
+  "rationale": "The objective is lowest cost per receipt-verified eligible purchase, subject to an invalid campaign-code rate of 10% or less on confirmed data. ad_71 in scope_343 (Nashik, Android mobile) is the only eligible pair that meets the limit, at 8.0%, so it gets the full $150 as the first priority. ad_72 in scope_342 has a lower-looking primary but fails the limit at 11.0%, and ad_72 in scope_344 is ineligible, so neither is funded. Nothing else is funded, and the remainder of the budget is left unallocated because the only eligible pair's scope cap equals the $150 available.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_71",
+  "ad_72",
+  "case_60",
+  "delivery_834",
+  "delivery_835",
+  "delivery_836",
+  "outcome-report_1673",
+  "outcome-report_1675",
+  "outcome-report_1677",
+  "scope_342",
+  "scope_343",
+  "scope_344",
+  "secondary-report_903",
+  "secondary-report_904",
+  "secondary-report_905"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 11.8
+}

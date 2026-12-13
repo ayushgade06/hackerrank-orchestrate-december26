@@ -1,0 +1,1039 @@
+{
+ "case_id": "case_01",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "using the completed Boston comparison and the Seattle reports visible at cutoff"
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Divide the $180 between the Boston video and Seattle ads using the completed Boston comparison and Seattle reports visible at cutoff",
+    "quote": {
+     "source_id": "question",
+     "text": "Divide the $180 using the completed Boston comparison and the Seattle reports visible at cutoff"
+    }
+   },
+   {
+    "kind": "explain_blocker",
+    "detail": "Explain why the pending Seattle text result cannot change today's booking",
+    "quote": {
+     "source_id": "question",
+     "text": "Explain why the pending Seattle text result cannot change today's booking"
+    }
+   },
+   {
+    "kind": "propose_test",
+    "detail": "Propose a single opening-shot test with a timestamp",
+    "quote": {
+     "source_id": "question",
+     "text": "propose a single opening-shot test with a timestamp"
+    }
+   },
+   {
+    "kind": "creative_brief",
+    "detail": "Opening-shot test with a timestamp",
+    "quote": {
+     "source_id": "question",
+     "text": "propose a single opening-shot test with a timestamp"
+    }
+   },
+   {
+    "kind": "analyze_comparison",
+    "detail": "Use the completed Boston comparison",
+    "quote": {
+     "source_id": "question",
+     "text": "using the completed Boston comparison"
+    }
+   }
+  ],
+  "named_markets": [
+   "Boston",
+   "Seattle"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_01",
+   "campaign_id": "campaign_03",
+   "question": "Boston's cheaper Starbucks video is on the booking list and Seattle has a video and a text ad under review. Divide the $180 using the completed Boston comparison and the Seattle reports visible at cutoff. Explain why the pending Seattle text result cannot change today's booking, then propose a single opening-shot test with a timestamp. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+   "as_of": "2026-06-05",
+   "decision_deadline": "2026-06-07",
+   "budget_usd": 180.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_fulfilled_attributed_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [
+   {
+    "limit_id": "ad-limit_01",
+    "ad_id": "ad_12",
+    "term_type": "cap",
+    "amount": 55.0,
+    "status": "informational",
+    "indivisible": false,
+    "quote": {
+     "source_id": "ad-limit_01",
+     "text": "up to $55 of additional spend"
+    },
+    "scope_id": "scope_110",
+    "reported_on": "2026-06-05",
+    "effective_on": "2026-06-05",
+    "grounding_errors": []
+   }
+  ],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_01",
+  "question": "Boston's cheaper Starbucks video is on the booking list and Seattle has a video and a text ad under review. Divide the $180 using the completed Boston comparison and the Seattle reports visible at cutoff. Explain why the pending Seattle text result cannot change today's booking, then propose a single opening-shot test with a timestamp. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+  "request": {
+   "campaign_id": "campaign_03",
+   "as_of": "2026-06-05",
+   "decision_deadline": "2026-06-07",
+   "budget_usd": 180.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_fulfilled_attributed_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Divide the $180 between the Boston video and Seattle ads using the completed Boston comparison and Seattle reports visible at cutoff"
+    },
+    {
+     "kind": "explain_blocker",
+     "detail": "Explain why the pending Seattle text result cannot change today's booking"
+    },
+    {
+     "kind": "propose_test",
+     "detail": "Propose a single opening-shot test with a timestamp"
+    },
+    {
+     "kind": "creative_brief",
+     "detail": "Opening-shot test with a timestamp"
+    },
+    {
+     "kind": "analyze_comparison",
+     "detail": "Use the completed Boston comparison"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Boston",
+    "Seattle"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "using the completed Boston comparison and the Seattle reports visible at cutoff"
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "contribution_per_outcome": null,
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [
+   "ab-test_01"
+  ],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_12",
+    "scope_id": "scope_110",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Boston",
+     "audience": "new eligible iPhone customers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_02"
+    ],
+    "spend_usd": 72.0,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "value": 9.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_04"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.0,
+     "numerator": 1,
+     "denominator": 25,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_02"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(10% x 25) = floor(2.50) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 55.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 70.0,
+     "ad_limit_usd": 55.0,
+     "ad_limit_id": "ad-limit_01",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_13",
+    "scope_id": "scope_110",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Boston",
+     "audience": "new eligible iPhone customers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_01"
+    ],
+    "spend_usd": 72.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "value": 6.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_02"
+     ]
+    },
+    "secondary": {
+     "value_pct": 12.0,
+     "numerator": 3,
+     "denominator": 25,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_01"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 3,
+      "steps": "floor(10% x 25) = floor(2.50) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 70.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 70.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_12",
+    "scope_id": "scope_29",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Seattle",
+     "audience": "new eligible iPhone customers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_04"
+    ],
+    "spend_usd": 90.0,
+    "qualifying_outcomes": 9,
+    "primary": {
+     "value": 10.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_08"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 28,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-06-08",
+     "settles_by_deadline": false,
+     "source_ids": [
+      "secondary-report_04"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 110.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 110.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_13",
+    "scope_id": "scope_29",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Seattle",
+     "audience": "new eligible iPhone customers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_03"
+    ],
+    "spend_usd": 90.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "value": 6.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_06"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.33,
+     "numerator": 1,
+     "denominator": 30,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_03"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 1,
+      "steps": "floor(10% x 30) = floor(3.00) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 110.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 110.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8723,
+   "output_tokens": 800,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_ab_test",
+     "input": {
+      "comparison_id": "ab-test_01"
+     }
+    },
+    {
+     "name": "get_ad",
+     "input": {
+      "ad_id": "ad_12"
+     }
+    },
+    {
+     "name": "get_ad",
+     "input": {
+      "ad_id": "ad_13"
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10584,
+   "output_tokens": 558,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_video_segments",
+     "input": {
+      "delivery_id": "delivery_03"
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 12925,
+   "output_tokens": 3193,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_13",
+        "scope_id": "scope_29",
+        "fund": true,
+        "priority": 1,
+        "reason": "Seattle video: confirmed primary at the lowest cost per outcome among fundable pairs (6.0) and confirmed secondary 3.33% meets the 10% limit; headroom is the scope cap of 110.",
+        "source_ids": [
+         "outcome-report_06",
+         "secondary-report_03",
+         "delivery_03"
+        ]
+       },
+       {
+        "ad_id": "ad_12",
+        "scope_id": "scope_110",
+        "fund": true,
+        "priority": 2,
+        "reason": "Boston text (no video): confirmed cost per outcome 9.0 and confirmed secondary 4% meets the limit; funded up to its 55 ad-limit headroom, the binding cap.",
+        "source_ids": [
+         "outcome-report_04",
+         "secondary-report_02",
+         "ad-limit_01",
+         "ab-test_01"
+        ]
+       },
+       {
+        "ad_id": "ad_13",
+        "scope_id": "scope_110",
+        "fund": false,
+        "priority": null,
+        "reason": "Boston video is cheaper (6.0) but its confirmed secondary 12% (3 of 25) fails the 10% maximum, so it cannot be funded.",
+        "source_ids": [
+         "outcome-report_02",
+         "secondary-report_01",
+         "ab-test_01"
+        ]
+       },
+       {
+        "ad_id": "ad_12",
+        "scope_id": "scope_29",
+        "fund": false,
+        "priority": null,
+        "reason": "Seattle text: primary confirmed at 10.0, but the secondary is pending and settles 2026-06-08, after the 2026-06-07 deadline, so it cannot be funded today.",
+        "source_ids": [
+         "outcome-report_08",
+         "secondary-report_04"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_13",
+        "element": "opening shot (0-3s)",
+        "proposed_change": "Test opening on the 00:03.0-00:04.0 'Order ahead in the app' close-up of the woman holding phone and keys, instead of the 00:00-00:03 green-drink product shot.",
+        "reference": "video-segment_02 (00:03.0-00:04.0): 36 CTA clicks per 580 playbacks, the highest CTA rate in the Seattle video, versus 14 per 1180 in video-segment_01 (00:00-00:03.0).",
+        "reason": "The segment with the highest CTA clicks per playback is video-segment_02, so moving that moment earlier targets the highest-intent viewers first.",
+        "source_id": "delivery_03"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_01",
+        "arms": [
+         "arm_01 Boston video (ad_13)",
+         "arm_02 Boston text (ad_12)"
+        ],
+        "varied": [
+         "attachment"
+        ],
+        "held_fixed": [
+         "copy",
+         "CTA label",
+         "offer",
+         "audience",
+         "placement",
+         "delivery dates",
+         "total arm spend"
+        ],
+        "finding": "Isolated: the video arm is cheaper per outcome (6.0 vs 9.0) but its confirmed secondary 12% fails the 10% limit; the text arm meets it at 4% confirmed. Only the Boston video fails, so the Boston video is not funded and the text ad is funded.",
+        "decision_rule": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current opening (product shot first)",
+         "order-ahead opening (00:03 close-up first)"
+        ],
+        "varied": [
+         "opening shot"
+        ],
+        "held_fixed": [
+         "audience",
+         "placement",
+         "copy",
+         "CTA label",
+         "offer",
+         "spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch if cost per first fulfilled attributed app order falls and seven-day uninstall rate stays at or below 10%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "ab-test_01",
+        "detail": "Completed Boston comparison, isolated on attachment: video CPO 6.0 but 12% secondary fails; text CPO 9.0 with 4% secondary passes."
+       },
+       {
+        "source_id": "outcome-report_06",
+        "detail": "Seattle video (ad_13) confirmed primary 6.0 on 15 outcomes."
+       },
+       {
+        "source_id": "secondary-report_03",
+        "detail": "Seattle video confirmed secondary 3.33% (1 of 30), meets the 10% maximum."
+       },
+       {
+        "source_id": "outcome-report_04",
+        "detail": "Boston text (ad_12) confirmed primary 9.0 on 8 outcomes."
+       },
+       {
+        "source_id": "secondary-report_02",
+        "detail": "Boston text confirmed secondary 4% (1 of 25), meets the limit."
+       },
+       {
+        "source_id": "outcome-report_02",
+        "detail": "Boston video (ad_13) confirmed primary 6.0 on 12 outcomes."
+       },
+       {
+        "source_id": "secondary-report_01",
+        "detail": "Boston video confirmed secondary 12% (3 of 25), fails the limit."
+       },
+       {
+        "source_id": "outcome-report_08",
+        "detail": "Seattle text (ad_12) confirmed primary 10.0 on 9 outcomes; secondary still pending."
+       },
+       {
+        "source_id": "secondary-report_04",
+        "detail": "Seattle text secondary pending, settles 2026-06-08, after the 2026-06-07 deadline."
+       },
+       {
+        "source_id": "ad-limit_01",
+        "detail": "Boston text ad-limit headroom of 55 is the binding cap."
+       },
+       {
+        "source_id": "delivery_03",
+        "detail": "Seattle video segment report: video-segment_02 highest CTA rate at 00:03-00:04."
+       }
+      ],
+      "rationale": "Budget goes to the two fundable pairs in cost-per-outcome order: Seattle video first (up to its 110 scope cap, 6.0 per outcome, secondary 3.33% confirmed) and Boston text second (up to its 55 ad-limit, 9.0 per outcome, secondary 4% confirmed). The Boston video is excluded despite its cheaper 6.0 cost because its confirmed 12% secondary breaks the 10% limit. The Seattle text result settles 2026-06-08, after the 2026-06-07 deadline, so it cannot change today's booking. The remaining 15 dollars stays unallocated because no other pair is supported, and the proposed opening-shot test would start from the video-segment_02 moment (00:03-00:04)."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_ab_test",
+  "get_ad",
+  "get_ad",
+  "get_video_segments",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_13",
+      "scope_id": "scope_29",
+      "fund": true,
+      "priority": 1,
+      "reason": "Seattle video: confirmed primary at the lowest cost per outcome among fundable pairs (6.0) and confirmed secondary 3.33% meets the 10% limit; headroom is the scope cap of 110.",
+      "source_ids": [
+       "outcome-report_06",
+       "secondary-report_03",
+       "delivery_03"
+      ]
+     },
+     {
+      "ad_id": "ad_12",
+      "scope_id": "scope_110",
+      "fund": true,
+      "priority": 2,
+      "reason": "Boston text (no video): confirmed cost per outcome 9.0 and confirmed secondary 4% meets the limit; funded up to its 55 ad-limit headroom, the binding cap.",
+      "source_ids": [
+       "outcome-report_04",
+       "secondary-report_02",
+       "ad-limit_01",
+       "ab-test_01"
+      ]
+     },
+     {
+      "ad_id": "ad_13",
+      "scope_id": "scope_110",
+      "fund": false,
+      "priority": null,
+      "reason": "Boston video is cheaper (6.0) but its confirmed secondary 12% (3 of 25) fails the 10% maximum, so it cannot be funded.",
+      "source_ids": [
+       "outcome-report_02",
+       "secondary-report_01",
+       "ab-test_01"
+      ]
+     },
+     {
+      "ad_id": "ad_12",
+      "scope_id": "scope_29",
+      "fund": false,
+      "priority": null,
+      "reason": "Seattle text: primary confirmed at 10.0, but the secondary is pending and settles 2026-06-08, after the 2026-06-07 deadline, so it cannot be funded today.",
+      "source_ids": [
+       "outcome-report_08",
+       "secondary-report_04"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_13",
+      "element": "opening shot (0-3s)",
+      "proposed_change": "Test opening on the 00:03.0-00:04.0 'Order ahead in the app' close-up of the woman holding phone and keys, instead of the 00:00-00:03 green-drink product shot.",
+      "reference": "video-segment_02 (00:03.0-00:04.0): 36 CTA clicks per 580 playbacks, the highest CTA rate in the Seattle video, versus 14 per 1180 in video-segment_01 (00:00-00:03.0).",
+      "reason": "The segment with the highest CTA clicks per playback is video-segment_02, so moving that moment earlier targets the highest-intent viewers first.",
+      "source_id": "delivery_03"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_01",
+      "arms": [
+       "arm_01 Boston video (ad_13)",
+       "arm_02 Boston text (ad_12)"
+      ],
+      "varied": [
+       "attachment"
+      ],
+      "held_fixed": [
+       "copy",
+       "CTA label",
+       "offer",
+       "audience",
+       "placement",
+       "delivery dates",
+       "total arm spend"
+      ],
+      "finding": "Isolated: the video arm is cheaper per outcome (6.0 vs 9.0) but its confirmed secondary 12% fails the 10% limit; the text arm meets it at 4% confirmed. Only the Boston video fails, so the Boston video is not funded and the text ad is funded.",
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     },
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "current opening (product shot first)",
+       "order-ahead opening (00:03 close-up first)"
+      ],
+      "varied": [
+       "opening shot"
+      ],
+      "held_fixed": [
+       "audience",
+       "placement",
+       "copy",
+       "CTA label",
+       "offer",
+       "spend per arm"
+      ],
+      "finding": null,
+      "decision_rule": "Switch if cost per first fulfilled attributed app order falls and seven-day uninstall rate stays at or below 10%.",
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "ab-test_01",
+      "detail": "Completed Boston comparison, isolated on attachment: video CPO 6.0 but 12% secondary fails; text CPO 9.0 with 4% secondary passes."
+     },
+     {
+      "source_id": "outcome-report_06",
+      "detail": "Seattle video (ad_13) confirmed primary 6.0 on 15 outcomes."
+     },
+     {
+      "source_id": "secondary-report_03",
+      "detail": "Seattle video confirmed secondary 3.33% (1 of 30), meets the 10% maximum."
+     },
+     {
+      "source_id": "outcome-report_04",
+      "detail": "Boston text (ad_12) confirmed primary 9.0 on 8 outcomes."
+     },
+     {
+      "source_id": "secondary-report_02",
+      "detail": "Boston text confirmed secondary 4% (1 of 25), meets the limit."
+     },
+     {
+      "source_id": "outcome-report_02",
+      "detail": "Boston video (ad_13) confirmed primary 6.0 on 12 outcomes."
+     },
+     {
+      "source_id": "secondary-report_01",
+      "detail": "Boston video confirmed secondary 12% (3 of 25), fails the limit."
+     },
+     {
+      "source_id": "outcome-report_08",
+      "detail": "Seattle text (ad_12) confirmed primary 10.0 on 9 outcomes; secondary still pending."
+     },
+     {
+      "source_id": "secondary-report_04",
+      "detail": "Seattle text secondary pending, settles 2026-06-08, after the 2026-06-07 deadline."
+     },
+     {
+      "source_id": "ad-limit_01",
+      "detail": "Boston text ad-limit headroom of 55 is the binding cap."
+     },
+     {
+      "source_id": "delivery_03",
+      "detail": "Seattle video segment report: video-segment_02 highest CTA rate at 00:03-00:04."
+     }
+    ],
+    "rationale": "Budget goes to the two fundable pairs in cost-per-outcome order: Seattle video first (up to its 110 scope cap, 6.0 per outcome, secondary 3.33% confirmed) and Boston text second (up to its 55 ad-limit, 9.0 per outcome, secondary 4% confirmed). The Boston video is excluded despite its cheaper 6.0 cost because its confirmed 12% secondary breaks the 10% limit. The Seattle text result settles 2026-06-08, after the 2026-06-07 deadline, so it cannot change today's booking. The remaining 15 dollars stays unallocated because no other pair is supported, and the proposed opening-shot test would start from the video-segment_02 moment (00:03-00:04)."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 12925,
+ "plan": {
+  "case_id": "case_01",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_29"
+    },
+    "allocation_usd": 110
+   },
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_110"
+    },
+    "allocation_usd": 55
+   }
+  ],
+  "unallocated_budget_usd": 15.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_110"
+    },
+    "spend_usd": 72.0,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 4.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_110"
+    },
+    "spend_usd": 72.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 12.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_29"
+    },
+    "spend_usd": 90.0,
+    "qualifying_outcomes": 9,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 10.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_29"
+    },
+    "spend_usd": 90.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 3.33,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_13",
+    "element": "opening shot (0-3s)",
+    "proposed_change": "Test opening on the 00:03.0-00:04.0 'Order ahead in the app' close-up of the woman holding phone and keys, instead of the 00:00-00:03 green-drink product shot.",
+    "reference": "video-segment_02 (00:03.0-00:04.0): 36 CTA clicks per 580 playbacks, the highest CTA rate in the Seattle video, versus 14 per 1180 in video-segment_01 (00:00-00:03.0).",
+    "reason": "The segment with the highest CTA clicks per playback is video-segment_02, so moving that moment earlier targets the highest-intent viewers first.",
+    "source_id": "delivery_03"
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_01",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "attachment"
+    ],
+    "held_fixed": [
+     "copy",
+     "CTA label",
+     "offer",
+     "audience",
+     "placement",
+     "delivery dates",
+     "total arm spend"
+    ],
+    "finding": "Isolated: the video arm is cheaper per outcome (6.0 vs 9.0) but its confirmed secondary 12% fails the 10% limit; the text arm meets it at 4% confirmed. Only the Boston video fails, so the Boston video is not funded and the text ad is funded.",
+    "decision_rule": null,
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   },
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current opening (product shot first)",
+     "order-ahead opening (00:03 close-up first)"
+    ],
+    "varied": [
+     "opening shot"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "copy",
+     "CTA label",
+     "offer",
+     "spend per arm"
+    ],
+    "finding": null,
+    "decision_rule": "Switch if cost per first fulfilled attributed app order falls and seven-day uninstall rate stays at or below 10%.",
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "ab-test_01",
+    "detail": "Completed Boston comparison, isolated on attachment: video CPO 6.0 but 12% secondary fails; text CPO 9.0 with 4% secondary passes."
+   },
+   {
+    "source_id": "outcome-report_06",
+    "detail": "Seattle video (ad_13) confirmed primary 6.0 on 15 outcomes."
+   },
+   {
+    "source_id": "secondary-report_03",
+    "detail": "Seattle video confirmed secondary 3.33% (1 of 30), meets the 10% maximum."
+   },
+   {
+    "source_id": "outcome-report_04",
+    "detail": "Boston text (ad_12) confirmed primary 9.0 on 8 outcomes."
+   },
+   {
+    "source_id": "secondary-report_02",
+    "detail": "Boston text confirmed secondary 4% (1 of 25), meets the limit."
+   },
+   {
+    "source_id": "outcome-report_02",
+    "detail": "Boston video (ad_13) confirmed primary 6.0 on 12 outcomes."
+   },
+   {
+    "source_id": "secondary-report_01",
+    "detail": "Boston video confirmed secondary 12% (3 of 25), fails the limit."
+   },
+   {
+    "source_id": "outcome-report_08",
+    "detail": "Seattle text (ad_12) confirmed primary 10.0 on 9 outcomes; secondary still pending."
+   },
+   {
+    "source_id": "secondary-report_04",
+    "detail": "Seattle text secondary pending, settles 2026-06-08, after the 2026-06-07 deadline."
+   },
+   {
+    "source_id": "ad-limit_01",
+    "detail": "Boston text ad-limit headroom of 55 is the binding cap."
+   },
+   {
+    "source_id": "delivery_03",
+    "detail": "Seattle video segment report: video-segment_02 highest CTA rate at 00:03-00:04."
+   }
+  ],
+  "rationale": "Budget goes to the two fundable pairs in cost-per-outcome order: Seattle video first (up to its 110 scope cap, 6.0 per outcome, secondary 3.33% confirmed) and Boston text second (up to its 55 ad-limit, 9.0 per outcome, secondary 4% confirmed). The Boston video is excluded despite its cheaper 6.0 cost because its confirmed 12% secondary breaks the 10% limit. The Seattle text result settles 2026-06-08, after the 2026-06-07 deadline, so it cannot change today's booking. The remaining 15 dollars stays unallocated because no other pair is supported, and the proposed opening-shot test would start from the video-segment_02 moment (00:03-00:04).",
+  "fallback_used": false
+ },
+ "tool_call_count": 4,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ab-test_01",
+  "ad-limit_01",
+  "ad_12",
+  "ad_13",
+  "case_01",
+  "delivery_01",
+  "delivery_02",
+  "delivery_03",
+  "delivery_04",
+  "outcome-report_02",
+  "outcome-report_04",
+  "outcome-report_06",
+  "outcome-report_08",
+  "scope_110",
+  "scope_29",
+  "secondary-report_01",
+  "secondary-report_02",
+  "secondary-report_03",
+  "secondary-report_04",
+  "video-segment_01",
+  "video-segment_02",
+  "video-segment_471",
+  "video-segment_472"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 34.5
+}

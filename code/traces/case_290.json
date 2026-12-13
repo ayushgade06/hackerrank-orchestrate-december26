@@ -1,0 +1,445 @@
+{
+ "case_id": "case_290",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Identify which additional spend can be used for retained orders containing a featured Creme Bar before the next operating cutoff",
+    "quote": {
+     "source_id": "question",
+     "text": "Which additional spend can we actually use for retained orders containing a featured Creme Bar before the next operating cutoff?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_290",
+   "campaign_id": "campaign_27",
+   "question": "Which additional spend can we actually use for retained orders containing a featured Creme Bar before the next operating cutoff? Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+   "as_of": "2026-05-06",
+   "decision_deadline": "2026-05-10",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_290",
+  "question": "Which additional spend can we actually use for retained orders containing a featured Creme Bar before the next operating cutoff? Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+  "request": {
+   "campaign_id": "campaign_27",
+   "as_of": "2026-05-06",
+   "decision_deadline": "2026-05-10",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Identify which additional spend can be used for retained orders containing a featured Creme Bar before the next operating cutoff"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_824",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Shoppers browsing both featured Creme Bar flavors",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "tablet",
+     "os": "iPadOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1582"
+    ],
+    "spend_usd": 1167.48,
+    "qualifying_outcomes": 216,
+    "primary": {
+     "value": 5.41,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3329"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.38,
+     "numerator": 27,
+     "denominator": 423,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1651"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 42,
+      "current_numerator": 27,
+      "steps": "floor(10% x 423) = floor(42.30) = 42"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": 0.0,
+     "ad_limit_id": "ad-limit_253",
+     "block_usd": null
+    },
+    "blockers": [
+     "ad_limit_zero"
+    ]
+   },
+   {
+    "ad_id": "ad_128",
+    "scope_id": "scope_825",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Midwest",
+     "audience": "Shoppers browsing both featured Creme Bar flavors",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1583"
+    ],
+    "spend_usd": 1167.48,
+    "qualifying_outcomes": 162,
+    "primary": {
+     "value": 7.21,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3331"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.59,
+     "numerator": 88,
+     "denominator": 1160,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1652"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 116,
+      "current_numerator": 88,
+      "steps": "floor(10% x 1160) = floor(116.00) = 116"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 80.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": 80.0,
+     "ad_limit_id": "ad-limit_255",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7652,
+   "output_tokens": 1325,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_825",
+        "fund": true,
+        "priority": 1,
+        "reason": "Primary metric confirmed, secondary substitution rate confirmed and within the limit, and ad limit leaves headroom of 80 USD. This is the only pair that can take money now.",
+        "source_ids": [
+         "outcome-report_3331",
+         "secondary-report_1652",
+         "ad-limit_255",
+         "delivery_1583"
+        ]
+       },
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_824",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary substitution rate is confirmed and within the limit, but the ad limit is zero, so headroom is 0 USD. Its lower cost per outcome cannot be used until the ad limit is raised.",
+        "source_ids": [
+         "ad-limit_253",
+         "secondary-report_1651",
+         "delivery_1582"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3331",
+        "detail": "ad_128 at scope_825 has confirmed primary outcomes for retained featured-Creme-Bar orders."
+       },
+       {
+        "source_id": "secondary-report_1652",
+        "detail": "ad_128 substitution rate is confirmed and meets the 10% maximum (88 of 1160 orders)."
+       },
+       {
+        "source_id": "ad-limit_255",
+        "detail": "ad_128 at scope_825 has 80 USD of headroom under its ad limit, the binding constraint."
+       },
+       {
+        "source_id": "ad-limit_253",
+        "detail": "ad_127 at scope_824 has an ad limit of zero, so no spend can be booked there."
+       },
+       {
+        "source_id": "secondary-report_1651",
+        "detail": "ad_127 substitution rate is confirmed and meets the limit (27 of 423 orders), but it cannot be funded at zero headroom."
+       }
+      ],
+      "rationale": "Only ad_128 at scope_825 can take spend before the 2026-05-10 deadline: its retained-order outcomes are confirmed, its substitution rate meets the 10% maximum, and its ad limit leaves 80 USD of headroom. ad_127 at scope_824 is not funded because its ad limit is zero, even though its substitution rate also meets the limit. The remaining budget stays unallocated because no other eligible pair has headroom or a settled secondary result."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_825",
+      "fund": true,
+      "priority": 1,
+      "reason": "Primary metric confirmed, secondary substitution rate confirmed and within the limit, and ad limit leaves headroom of 80 USD. This is the only pair that can take money now.",
+      "source_ids": [
+       "outcome-report_3331",
+       "secondary-report_1652",
+       "ad-limit_255",
+       "delivery_1583"
+      ]
+     },
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_824",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary substitution rate is confirmed and within the limit, but the ad limit is zero, so headroom is 0 USD. Its lower cost per outcome cannot be used until the ad limit is raised.",
+      "source_ids": [
+       "ad-limit_253",
+       "secondary-report_1651",
+       "delivery_1582"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3331",
+      "detail": "ad_128 at scope_825 has confirmed primary outcomes for retained featured-Creme-Bar orders."
+     },
+     {
+      "source_id": "secondary-report_1652",
+      "detail": "ad_128 substitution rate is confirmed and meets the 10% maximum (88 of 1160 orders)."
+     },
+     {
+      "source_id": "ad-limit_255",
+      "detail": "ad_128 at scope_825 has 80 USD of headroom under its ad limit, the binding constraint."
+     },
+     {
+      "source_id": "ad-limit_253",
+      "detail": "ad_127 at scope_824 has an ad limit of zero, so no spend can be booked there."
+     },
+     {
+      "source_id": "secondary-report_1651",
+      "detail": "ad_127 substitution rate is confirmed and meets the limit (27 of 423 orders), but it cannot be funded at zero headroom."
+     }
+    ],
+    "rationale": "Only ad_128 at scope_825 can take spend before the 2026-05-10 deadline: its retained-order outcomes are confirmed, its substitution rate meets the 10% maximum, and its ad limit leaves 80 USD of headroom. ad_127 at scope_824 is not funded because its ad limit is zero, even though its substitution rate also meets the limit. The remaining budget stays unallocated because no other eligible pair has headroom or a settled secondary result."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 7652,
+ "plan": {
+  "case_id": "case_290",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_825"
+    },
+    "allocation_usd": 80
+   }
+  ],
+  "unallocated_budget_usd": 80.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_824"
+    },
+    "spend_usd": 1167.48,
+    "qualifying_outcomes": 216,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.41,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 6.38,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_825"
+    },
+    "spend_usd": 1167.48,
+    "qualifying_outcomes": 162,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.21,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 7.59,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_3331",
+    "detail": "ad_128 at scope_825 has confirmed primary outcomes for retained featured-Creme-Bar orders."
+   },
+   {
+    "source_id": "secondary-report_1652",
+    "detail": "ad_128 substitution rate is confirmed and meets the 10% maximum (88 of 1160 orders)."
+   },
+   {
+    "source_id": "ad-limit_255",
+    "detail": "ad_128 at scope_825 has 80 USD of headroom under its ad limit, the binding constraint."
+   },
+   {
+    "source_id": "ad-limit_253",
+    "detail": "ad_127 at scope_824 has an ad limit of zero, so no spend can be booked there."
+   },
+   {
+    "source_id": "secondary-report_1651",
+    "detail": "ad_127 substitution rate is confirmed and meets the limit (27 of 423 orders), but it cannot be funded at zero headroom."
+   }
+  ],
+  "rationale": "Only ad_128 at scope_825 can take spend before the 2026-05-10 deadline: its retained-order outcomes are confirmed, its substitution rate meets the 10% maximum, and its ad limit leaves 80 USD of headroom. ad_127 at scope_824 is not funded because its ad limit is zero, even though its substitution rate also meets the limit. The remaining budget stays unallocated because no other eligible pair has headroom or a settled secondary result.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_253",
+  "ad-limit_255",
+  "ad_127",
+  "ad_128",
+  "case_290",
+  "delivery_1582",
+  "delivery_1583",
+  "outcome-report_3329",
+  "outcome-report_3331",
+  "scope_824",
+  "scope_825",
+  "secondary-report_1651",
+  "secondary-report_1652"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 10.5
+}

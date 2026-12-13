@@ -1,0 +1,1092 @@
+{
+ "case_id": "case_608",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Say where the next spend should go, backed by the most efficient qualified delivery for households with four active lines and completed ports",
+    "quote": {
+     "source_id": "question",
+     "text": "Where would the next spend be backed by the most efficient qualified delivery for households with four active lines and completed ports?"
+    }
+   },
+   {
+    "kind": "funnel_vs_outcome",
+    "detail": "Explain which breakdown matters for the qualified delivery comparison",
+    "quote": {
+     "source_id": "question",
+     "text": "Explain which breakdown matters."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_608",
+   "campaign_id": "campaign_06",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for households with four active lines and completed ports? Explain which breakdown matters. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+   "as_of": "2026-03-14",
+   "decision_deadline": "2026-03-18",
+   "budget_usd": 145.0,
+   "objective": "cost_per_outcome",
+   "success_event": "four_distinct_lines_active_and_ports_complete",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "number_transfer_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_608",
+  "question": "Where would the next spend be backed by the most efficient qualified delivery for households with four active lines and completed ports? Explain which breakdown matters. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+  "request": {
+   "campaign_id": "campaign_06",
+   "as_of": "2026-03-14",
+   "decision_deadline": "2026-03-18",
+   "budget_usd": 145.0,
+   "objective": "cost_per_outcome",
+   "success_event": "four_distinct_lines_active_and_ports_complete",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "number_transfer_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Say where the next spend should go, backed by the most efficient qualified delivery for households with four active lines and completed ports"
+    },
+    {
+     "kind": "funnel_vs_outcome",
+     "detail": "Explain which breakdown matters for the qualified delivery comparison"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_28",
+    "scope_id": "scope_1055",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Dallas–Fort Worth",
+     "audience": "Households pricing a switch while keeping their four phones",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_1920"
+    ],
+    "spend_usd": 771.0,
+    "qualifying_outcomes": 132,
+    "primary": {
+     "value": 5.84,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4037"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.71,
+     "numerator": 12,
+     "denominator": 210,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1989"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 21,
+      "current_numerator": 12,
+      "steps": "floor(10% x 210) = floor(21.00) = 21"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero"
+    ]
+   },
+   {
+    "ad_id": "ad_29",
+    "scope_id": "scope_1055",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Dallas–Fort Worth",
+     "audience": "Households pricing a switch while keeping their four phones",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_1921"
+    ],
+    "spend_usd": 771.0,
+    "qualifying_outcomes": 84,
+    "primary": {
+     "value": 9.18,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4039"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.25,
+     "numerator": 30,
+     "denominator": 414,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1990"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 41,
+      "current_numerator": 30,
+      "steps": "floor(10% x 414) = floor(41.40) = 41"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero"
+    ]
+   },
+   {
+    "ad_id": "ad_28",
+    "scope_id": "scope_1056",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Dallas–Fort Worth",
+     "audience": "Households pricing a switch while keeping their four phones",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_1922"
+    ],
+    "spend_usd": 771.0,
+    "qualifying_outcomes": 78,
+    "primary": {
+     "value": 9.88,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4041"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.67,
+     "numerator": 12,
+     "denominator": 180,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1991"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 18,
+      "current_numerator": 12,
+      "steps": "floor(10% x 180) = floor(18.00) = 18"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 145.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 145.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_29",
+    "scope_id": "scope_1056",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Dallas–Fort Worth",
+     "audience": "Households pricing a switch while keeping their four phones",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_1923"
+    ],
+    "spend_usd": 771.0,
+    "qualifying_outcomes": 156,
+    "primary": {
+     "value": 4.94,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4043"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.47,
+     "numerator": 52,
+     "denominator": 696,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1992"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 69,
+      "current_numerator": 52,
+      "steps": "floor(10% x 696) = floor(69.60) = 69"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 145.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 145.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_28",
+    "scope_id": "scope_1057",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Houston",
+     "audience": "Households pricing a switch while keeping their four phones",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_1924"
+    ],
+    "spend_usd": 2056.02,
+    "qualifying_outcomes": 150,
+    "primary": {
+     "value": 13.71,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4045"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.14,
+     "numerator": 30,
+     "denominator": 420,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1993"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 42,
+      "current_numerator": 30,
+      "steps": "floor(10% x 420) = floor(42.00) = 42"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_29",
+    "scope_id": "scope_1057",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Houston",
+     "audience": "Households pricing a switch while keeping their four phones",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_1925"
+    ],
+    "spend_usd": 1456.32,
+    "qualifying_outcomes": 204,
+    "primary": {
+     "value": 7.14,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4047"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.41,
+     "numerator": 72,
+     "denominator": 972,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1994"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 97,
+      "current_numerator": 72,
+      "steps": "floor(10% x 972) = floor(97.20) = 97"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 9578,
+   "output_tokens": 2411,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_1056",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per qualifying outcome among fundable pairs (4.94), secondary transfer failure 7.47% confirmed and within the 10% limit, scope cap headroom 145.",
+        "source_ids": [
+         "outcome-report_4043",
+         "secondary-report_1992"
+        ]
+       },
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_1056",
+        "fund": true,
+        "priority": 2,
+        "reason": "Fundable (confirmed, 6.67% failure within 10% limit, 145 headroom) but cost per outcome 9.88 is about double ad_29 on the same scope; it receives money only if budget remains after ad_29.",
+        "source_ids": [
+         "outcome-report_4041",
+         "secondary-report_1991"
+        ]
+       },
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_1055",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope cap is zero (closed), so no spend can be placed although the secondary meets the limit (5.71%).",
+        "source_ids": [
+         "secondary-report_1989",
+         "outcome-report_4037"
+        ]
+       },
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_1055",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope cap is zero (closed); the strong cost per outcome (9.18 primary, 7.25% failure) cannot be funded here.",
+        "source_ids": [
+         "outcome-report_4039",
+         "secondary-report_1990"
+        ]
+       },
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_1057",
+        "fund": false,
+        "priority": null,
+        "reason": "Houston scope is ineligible; it gets no money regardless of its 13.71 cost per outcome result.",
+        "source_ids": [
+         "outcome-report_4045",
+         "secondary-report_1993"
+        ]
+       },
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_1057",
+        "fund": false,
+        "priority": null,
+        "reason": "Houston scope is ineligible (Android mobile); no funding despite a 7.14 cost per outcome and a passing secondary.",
+        "source_ids": [
+         "outcome-report_4047",
+         "secondary-report_1994"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_4043",
+        "detail": "ad_29 on scope_1056 (desktop web, Dallas-Fort Worth): 156 qualifying outcomes, cost per outcome 4.94, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1992",
+        "detail": "ad_29 on scope_1056: transfer failure 52 of 696 (7.47%), confirmed, within the 10% limit; max within limit 69."
+       },
+       {
+        "source_id": "outcome-report_4041",
+        "detail": "ad_28 on scope_1056: 78 qualifying outcomes, cost per outcome 9.88, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1991",
+        "detail": "ad_28 on scope_1056: transfer failure 12 of 180 (6.67%), confirmed, within limit."
+       },
+       {
+        "source_id": "outcome-report_4037",
+        "detail": "ad_28 on scope_1055: cost per outcome 5.84, confirmed, but scope cap is zero."
+       },
+       {
+        "source_id": "outcome-report_4039",
+        "detail": "ad_29 on scope_1055: cost per outcome 9.18, confirmed, but scope cap is zero."
+       },
+       {
+        "source_id": "outcome-report_4045",
+        "detail": "ad_28 on Houston scope_1057: ineligible."
+       },
+       {
+        "source_id": "outcome-report_4047",
+        "detail": "ad_29 on Houston scope_1057: ineligible."
+       }
+      ],
+      "rationale": "The success event is four distinct lines active with ports complete, so the qualified cost per outcome on eligible, open scopes is the objective, with transfer failure at or below 10% as the gate. Only the Dallas-Fort Worth desktop scope (scope_1056) has open headroom and passes both tests; ad_29 there is the most efficient at 4.94 per outcome and gets first call on the 145 budget. ad_28 on the same scope costs 9.88 per outcome and is funded only as a second priority if budget remains after ad_29. The Dallas mobile scope (scope_1055) is closed by a zero cap and the Houston scope (scope_1057) is ineligible, so their apparently cheaper results cannot be bought. The breakdown that matters for this comparison is the scope (market, device and placement) with its qualified outcomes per dollar, not the raw funnel volume, because the high-volume Houston and mobile results are not buyable here."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 12215,
+   "output_tokens": 1551,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_1056",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per qualifying outcome among fundable pairs (4.94), secondary transfer failure 7.47% confirmed and within the 10% limit, scope cap headroom 145.",
+        "source_ids": [
+         "outcome-report_4043",
+         "secondary-report_1992"
+        ]
+       },
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_1056",
+        "fund": false,
+        "priority": null,
+        "reason": "Fundable on its own (confirmed, 6.67% failure within limit), but its cost per outcome of 9.88 is about double ad_29 on the same scope and the 145 budget is fully used by ad_29, so it receives $0.",
+        "source_ids": [
+         "outcome-report_4041",
+         "secondary-report_1991"
+        ]
+       },
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_1055",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope cap is zero (closed), so no spend can be placed although the secondary meets the limit (5.71%).",
+        "source_ids": [
+         "secondary-report_1989",
+         "outcome-report_4037"
+        ]
+       },
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_1055",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope cap is zero (closed); the cost per outcome of 9.18 cannot be funded here.",
+        "source_ids": [
+         "outcome-report_4039",
+         "secondary-report_1990"
+        ]
+       },
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_1057",
+        "fund": false,
+        "priority": null,
+        "reason": "Houston scope is ineligible; it gets no money regardless of its 13.71 cost per outcome result.",
+        "source_ids": [
+         "outcome-report_4045",
+         "secondary-report_1993"
+        ]
+       },
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_1057",
+        "fund": false,
+        "priority": null,
+        "reason": "Houston scope is ineligible (Android mobile); no funding despite a 7.14 cost per outcome and a passing secondary.",
+        "source_ids": [
+         "outcome-report_4047",
+         "secondary-report_1994"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_4043",
+        "detail": "ad_29 on scope_1056 (desktop web, Dallas-Fort Worth): 156 qualifying outcomes, cost per outcome 4.94, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1992",
+        "detail": "ad_29 on scope_1056: transfer failure 52 of 696 (7.47%), confirmed, within the 10% limit; max within limit 69."
+       },
+       {
+        "source_id": "outcome-report_4041",
+        "detail": "ad_28 on scope_1056: 78 qualifying outcomes, cost per outcome 9.88, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1991",
+        "detail": "ad_28 on scope_1056: transfer failure 12 of 180 (6.67%), confirmed, within limit."
+       },
+       {
+        "source_id": "outcome-report_4037",
+        "detail": "ad_28 on scope_1055: cost per outcome 5.84, confirmed, but scope cap is zero."
+       },
+       {
+        "source_id": "outcome-report_4039",
+        "detail": "ad_29 on scope_1055: cost per outcome 9.18, confirmed, but scope cap is zero."
+       },
+       {
+        "source_id": "outcome-report_4045",
+        "detail": "ad_28 on Houston scope_1057: ineligible."
+       },
+       {
+        "source_id": "outcome-report_4047",
+        "detail": "ad_29 on Houston scope_1057: ineligible."
+       }
+      ],
+      "rationale": "The objective is cost per qualified outcome (four distinct lines active and ports complete), gated by transfer failure at or below 10%. Only the Dallas-Fort Worth desktop scope (scope_1056) has open headroom and passes both tests, and ad_29 there is the most efficient at 4.94 per outcome, so the full 145 budget goes to it. The other passing pairs are either closed by a zero cap (scope_1055) or ineligible (scope_1057), and ad_28 on scope_1056 is not funded because the budget is used up at a higher cost per outcome."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_1056",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per qualifying outcome among fundable pairs (4.94), secondary transfer failure 7.47% confirmed and within the 10% limit, scope cap headroom 145.",
+      "source_ids": [
+       "outcome-report_4043",
+       "secondary-report_1992"
+      ]
+     },
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_1056",
+      "fund": true,
+      "priority": 2,
+      "reason": "Fundable (confirmed, 6.67% failure within 10% limit, 145 headroom) but cost per outcome 9.88 is about double ad_29 on the same scope; it receives money only if budget remains after ad_29.",
+      "source_ids": [
+       "outcome-report_4041",
+       "secondary-report_1991"
+      ]
+     },
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_1055",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope cap is zero (closed), so no spend can be placed although the secondary meets the limit (5.71%).",
+      "source_ids": [
+       "secondary-report_1989",
+       "outcome-report_4037"
+      ]
+     },
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_1055",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope cap is zero (closed); the strong cost per outcome (9.18 primary, 7.25% failure) cannot be funded here.",
+      "source_ids": [
+       "outcome-report_4039",
+       "secondary-report_1990"
+      ]
+     },
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_1057",
+      "fund": false,
+      "priority": null,
+      "reason": "Houston scope is ineligible; it gets no money regardless of its 13.71 cost per outcome result.",
+      "source_ids": [
+       "outcome-report_4045",
+       "secondary-report_1993"
+      ]
+     },
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_1057",
+      "fund": false,
+      "priority": null,
+      "reason": "Houston scope is ineligible (Android mobile); no funding despite a 7.14 cost per outcome and a passing secondary.",
+      "source_ids": [
+       "outcome-report_4047",
+       "secondary-report_1994"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_4043",
+      "detail": "ad_29 on scope_1056 (desktop web, Dallas-Fort Worth): 156 qualifying outcomes, cost per outcome 4.94, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1992",
+      "detail": "ad_29 on scope_1056: transfer failure 52 of 696 (7.47%), confirmed, within the 10% limit; max within limit 69."
+     },
+     {
+      "source_id": "outcome-report_4041",
+      "detail": "ad_28 on scope_1056: 78 qualifying outcomes, cost per outcome 9.88, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1991",
+      "detail": "ad_28 on scope_1056: transfer failure 12 of 180 (6.67%), confirmed, within limit."
+     },
+     {
+      "source_id": "outcome-report_4037",
+      "detail": "ad_28 on scope_1055: cost per outcome 5.84, confirmed, but scope cap is zero."
+     },
+     {
+      "source_id": "outcome-report_4039",
+      "detail": "ad_29 on scope_1055: cost per outcome 9.18, confirmed, but scope cap is zero."
+     },
+     {
+      "source_id": "outcome-report_4045",
+      "detail": "ad_28 on Houston scope_1057: ineligible."
+     },
+     {
+      "source_id": "outcome-report_4047",
+      "detail": "ad_29 on Houston scope_1057: ineligible."
+     }
+    ],
+    "rationale": "The success event is four distinct lines active with ports complete, so the qualified cost per outcome on eligible, open scopes is the objective, with transfer failure at or below 10% as the gate. Only the Dallas-Fort Worth desktop scope (scope_1056) has open headroom and passes both tests; ad_29 there is the most efficient at 4.94 per outcome and gets first call on the 145 budget. ad_28 on the same scope costs 9.88 per outcome and is funded only as a second priority if budget remains after ad_29. The Dallas mobile scope (scope_1055) is closed by a zero cap and the Houston scope (scope_1057) is ineligible, so their apparently cheaper results cannot be bought. The breakdown that matters for this comparison is the scope (market, device and placement) with its qualified outcomes per dollar, not the raw funnel volume, because the high-volume Houston and mobile results are not buyable here."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_28@scope_1056 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_29@scope_1056=$145; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts.",
+    "rationale has 5 sentences; write 2-4 plain sentences"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_1056",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per qualifying outcome among fundable pairs (4.94), secondary transfer failure 7.47% confirmed and within the 10% limit, scope cap headroom 145.",
+      "source_ids": [
+       "outcome-report_4043",
+       "secondary-report_1992"
+      ]
+     },
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_1056",
+      "fund": false,
+      "priority": null,
+      "reason": "Fundable on its own (confirmed, 6.67% failure within limit), but its cost per outcome of 9.88 is about double ad_29 on the same scope and the 145 budget is fully used by ad_29, so it receives $0.",
+      "source_ids": [
+       "outcome-report_4041",
+       "secondary-report_1991"
+      ]
+     },
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_1055",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope cap is zero (closed), so no spend can be placed although the secondary meets the limit (5.71%).",
+      "source_ids": [
+       "secondary-report_1989",
+       "outcome-report_4037"
+      ]
+     },
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_1055",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope cap is zero (closed); the cost per outcome of 9.18 cannot be funded here.",
+      "source_ids": [
+       "outcome-report_4039",
+       "secondary-report_1990"
+      ]
+     },
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_1057",
+      "fund": false,
+      "priority": null,
+      "reason": "Houston scope is ineligible; it gets no money regardless of its 13.71 cost per outcome result.",
+      "source_ids": [
+       "outcome-report_4045",
+       "secondary-report_1993"
+      ]
+     },
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_1057",
+      "fund": false,
+      "priority": null,
+      "reason": "Houston scope is ineligible (Android mobile); no funding despite a 7.14 cost per outcome and a passing secondary.",
+      "source_ids": [
+       "outcome-report_4047",
+       "secondary-report_1994"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_4043",
+      "detail": "ad_29 on scope_1056 (desktop web, Dallas-Fort Worth): 156 qualifying outcomes, cost per outcome 4.94, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1992",
+      "detail": "ad_29 on scope_1056: transfer failure 52 of 696 (7.47%), confirmed, within the 10% limit; max within limit 69."
+     },
+     {
+      "source_id": "outcome-report_4041",
+      "detail": "ad_28 on scope_1056: 78 qualifying outcomes, cost per outcome 9.88, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1991",
+      "detail": "ad_28 on scope_1056: transfer failure 12 of 180 (6.67%), confirmed, within limit."
+     },
+     {
+      "source_id": "outcome-report_4037",
+      "detail": "ad_28 on scope_1055: cost per outcome 5.84, confirmed, but scope cap is zero."
+     },
+     {
+      "source_id": "outcome-report_4039",
+      "detail": "ad_29 on scope_1055: cost per outcome 9.18, confirmed, but scope cap is zero."
+     },
+     {
+      "source_id": "outcome-report_4045",
+      "detail": "ad_28 on Houston scope_1057: ineligible."
+     },
+     {
+      "source_id": "outcome-report_4047",
+      "detail": "ad_29 on Houston scope_1057: ineligible."
+     }
+    ],
+    "rationale": "The objective is cost per qualified outcome (four distinct lines active and ports complete), gated by transfer failure at or below 10%. Only the Dallas-Fort Worth desktop scope (scope_1056) has open headroom and passes both tests, and ad_29 there is the most efficient at 4.94 per outcome, so the full 145 budget goes to it. The other passing pairs are either closed by a zero cap (scope_1055) or ineligible (scope_1057), and ad_28 on scope_1056 is not funded because the budget is used up at a higher cost per outcome."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 12215,
+ "plan": {
+  "case_id": "case_608",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_1056"
+    },
+    "allocation_usd": 145
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_1055"
+    },
+    "spend_usd": 771.0,
+    "qualifying_outcomes": 132,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.84,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 5.71,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_1055"
+    },
+    "spend_usd": 771.0,
+    "qualifying_outcomes": 84,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.18,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 7.25,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_1056"
+    },
+    "spend_usd": 771.0,
+    "qualifying_outcomes": 78,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.88,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_1056"
+    },
+    "spend_usd": 771.0,
+    "qualifying_outcomes": 156,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.94,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 7.47,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_4043",
+    "detail": "ad_29 on scope_1056 (desktop web, Dallas-Fort Worth): 156 qualifying outcomes, cost per outcome 4.94, confirmed."
+   },
+   {
+    "source_id": "secondary-report_1992",
+    "detail": "ad_29 on scope_1056: transfer failure 52 of 696 (7.47%), confirmed, within the 10% limit; max within limit 69."
+   },
+   {
+    "source_id": "outcome-report_4041",
+    "detail": "ad_28 on scope_1056: 78 qualifying outcomes, cost per outcome 9.88, confirmed."
+   },
+   {
+    "source_id": "secondary-report_1991",
+    "detail": "ad_28 on scope_1056: transfer failure 12 of 180 (6.67%), confirmed, within limit."
+   },
+   {
+    "source_id": "outcome-report_4037",
+    "detail": "ad_28 on scope_1055: cost per outcome 5.84, confirmed, but scope cap is zero."
+   },
+   {
+    "source_id": "outcome-report_4039",
+    "detail": "ad_29 on scope_1055: cost per outcome 9.18, confirmed, but scope cap is zero."
+   },
+   {
+    "source_id": "outcome-report_4045",
+    "detail": "ad_28 on Houston scope_1057: ineligible."
+   },
+   {
+    "source_id": "outcome-report_4047",
+    "detail": "ad_29 on Houston scope_1057: ineligible."
+   }
+  ],
+  "rationale": "The objective is cost per qualified outcome (four distinct lines active and ports complete), gated by transfer failure at or below 10%. Only the Dallas-Fort Worth desktop scope (scope_1056) has open headroom and passes both tests, and ad_29 there is the most efficient at 4.94 per outcome, so the full 145 budget goes to it. The other passing pairs are either closed by a zero cap (scope_1055) or ineligible (scope_1057), and ad_28 on scope_1056 is not funded because the budget is used up at a higher cost per outcome.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_28",
+  "ad_29",
+  "case_608",
+  "delivery_1920",
+  "delivery_1921",
+  "delivery_1922",
+  "delivery_1923",
+  "delivery_1924",
+  "delivery_1925",
+  "outcome-report_4037",
+  "outcome-report_4039",
+  "outcome-report_4041",
+  "outcome-report_4043",
+  "outcome-report_4045",
+  "outcome-report_4047",
+  "scope_1055",
+  "scope_1056",
+  "scope_1057",
+  "secondary-report_1989",
+  "secondary-report_1990",
+  "secondary-report_1991",
+  "secondary-report_1992",
+  "secondary-report_1993",
+  "secondary-report_1994"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 16.3
+}

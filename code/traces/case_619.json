@@ -1,0 +1,443 @@
+{
+ "case_id": "case_619",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Commit the last $160 to a plan for fulfilled first grocery orders",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $160 today?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one paid and fulfilled first grocery order per eligible customer.",
+  "min_confirmed_outcomes_unproven": 10,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_619",
+   "campaign_id": "campaign_18",
+   "question": "Can we commit the last $160 today? The client needs fulfilled first grocery orders and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Count one paid and fulfilled first grocery order per eligible customer.",
+   "as_of": "2026-07-01",
+   "decision_deadline": "2026-07-05",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_eligible_first_grocery_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_619",
+  "question": "Can we commit the last $160 today? The client needs fulfilled first grocery orders and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Count one paid and fulfilled first grocery order per eligible customer.",
+  "request": {
+   "campaign_id": "campaign_18",
+   "as_of": "2026-07-01",
+   "decision_deadline": "2026-07-05",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_eligible_first_grocery_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Commit the last $160 to a plan for fulfilled first grocery orders"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 10,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_647",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Atlanta",
+     "audience": "New grocery customers who opened the delivery postcode checker",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1300"
+    ],
+    "spend_usd": 106.89,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "pending",
+     "source_ids": [
+      "outcome-report_2737"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.89,
+     "numerator": 9,
+     "denominator": 114,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1369"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 11,
+      "current_numerator": 9,
+      "steps": "floor(10% x 114) = floor(11.40) = 11"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "primary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_82",
+    "scope_id": "scope_647",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Atlanta",
+     "audience": "New grocery customers who opened the delivery postcode checker",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1301"
+    ],
+    "spend_usd": 106.89,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "value": 8.91,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2736"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.53,
+     "numerator": 7,
+     "denominator": 93,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1370"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 9,
+      "current_numerator": 7,
+      "steps": "floor(10% x 93) = floor(9.30) = 9"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 80.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": 80.0,
+     "ad_limit_id": "ad-limit_127",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7631,
+   "output_tokens": 1433,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_82",
+        "scope_id": "scope_647",
+        "fund": true,
+        "priority": 1,
+        "reason": "Primary confirmed at 12 qualifying outcomes (at or above the 10 minimum) with cost per outcome 8.91; secondary substitution 7 of 93 (7.53%) is confirmed and within the 10% limit. Headroom is capped at $80 by ad-limit_127, so this is the only fundable pair.",
+        "source_ids": [
+         "outcome-report_2736",
+         "secondary-report_1370",
+         "ad-limit_127",
+         "delivery_1301"
+        ]
+       },
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_647",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary fulfilled-order outcome is pending with no confirmed qualifying outcomes, so it cannot clear the 10-outcome minimum for an unproven option. Its secondary (9 of 114, 7.89%) meets the limit but does not rescue the missing primary.",
+        "source_ids": [
+         "outcome-report_2737",
+         "secondary-report_1369",
+         "delivery_1300"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2736",
+        "detail": "ad_82 in scope_647: 12 confirmed qualifying outcomes, cost per outcome 8.91."
+       },
+       {
+        "source_id": "secondary-report_1370",
+        "detail": "ad_82 substitution 7 of 93 (7.53%), confirmed, meets the <=10% limit."
+       },
+       {
+        "source_id": "ad-limit_127",
+        "detail": "Ad-level limit of $80 on ad_82, which binds its headroom."
+       },
+       {
+        "source_id": "outcome-report_2737",
+        "detail": "ad_81 primary still pending; no confirmed outcomes."
+       },
+       {
+        "source_id": "secondary-report_1369",
+        "detail": "ad_81 substitution 9 of 114 (7.89%), confirmed, within limit, but primary unavailable."
+       }
+      ],
+      "rationale": "Only ad_82 in scope_647 is fundable: its primary is confirmed with 12 outcomes (above the 10 minimum) and its substitution rate is confirmed within the 10% limit, so it gets funded up to its $80 ad limit. ad_81 is not funded because its primary fulfilled-order result is still pending with zero confirmed outcomes, even though its secondary passes. The remaining budget beyond the $80 headroom is left unallocated rather than pushed into unproven spend, so the answer to committing the full $160 today is no."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_82",
+      "scope_id": "scope_647",
+      "fund": true,
+      "priority": 1,
+      "reason": "Primary confirmed at 12 qualifying outcomes (at or above the 10 minimum) with cost per outcome 8.91; secondary substitution 7 of 93 (7.53%) is confirmed and within the 10% limit. Headroom is capped at $80 by ad-limit_127, so this is the only fundable pair.",
+      "source_ids": [
+       "outcome-report_2736",
+       "secondary-report_1370",
+       "ad-limit_127",
+       "delivery_1301"
+      ]
+     },
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_647",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary fulfilled-order outcome is pending with no confirmed qualifying outcomes, so it cannot clear the 10-outcome minimum for an unproven option. Its secondary (9 of 114, 7.89%) meets the limit but does not rescue the missing primary.",
+      "source_ids": [
+       "outcome-report_2737",
+       "secondary-report_1369",
+       "delivery_1300"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2736",
+      "detail": "ad_82 in scope_647: 12 confirmed qualifying outcomes, cost per outcome 8.91."
+     },
+     {
+      "source_id": "secondary-report_1370",
+      "detail": "ad_82 substitution 7 of 93 (7.53%), confirmed, meets the <=10% limit."
+     },
+     {
+      "source_id": "ad-limit_127",
+      "detail": "Ad-level limit of $80 on ad_82, which binds its headroom."
+     },
+     {
+      "source_id": "outcome-report_2737",
+      "detail": "ad_81 primary still pending; no confirmed outcomes."
+     },
+     {
+      "source_id": "secondary-report_1369",
+      "detail": "ad_81 substitution 9 of 114 (7.89%), confirmed, within limit, but primary unavailable."
+     }
+    ],
+    "rationale": "Only ad_82 in scope_647 is fundable: its primary is confirmed with 12 outcomes (above the 10 minimum) and its substitution rate is confirmed within the 10% limit, so it gets funded up to its $80 ad limit. ad_81 is not funded because its primary fulfilled-order result is still pending with zero confirmed outcomes, even though its secondary passes. The remaining budget beyond the $80 headroom is left unallocated rather than pushed into unproven spend, so the answer to committing the full $160 today is no."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 7631,
+ "plan": {
+  "case_id": "case_619",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_82",
+    "scope": {
+     "scope_id": "scope_647"
+    },
+    "allocation_usd": 80
+   }
+  ],
+  "unallocated_budget_usd": 80.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_647"
+    },
+    "spend_usd": 106.89,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 7.89,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_82",
+    "scope": {
+     "scope_id": "scope_647"
+    },
+    "spend_usd": 106.89,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.91,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 7.53,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2736",
+    "detail": "ad_82 in scope_647: 12 confirmed qualifying outcomes, cost per outcome 8.91."
+   },
+   {
+    "source_id": "secondary-report_1370",
+    "detail": "ad_82 substitution 7 of 93 (7.53%), confirmed, meets the <=10% limit."
+   },
+   {
+    "source_id": "ad-limit_127",
+    "detail": "Ad-level limit of $80 on ad_82, which binds its headroom."
+   },
+   {
+    "source_id": "outcome-report_2737",
+    "detail": "ad_81 primary still pending; no confirmed outcomes."
+   },
+   {
+    "source_id": "secondary-report_1369",
+    "detail": "ad_81 substitution 9 of 114 (7.89%), confirmed, within limit, but primary unavailable."
+   }
+  ],
+  "rationale": "Only ad_82 in scope_647 is fundable: its primary is confirmed with 12 outcomes (above the 10 minimum) and its substitution rate is confirmed within the 10% limit, so it gets funded up to its $80 ad limit. ad_81 is not funded because its primary fulfilled-order result is still pending with zero confirmed outcomes, even though its secondary passes. The remaining budget beyond the $80 headroom is left unallocated rather than pushed into unproven spend, so the answer to committing the full $160 today is no.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_127",
+  "ad_81",
+  "ad_82",
+  "case_619",
+  "delivery_1300",
+  "delivery_1301",
+  "outcome-report_2736",
+  "outcome-report_2737",
+  "scope_647",
+  "secondary-report_1369",
+  "secondary-report_1370"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 6.9
+}

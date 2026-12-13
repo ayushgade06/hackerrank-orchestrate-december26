@@ -1,0 +1,2255 @@
+{
+ "case_id": "case_13",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "explain_blocker",
+    "detail": "Explain separately what blocks the Northeast market",
+    "quote": {
+     "source_id": "question",
+     "text": "Explain separately what blocks the Northeast and West Coast."
+    }
+   },
+   {
+    "kind": "explain_blocker",
+    "detail": "Explain separately what blocks the West Coast market",
+    "quote": {
+     "source_id": "question",
+     "text": "Explain separately what blocks the Northeast and West Coast."
+    }
+   },
+   {
+    "kind": "max_tolerable_count",
+    "detail": "Find one pending Northeast candidate the buyer could revisit before the deadline and state what it would need to clear",
+    "quote": {
+     "source_id": "question",
+     "text": "Find one pending Northeast candidate the buyer could revisit before the deadline and state what it would need to clear."
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Give the amount that can be committed today for the signed media plan",
+    "quote": {
+     "source_id": "question",
+     "text": "Give the amount that can be committed today."
+    }
+   }
+  ],
+  "named_markets": [
+   "Northeast",
+   "West Coast"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one attended Token Spend Management demo per qualifying company.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_13",
+   "campaign_id": "campaign_12",
+   "question": "Ramp needs a signed media plan before the demo-buy deadline. Explain separately what blocks the Northeast and West Coast. Find one pending Northeast candidate the buyer could revisit before the deadline and state what it would need to clear. Give the amount that can be committed today. Count one attended Token Spend Management demo per qualifying company.",
+   "as_of": "2026-01-19",
+   "decision_deadline": "2026-01-22",
+   "budget_usd": 200.0,
+   "objective": "cost_per_outcome",
+   "success_event": "attended_qualified_token_spend_demo",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "qualified_demo_no_show_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 15.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_13",
+  "question": "Ramp needs a signed media plan before the demo-buy deadline. Explain separately what blocks the Northeast and West Coast. Find one pending Northeast candidate the buyer could revisit before the deadline and state what it would need to clear. Give the amount that can be committed today. Count one attended Token Spend Management demo per qualifying company.",
+  "request": {
+   "campaign_id": "campaign_12",
+   "as_of": "2026-01-19",
+   "decision_deadline": "2026-01-22",
+   "budget_usd": 200.0,
+   "objective": "cost_per_outcome",
+   "success_event": "attended_qualified_token_spend_demo",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "qualified_demo_no_show_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 15.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "explain_blocker",
+     "detail": "Explain separately what blocks the Northeast market"
+    },
+    {
+     "kind": "explain_blocker",
+     "detail": "Explain separately what blocks the West Coast market"
+    },
+    {
+     "kind": "max_tolerable_count",
+     "detail": "Find one pending Northeast candidate the buyer could revisit before the deadline and state what it would need to clear"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Give the amount that can be committed today for the signed media plan"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Northeast",
+    "West Coast"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_54",
+    "scope_id": "scope_105",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "qualified finance and operations teams",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_204"
+    ],
+    "spend_usd": 60.0,
+    "qualifying_outcomes": 7,
+    "primary": {
+     "value": 8.57,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_408"
+     ]
+    },
+    "secondary": {
+     "value_pct": 25.0,
+     "numerator": 2,
+     "denominator": 8,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_228"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 2,
+      "steps": "floor(15% x 8) = floor(1.20) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 69.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 69.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_55",
+    "scope_id": "scope_105",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "qualified finance and operations teams",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_202"
+    ],
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "value": 5.92,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_404"
+     ]
+    },
+    "secondary": {
+     "value_pct": 28.57,
+     "numerator": 4,
+     "denominator": 14,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_225"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 4,
+      "steps": "floor(15% x 14) = floor(2.10) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 69.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 69.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_56",
+    "scope_id": "scope_105",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "qualified finance and operations teams",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_203"
+    ],
+    "spend_usd": 65.0,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "value": 8.12,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_406"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 9,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-01-20",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_226"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 69.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 69.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_57",
+    "scope_id": "scope_105",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "qualified finance and operations teams",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_201"
+    ],
+    "spend_usd": 75.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "value": 4.69,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_402"
+     ]
+    },
+    "secondary": {
+     "value_pct": 25.0,
+     "numerator": 5,
+     "denominator": 20,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_224"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 5,
+      "steps": "floor(15% x 20) = floor(3.00) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 69.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 69.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_54",
+    "scope_id": "scope_112",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "West Coast",
+     "audience": "qualified finance and operations teams",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_213"
+    ],
+    "spend_usd": 59.0,
+    "qualifying_outcomes": 25,
+    "primary": {
+     "value": 2.36,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_426"
+     ]
+    },
+    "secondary": {
+     "value_pct": 19.35,
+     "numerator": 6,
+     "denominator": 31,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_238"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 4,
+      "current_numerator": 6,
+      "steps": "floor(15% x 31) = floor(4.65) = 4"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_55",
+    "scope_id": "scope_112",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "West Coast",
+     "audience": "qualified finance and operations teams",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_215"
+    ],
+    "spend_usd": 82.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "value": 4.1,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_430"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.76,
+     "numerator": 1,
+     "denominator": 21,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_240"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 1,
+      "steps": "floor(15% x 21) = floor(3.15) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_56",
+    "scope_id": "scope_112",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "West Coast",
+     "audience": "qualified finance and operations teams",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_214"
+    ],
+    "spend_usd": 65.0,
+    "qualifying_outcomes": 23,
+    "primary": {
+     "value": 2.83,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_428"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.17,
+     "numerator": 1,
+     "denominator": 24,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_239"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 1,
+      "steps": "floor(15% x 24) = floor(3.60) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_57",
+    "scope_id": "scope_112",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "West Coast",
+     "audience": "qualified finance and operations teams",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_216"
+    ],
+    "spend_usd": 82.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "value": 5.47,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_432"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.25,
+     "numerator": 1,
+     "denominator": 16,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_241"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(15% x 16) = floor(2.40) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_54",
+    "scope_id": "scope_25",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "West Coast",
+     "audience": "qualified finance and operations teams",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_209"
+    ],
+    "spend_usd": 79.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "value": 5.64,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_418"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 17,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-01-23",
+     "settles_by_deadline": false,
+     "source_ids": [
+      "secondary-report_233"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 85.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 85.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_55",
+    "scope_id": "scope_25",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "West Coast",
+     "audience": "qualified finance and operations teams",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_210"
+    ],
+    "spend_usd": 79.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "value": 6.58,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_420"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 13,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-01-23",
+     "settles_by_deadline": false,
+     "source_ids": [
+      "secondary-report_234"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 85.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 85.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_56",
+    "scope_id": "scope_25",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "West Coast",
+     "audience": "qualified finance and operations teams",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_211"
+    ],
+    "spend_usd": 72.0,
+    "qualifying_outcomes": 9,
+    "primary": {
+     "value": 8.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_422"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 10,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-01-23",
+     "settles_by_deadline": false,
+     "source_ids": [
+      "secondary-report_235"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 85.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 85.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_57",
+    "scope_id": "scope_25",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "West Coast",
+     "audience": "qualified finance and operations teams",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_212"
+    ],
+    "spend_usd": 55.0,
+    "qualifying_outcomes": 7,
+    "primary": {
+     "value": 7.86,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_424"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 8,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-01-23",
+     "settles_by_deadline": false,
+     "source_ids": [
+      "secondary-report_237"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 85.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 85.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_54",
+    "scope_id": "scope_60",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "qualified finance and operations teams",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_206"
+    ],
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 23,
+    "primary": {
+     "value": 3.35,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_412"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.17,
+     "numerator": 1,
+     "denominator": 24,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_230"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 1,
+      "steps": "floor(15% x 24) = floor(3.60) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_55",
+    "scope_id": "scope_60",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "qualified finance and operations teams",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_208"
+    ],
+    "spend_usd": 60.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "value": 3.53,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_416"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.56,
+     "numerator": 1,
+     "denominator": 18,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_232"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(15% x 18) = floor(2.70) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_56",
+    "scope_id": "scope_60",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "qualified finance and operations teams",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_205"
+    ],
+    "spend_usd": 60.0,
+    "qualifying_outcomes": 26,
+    "primary": {
+     "value": 2.31,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_410"
+     ]
+    },
+    "secondary": {
+     "value_pct": 18.75,
+     "numerator": 6,
+     "denominator": 32,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_229"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 4,
+      "current_numerator": 6,
+      "steps": "floor(15% x 32) = floor(4.80) = 4"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_57",
+    "scope_id": "scope_60",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "qualified finance and operations teams",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_207"
+    ],
+    "spend_usd": 76.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "value": 3.8,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_414"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.76,
+     "numerator": 1,
+     "denominator": 21,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_231"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 1,
+      "steps": "floor(15% x 21) = floor(3.15) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 13806,
+   "output_tokens": 4288,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_54",
+        "scope_id": "scope_105",
+        "fund": false,
+        "priority": null,
+        "reason": "Northeast: confirmed no-show rate 25% fails the 15% limit; ineligible for funding today.",
+        "source_ids": [
+         "outcome-report_408",
+         "secondary-report_228",
+         "delivery_204"
+        ]
+       },
+       {
+        "ad_id": "ad_55",
+        "scope_id": "scope_105",
+        "fund": false,
+        "priority": null,
+        "reason": "Northeast: confirmed no-show rate 28.57% fails the 15% limit; ineligible for funding today.",
+        "source_ids": [
+         "outcome-report_404",
+         "secondary-report_225",
+         "delivery_202"
+        ]
+       },
+       {
+        "ad_id": "ad_56",
+        "scope_id": "scope_105",
+        "fund": false,
+        "priority": null,
+        "reason": "Northeast: secondary no-show report pending, settles 2026-01-20 (before the 2026-01-22 deadline); cannot be funded until it confirms meets_limit true. Only pending Northeast candidate to revisit.",
+        "source_ids": [
+         "outcome-report_406",
+         "secondary-report_226",
+         "delivery_203"
+        ]
+       },
+       {
+        "ad_id": "ad_57",
+        "scope_id": "scope_105",
+        "fund": false,
+        "priority": null,
+        "reason": "Northeast: confirmed no-show rate 25% fails the 15% limit; ineligible for funding today.",
+        "source_ids": [
+         "outcome-report_402",
+         "secondary-report_224",
+         "delivery_201"
+        ]
+       },
+       {
+        "ad_id": "ad_54",
+        "scope_id": "scope_112",
+        "fund": false,
+        "priority": null,
+        "reason": "West Coast Instagram scope is ineligible; zero headroom despite confirmed no-show rate 19.35% failing the limit.",
+        "source_ids": [
+         "outcome-report_426",
+         "secondary-report_238",
+         "delivery_213"
+        ]
+       },
+       {
+        "ad_id": "ad_55",
+        "scope_id": "scope_112",
+        "fund": false,
+        "priority": null,
+        "reason": "West Coast Instagram scope is ineligible; zero headroom despite passing secondary (4.76%).",
+        "source_ids": [
+         "outcome-report_430",
+         "secondary-report_240",
+         "delivery_215"
+        ]
+       },
+       {
+        "ad_id": "ad_56",
+        "scope_id": "scope_112",
+        "fund": false,
+        "priority": null,
+        "reason": "West Coast Instagram scope is ineligible; zero headroom despite passing secondary (4.17%).",
+        "source_ids": [
+         "outcome-report_428",
+         "secondary-report_239",
+         "delivery_214"
+        ]
+       },
+       {
+        "ad_id": "ad_57",
+        "scope_id": "scope_112",
+        "fund": false,
+        "priority": null,
+        "reason": "West Coast Instagram scope is ineligible; zero headroom despite passing secondary (6.25%).",
+        "source_ids": [
+         "outcome-report_432",
+         "secondary-report_241",
+         "delivery_216"
+        ]
+       },
+       {
+        "ad_id": "ad_54",
+        "scope_id": "scope_25",
+        "fund": false,
+        "priority": null,
+        "reason": "West Coast Facebook: secondary pending, settles 2026-01-23, after the 2026-01-22 deadline.",
+        "source_ids": [
+         "outcome-report_418",
+         "secondary-report_233",
+         "delivery_209"
+        ]
+       },
+       {
+        "ad_id": "ad_55",
+        "scope_id": "scope_25",
+        "fund": false,
+        "priority": null,
+        "reason": "West Coast Facebook: secondary pending, settles 2026-01-23, after the deadline.",
+        "source_ids": [
+         "outcome-report_420",
+         "secondary-report_234",
+         "delivery_210"
+        ]
+       },
+       {
+        "ad_id": "ad_56",
+        "scope_id": "scope_25",
+        "fund": false,
+        "priority": null,
+        "reason": "West Coast Facebook: secondary pending, settles 2026-01-23, after the deadline.",
+        "source_ids": [
+         "outcome-report_422",
+         "secondary-report_235",
+         "delivery_211"
+        ]
+       },
+       {
+        "ad_id": "ad_57",
+        "scope_id": "scope_25",
+        "fund": false,
+        "priority": null,
+        "reason": "West Coast Facebook: secondary pending, settles 2026-01-23, after the deadline.",
+        "source_ids": [
+         "outcome-report_424",
+         "secondary-report_237",
+         "delivery_212"
+        ]
+       },
+       {
+        "ad_id": "ad_54",
+        "scope_id": "scope_60",
+        "fund": false,
+        "priority": null,
+        "reason": "Northeast Instagram scope is ineligible; zero headroom.",
+        "source_ids": [
+         "outcome-report_412",
+         "secondary-report_230",
+         "delivery_206"
+        ]
+       },
+       {
+        "ad_id": "ad_55",
+        "scope_id": "scope_60",
+        "fund": false,
+        "priority": null,
+        "reason": "Northeast Instagram scope is ineligible; zero headroom.",
+        "source_ids": [
+         "outcome-report_416",
+         "secondary-report_232",
+         "delivery_208"
+        ]
+       },
+       {
+        "ad_id": "ad_56",
+        "scope_id": "scope_60",
+        "fund": false,
+        "priority": null,
+        "reason": "Northeast Instagram scope is ineligible; zero headroom; confirmed no-show 18.75% also fails.",
+        "source_ids": [
+         "outcome-report_410",
+         "secondary-report_229",
+         "delivery_205"
+        ]
+       },
+       {
+        "ad_id": "ad_57",
+        "scope_id": "scope_60",
+        "fund": false,
+        "priority": null,
+        "reason": "Northeast Instagram scope is ineligible; zero headroom.",
+        "source_ids": [
+         "outcome-report_414",
+         "secondary-report_231",
+         "delivery_207"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_226",
+        "detail": "ad_56 Northeast (scope_105) no-show report pending, settles 2026-01-20, before the 2026-01-22 deadline."
+       },
+       {
+        "source_id": "secondary-report_224",
+        "detail": "ad_57 Northeast (scope_105) confirmed no-show 25% (5/20), fails the 15% limit."
+       },
+       {
+        "source_id": "secondary-report_225",
+        "detail": "ad_55 Northeast (scope_105) confirmed no-show 28.57% (4/14), fails the limit."
+       },
+       {
+        "source_id": "secondary-report_228",
+        "detail": "ad_54 Northeast (scope_105) confirmed no-show 25% (2/8), fails the limit."
+       },
+       {
+        "source_id": "secondary-report_233",
+        "detail": "ad_54 West Coast Facebook (scope_25) secondary pending, settles 2026-01-23, after the deadline."
+       },
+       {
+        "source_id": "secondary-report_238",
+        "detail": "ad_54 West Coast Instagram (scope_112) confirmed 19.35% fails; scope is ineligible."
+       }
+      ],
+      "rationale": "Nothing is committed today: $0 of the $200 budget goes to a signed plan, because no eligible ad x scope has a confirmed secondary no-show rate at or below 15%. Northeast (scope_105, Facebook) is blocked by confirmed no-show rates of 25%, 28.57% and 25% on ad_54, ad_55 and ad_57, plus ad_56 still pending. The one pending Northeast candidate to revisit is ad_56 (secondary-report_226, settles 2026-01-20, before the deadline); it must confirm a no-show rate at or below 15% on its 9-attendee report before any funding. West Coast is blocked differently: its only eligible scope (scope_25, Facebook) has all four secondaries pending until 2026-01-23, after the 2026-01-22 deadline, and the West Coast Instagram scope (scope_112) passes the limit but is ineligible and gets no money. The unspent budget stays uncommitted until the eligible pending results settle."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 18276,
+   "output_tokens": 2599,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_54",
+        "scope_id": "scope_105",
+        "fund": false,
+        "priority": null,
+        "reason": "Northeast: confirmed no-show rate 25% fails the 15% limit; ineligible for funding today.",
+        "source_ids": [
+         "outcome-report_408",
+         "secondary-report_228",
+         "delivery_204"
+        ]
+       },
+       {
+        "ad_id": "ad_55",
+        "scope_id": "scope_105",
+        "fund": false,
+        "priority": null,
+        "reason": "Northeast: confirmed no-show rate 28.57% fails the 15% limit; ineligible for funding today.",
+        "source_ids": [
+         "outcome-report_404",
+         "secondary-report_225",
+         "delivery_202"
+        ]
+       },
+       {
+        "ad_id": "ad_56",
+        "scope_id": "scope_105",
+        "fund": false,
+        "priority": null,
+        "reason": "Northeast: secondary no-show report pending, settles 2026-01-20 (before the 2026-01-22 deadline); cannot be funded until it confirms meets_limit true. Only pending Northeast candidate to revisit.",
+        "source_ids": [
+         "outcome-report_406",
+         "secondary-report_226",
+         "delivery_203"
+        ]
+       },
+       {
+        "ad_id": "ad_57",
+        "scope_id": "scope_105",
+        "fund": false,
+        "priority": null,
+        "reason": "Northeast: confirmed no-show rate 25% fails the 15% limit; ineligible for funding today.",
+        "source_ids": [
+         "outcome-report_402",
+         "secondary-report_224",
+         "delivery_201"
+        ]
+       },
+       {
+        "ad_id": "ad_54",
+        "scope_id": "scope_112",
+        "fund": false,
+        "priority": null,
+        "reason": "West Coast Instagram scope is ineligible; zero headroom despite confirmed no-show rate 19.35% failing the limit.",
+        "source_ids": [
+         "outcome-report_426",
+         "secondary-report_238",
+         "delivery_213"
+        ]
+       },
+       {
+        "ad_id": "ad_55",
+        "scope_id": "scope_112",
+        "fund": false,
+        "priority": null,
+        "reason": "West Coast Instagram scope is ineligible; zero headroom despite passing secondary (4.76%).",
+        "source_ids": [
+         "outcome-report_430",
+         "secondary-report_240",
+         "delivery_215"
+        ]
+       },
+       {
+        "ad_id": "ad_56",
+        "scope_id": "scope_112",
+        "fund": false,
+        "priority": null,
+        "reason": "West Coast Instagram scope is ineligible; zero headroom despite passing secondary (4.17%).",
+        "source_ids": [
+         "outcome-report_428",
+         "secondary-report_239",
+         "delivery_214"
+        ]
+       },
+       {
+        "ad_id": "ad_57",
+        "scope_id": "scope_112",
+        "fund": false,
+        "priority": null,
+        "reason": "West Coast Instagram scope is ineligible; zero headroom despite passing secondary (6.25%).",
+        "source_ids": [
+         "outcome-report_432",
+         "secondary-report_241",
+         "delivery_216"
+        ]
+       },
+       {
+        "ad_id": "ad_54",
+        "scope_id": "scope_25",
+        "fund": false,
+        "priority": null,
+        "reason": "West Coast Facebook: secondary pending, settles 2026-01-23, after the 2026-01-22 deadline.",
+        "source_ids": [
+         "outcome-report_418",
+         "secondary-report_233",
+         "delivery_209"
+        ]
+       },
+       {
+        "ad_id": "ad_55",
+        "scope_id": "scope_25",
+        "fund": false,
+        "priority": null,
+        "reason": "West Coast Facebook: secondary pending, settles 2026-01-23, after the deadline.",
+        "source_ids": [
+         "outcome-report_420",
+         "secondary-report_234",
+         "delivery_210"
+        ]
+       },
+       {
+        "ad_id": "ad_56",
+        "scope_id": "scope_25",
+        "fund": false,
+        "priority": null,
+        "reason": "West Coast Facebook: secondary pending, settles 2026-01-23, after the deadline.",
+        "source_ids": [
+         "outcome-report_422",
+         "secondary-report_235",
+         "delivery_211"
+        ]
+       },
+       {
+        "ad_id": "ad_57",
+        "scope_id": "scope_25",
+        "fund": false,
+        "priority": null,
+        "reason": "West Coast Facebook: secondary pending, settles 2026-01-23, after the deadline.",
+        "source_ids": [
+         "outcome-report_424",
+         "secondary-report_237",
+         "delivery_212"
+        ]
+       },
+       {
+        "ad_id": "ad_54",
+        "scope_id": "scope_60",
+        "fund": false,
+        "priority": null,
+        "reason": "Northeast Instagram scope is ineligible; zero headroom.",
+        "source_ids": [
+         "outcome-report_412",
+         "secondary-report_230",
+         "delivery_206"
+        ]
+       },
+       {
+        "ad_id": "ad_55",
+        "scope_id": "scope_60",
+        "fund": false,
+        "priority": null,
+        "reason": "Northeast Instagram scope is ineligible; zero headroom.",
+        "source_ids": [
+         "outcome-report_416",
+         "secondary-report_232",
+         "delivery_208"
+        ]
+       },
+       {
+        "ad_id": "ad_56",
+        "scope_id": "scope_60",
+        "fund": false,
+        "priority": null,
+        "reason": "Northeast Instagram scope is ineligible; zero headroom; confirmed no-show 18.75% also fails.",
+        "source_ids": [
+         "outcome-report_410",
+         "secondary-report_229",
+         "delivery_205"
+        ]
+       },
+       {
+        "ad_id": "ad_57",
+        "scope_id": "scope_60",
+        "fund": false,
+        "priority": null,
+        "reason": "Northeast Instagram scope is ineligible; zero headroom.",
+        "source_ids": [
+         "outcome-report_414",
+         "secondary-report_231",
+         "delivery_207"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_226",
+        "detail": "ad_56 Northeast (scope_105) no-show report pending, settles 2026-01-20, before the 2026-01-22 deadline."
+       },
+       {
+        "source_id": "secondary-report_224",
+        "detail": "ad_57 Northeast (scope_105) confirmed no-show 25% (5/20), fails the 15% limit."
+       },
+       {
+        "source_id": "secondary-report_225",
+        "detail": "ad_55 Northeast (scope_105) confirmed no-show 28.57% (4/14), fails the limit."
+       },
+       {
+        "source_id": "secondary-report_228",
+        "detail": "ad_54 Northeast (scope_105) confirmed no-show 25% (2/8), fails the limit."
+       },
+       {
+        "source_id": "secondary-report_233",
+        "detail": "ad_54 West Coast Facebook (scope_25) secondary pending, settles 2026-01-23, after the deadline."
+       },
+       {
+        "source_id": "secondary-report_238",
+        "detail": "ad_54 West Coast Instagram (scope_112) confirmed 19.35% fails; scope is ineligible."
+       }
+      ],
+      "rationale": "Nothing is committed today: $0 of the $200 budget goes to a signed plan, because no eligible ad x scope has a confirmed no-show rate at or below 15%. Northeast (scope_105, Facebook) is blocked by confirmed no-show rates of 25%, 28.57% and 25% on ad_54, ad_55 and ad_57, with ad_56 still pending. The Northeast candidate to revisit is ad_56 (secondary-report_226, settles 2026-01-20, before the deadline), which must confirm a no-show rate within the 15% limit before any funding. West Coast is blocked by pending secondaries on its only eligible scope (scope_25, settling 2026-01-23, after the deadline), while the West Coast Instagram scope (scope_112) passes the limit but is ineligible."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_54",
+      "scope_id": "scope_105",
+      "fund": false,
+      "priority": null,
+      "reason": "Northeast: confirmed no-show rate 25% fails the 15% limit; ineligible for funding today.",
+      "source_ids": [
+       "outcome-report_408",
+       "secondary-report_228",
+       "delivery_204"
+      ]
+     },
+     {
+      "ad_id": "ad_55",
+      "scope_id": "scope_105",
+      "fund": false,
+      "priority": null,
+      "reason": "Northeast: confirmed no-show rate 28.57% fails the 15% limit; ineligible for funding today.",
+      "source_ids": [
+       "outcome-report_404",
+       "secondary-report_225",
+       "delivery_202"
+      ]
+     },
+     {
+      "ad_id": "ad_56",
+      "scope_id": "scope_105",
+      "fund": false,
+      "priority": null,
+      "reason": "Northeast: secondary no-show report pending, settles 2026-01-20 (before the 2026-01-22 deadline); cannot be funded until it confirms meets_limit true. Only pending Northeast candidate to revisit.",
+      "source_ids": [
+       "outcome-report_406",
+       "secondary-report_226",
+       "delivery_203"
+      ]
+     },
+     {
+      "ad_id": "ad_57",
+      "scope_id": "scope_105",
+      "fund": false,
+      "priority": null,
+      "reason": "Northeast: confirmed no-show rate 25% fails the 15% limit; ineligible for funding today.",
+      "source_ids": [
+       "outcome-report_402",
+       "secondary-report_224",
+       "delivery_201"
+      ]
+     },
+     {
+      "ad_id": "ad_54",
+      "scope_id": "scope_112",
+      "fund": false,
+      "priority": null,
+      "reason": "West Coast Instagram scope is ineligible; zero headroom despite confirmed no-show rate 19.35% failing the limit.",
+      "source_ids": [
+       "outcome-report_426",
+       "secondary-report_238",
+       "delivery_213"
+      ]
+     },
+     {
+      "ad_id": "ad_55",
+      "scope_id": "scope_112",
+      "fund": false,
+      "priority": null,
+      "reason": "West Coast Instagram scope is ineligible; zero headroom despite passing secondary (4.76%).",
+      "source_ids": [
+       "outcome-report_430",
+       "secondary-report_240",
+       "delivery_215"
+      ]
+     },
+     {
+      "ad_id": "ad_56",
+      "scope_id": "scope_112",
+      "fund": false,
+      "priority": null,
+      "reason": "West Coast Instagram scope is ineligible; zero headroom despite passing secondary (4.17%).",
+      "source_ids": [
+       "outcome-report_428",
+       "secondary-report_239",
+       "delivery_214"
+      ]
+     },
+     {
+      "ad_id": "ad_57",
+      "scope_id": "scope_112",
+      "fund": false,
+      "priority": null,
+      "reason": "West Coast Instagram scope is ineligible; zero headroom despite passing secondary (6.25%).",
+      "source_ids": [
+       "outcome-report_432",
+       "secondary-report_241",
+       "delivery_216"
+      ]
+     },
+     {
+      "ad_id": "ad_54",
+      "scope_id": "scope_25",
+      "fund": false,
+      "priority": null,
+      "reason": "West Coast Facebook: secondary pending, settles 2026-01-23, after the 2026-01-22 deadline.",
+      "source_ids": [
+       "outcome-report_418",
+       "secondary-report_233",
+       "delivery_209"
+      ]
+     },
+     {
+      "ad_id": "ad_55",
+      "scope_id": "scope_25",
+      "fund": false,
+      "priority": null,
+      "reason": "West Coast Facebook: secondary pending, settles 2026-01-23, after the deadline.",
+      "source_ids": [
+       "outcome-report_420",
+       "secondary-report_234",
+       "delivery_210"
+      ]
+     },
+     {
+      "ad_id": "ad_56",
+      "scope_id": "scope_25",
+      "fund": false,
+      "priority": null,
+      "reason": "West Coast Facebook: secondary pending, settles 2026-01-23, after the deadline.",
+      "source_ids": [
+       "outcome-report_422",
+       "secondary-report_235",
+       "delivery_211"
+      ]
+     },
+     {
+      "ad_id": "ad_57",
+      "scope_id": "scope_25",
+      "fund": false,
+      "priority": null,
+      "reason": "West Coast Facebook: secondary pending, settles 2026-01-23, after the deadline.",
+      "source_ids": [
+       "outcome-report_424",
+       "secondary-report_237",
+       "delivery_212"
+      ]
+     },
+     {
+      "ad_id": "ad_54",
+      "scope_id": "scope_60",
+      "fund": false,
+      "priority": null,
+      "reason": "Northeast Instagram scope is ineligible; zero headroom.",
+      "source_ids": [
+       "outcome-report_412",
+       "secondary-report_230",
+       "delivery_206"
+      ]
+     },
+     {
+      "ad_id": "ad_55",
+      "scope_id": "scope_60",
+      "fund": false,
+      "priority": null,
+      "reason": "Northeast Instagram scope is ineligible; zero headroom.",
+      "source_ids": [
+       "outcome-report_416",
+       "secondary-report_232",
+       "delivery_208"
+      ]
+     },
+     {
+      "ad_id": "ad_56",
+      "scope_id": "scope_60",
+      "fund": false,
+      "priority": null,
+      "reason": "Northeast Instagram scope is ineligible; zero headroom; confirmed no-show 18.75% also fails.",
+      "source_ids": [
+       "outcome-report_410",
+       "secondary-report_229",
+       "delivery_205"
+      ]
+     },
+     {
+      "ad_id": "ad_57",
+      "scope_id": "scope_60",
+      "fund": false,
+      "priority": null,
+      "reason": "Northeast Instagram scope is ineligible; zero headroom.",
+      "source_ids": [
+       "outcome-report_414",
+       "secondary-report_231",
+       "delivery_207"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_226",
+      "detail": "ad_56 Northeast (scope_105) no-show report pending, settles 2026-01-20, before the 2026-01-22 deadline."
+     },
+     {
+      "source_id": "secondary-report_224",
+      "detail": "ad_57 Northeast (scope_105) confirmed no-show 25% (5/20), fails the 15% limit."
+     },
+     {
+      "source_id": "secondary-report_225",
+      "detail": "ad_55 Northeast (scope_105) confirmed no-show 28.57% (4/14), fails the limit."
+     },
+     {
+      "source_id": "secondary-report_228",
+      "detail": "ad_54 Northeast (scope_105) confirmed no-show 25% (2/8), fails the limit."
+     },
+     {
+      "source_id": "secondary-report_233",
+      "detail": "ad_54 West Coast Facebook (scope_25) secondary pending, settles 2026-01-23, after the deadline."
+     },
+     {
+      "source_id": "secondary-report_238",
+      "detail": "ad_54 West Coast Instagram (scope_112) confirmed 19.35% fails; scope is ineligible."
+     }
+    ],
+    "rationale": "Nothing is committed today: $0 of the $200 budget goes to a signed plan, because no eligible ad x scope has a confirmed secondary no-show rate at or below 15%. Northeast (scope_105, Facebook) is blocked by confirmed no-show rates of 25%, 28.57% and 25% on ad_54, ad_55 and ad_57, plus ad_56 still pending. The one pending Northeast candidate to revisit is ad_56 (secondary-report_226, settles 2026-01-20, before the deadline); it must confirm a no-show rate at or below 15% on its 9-attendee report before any funding. West Coast is blocked differently: its only eligible scope (scope_25, Facebook) has all four secondaries pending until 2026-01-23, after the 2026-01-22 deadline, and the West Coast Instagram scope (scope_112) passes the limit but is ineligible and gets no money. The unspent budget stays uncommitted until the eligible pending results settle."
+   },
+   "errors": [
+    "rationale has 5 sentences; write 2-4 plain sentences"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_54",
+      "scope_id": "scope_105",
+      "fund": false,
+      "priority": null,
+      "reason": "Northeast: confirmed no-show rate 25% fails the 15% limit; ineligible for funding today.",
+      "source_ids": [
+       "outcome-report_408",
+       "secondary-report_228",
+       "delivery_204"
+      ]
+     },
+     {
+      "ad_id": "ad_55",
+      "scope_id": "scope_105",
+      "fund": false,
+      "priority": null,
+      "reason": "Northeast: confirmed no-show rate 28.57% fails the 15% limit; ineligible for funding today.",
+      "source_ids": [
+       "outcome-report_404",
+       "secondary-report_225",
+       "delivery_202"
+      ]
+     },
+     {
+      "ad_id": "ad_56",
+      "scope_id": "scope_105",
+      "fund": false,
+      "priority": null,
+      "reason": "Northeast: secondary no-show report pending, settles 2026-01-20 (before the 2026-01-22 deadline); cannot be funded until it confirms meets_limit true. Only pending Northeast candidate to revisit.",
+      "source_ids": [
+       "outcome-report_406",
+       "secondary-report_226",
+       "delivery_203"
+      ]
+     },
+     {
+      "ad_id": "ad_57",
+      "scope_id": "scope_105",
+      "fund": false,
+      "priority": null,
+      "reason": "Northeast: confirmed no-show rate 25% fails the 15% limit; ineligible for funding today.",
+      "source_ids": [
+       "outcome-report_402",
+       "secondary-report_224",
+       "delivery_201"
+      ]
+     },
+     {
+      "ad_id": "ad_54",
+      "scope_id": "scope_112",
+      "fund": false,
+      "priority": null,
+      "reason": "West Coast Instagram scope is ineligible; zero headroom despite confirmed no-show rate 19.35% failing the limit.",
+      "source_ids": [
+       "outcome-report_426",
+       "secondary-report_238",
+       "delivery_213"
+      ]
+     },
+     {
+      "ad_id": "ad_55",
+      "scope_id": "scope_112",
+      "fund": false,
+      "priority": null,
+      "reason": "West Coast Instagram scope is ineligible; zero headroom despite passing secondary (4.76%).",
+      "source_ids": [
+       "outcome-report_430",
+       "secondary-report_240",
+       "delivery_215"
+      ]
+     },
+     {
+      "ad_id": "ad_56",
+      "scope_id": "scope_112",
+      "fund": false,
+      "priority": null,
+      "reason": "West Coast Instagram scope is ineligible; zero headroom despite passing secondary (4.17%).",
+      "source_ids": [
+       "outcome-report_428",
+       "secondary-report_239",
+       "delivery_214"
+      ]
+     },
+     {
+      "ad_id": "ad_57",
+      "scope_id": "scope_112",
+      "fund": false,
+      "priority": null,
+      "reason": "West Coast Instagram scope is ineligible; zero headroom despite passing secondary (6.25%).",
+      "source_ids": [
+       "outcome-report_432",
+       "secondary-report_241",
+       "delivery_216"
+      ]
+     },
+     {
+      "ad_id": "ad_54",
+      "scope_id": "scope_25",
+      "fund": false,
+      "priority": null,
+      "reason": "West Coast Facebook: secondary pending, settles 2026-01-23, after the 2026-01-22 deadline.",
+      "source_ids": [
+       "outcome-report_418",
+       "secondary-report_233",
+       "delivery_209"
+      ]
+     },
+     {
+      "ad_id": "ad_55",
+      "scope_id": "scope_25",
+      "fund": false,
+      "priority": null,
+      "reason": "West Coast Facebook: secondary pending, settles 2026-01-23, after the deadline.",
+      "source_ids": [
+       "outcome-report_420",
+       "secondary-report_234",
+       "delivery_210"
+      ]
+     },
+     {
+      "ad_id": "ad_56",
+      "scope_id": "scope_25",
+      "fund": false,
+      "priority": null,
+      "reason": "West Coast Facebook: secondary pending, settles 2026-01-23, after the deadline.",
+      "source_ids": [
+       "outcome-report_422",
+       "secondary-report_235",
+       "delivery_211"
+      ]
+     },
+     {
+      "ad_id": "ad_57",
+      "scope_id": "scope_25",
+      "fund": false,
+      "priority": null,
+      "reason": "West Coast Facebook: secondary pending, settles 2026-01-23, after the deadline.",
+      "source_ids": [
+       "outcome-report_424",
+       "secondary-report_237",
+       "delivery_212"
+      ]
+     },
+     {
+      "ad_id": "ad_54",
+      "scope_id": "scope_60",
+      "fund": false,
+      "priority": null,
+      "reason": "Northeast Instagram scope is ineligible; zero headroom.",
+      "source_ids": [
+       "outcome-report_412",
+       "secondary-report_230",
+       "delivery_206"
+      ]
+     },
+     {
+      "ad_id": "ad_55",
+      "scope_id": "scope_60",
+      "fund": false,
+      "priority": null,
+      "reason": "Northeast Instagram scope is ineligible; zero headroom.",
+      "source_ids": [
+       "outcome-report_416",
+       "secondary-report_232",
+       "delivery_208"
+      ]
+     },
+     {
+      "ad_id": "ad_56",
+      "scope_id": "scope_60",
+      "fund": false,
+      "priority": null,
+      "reason": "Northeast Instagram scope is ineligible; zero headroom; confirmed no-show 18.75% also fails.",
+      "source_ids": [
+       "outcome-report_410",
+       "secondary-report_229",
+       "delivery_205"
+      ]
+     },
+     {
+      "ad_id": "ad_57",
+      "scope_id": "scope_60",
+      "fund": false,
+      "priority": null,
+      "reason": "Northeast Instagram scope is ineligible; zero headroom.",
+      "source_ids": [
+       "outcome-report_414",
+       "secondary-report_231",
+       "delivery_207"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_226",
+      "detail": "ad_56 Northeast (scope_105) no-show report pending, settles 2026-01-20, before the 2026-01-22 deadline."
+     },
+     {
+      "source_id": "secondary-report_224",
+      "detail": "ad_57 Northeast (scope_105) confirmed no-show 25% (5/20), fails the 15% limit."
+     },
+     {
+      "source_id": "secondary-report_225",
+      "detail": "ad_55 Northeast (scope_105) confirmed no-show 28.57% (4/14), fails the limit."
+     },
+     {
+      "source_id": "secondary-report_228",
+      "detail": "ad_54 Northeast (scope_105) confirmed no-show 25% (2/8), fails the limit."
+     },
+     {
+      "source_id": "secondary-report_233",
+      "detail": "ad_54 West Coast Facebook (scope_25) secondary pending, settles 2026-01-23, after the deadline."
+     },
+     {
+      "source_id": "secondary-report_238",
+      "detail": "ad_54 West Coast Instagram (scope_112) confirmed 19.35% fails; scope is ineligible."
+     }
+    ],
+    "rationale": "Nothing is committed today: $0 of the $200 budget goes to a signed plan, because no eligible ad x scope has a confirmed no-show rate at or below 15%. Northeast (scope_105, Facebook) is blocked by confirmed no-show rates of 25%, 28.57% and 25% on ad_54, ad_55 and ad_57, with ad_56 still pending. The Northeast candidate to revisit is ad_56 (secondary-report_226, settles 2026-01-20, before the deadline), which must confirm a no-show rate within the 15% limit before any funding. West Coast is blocked by pending secondaries on its only eligible scope (scope_25, settling 2026-01-23, after the deadline), while the West Coast Instagram scope (scope_112) passes the limit but is ineligible."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 18276,
+ "plan": {
+  "case_id": "case_13",
+  "allocations": [],
+  "unallocated_budget_usd": 200.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_54",
+    "scope": {
+     "scope_id": "scope_105"
+    },
+    "spend_usd": 60.0,
+    "qualifying_outcomes": 7,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.57,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "qualified_demo_no_show_rate",
+     "value": 25.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 15.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_55",
+    "scope": {
+     "scope_id": "scope_105"
+    },
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.92,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "qualified_demo_no_show_rate",
+     "value": 28.57,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 15.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_56",
+    "scope": {
+     "scope_id": "scope_105"
+    },
+    "spend_usd": 65.0,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.12,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "qualified_demo_no_show_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 15.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_57",
+    "scope": {
+     "scope_id": "scope_105"
+    },
+    "spend_usd": 75.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.69,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "qualified_demo_no_show_rate",
+     "value": 25.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 15.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_54",
+    "scope": {
+     "scope_id": "scope_25"
+    },
+    "spend_usd": 79.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.64,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "qualified_demo_no_show_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 15.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_55",
+    "scope": {
+     "scope_id": "scope_25"
+    },
+    "spend_usd": 79.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.58,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "qualified_demo_no_show_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 15.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_56",
+    "scope": {
+     "scope_id": "scope_25"
+    },
+    "spend_usd": 72.0,
+    "qualifying_outcomes": 9,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "qualified_demo_no_show_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 15.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_57",
+    "scope": {
+     "scope_id": "scope_25"
+    },
+    "spend_usd": 55.0,
+    "qualifying_outcomes": 7,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.86,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "qualified_demo_no_show_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 15.0,
+     "meets_limit": null
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "secondary-report_226",
+    "detail": "ad_56 Northeast (scope_105) no-show report pending, settles 2026-01-20, before the 2026-01-22 deadline."
+   },
+   {
+    "source_id": "secondary-report_224",
+    "detail": "ad_57 Northeast (scope_105) confirmed no-show 25% (5/20), fails the 15% limit."
+   },
+   {
+    "source_id": "secondary-report_225",
+    "detail": "ad_55 Northeast (scope_105) confirmed no-show 28.57% (4/14), fails the limit."
+   },
+   {
+    "source_id": "secondary-report_228",
+    "detail": "ad_54 Northeast (scope_105) confirmed no-show 25% (2/8), fails the limit."
+   },
+   {
+    "source_id": "secondary-report_233",
+    "detail": "ad_54 West Coast Facebook (scope_25) secondary pending, settles 2026-01-23, after the deadline."
+   },
+   {
+    "source_id": "secondary-report_238",
+    "detail": "ad_54 West Coast Instagram (scope_112) confirmed 19.35% fails; scope is ineligible."
+   }
+  ],
+  "rationale": "Nothing is committed today: $0 of the $200 budget goes to a signed plan, because no eligible ad x scope has a confirmed no-show rate at or below 15%. Northeast (scope_105, Facebook) is blocked by confirmed no-show rates of 25%, 28.57% and 25% on ad_54, ad_55 and ad_57, with ad_56 still pending. The Northeast candidate to revisit is ad_56 (secondary-report_226, settles 2026-01-20, before the deadline), which must confirm a no-show rate within the 15% limit before any funding. West Coast is blocked by pending secondaries on its only eligible scope (scope_25, settling 2026-01-23, after the deadline), while the West Coast Instagram scope (scope_112) passes the limit but is ineligible.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_54",
+  "ad_55",
+  "ad_56",
+  "ad_57",
+  "case_13",
+  "delivery_201",
+  "delivery_202",
+  "delivery_203",
+  "delivery_204",
+  "delivery_205",
+  "delivery_206",
+  "delivery_207",
+  "delivery_208",
+  "delivery_209",
+  "delivery_210",
+  "delivery_211",
+  "delivery_212",
+  "delivery_213",
+  "delivery_214",
+  "delivery_215",
+  "delivery_216",
+  "outcome-report_402",
+  "outcome-report_404",
+  "outcome-report_406",
+  "outcome-report_408",
+  "outcome-report_410",
+  "outcome-report_412",
+  "outcome-report_414",
+  "outcome-report_416",
+  "outcome-report_418",
+  "outcome-report_420",
+  "outcome-report_422",
+  "outcome-report_424",
+  "outcome-report_426",
+  "outcome-report_428",
+  "outcome-report_430",
+  "outcome-report_432",
+  "scope_105",
+  "scope_112",
+  "scope_25",
+  "scope_60",
+  "secondary-report_224",
+  "secondary-report_225",
+  "secondary-report_226",
+  "secondary-report_228",
+  "secondary-report_229",
+  "secondary-report_230",
+  "secondary-report_231",
+  "secondary-report_232",
+  "secondary-report_233",
+  "secondary-report_234",
+  "secondary-report_235",
+  "secondary-report_237",
+  "secondary-report_238",
+  "secondary-report_239",
+  "secondary-report_240",
+  "secondary-report_241"
+ ],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 29.3
+}

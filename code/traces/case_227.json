@@ -1,0 +1,455 @@
+{
+ "case_id": "case_227",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Commit the last $155 to a plan for net contribution from retained Coastal Collection orders",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $155 today?"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Produce a plan before the booking deadline for net contribution from retained Coastal Collection orders",
+    "quote": {
+     "source_id": "question",
+     "text": "wants a plan before the booking deadline"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "min_confirmed_outcomes_unproven": 10,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_227",
+   "campaign_id": "campaign_26",
+   "question": "Can we commit the last $155 today? The client needs net contribution from retained Coastal Collection orders and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+   "as_of": "2026-06-17",
+   "decision_deadline": "2026-06-20",
+   "budget_usd": 155.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "outcome_value_usd": 42.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_227",
+  "question": "Can we commit the last $155 today? The client needs net contribution from retained Coastal Collection orders and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "request": {
+   "campaign_id": "campaign_26",
+   "as_of": "2026-06-17",
+   "decision_deadline": "2026-06-20",
+   "budget_usd": 155.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "outcome_value_usd": 42.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Commit the last $155 to a plan for net contribution from retained Coastal Collection orders"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Produce a plan before the booking deadline for net contribution from retained Coastal Collection orders"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 10,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_435",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Bose shoppers who saved a Coastal Collection color",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_975"
+    ],
+    "spend_usd": 94.21,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "pending",
+     "source_ids": [
+      "outcome-report_2000"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.56,
+     "numerator": 6,
+     "denominator": 108,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1044"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 8,
+      "current_numerator": 6,
+      "steps": "floor(8% x 108) = floor(8.64) = 8"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 155.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 155.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "primary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_124",
+    "scope_id": "scope_435",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Bose shoppers who saved a Coastal Collection color",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_976"
+    ],
+    "spend_usd": 94.21,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "value": 409.79,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1999"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.83,
+     "numerator": 6,
+     "denominator": 103,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1045"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 8,
+      "current_numerator": 6,
+      "steps": "floor(8% x 103) = floor(8.24) = 8"
+     }
+    },
+    "value_per_dollar": 4.35,
+    "caps": {
+     "headroom_usd": 77.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 155.0,
+     "ad_limit_usd": 77.0,
+     "ad_limit_id": "ad-limit_92",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7696,
+   "output_tokens": 1441,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_124",
+        "scope_id": "scope_435",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only pair with a confirmed primary (12 qualifying outcomes, at or above the 10 minimum) and a confirmed return rate of 5.83% within the 8% limit. Funded up to its ad limit of $77; the ad limit, not the scope cap, is the binding constraint.",
+        "source_ids": [
+         "delivery_976",
+         "outcome-report_1999",
+         "secondary-report_1045",
+         "ad-limit_92"
+        ]
+       },
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_435",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary metric is pending with no qualifying outcomes, so it cannot meet the 10-confirmed-outcome minimum for an unproven option. Its return rate (5.56%) is confirmed within limit, but that does not make the pair fundable today.",
+        "source_ids": [
+         "delivery_975",
+         "outcome-report_2000",
+         "secondary-report_1044"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1999",
+        "detail": "ad_124 at scope_435: 12 qualifying outcomes, primary confirmed."
+       },
+       {
+        "source_id": "secondary-report_1045",
+        "detail": "ad_124 return rate 5.83% (6 of 103), confirmed and within the 8% limit."
+       },
+       {
+        "source_id": "ad-limit_92",
+        "detail": "ad_124 ad limit of $77 is the binding cap."
+       },
+       {
+        "source_id": "outcome-report_2000",
+        "detail": "ad_123 primary pending, no qualifying outcomes reported by as_of."
+       },
+       {
+        "source_id": "secondary-report_1044",
+        "detail": "ad_123 return rate 5.56% (6 of 108), confirmed and within the 8% limit, but primary unavailable."
+       }
+      ],
+      "rationale": "Fund ad_124 at scope_435 up to its $77 ad limit: it is the only pair with a confirmed primary, at least 10 confirmed outcomes, and a confirmed Coastal Collection return rate within the 8% limit. Do not fund ad_123 today: its primary result is pending with no qualifying outcomes, so it fails the 10-outcome minimum for an unproven option, even though its return rate passes. The remaining $78 of the $155 stays unallocated rather than being pushed into an unproven pair; revisit ad_123 if its primary settles with at least 10 confirmed outcomes and stays within the return limit."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_124",
+      "scope_id": "scope_435",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only pair with a confirmed primary (12 qualifying outcomes, at or above the 10 minimum) and a confirmed return rate of 5.83% within the 8% limit. Funded up to its ad limit of $77; the ad limit, not the scope cap, is the binding constraint.",
+      "source_ids": [
+       "delivery_976",
+       "outcome-report_1999",
+       "secondary-report_1045",
+       "ad-limit_92"
+      ]
+     },
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_435",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary metric is pending with no qualifying outcomes, so it cannot meet the 10-confirmed-outcome minimum for an unproven option. Its return rate (5.56%) is confirmed within limit, but that does not make the pair fundable today.",
+      "source_ids": [
+       "delivery_975",
+       "outcome-report_2000",
+       "secondary-report_1044"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1999",
+      "detail": "ad_124 at scope_435: 12 qualifying outcomes, primary confirmed."
+     },
+     {
+      "source_id": "secondary-report_1045",
+      "detail": "ad_124 return rate 5.83% (6 of 103), confirmed and within the 8% limit."
+     },
+     {
+      "source_id": "ad-limit_92",
+      "detail": "ad_124 ad limit of $77 is the binding cap."
+     },
+     {
+      "source_id": "outcome-report_2000",
+      "detail": "ad_123 primary pending, no qualifying outcomes reported by as_of."
+     },
+     {
+      "source_id": "secondary-report_1044",
+      "detail": "ad_123 return rate 5.56% (6 of 108), confirmed and within the 8% limit, but primary unavailable."
+     }
+    ],
+    "rationale": "Fund ad_124 at scope_435 up to its $77 ad limit: it is the only pair with a confirmed primary, at least 10 confirmed outcomes, and a confirmed Coastal Collection return rate within the 8% limit. Do not fund ad_123 today: its primary result is pending with no qualifying outcomes, so it fails the 10-outcome minimum for an unproven option, even though its return rate passes. The remaining $78 of the $155 stays unallocated rather than being pushed into an unproven pair; revisit ad_123 if its primary settles with at least 10 confirmed outcomes and stays within the return limit."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 7696,
+ "plan": {
+  "case_id": "case_227",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_124",
+    "scope": {
+     "scope_id": "scope_435"
+    },
+    "allocation_usd": 77
+   }
+  ],
+  "unallocated_budget_usd": 78.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope": {
+     "scope_id": "scope_435"
+    },
+    "spend_usd": 94.21,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "net_value",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 5.56,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_124",
+    "scope": {
+     "scope_id": "scope_435"
+    },
+    "spend_usd": 94.21,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "net_value",
+     "value": 409.79,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 5.83,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_1999",
+    "detail": "ad_124 at scope_435: 12 qualifying outcomes, primary confirmed."
+   },
+   {
+    "source_id": "secondary-report_1045",
+    "detail": "ad_124 return rate 5.83% (6 of 103), confirmed and within the 8% limit."
+   },
+   {
+    "source_id": "ad-limit_92",
+    "detail": "ad_124 ad limit of $77 is the binding cap."
+   },
+   {
+    "source_id": "outcome-report_2000",
+    "detail": "ad_123 primary pending, no qualifying outcomes reported by as_of."
+   },
+   {
+    "source_id": "secondary-report_1044",
+    "detail": "ad_123 return rate 5.56% (6 of 108), confirmed and within the 8% limit, but primary unavailable."
+   }
+  ],
+  "rationale": "Fund ad_124 at scope_435 up to its $77 ad limit: it is the only pair with a confirmed primary, at least 10 confirmed outcomes, and a confirmed Coastal Collection return rate within the 8% limit. Do not fund ad_123 today: its primary result is pending with no qualifying outcomes, so it fails the 10-outcome minimum for an unproven option, even though its return rate passes. The remaining $78 of the $155 stays unallocated rather than being pushed into an unproven pair; revisit ad_123 if its primary settles with at least 10 confirmed outcomes and stays within the return limit.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_92",
+  "ad_123",
+  "ad_124",
+  "case_227",
+  "delivery_975",
+  "delivery_976",
+  "outcome-report_1999",
+  "outcome-report_2000",
+  "scope_435",
+  "secondary-report_1044",
+  "secondary-report_1045"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 6.9
+}

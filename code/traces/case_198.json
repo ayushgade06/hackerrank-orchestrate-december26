@@ -1,0 +1,834 @@
+{
+ "case_id": "case_198",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "benchmark_check",
+    "detail": "Say whether the past campaign report is a usable benchmark for this client",
+    "quote": {
+     "source_id": "question",
+     "text": "Does it give us a usable benchmark for this client"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Allocate spend for fulfilled first grocery orders",
+    "quote": {
+     "source_id": "question",
+     "text": "where should we spend for fulfilled first grocery orders?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [
+   "delivery_2082"
+  ],
+  "qualifying_outcome_text": "Count one paid and fulfilled first grocery order per eligible customer.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_198",
+   "campaign_id": "campaign_18",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled first grocery orders? Use delivery_2082 as the reference extract for this review. Count one paid and fulfilled first grocery order per eligible customer.",
+   "as_of": "2026-07-05",
+   "decision_deadline": "2026-07-09",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_eligible_first_grocery_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_198",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled first grocery orders? Use delivery_2082 as the reference extract for this review. Count one paid and fulfilled first grocery order per eligible customer.",
+  "request": {
+   "campaign_id": "campaign_18",
+   "as_of": "2026-07-05",
+   "decision_deadline": "2026-07-09",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_eligible_first_grocery_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "benchmark_check",
+     "detail": "Say whether the past campaign report is a usable benchmark for this client"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Allocate spend for fulfilled first grocery orders"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [
+    "delivery_2082"
+   ],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [
+   {
+    "delivery_id": "delivery_2082",
+    "ad_id": "ad_81",
+    "scope_id": "scope_1166",
+    "usable": false,
+    "reasons": [
+     "counts no outcome event, not the client's fulfilled_eligible_first_grocery_order",
+     "window unknown days vs the client's [3]"
+    ],
+    "outcome_report_ids": [
+     "outcome-report_4374",
+     "outcome-report_4375"
+    ]
+   }
+  ],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_1166",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Atlanta",
+     "audience": "First-time shoppers pricing their weekly grocery basket",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2082"
+    ],
+    "spend_usd": 1185.9,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": []
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": null,
+     "status": "unavailable",
+     "meets_limit": null,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "primary_unavailable",
+     "secondary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_1167",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Atlanta",
+     "audience": "First-time shoppers pricing their weekly grocery basket",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2079"
+    ],
+    "spend_usd": 1255.65,
+    "qualifying_outcomes": 315,
+    "primary": {
+     "value": 3.99,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4368"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.25,
+     "numerator": 30,
+     "denominator": 480,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2131"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 48,
+      "current_numerator": 30,
+      "steps": "floor(10% x 480) = floor(48.00) = 48"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_82",
+    "scope_id": "scope_1167",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Atlanta",
+     "audience": "First-time shoppers pricing their weekly grocery basket",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2080"
+    ],
+    "spend_usd": 1255.65,
+    "qualifying_outcomes": 255,
+    "primary": {
+     "value": 4.92,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4370"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.94,
+     "numerator": 75,
+     "denominator": 945,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2132"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 94,
+      "current_numerator": 75,
+      "steps": "floor(10% x 945) = floor(94.50) = 94"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_82",
+    "scope_id": "scope_1168",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "First-time shoppers pricing their weekly grocery basket",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2081"
+    ],
+    "spend_usd": 1478.85,
+    "qualifying_outcomes": 465,
+    "primary": {
+     "value": 3.18,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4372"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.56,
+     "numerator": 135,
+     "denominator": 1785,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2133"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 178,
+      "current_numerator": 135,
+      "steps": "floor(10% x 1785) = floor(178.50) = 178"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8681,
+   "output_tokens": 2148,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_1167",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; primary cost per outcome confirmed and lowest of the eligible pairs; secondary substitution rate confirmed and within the 10% limit. Scope cap of 160 is the binding constraint.",
+        "source_ids": [
+         "outcome-report_4368",
+         "secondary-report_2131",
+         "delivery_2079"
+        ]
+       },
+       {
+        "ad_id": "ad_82",
+        "scope_id": "scope_1167",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible scope; primary confirmed but higher cost per outcome than ad_81; secondary confirmed within the limit. Funded only as second priority, and the shared scope cap likely leaves little or no room after ad_81.",
+        "source_ids": [
+         "outcome-report_4370",
+         "secondary-report_2132",
+         "delivery_2080"
+        ]
+       },
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_1166",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope. delivery_2082 is the reference extract and cannot be used as a benchmark here; no spend.",
+        "source_ids": [
+         "delivery_2082"
+        ]
+       },
+       {
+        "ad_id": "ad_82",
+        "scope_id": "scope_1168",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Chicago, Android); strong-looking results do not change eligibility. No spend.",
+        "source_ids": [
+         "delivery_2081",
+         "outcome-report_4372"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2082",
+        "detail": "Reference extract for campaign_18 (ad_81, scope_1166). Not a usable benchmark: counts no outcome event, not the client's fulfilled_eligible_first_grocery_order, and its window is unknown versus the client's 3-day window."
+       },
+       {
+        "source_id": "outcome-report_4374",
+        "detail": "Outcome report for delivery_2082; does not count the client's success event."
+       },
+       {
+        "source_id": "outcome-report_4375",
+        "detail": "Outcome report for delivery_2082; does not count the client's success event."
+       },
+       {
+        "source_id": "outcome-report_4368",
+        "detail": "ad_81 in scope_1167 primary result, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2131",
+        "detail": "ad_81 in scope_1167 substitution rate, confirmed and within the 10% maximum."
+       },
+       {
+        "source_id": "outcome-report_4370",
+        "detail": "ad_82 in scope_1167 primary result, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2132",
+        "detail": "ad_82 in scope_1167 substitution rate, confirmed and within the 10% maximum."
+       }
+      ],
+      "rationale": "The past campaign report (delivery_2082) is not a usable benchmark: it counts a different event and has an unknown window, so its stronger-looking numbers should not guide this client. Only scope_1167 is eligible, and both ads there have confirmed primary results and confirmed substitution rates within the 10% limit, so both are fundable. ad_81 ranks first on lower cost per fulfilled first grocery order and gets priority, with ad_82 second; the shared scope cap limits total spend there. Ineligible scopes get nothing, and any budget left beyond the eligible scope cap stays unallocated rather than being pushed into unsupported pairs."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10981,
+   "output_tokens": 1237,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_1167",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; primary cost per outcome confirmed and lowest of the eligible pairs; secondary substitution rate confirmed and within the 10% limit. Scope cap of 160 is the binding constraint.",
+        "source_ids": [
+         "outcome-report_4368",
+         "secondary-report_2131",
+         "delivery_2079"
+        ]
+       },
+       {
+        "ad_id": "ad_82",
+        "scope_id": "scope_1167",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and confirmed within the secondary limit, but higher cost per outcome than ad_81 and the shared scope cap of 160 is fully used by ad_81; no room left.",
+        "source_ids": [
+         "outcome-report_4370",
+         "secondary-report_2132",
+         "delivery_2080"
+        ]
+       },
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_1166",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope. delivery_2082 is the reference extract and cannot be used as a benchmark here; no spend.",
+        "source_ids": [
+         "delivery_2082"
+        ]
+       },
+       {
+        "ad_id": "ad_82",
+        "scope_id": "scope_1168",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Chicago, Android); strong-looking results do not change eligibility. No spend.",
+        "source_ids": [
+         "delivery_2081",
+         "outcome-report_4372"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2082",
+        "detail": "Reference extract for campaign_18 (ad_81, scope_1166). Not a usable benchmark: counts no outcome event, not the client's fulfilled_eligible_first_grocery_order, and its window is unknown versus the client's 3-day window."
+       },
+       {
+        "source_id": "outcome-report_4374",
+        "detail": "Outcome report for delivery_2082; does not count the client's success event."
+       },
+       {
+        "source_id": "outcome-report_4375",
+        "detail": "Outcome report for delivery_2082; does not count the client's success event."
+       },
+       {
+        "source_id": "outcome-report_4368",
+        "detail": "ad_81 in scope_1167 primary result, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2131",
+        "detail": "ad_81 in scope_1167 substitution rate, confirmed and within the 10% maximum."
+       },
+       {
+        "source_id": "outcome-report_4370",
+        "detail": "ad_82 in scope_1167 primary result, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2132",
+        "detail": "ad_82 in scope_1167 substitution rate, confirmed and within the 10% maximum."
+       }
+      ],
+      "rationale": "The past campaign report (delivery_2082) is not a usable benchmark: it counts a different event and has an unknown window, so its stronger-looking numbers should not guide this client. Only scope_1167 is eligible; ad_81 there has a confirmed primary result and a confirmed substitution rate within the 10% limit, and it ranks first on lower cost per fulfilled first grocery order. Its shared scope cap of 160 absorbs the full budget, so ad_81 receives all 160 and ad_82 (also fundable, but second on cost) is not funded. Ineligible scopes get nothing."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_1167",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; primary cost per outcome confirmed and lowest of the eligible pairs; secondary substitution rate confirmed and within the 10% limit. Scope cap of 160 is the binding constraint.",
+      "source_ids": [
+       "outcome-report_4368",
+       "secondary-report_2131",
+       "delivery_2079"
+      ]
+     },
+     {
+      "ad_id": "ad_82",
+      "scope_id": "scope_1167",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible scope; primary confirmed but higher cost per outcome than ad_81; secondary confirmed within the limit. Funded only as second priority, and the shared scope cap likely leaves little or no room after ad_81.",
+      "source_ids": [
+       "outcome-report_4370",
+       "secondary-report_2132",
+       "delivery_2080"
+      ]
+     },
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_1166",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope. delivery_2082 is the reference extract and cannot be used as a benchmark here; no spend.",
+      "source_ids": [
+       "delivery_2082"
+      ]
+     },
+     {
+      "ad_id": "ad_82",
+      "scope_id": "scope_1168",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Chicago, Android); strong-looking results do not change eligibility. No spend.",
+      "source_ids": [
+       "delivery_2081",
+       "outcome-report_4372"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2082",
+      "detail": "Reference extract for campaign_18 (ad_81, scope_1166). Not a usable benchmark: counts no outcome event, not the client's fulfilled_eligible_first_grocery_order, and its window is unknown versus the client's 3-day window."
+     },
+     {
+      "source_id": "outcome-report_4374",
+      "detail": "Outcome report for delivery_2082; does not count the client's success event."
+     },
+     {
+      "source_id": "outcome-report_4375",
+      "detail": "Outcome report for delivery_2082; does not count the client's success event."
+     },
+     {
+      "source_id": "outcome-report_4368",
+      "detail": "ad_81 in scope_1167 primary result, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2131",
+      "detail": "ad_81 in scope_1167 substitution rate, confirmed and within the 10% maximum."
+     },
+     {
+      "source_id": "outcome-report_4370",
+      "detail": "ad_82 in scope_1167 primary result, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2132",
+      "detail": "ad_82 in scope_1167 substitution rate, confirmed and within the 10% maximum."
+     }
+    ],
+    "rationale": "The past campaign report (delivery_2082) is not a usable benchmark: it counts a different event and has an unknown window, so its stronger-looking numbers should not guide this client. Only scope_1167 is eligible, and both ads there have confirmed primary results and confirmed substitution rates within the 10% limit, so both are fundable. ad_81 ranks first on lower cost per fulfilled first grocery order and gets priority, with ad_82 second; the shared scope cap limits total spend there. Ineligible scopes get nothing, and any budget left beyond the eligible scope cap stays unallocated rather than being pushed into unsupported pairs."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_82@scope_1167 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_81@scope_1167=$160; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_1167",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; primary cost per outcome confirmed and lowest of the eligible pairs; secondary substitution rate confirmed and within the 10% limit. Scope cap of 160 is the binding constraint.",
+      "source_ids": [
+       "outcome-report_4368",
+       "secondary-report_2131",
+       "delivery_2079"
+      ]
+     },
+     {
+      "ad_id": "ad_82",
+      "scope_id": "scope_1167",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and confirmed within the secondary limit, but higher cost per outcome than ad_81 and the shared scope cap of 160 is fully used by ad_81; no room left.",
+      "source_ids": [
+       "outcome-report_4370",
+       "secondary-report_2132",
+       "delivery_2080"
+      ]
+     },
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_1166",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope. delivery_2082 is the reference extract and cannot be used as a benchmark here; no spend.",
+      "source_ids": [
+       "delivery_2082"
+      ]
+     },
+     {
+      "ad_id": "ad_82",
+      "scope_id": "scope_1168",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Chicago, Android); strong-looking results do not change eligibility. No spend.",
+      "source_ids": [
+       "delivery_2081",
+       "outcome-report_4372"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2082",
+      "detail": "Reference extract for campaign_18 (ad_81, scope_1166). Not a usable benchmark: counts no outcome event, not the client's fulfilled_eligible_first_grocery_order, and its window is unknown versus the client's 3-day window."
+     },
+     {
+      "source_id": "outcome-report_4374",
+      "detail": "Outcome report for delivery_2082; does not count the client's success event."
+     },
+     {
+      "source_id": "outcome-report_4375",
+      "detail": "Outcome report for delivery_2082; does not count the client's success event."
+     },
+     {
+      "source_id": "outcome-report_4368",
+      "detail": "ad_81 in scope_1167 primary result, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2131",
+      "detail": "ad_81 in scope_1167 substitution rate, confirmed and within the 10% maximum."
+     },
+     {
+      "source_id": "outcome-report_4370",
+      "detail": "ad_82 in scope_1167 primary result, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2132",
+      "detail": "ad_82 in scope_1167 substitution rate, confirmed and within the 10% maximum."
+     }
+    ],
+    "rationale": "The past campaign report (delivery_2082) is not a usable benchmark: it counts a different event and has an unknown window, so its stronger-looking numbers should not guide this client. Only scope_1167 is eligible; ad_81 there has a confirmed primary result and a confirmed substitution rate within the 10% limit, and it ranks first on lower cost per fulfilled first grocery order. Its shared scope cap of 160 absorbs the full budget, so ad_81 receives all 160 and ad_82 (also fundable, but second on cost) is not funded. Ineligible scopes get nothing."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10981,
+ "plan": {
+  "case_id": "case_198",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_1167"
+    },
+    "allocation_usd": 160
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_1167"
+    },
+    "spend_usd": 1255.65,
+    "qualifying_outcomes": 315,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.99,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 6.25,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_82",
+    "scope": {
+     "scope_id": "scope_1167"
+    },
+    "spend_usd": 1255.65,
+    "qualifying_outcomes": 255,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.92,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 7.94,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_2082",
+    "detail": "Reference extract for campaign_18 (ad_81, scope_1166). Not a usable benchmark: counts no outcome event, not the client's fulfilled_eligible_first_grocery_order, and its window is unknown versus the client's 3-day window."
+   },
+   {
+    "source_id": "outcome-report_4374",
+    "detail": "Outcome report for delivery_2082; does not count the client's success event."
+   },
+   {
+    "source_id": "outcome-report_4375",
+    "detail": "Outcome report for delivery_2082; does not count the client's success event."
+   },
+   {
+    "source_id": "outcome-report_4368",
+    "detail": "ad_81 in scope_1167 primary result, confirmed."
+   },
+   {
+    "source_id": "secondary-report_2131",
+    "detail": "ad_81 in scope_1167 substitution rate, confirmed and within the 10% maximum."
+   },
+   {
+    "source_id": "outcome-report_4370",
+    "detail": "ad_82 in scope_1167 primary result, confirmed."
+   },
+   {
+    "source_id": "secondary-report_2132",
+    "detail": "ad_82 in scope_1167 substitution rate, confirmed and within the 10% maximum."
+   }
+  ],
+  "rationale": "The past campaign report (delivery_2082) is not a usable benchmark: it counts a different event and has an unknown window, so its stronger-looking numbers should not guide this client. Only scope_1167 is eligible; ad_81 there has a confirmed primary result and a confirmed substitution rate within the 10% limit, and it ranks first on lower cost per fulfilled first grocery order. Its shared scope cap of 160 absorbs the full budget, so ad_81 receives all 160 and ad_82 (also fundable, but second on cost) is not funded. Ineligible scopes get nothing.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_81",
+  "ad_82",
+  "case_198",
+  "delivery_2079",
+  "delivery_2080",
+  "delivery_2081",
+  "delivery_2082",
+  "outcome-report_4368",
+  "outcome-report_4370",
+  "outcome-report_4372",
+  "outcome-report_4374",
+  "outcome-report_4375",
+  "scope_1166",
+  "scope_1167",
+  "scope_1168",
+  "secondary-report_2131",
+  "secondary-report_2132",
+  "secondary-report_2133"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 14.7
+}

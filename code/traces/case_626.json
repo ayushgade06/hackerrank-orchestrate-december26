@@ -1,0 +1,697 @@
+{
+ "case_id": "case_626",
+ "spec": {
+  "booking_mode": "at_most_one_full_budget",
+  "projection_rule": "floor_price_x_outcomes_per_dollar",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Use at most one and leave the budget unallocated if neither offers positive net value."
+   },
+   {
+    "source_id": "question",
+    "text": "Use the settled historical secondary rate to check eligibility."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Pick the single full placement with the highest positive net contribution from qualifying baskets that stays within the substitution limit, or leave the budget unallocated if none has positive net value",
+    "quote": {
+     "source_id": "question",
+     "text": "Which full placement yields the highest positive contribution from qualifying baskets without breaching substitution limits?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Credit the first paid and fulfilled grocery order once per eligible customer.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": "Use the settled historical secondary rate to check eligibility.",
+  "columns": {
+   "case_id": "case_626",
+   "campaign_id": "campaign_18",
+   "question": "The Atlanta grocery team now needs a booking that justifies its spend after the first-order credit. Which full placement yields the highest positive contribution from qualifying baskets without breaching substitution limits? Credit the first paid and fulfilled grocery order once per eligible customer. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+   "as_of": "2026-07-03",
+   "decision_deadline": "2026-07-07",
+   "budget_usd": 160.0,
+   "objective": "net_value",
+   "success_event": "fulfilled_eligible_first_grocery_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": 1.25,
+   "secondary_metric": "substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [
+   {
+    "limit_id": "ad-limit_758",
+    "ad_id": "ad_81",
+    "term_type": "block_price",
+    "amount": 160.0,
+    "status": "signed",
+    "indivisible": false,
+    "quote": {
+     "source_id": "ad-limit_758",
+     "text": "full $160 booking"
+    },
+    "scope_id": "scope_649",
+    "reported_on": "2026-07-02",
+    "effective_on": "2026-07-02",
+    "grounding_errors": []
+   },
+   {
+    "limit_id": "ad-limit_758",
+    "ad_id": "ad_81",
+    "term_type": "contribution_per_outcome",
+    "amount": 11.6,
+    "status": "signed",
+    "indivisible": false,
+    "quote": {
+     "source_id": "ad-limit_758",
+     "text": "$11.60 per qualifying order"
+    },
+    "scope_id": "scope_649",
+    "reported_on": "2026-07-02",
+    "effective_on": "2026-07-02",
+    "grounding_errors": []
+   },
+   {
+    "limit_id": "ad-limit_760",
+    "ad_id": "ad_82",
+    "term_type": "block_price",
+    "amount": 160.0,
+    "status": "signed",
+    "indivisible": false,
+    "quote": {
+     "source_id": "ad-limit_760",
+     "text": "full $160 booking"
+    },
+    "scope_id": "scope_649",
+    "reported_on": "2026-07-02",
+    "effective_on": "2026-07-02",
+    "grounding_errors": []
+   },
+   {
+    "limit_id": "ad-limit_760",
+    "ad_id": "ad_82",
+    "term_type": "contribution_per_outcome",
+    "amount": 6.75,
+    "status": "signed",
+    "indivisible": false,
+    "quote": {
+     "source_id": "ad-limit_760",
+     "text": "$6.75 per qualifying order"
+    },
+    "scope_id": "scope_649",
+    "reported_on": "2026-07-02",
+    "effective_on": "2026-07-02",
+    "grounding_errors": []
+   }
+  ],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_626",
+  "question": "The Atlanta grocery team now needs a booking that justifies its spend after the first-order credit. Which full placement yields the highest positive contribution from qualifying baskets without breaching substitution limits? Credit the first paid and fulfilled grocery order once per eligible customer. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+  "request": {
+   "campaign_id": "campaign_18",
+   "as_of": "2026-07-03",
+   "decision_deadline": "2026-07-07",
+   "budget_usd": 160.0,
+   "objective": "net_value",
+   "success_event": "fulfilled_eligible_first_grocery_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": 1.25,
+   "secondary_metric": "substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Pick the single full placement with the highest positive net contribution from qualifying baskets that stays within the substitution limit, or leave the budget unallocated if none has positive net value"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "at_most_one_full_budget",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Use at most one and leave the budget unallocated if neither offers positive net value.",
+    "Use the settled historical secondary rate to check eligibility."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "contribution_per_outcome": [
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_649",
+    "usd": 11.6,
+    "source": "ad-limit_758"
+   },
+   {
+    "ad_id": "ad_82",
+    "scope_id": "scope_649",
+    "usd": 6.75,
+    "source": "ad-limit_760"
+   },
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_650",
+    "usd": null,
+    "source": "none"
+   }
+  ],
+  "note_terms_in_use": [
+   {
+    "limit_id": "ad-limit_758",
+    "ad_id": "ad_81",
+    "scope_id": "scope_649",
+    "term": "block_price",
+    "amount": 160.0,
+    "indivisible": false,
+    "quote": "full $160 booking"
+   },
+   {
+    "limit_id": "ad-limit_758",
+    "ad_id": "ad_81",
+    "scope_id": "scope_649",
+    "term": "contribution_per_outcome",
+    "amount": 11.6,
+    "indivisible": false,
+    "quote": "$11.60 per qualifying order"
+   },
+   {
+    "limit_id": "ad-limit_760",
+    "ad_id": "ad_82",
+    "scope_id": "scope_649",
+    "term": "block_price",
+    "amount": 160.0,
+    "indivisible": false,
+    "quote": "full $160 booking"
+   },
+   {
+    "limit_id": "ad-limit_760",
+    "ad_id": "ad_82",
+    "scope_id": "scope_649",
+    "term": "contribution_per_outcome",
+    "amount": 6.75,
+    "indivisible": false,
+    "quote": "$6.75 per qualifying order"
+   }
+  ],
+  "test_schedules": [],
+  "booking_options": [
+   {
+    "option_id": "ad_81@scope_649",
+    "ad_id": "ad_81",
+    "scope_id": "scope_649",
+    "price_usd": 160.0,
+    "projected_outcomes": 26,
+    "contribution_per_outcome": 11.6,
+    "net_usd": 109.1,
+    "feasible": true,
+    "steps": [
+     "price = 160 (ad limit)",
+     "projected = floor(160 x 96 / 589.6) = 26",
+     "net = 26 x (11.6 contribution [ad-limit_758] - 1.25 incentive) - 160 = 109.10"
+    ],
+    "legs": []
+   },
+   {
+    "option_id": "ad_82@scope_649",
+    "ad_id": "ad_82",
+    "scope_id": "scope_649",
+    "price_usd": 160.0,
+    "projected_outcomes": 34,
+    "contribution_per_outcome": 6.75,
+    "net_usd": 27.0,
+    "feasible": true,
+    "steps": [
+     "price = 160 (ad limit)",
+     "projected = floor(160 x 128 / 589.6) = 34",
+     "net = 34 x (6.75 contribution [ad-limit_760] - 1.25 incentive) - 160 = 27.00"
+    ],
+    "legs": []
+   }
+  ],
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_649",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Atlanta",
+     "audience": "First-time shoppers pricing their weekly grocery basket",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "55+"
+    },
+    "delivery_ids": [
+     "delivery_1304"
+    ],
+    "spend_usd": 589.6,
+    "qualifying_outcomes": 96,
+    "primary": {
+     "value": 404.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2748"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.0,
+     "numerator": 64,
+     "denominator": 800,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1373"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 80,
+      "current_numerator": 64,
+      "steps": "floor(10% x 800) = floor(80.00) = 80"
+     }
+    },
+    "value_per_dollar": 0.69,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": 160.0,
+     "ad_limit_id": "ad-limit_758",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_82",
+    "scope_id": "scope_649",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Atlanta",
+     "audience": "First-time shoppers pricing their weekly grocery basket",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "55+"
+    },
+    "delivery_ids": [
+     "delivery_1305"
+    ],
+    "spend_usd": 589.6,
+    "qualifying_outcomes": 128,
+    "primary": {
+     "value": 114.4,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2747"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.23,
+     "numerator": 48,
+     "denominator": 664,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1374"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 66,
+      "current_numerator": 48,
+      "steps": "floor(10% x 664) = floor(66.40) = 66"
+     }
+    },
+    "value_per_dollar": 0.19,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": 160.0,
+     "ad_limit_id": "ad-limit_760",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_650",
+    "eligible": false,
+    "scope": {
+     "country": "MX",
+     "region": "Monterrey",
+     "audience": "First-time shoppers pricing their weekly grocery basket",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "tablet",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "55+"
+    },
+    "delivery_ids": [
+     "delivery_1306"
+    ],
+    "spend_usd": 589.6,
+    "qualifying_outcomes": 216,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": [
+      "outcome-report_2750"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.29,
+     "numerator": 56,
+     "denominator": 768,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1375"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 76,
+      "current_numerator": 56,
+      "steps": "floor(10% x 768) = floor(76.80) = 76"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "primary_unavailable"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 9217,
+   "output_tokens": 1494,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_649",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only feasible option with positive net value: 26 projected qualifying orders x ($11.60 - $1.25) - $160 = $109.10. Historical substitution rate 8.0% (64/800, confirmed) is within the 10% limit.",
+        "source_ids": [
+         "ad-limit_758",
+         "delivery_1304",
+         "outcome-report_2748",
+         "secondary-report_1373"
+        ]
+       },
+       {
+        "ad_id": "ad_82",
+        "scope_id": "scope_649",
+        "fund": false,
+        "priority": null,
+        "reason": "Full-budget alternative to ad_81 in the same scope; at most one reservation may be booked. Its projected net is $27.00, lower than ad_81's $109.10.",
+        "source_ids": [
+         "ad-limit_760",
+         "delivery_1305",
+         "outcome-report_2747",
+         "secondary-report_1374"
+        ]
+       },
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_650",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (MX, Monterrey) and its primary metric is unavailable, so no contribution can be credited there.",
+        "source_ids": [
+         "delivery_1306",
+         "outcome-report_2750",
+         "secondary-report_1375"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "ad-limit_758",
+        "detail": "ad_81 at scope_649: $160 full booking, $11.60 contribution per qualifying order, indivisible false."
+       },
+       {
+        "source_id": "ad-limit_760",
+        "detail": "ad_82 at scope_649: $160 full booking, $6.75 contribution per qualifying order."
+       },
+       {
+        "source_id": "secondary-report_1373",
+        "detail": "ad_81 scope_649 substitution rate 8.0% (64/800), confirmed, within the 10% limit."
+       },
+       {
+        "source_id": "secondary-report_1374",
+        "detail": "ad_82 scope_649 substitution rate 7.23% (48/664), confirmed, within the limit."
+       },
+       {
+        "source_id": "secondary-report_1375",
+        "detail": "ad_81 scope_650 substitution rate 7.29%, confirmed, but scope is ineligible."
+       }
+      ],
+      "rationale": "Two full-budget reservations exist at scope_649, and only one may be booked. ad_81 projects 26 qualifying orders and a net of $109.10 after the $1.25 incentive and the $160 price, and its substitution rate of 8.0% is confirmed within the 10% limit, so it is the one booking funded. ad_82 projects a net of $27.00, so it is not funded because only one full-budget option can be chosen. The ad_81 scope_650 pair is ineligible and has no primary result, so it receives nothing; the rest of the $160 budget is not allocated beyond the single booking."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_649",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only feasible option with positive net value: 26 projected qualifying orders x ($11.60 - $1.25) - $160 = $109.10. Historical substitution rate 8.0% (64/800, confirmed) is within the 10% limit.",
+      "source_ids": [
+       "ad-limit_758",
+       "delivery_1304",
+       "outcome-report_2748",
+       "secondary-report_1373"
+      ]
+     },
+     {
+      "ad_id": "ad_82",
+      "scope_id": "scope_649",
+      "fund": false,
+      "priority": null,
+      "reason": "Full-budget alternative to ad_81 in the same scope; at most one reservation may be booked. Its projected net is $27.00, lower than ad_81's $109.10.",
+      "source_ids": [
+       "ad-limit_760",
+       "delivery_1305",
+       "outcome-report_2747",
+       "secondary-report_1374"
+      ]
+     },
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_650",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (MX, Monterrey) and its primary metric is unavailable, so no contribution can be credited there.",
+      "source_ids": [
+       "delivery_1306",
+       "outcome-report_2750",
+       "secondary-report_1375"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "ad-limit_758",
+      "detail": "ad_81 at scope_649: $160 full booking, $11.60 contribution per qualifying order, indivisible false."
+     },
+     {
+      "source_id": "ad-limit_760",
+      "detail": "ad_82 at scope_649: $160 full booking, $6.75 contribution per qualifying order."
+     },
+     {
+      "source_id": "secondary-report_1373",
+      "detail": "ad_81 scope_649 substitution rate 8.0% (64/800), confirmed, within the 10% limit."
+     },
+     {
+      "source_id": "secondary-report_1374",
+      "detail": "ad_82 scope_649 substitution rate 7.23% (48/664), confirmed, within the limit."
+     },
+     {
+      "source_id": "secondary-report_1375",
+      "detail": "ad_81 scope_650 substitution rate 7.29%, confirmed, but scope is ineligible."
+     }
+    ],
+    "rationale": "Two full-budget reservations exist at scope_649, and only one may be booked. ad_81 projects 26 qualifying orders and a net of $109.10 after the $1.25 incentive and the $160 price, and its substitution rate of 8.0% is confirmed within the 10% limit, so it is the one booking funded. ad_82 projects a net of $27.00, so it is not funded because only one full-budget option can be chosen. The ad_81 scope_650 pair is ineligible and has no primary result, so it receives nothing; the rest of the $160 budget is not allocated beyond the single booking."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9217,
+ "plan": {
+  "case_id": "case_626",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_649"
+    },
+    "allocation_usd": 160
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_649"
+    },
+    "spend_usd": 589.6,
+    "qualifying_outcomes": 96,
+    "primary": {
+     "name": "net_value",
+     "value": 404.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 8.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_82",
+    "scope": {
+     "scope_id": "scope_649"
+    },
+    "spend_usd": 589.6,
+    "qualifying_outcomes": 128,
+    "primary": {
+     "name": "net_value",
+     "value": 114.4,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 7.23,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "ad-limit_758",
+    "detail": "ad_81 at scope_649: $160 full booking, $11.60 contribution per qualifying order, indivisible false."
+   },
+   {
+    "source_id": "ad-limit_760",
+    "detail": "ad_82 at scope_649: $160 full booking, $6.75 contribution per qualifying order."
+   },
+   {
+    "source_id": "secondary-report_1373",
+    "detail": "ad_81 scope_649 substitution rate 8.0% (64/800), confirmed, within the 10% limit."
+   },
+   {
+    "source_id": "secondary-report_1374",
+    "detail": "ad_82 scope_649 substitution rate 7.23% (48/664), confirmed, within the limit."
+   },
+   {
+    "source_id": "secondary-report_1375",
+    "detail": "ad_81 scope_650 substitution rate 7.29%, confirmed, but scope is ineligible."
+   }
+  ],
+  "rationale": "Two full-budget reservations exist at scope_649, and only one may be booked. ad_81 projects 26 qualifying orders and a net of $109.10 after the $1.25 incentive and the $160 price, and its substitution rate of 8.0% is confirmed within the 10% limit, so it is the one booking funded. ad_82 projects a net of $27.00, so it is not funded because only one full-budget option can be chosen. The ad_81 scope_650 pair is ineligible and has no primary result, so it receives nothing; the rest of the $160 budget is not allocated beyond the single booking.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_758",
+  "ad-limit_760",
+  "ad_81",
+  "ad_82",
+  "case_626",
+  "delivery_1304",
+  "delivery_1305",
+  "delivery_1306",
+  "outcome-report_2747",
+  "outcome-report_2748",
+  "outcome-report_2750",
+  "scope_649",
+  "scope_650",
+  "secondary-report_1373",
+  "secondary-report_1374",
+  "secondary-report_1375"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 6.2
+}

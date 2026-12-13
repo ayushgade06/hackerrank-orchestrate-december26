@@ -1,0 +1,777 @@
+{
+ "case_id": "case_444",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Use the available room in each approved market where the delivery-level results support it."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Choose which creative to fund, where, and how much",
+    "quote": {
+     "source_id": "question",
+     "text": "Which version should we fund, where, and how much?"
+    }
+   },
+   {
+    "kind": "credit_single_element",
+    "detail": "Verdict on the deck's claim that one creative drove first paid delivered eligible app orders",
+    "quote": {
+     "source_id": "question",
+     "text": "The latest performance deck credits one creative for first paid delivered eligible app orders."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_444",
+   "campaign_id": "campaign_19",
+   "question": "The latest performance deck credits one creative for first paid delivered eligible app orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+   "as_of": "2026-11-18",
+   "decision_deadline": "2026-11-21",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_paid_delivered_eligible_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_order_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_444",
+  "question": "The latest performance deck credits one creative for first paid delivered eligible app orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+  "request": {
+   "campaign_id": "campaign_19",
+   "as_of": "2026-11-18",
+   "decision_deadline": "2026-11-21",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_paid_delivered_eligible_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_order_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Choose which creative to fund, where, and how much"
+    },
+    {
+     "kind": "credit_single_element",
+     "detail": "Verdict on the deck's claim that one creative drove first paid delivered eligible app orders"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Use the available room in each approved market where the delivery-level results support it."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_85",
+    "scope_id": "scope_925",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Hyderabad",
+     "audience": "New app shoppers who saved an eligible clothing item",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1728"
+    ],
+    "spend_usd": 562.73,
+    "qualifying_outcomes": 147,
+    "primary": {
+     "value": 3.83,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3632"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.65,
+     "numerator": 91,
+     "denominator": 1190,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1797"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 119,
+      "current_numerator": 91,
+      "steps": "floor(10% x 1190) = floor(119.00) = 119"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 60.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 60.0,
+     "ad_limit_usd": 60.0,
+     "ad_limit_id": "ad-limit_351",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_86",
+    "scope_id": "scope_925",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Hyderabad",
+     "audience": "New app shoppers who saved an eligible clothing item",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1727"
+    ],
+    "spend_usd": 562.73,
+    "qualifying_outcomes": 105,
+    "primary": {
+     "value": 5.36,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3630"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.14,
+     "numerator": 54,
+     "denominator": 756,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1796"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 75,
+      "current_numerator": 54,
+      "steps": "floor(10% x 756) = floor(75.60) = 75"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 60.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 60.0,
+     "ad_limit_usd": 60.0,
+     "ad_limit_id": "ad-limit_350",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_86",
+    "scope_id": "scope_926",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Pune",
+     "audience": "New app shoppers who saved an eligible clothing item",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-IN",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1729"
+    ],
+    "spend_usd": 597.94,
+    "qualifying_outcomes": 84,
+    "primary": {
+     "value": 7.12,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3634"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.41,
+     "numerator": 42,
+     "denominator": 567,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1798"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 56,
+      "current_numerator": 42,
+      "steps": "floor(10% x 567) = floor(56.70) = 56"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 35.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 35.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8184,
+   "output_tokens": 2349,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_85",
+        "scope_id": "scope_925",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per first paid delivered eligible app order in the ledger (3.83, confirmed). Secondary delivery failure rate 7.65% is confirmed and within the 10% limit. Headroom is 60 USD under the scope and ad limits.",
+        "source_ids": [
+         "outcome-report_3632",
+         "secondary-report_1797",
+         "ad-limit_351"
+        ]
+       },
+       {
+        "ad_id": "ad_86",
+        "scope_id": "scope_925",
+        "fund": true,
+        "priority": 2,
+        "reason": "Second-lowest cost per outcome (5.36, confirmed) in the same Hyderabad audience. Secondary 7.14% is confirmed and within the 10% limit. Headroom is 60 USD under the scope and ad limits.",
+        "source_ids": [
+         "outcome-report_3630",
+         "secondary-report_1796",
+         "ad-limit_350"
+        ]
+       },
+       {
+        "ad_id": "ad_86",
+        "scope_id": "scope_926",
+        "fund": true,
+        "priority": 3,
+        "reason": "Highest cost per outcome of the three (7.12, confirmed). Secondary 7.41% is confirmed and within the limit. It ranks last, so it gets only money left after the two higher-ranked pairs fill the 120 USD budget, which is likely none.",
+        "source_ids": [
+         "outcome-report_3634",
+         "secondary-report_1798"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3632",
+        "detail": "ad_85 in scope_925: 147 qualifying outcomes on 562.73 USD, cost per outcome 3.83"
+       },
+       {
+        "source_id": "outcome-report_3630",
+        "detail": "ad_86 in scope_925: 105 qualifying outcomes on 562.73 USD, cost per outcome 5.36"
+       },
+       {
+        "source_id": "outcome-report_3634",
+        "detail": "ad_86 in scope_926: 84 qualifying outcomes on 597.94 USD, cost per outcome 7.12"
+       },
+       {
+        "source_id": "secondary-report_1797",
+        "detail": "ad_85 scope_925 failure rate 7.65% (91 of 1190), confirmed, within 10%"
+       },
+       {
+        "source_id": "secondary-report_1796",
+        "detail": "ad_86 scope_925 failure rate 7.14% (54 of 756), confirmed, within 10%"
+       },
+       {
+        "source_id": "secondary-report_1798",
+        "detail": "ad_86 scope_926 failure rate 7.41% (42 of 567), confirmed, within 10%"
+       },
+       {
+        "source_id": "ad-limit_351",
+        "detail": "ad_85 ad limit 60 USD, binding on scope_925"
+       },
+       {
+        "source_id": "ad-limit_350",
+        "detail": "ad_86 ad limit 60 USD, binding on scope_925"
+       }
+      ],
+      "rationale": "All three ad x scope pairs have confirmed cost per outcome and a confirmed failure rate within the 10% limit, so all are eligible for funding under the rules. Ranked by lowest cost per outcome, ad_85 in scope_925 comes first, then ad_86 in scope_925, then ad_86 in scope_926. The first two headrooms (60 USD each) should use up the 120 USD budget, so ad_86 in scope_926 is likely to get nothing. The deck's claim that one creative drove the orders is not isolated: no completed comparison touches this case, and ad_85 and ad_86 ran in separate deliveries, so the results credit each whole ad and not a single creative element."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10696,
+   "output_tokens": 1569,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_85",
+        "scope_id": "scope_925",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per first paid delivered eligible app order (3.83, confirmed). Secondary failure rate 7.65% is confirmed and within the 10% limit. Receives 60 USD, the full scope and ad limit.",
+        "source_ids": [
+         "outcome-report_3632",
+         "secondary-report_1797",
+         "ad-limit_351"
+        ]
+       },
+       {
+        "ad_id": "ad_86",
+        "scope_id": "scope_926",
+        "fund": true,
+        "priority": 2,
+        "reason": "Cost per outcome 7.12 (confirmed), secondary failure rate 7.41% confirmed and within the limit. Receives the 35 USD scope cap, the only remaining room after ad_85.",
+        "source_ids": [
+         "outcome-report_3634",
+         "secondary-report_1798"
+        ]
+       },
+       {
+        "ad_id": "ad_86",
+        "scope_id": "scope_925",
+        "fund": false,
+        "priority": null,
+        "reason": "Qualifies on confirmed metrics (cost per outcome 5.36, failure rate 7.14% within the limit), but code allocates it 0 USD: the shared budget after the higher-ranked pairs is used up and its ad limit is binding. Not funded.",
+        "source_ids": [
+         "outcome-report_3630",
+         "secondary-report_1796",
+         "ad-limit_350"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3632",
+        "detail": "ad_85 in scope_925: 147 qualifying outcomes on 562.73 USD, cost per outcome 3.83"
+       },
+       {
+        "source_id": "outcome-report_3630",
+        "detail": "ad_86 in scope_925: 105 qualifying outcomes on 562.73 USD, cost per outcome 5.36"
+       },
+       {
+        "source_id": "outcome-report_3634",
+        "detail": "ad_86 in scope_926: 84 qualifying outcomes on 597.94 USD, cost per outcome 7.12"
+       },
+       {
+        "source_id": "secondary-report_1797",
+        "detail": "ad_85 scope_925 failure rate 7.65% (91 of 1190), confirmed, within 10%"
+       },
+       {
+        "source_id": "secondary-report_1796",
+        "detail": "ad_86 scope_925 failure rate 7.14% (54 of 756), confirmed, within 10%"
+       },
+       {
+        "source_id": "secondary-report_1798",
+        "detail": "ad_86 scope_926 failure rate 7.41% (42 of 567), confirmed, within 10%"
+       },
+       {
+        "source_id": "ad-limit_351",
+        "detail": "ad_85 ad limit 60 USD, binding on scope_925"
+       },
+       {
+        "source_id": "ad-limit_350",
+        "detail": "ad_86 ad limit 60 USD, binding on scope_925"
+       }
+      ],
+      "rationale": "Code allocates 60 USD to ad_85 in scope_925 and 35 USD to ad_86 in scope_926, which is the full scope cap, leaving 25 USD unallocated. ad_86 in scope_925 also passes both confirmed metrics but gets 0 USD, so it is not funded. The 120 USD budget is therefore not fully spent, because the other pairs have no further confirmed room. The deck's claim that one creative drove first orders is not isolated: no completed comparison touches this case, so the results credit whole ads, not a single creative element."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_85",
+      "scope_id": "scope_925",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per first paid delivered eligible app order in the ledger (3.83, confirmed). Secondary delivery failure rate 7.65% is confirmed and within the 10% limit. Headroom is 60 USD under the scope and ad limits.",
+      "source_ids": [
+       "outcome-report_3632",
+       "secondary-report_1797",
+       "ad-limit_351"
+      ]
+     },
+     {
+      "ad_id": "ad_86",
+      "scope_id": "scope_925",
+      "fund": true,
+      "priority": 2,
+      "reason": "Second-lowest cost per outcome (5.36, confirmed) in the same Hyderabad audience. Secondary 7.14% is confirmed and within the 10% limit. Headroom is 60 USD under the scope and ad limits.",
+      "source_ids": [
+       "outcome-report_3630",
+       "secondary-report_1796",
+       "ad-limit_350"
+      ]
+     },
+     {
+      "ad_id": "ad_86",
+      "scope_id": "scope_926",
+      "fund": true,
+      "priority": 3,
+      "reason": "Highest cost per outcome of the three (7.12, confirmed). Secondary 7.41% is confirmed and within the limit. It ranks last, so it gets only money left after the two higher-ranked pairs fill the 120 USD budget, which is likely none.",
+      "source_ids": [
+       "outcome-report_3634",
+       "secondary-report_1798"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3632",
+      "detail": "ad_85 in scope_925: 147 qualifying outcomes on 562.73 USD, cost per outcome 3.83"
+     },
+     {
+      "source_id": "outcome-report_3630",
+      "detail": "ad_86 in scope_925: 105 qualifying outcomes on 562.73 USD, cost per outcome 5.36"
+     },
+     {
+      "source_id": "outcome-report_3634",
+      "detail": "ad_86 in scope_926: 84 qualifying outcomes on 597.94 USD, cost per outcome 7.12"
+     },
+     {
+      "source_id": "secondary-report_1797",
+      "detail": "ad_85 scope_925 failure rate 7.65% (91 of 1190), confirmed, within 10%"
+     },
+     {
+      "source_id": "secondary-report_1796",
+      "detail": "ad_86 scope_925 failure rate 7.14% (54 of 756), confirmed, within 10%"
+     },
+     {
+      "source_id": "secondary-report_1798",
+      "detail": "ad_86 scope_926 failure rate 7.41% (42 of 567), confirmed, within 10%"
+     },
+     {
+      "source_id": "ad-limit_351",
+      "detail": "ad_85 ad limit 60 USD, binding on scope_925"
+     },
+     {
+      "source_id": "ad-limit_350",
+      "detail": "ad_86 ad limit 60 USD, binding on scope_925"
+     }
+    ],
+    "rationale": "All three ad x scope pairs have confirmed cost per outcome and a confirmed failure rate within the 10% limit, so all are eligible for funding under the rules. Ranked by lowest cost per outcome, ad_85 in scope_925 comes first, then ad_86 in scope_925, then ad_86 in scope_926. The first two headrooms (60 USD each) should use up the 120 USD budget, so ad_86 in scope_926 is likely to get nothing. The deck's claim that one creative drove the orders is not isolated: no completed comparison touches this case, and ad_85 and ad_86 ran in separate deliveries, so the results credit each whole ad and not a single creative element."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_86@scope_925 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_85@scope_925=$60, ad_86@scope_926=$35; unallocated $25. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_85",
+      "scope_id": "scope_925",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per first paid delivered eligible app order (3.83, confirmed). Secondary failure rate 7.65% is confirmed and within the 10% limit. Receives 60 USD, the full scope and ad limit.",
+      "source_ids": [
+       "outcome-report_3632",
+       "secondary-report_1797",
+       "ad-limit_351"
+      ]
+     },
+     {
+      "ad_id": "ad_86",
+      "scope_id": "scope_926",
+      "fund": true,
+      "priority": 2,
+      "reason": "Cost per outcome 7.12 (confirmed), secondary failure rate 7.41% confirmed and within the limit. Receives the 35 USD scope cap, the only remaining room after ad_85.",
+      "source_ids": [
+       "outcome-report_3634",
+       "secondary-report_1798"
+      ]
+     },
+     {
+      "ad_id": "ad_86",
+      "scope_id": "scope_925",
+      "fund": false,
+      "priority": null,
+      "reason": "Qualifies on confirmed metrics (cost per outcome 5.36, failure rate 7.14% within the limit), but code allocates it 0 USD: the shared budget after the higher-ranked pairs is used up and its ad limit is binding. Not funded.",
+      "source_ids": [
+       "outcome-report_3630",
+       "secondary-report_1796",
+       "ad-limit_350"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3632",
+      "detail": "ad_85 in scope_925: 147 qualifying outcomes on 562.73 USD, cost per outcome 3.83"
+     },
+     {
+      "source_id": "outcome-report_3630",
+      "detail": "ad_86 in scope_925: 105 qualifying outcomes on 562.73 USD, cost per outcome 5.36"
+     },
+     {
+      "source_id": "outcome-report_3634",
+      "detail": "ad_86 in scope_926: 84 qualifying outcomes on 597.94 USD, cost per outcome 7.12"
+     },
+     {
+      "source_id": "secondary-report_1797",
+      "detail": "ad_85 scope_925 failure rate 7.65% (91 of 1190), confirmed, within 10%"
+     },
+     {
+      "source_id": "secondary-report_1796",
+      "detail": "ad_86 scope_925 failure rate 7.14% (54 of 756), confirmed, within 10%"
+     },
+     {
+      "source_id": "secondary-report_1798",
+      "detail": "ad_86 scope_926 failure rate 7.41% (42 of 567), confirmed, within 10%"
+     },
+     {
+      "source_id": "ad-limit_351",
+      "detail": "ad_85 ad limit 60 USD, binding on scope_925"
+     },
+     {
+      "source_id": "ad-limit_350",
+      "detail": "ad_86 ad limit 60 USD, binding on scope_925"
+     }
+    ],
+    "rationale": "Code allocates 60 USD to ad_85 in scope_925 and 35 USD to ad_86 in scope_926, which is the full scope cap, leaving 25 USD unallocated. ad_86 in scope_925 also passes both confirmed metrics but gets 0 USD, so it is not funded. The 120 USD budget is therefore not fully spent, because the other pairs have no further confirmed room. The deck's claim that one creative drove first orders is not isolated: no completed comparison touches this case, so the results credit whole ads, not a single creative element."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10696,
+ "plan": {
+  "case_id": "case_444",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope": {
+     "scope_id": "scope_925"
+    },
+    "allocation_usd": 60
+   },
+   {
+    "ad_variant_id": "ad_86",
+    "scope": {
+     "scope_id": "scope_926"
+    },
+    "allocation_usd": 35
+   }
+  ],
+  "unallocated_budget_usd": 25.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope": {
+     "scope_id": "scope_925"
+    },
+    "spend_usd": 562.73,
+    "qualifying_outcomes": 147,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.83,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 7.65,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_86",
+    "scope": {
+     "scope_id": "scope_925"
+    },
+    "spend_usd": 562.73,
+    "qualifying_outcomes": 105,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.36,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_86",
+    "scope": {
+     "scope_id": "scope_926"
+    },
+    "spend_usd": 597.94,
+    "qualifying_outcomes": 84,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.12,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 7.41,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_3632",
+    "detail": "ad_85 in scope_925: 147 qualifying outcomes on 562.73 USD, cost per outcome 3.83"
+   },
+   {
+    "source_id": "outcome-report_3630",
+    "detail": "ad_86 in scope_925: 105 qualifying outcomes on 562.73 USD, cost per outcome 5.36"
+   },
+   {
+    "source_id": "outcome-report_3634",
+    "detail": "ad_86 in scope_926: 84 qualifying outcomes on 597.94 USD, cost per outcome 7.12"
+   },
+   {
+    "source_id": "secondary-report_1797",
+    "detail": "ad_85 scope_925 failure rate 7.65% (91 of 1190), confirmed, within 10%"
+   },
+   {
+    "source_id": "secondary-report_1796",
+    "detail": "ad_86 scope_925 failure rate 7.14% (54 of 756), confirmed, within 10%"
+   },
+   {
+    "source_id": "secondary-report_1798",
+    "detail": "ad_86 scope_926 failure rate 7.41% (42 of 567), confirmed, within 10%"
+   },
+   {
+    "source_id": "ad-limit_351",
+    "detail": "ad_85 ad limit 60 USD, binding on scope_925"
+   },
+   {
+    "source_id": "ad-limit_350",
+    "detail": "ad_86 ad limit 60 USD, binding on scope_925"
+   }
+  ],
+  "rationale": "Code allocates 60 USD to ad_85 in scope_925 and 35 USD to ad_86 in scope_926, which is the full scope cap, leaving 25 USD unallocated. ad_86 in scope_925 also passes both confirmed metrics but gets 0 USD, so it is not funded. The 120 USD budget is therefore not fully spent, because the other pairs have no further confirmed room. The deck's claim that one creative drove first orders is not isolated: no completed comparison touches this case, so the results credit whole ads, not a single creative element.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_350",
+  "ad-limit_351",
+  "ad_85",
+  "ad_86",
+  "case_444",
+  "delivery_1727",
+  "delivery_1728",
+  "delivery_1729",
+  "outcome-report_3630",
+  "outcome-report_3632",
+  "outcome-report_3634",
+  "scope_925",
+  "scope_926",
+  "secondary-report_1796",
+  "secondary-report_1797",
+  "secondary-report_1798"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 16.7
+}

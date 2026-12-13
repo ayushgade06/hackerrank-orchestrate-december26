@@ -1,0 +1,668 @@
+{
+ "case_id": "case_322",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Pick which creative earns the next $135 under the paid pickup cancellation cap",
+    "quote": {
+     "source_id": "question",
+     "text": "Which creative earns the next $135"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_322",
+   "campaign_id": "campaign_22",
+   "question": "Which creative earns the next $135 when the client is optimizing for fulfilled paid featured-drink orders and caps the paid pickup cancellation rate at 8%? Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+   "as_of": "2026-07-26",
+   "decision_deadline": "2026-07-28",
+   "budget_usd": 135.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "paid_pickup_cancellation_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_322",
+  "question": "Which creative earns the next $135 when the client is optimizing for fulfilled paid featured-drink orders and caps the paid pickup cancellation rate at 8%? Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+  "request": {
+   "campaign_id": "campaign_22",
+   "as_of": "2026-07-26",
+   "decision_deadline": "2026-07-28",
+   "budget_usd": 135.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "paid_pickup_cancellation_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Pick which creative earns the next $135 under the paid pickup cancellation cap"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_101",
+    "scope_id": "scope_488",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Los Angeles",
+     "audience": "Customers who viewed tiramisu tea at a participating shop",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "tablet",
+     "os": "iPadOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1059"
+    ],
+    "spend_usd": 1002.1,
+    "qualifying_outcomes": 176,
+    "primary": {
+     "value": 5.69,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2193"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.0,
+     "numerator": 54,
+     "denominator": 900,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1128"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 72,
+      "current_numerator": 54,
+      "steps": "floor(8% x 900) = floor(72.00) = 72"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 135.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 135.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_488",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Los Angeles",
+     "audience": "Customers who viewed tiramisu tea at a participating shop",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "tablet",
+     "os": "iPadOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1058"
+    ],
+    "spend_usd": 1002.1,
+    "qualifying_outcomes": 231,
+    "primary": {
+     "value": 4.34,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2191"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.0,
+     "numerator": 70,
+     "denominator": 875,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1127"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 70,
+      "current_numerator": 70,
+      "steps": "floor(8% x 875) = floor(70.00) = 70"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 135.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 135.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_489",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Orange County",
+     "audience": "Customers who viewed tiramisu tea at a participating shop",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1060"
+    ],
+    "spend_usd": 1252.68,
+    "qualifying_outcomes": 297,
+    "primary": {
+     "value": 4.22,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2195"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.0,
+     "numerator": 77,
+     "denominator": 1100,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1129"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 88,
+      "current_numerator": 77,
+      "steps": "floor(8% x 1100) = floor(88.00) = 88"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8116,
+   "output_tokens": 1815,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_488",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible US Los Angeles scope. Lowest cost per fulfilled paid featured-drink outcome among fundable pairs (4.34 vs 5.69). Secondary paid pickup cancellation is confirmed at 8.0% (70 of 875), which meets the <=8% limit.",
+        "source_ids": [
+         "outcome-report_2191",
+         "secondary-report_1127",
+         "delivery_1058"
+        ]
+       },
+       {
+        "ad_id": "ad_101",
+        "scope_id": "scope_488",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and confirmed within the 8% cap (6.0%), but its cost per outcome is higher (5.69 vs 4.34). The $135 goes to ad_102, so nothing is left for ad_101 in this scope.",
+        "source_ids": [
+         "outcome-report_2193",
+         "secondary-report_1128",
+         "delivery_1059"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_489",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (US Orange County, Android, mobile). It receives no money regardless of its results.",
+        "source_ids": [
+         "outcome-report_2195",
+         "secondary-report_1129"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2191",
+        "detail": "ad_102 in scope_488: 231 qualifying outcomes on $1,002.10 spend, cost per outcome 4.34."
+       },
+       {
+        "source_id": "secondary-report_1127",
+        "detail": "ad_102 in scope_488: paid pickup cancellation 8.0% (70/875), confirmed, meets the <=8% limit with no headroom."
+       },
+       {
+        "source_id": "outcome-report_2193",
+        "detail": "ad_101 in scope_488: 176 outcomes, cost per outcome 5.69, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1128",
+        "detail": "ad_101 in scope_488: cancellation 6.0% (54/900), confirmed, meets the limit."
+       },
+       {
+        "source_id": "outcome-report_2195",
+        "detail": "ad_102 in scope_489 (ineligible Orange County Android scope), not funded."
+       }
+      ],
+      "rationale": "The objective is lowest cost per fulfilled paid featured tiramisu drink order under a paid pickup cancellation cap of 8%. Both eligible pairs are in scope_488, and both have confirmed secondary results within the cap. ad_102 is the cheaper option at 4.34 per outcome against 5.69, so it gets the full $135 as priority 1. ad_101 is not funded because the budget is used up. Its cancellation rate is comfortably within the cap, but it is the costlier option, and ad_102 sits exactly at the 8.0% limit, so any extra cancellations would break the cap. The ineligible Orange County scope gets nothing."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9993,
+   "output_tokens": 1075,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_488",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible US Los Angeles scope. Lowest cost per fulfilled paid featured-drink outcome among fundable pairs (4.34 vs 5.69). Secondary paid pickup cancellation is confirmed at 8.0% (70 of 875), which meets the <=8% limit.",
+        "source_ids": [
+         "outcome-report_2191",
+         "secondary-report_1127",
+         "delivery_1058"
+        ]
+       },
+       {
+        "ad_id": "ad_101",
+        "scope_id": "scope_488",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and confirmed within the 8% cap (6.0%), but its cost per outcome is higher (5.69 vs 4.34). The $135 goes to ad_102, so nothing is left for ad_101 in this scope.",
+        "source_ids": [
+         "outcome-report_2193",
+         "secondary-report_1128",
+         "delivery_1059"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_489",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (US Orange County, Android, mobile). It receives no money regardless of its results.",
+        "source_ids": [
+         "outcome-report_2195",
+         "secondary-report_1129"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2191",
+        "detail": "ad_102 in scope_488: 231 qualifying outcomes on $1,002.10 spend, cost per outcome 4.34."
+       },
+       {
+        "source_id": "secondary-report_1127",
+        "detail": "ad_102 in scope_488: paid pickup cancellation 8.0% (70/875), confirmed, meets the <=8% limit with no headroom."
+       },
+       {
+        "source_id": "outcome-report_2193",
+        "detail": "ad_101 in scope_488: 176 outcomes, cost per outcome 5.69, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1128",
+        "detail": "ad_101 in scope_488: cancellation 6.0% (54/900), confirmed, meets the limit."
+       },
+       {
+        "source_id": "outcome-report_2195",
+        "detail": "ad_102 in scope_489 (ineligible Orange County Android scope), not funded."
+       }
+      ],
+      "rationale": "The objective is lowest cost per fulfilled paid featured tiramisu drink order, with paid pickup cancellations capped at 8%. Both eligible pairs sit in scope_488 and both have confirmed cancellation rates within the cap. ad_102 costs 4.34 per outcome against 5.69 for ad_101, so it gets the full $135 as priority 1. ad_101 is not funded because the budget is used up, and ad_102 sits exactly at the 8.0% limit, leaving no margin for extra cancellations."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_488",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible US Los Angeles scope. Lowest cost per fulfilled paid featured-drink outcome among fundable pairs (4.34 vs 5.69). Secondary paid pickup cancellation is confirmed at 8.0% (70 of 875), which meets the <=8% limit.",
+      "source_ids": [
+       "outcome-report_2191",
+       "secondary-report_1127",
+       "delivery_1058"
+      ]
+     },
+     {
+      "ad_id": "ad_101",
+      "scope_id": "scope_488",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and confirmed within the 8% cap (6.0%), but its cost per outcome is higher (5.69 vs 4.34). The $135 goes to ad_102, so nothing is left for ad_101 in this scope.",
+      "source_ids": [
+       "outcome-report_2193",
+       "secondary-report_1128",
+       "delivery_1059"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_489",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (US Orange County, Android, mobile). It receives no money regardless of its results.",
+      "source_ids": [
+       "outcome-report_2195",
+       "secondary-report_1129"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2191",
+      "detail": "ad_102 in scope_488: 231 qualifying outcomes on $1,002.10 spend, cost per outcome 4.34."
+     },
+     {
+      "source_id": "secondary-report_1127",
+      "detail": "ad_102 in scope_488: paid pickup cancellation 8.0% (70/875), confirmed, meets the <=8% limit with no headroom."
+     },
+     {
+      "source_id": "outcome-report_2193",
+      "detail": "ad_101 in scope_488: 176 outcomes, cost per outcome 5.69, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1128",
+      "detail": "ad_101 in scope_488: cancellation 6.0% (54/900), confirmed, meets the limit."
+     },
+     {
+      "source_id": "outcome-report_2195",
+      "detail": "ad_102 in scope_489 (ineligible Orange County Android scope), not funded."
+     }
+    ],
+    "rationale": "The objective is lowest cost per fulfilled paid featured tiramisu drink order under a paid pickup cancellation cap of 8%. Both eligible pairs are in scope_488, and both have confirmed secondary results within the cap. ad_102 is the cheaper option at 4.34 per outcome against 5.69, so it gets the full $135 as priority 1. ad_101 is not funded because the budget is used up. Its cancellation rate is comfortably within the cap, but it is the costlier option, and ad_102 sits exactly at the 8.0% limit, so any extra cancellations would break the cap. The ineligible Orange County scope gets nothing."
+   },
+   "errors": [
+    "rationale has 6 sentences; write 2-4 plain sentences"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_488",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible US Los Angeles scope. Lowest cost per fulfilled paid featured-drink outcome among fundable pairs (4.34 vs 5.69). Secondary paid pickup cancellation is confirmed at 8.0% (70 of 875), which meets the <=8% limit.",
+      "source_ids": [
+       "outcome-report_2191",
+       "secondary-report_1127",
+       "delivery_1058"
+      ]
+     },
+     {
+      "ad_id": "ad_101",
+      "scope_id": "scope_488",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and confirmed within the 8% cap (6.0%), but its cost per outcome is higher (5.69 vs 4.34). The $135 goes to ad_102, so nothing is left for ad_101 in this scope.",
+      "source_ids": [
+       "outcome-report_2193",
+       "secondary-report_1128",
+       "delivery_1059"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_489",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (US Orange County, Android, mobile). It receives no money regardless of its results.",
+      "source_ids": [
+       "outcome-report_2195",
+       "secondary-report_1129"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2191",
+      "detail": "ad_102 in scope_488: 231 qualifying outcomes on $1,002.10 spend, cost per outcome 4.34."
+     },
+     {
+      "source_id": "secondary-report_1127",
+      "detail": "ad_102 in scope_488: paid pickup cancellation 8.0% (70/875), confirmed, meets the <=8% limit with no headroom."
+     },
+     {
+      "source_id": "outcome-report_2193",
+      "detail": "ad_101 in scope_488: 176 outcomes, cost per outcome 5.69, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1128",
+      "detail": "ad_101 in scope_488: cancellation 6.0% (54/900), confirmed, meets the limit."
+     },
+     {
+      "source_id": "outcome-report_2195",
+      "detail": "ad_102 in scope_489 (ineligible Orange County Android scope), not funded."
+     }
+    ],
+    "rationale": "The objective is lowest cost per fulfilled paid featured tiramisu drink order, with paid pickup cancellations capped at 8%. Both eligible pairs sit in scope_488 and both have confirmed cancellation rates within the cap. ad_102 costs 4.34 per outcome against 5.69 for ad_101, so it gets the full $135 as priority 1. ad_101 is not funded because the budget is used up, and ad_102 sits exactly at the 8.0% limit, leaving no margin for extra cancellations."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9993,
+ "plan": {
+  "case_id": "case_322",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_488"
+    },
+    "allocation_usd": 135
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_488"
+    },
+    "spend_usd": 1002.1,
+    "qualifying_outcomes": 176,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.69,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 6.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_488"
+    },
+    "spend_usd": 1002.1,
+    "qualifying_outcomes": 231,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.34,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 8.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2191",
+    "detail": "ad_102 in scope_488: 231 qualifying outcomes on $1,002.10 spend, cost per outcome 4.34."
+   },
+   {
+    "source_id": "secondary-report_1127",
+    "detail": "ad_102 in scope_488: paid pickup cancellation 8.0% (70/875), confirmed, meets the <=8% limit with no headroom."
+   },
+   {
+    "source_id": "outcome-report_2193",
+    "detail": "ad_101 in scope_488: 176 outcomes, cost per outcome 5.69, confirmed."
+   },
+   {
+    "source_id": "secondary-report_1128",
+    "detail": "ad_101 in scope_488: cancellation 6.0% (54/900), confirmed, meets the limit."
+   },
+   {
+    "source_id": "outcome-report_2195",
+    "detail": "ad_102 in scope_489 (ineligible Orange County Android scope), not funded."
+   }
+  ],
+  "rationale": "The objective is lowest cost per fulfilled paid featured tiramisu drink order, with paid pickup cancellations capped at 8%. Both eligible pairs sit in scope_488 and both have confirmed cancellation rates within the cap. ad_102 costs 4.34 per outcome against 5.69 for ad_101, so it gets the full $135 as priority 1. ad_101 is not funded because the budget is used up, and ad_102 sits exactly at the 8.0% limit, leaving no margin for extra cancellations.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_101",
+  "ad_102",
+  "case_322",
+  "delivery_1058",
+  "delivery_1059",
+  "delivery_1060",
+  "outcome-report_2191",
+  "outcome-report_2193",
+  "outcome-report_2195",
+  "scope_488",
+  "scope_489",
+  "secondary-report_1127",
+  "secondary-report_1128",
+  "secondary-report_1129"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 13.5
+}

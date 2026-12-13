@@ -1,0 +1,2657 @@
+{
+ "case_id": "case_23",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "CHAGEE has run out of Los Angeles pickup slots."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Say how much of the $137 can go into the available pickup window",
+    "quote": {
+     "source_id": "question",
+     "text": "say how much of the $137 can go into the available pickup window"
+    }
+   },
+   {
+    "kind": "analyze_comparison",
+    "detail": "Compare cancellations of the apparent Orange County winner with those of the ad that would actually be bought",
+    "quote": {
+     "source_id": "question",
+     "text": "Compare its cancellations with those of the ad you would actually buy"
+    }
+   },
+   {
+    "kind": "explain_blocker",
+    "detail": "Pickup slots in Los Angeles are unavailable",
+    "quote": {
+     "source_id": "question",
+     "text": "CHAGEE has run out of Los Angeles pickup slots."
+    }
+   }
+  ],
+  "named_markets": [
+   "Los Angeles",
+   "Orange County"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_23",
+   "campaign_id": "campaign_22",
+   "question": "CHAGEE has run out of Los Angeles pickup slots. In Orange County, the apparent winner on fulfilled volume lost customers after ordering. Compare its cancellations with those of the ad you would actually buy and say how much of the $137 can go into the available pickup window. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+   "as_of": "2026-07-19",
+   "decision_deadline": "2026-07-20",
+   "budget_usd": 137.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "paid_pickup_cancellation_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 9.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_23",
+  "question": "CHAGEE has run out of Los Angeles pickup slots. In Orange County, the apparent winner on fulfilled volume lost customers after ordering. Compare its cancellations with those of the ad you would actually buy and say how much of the $137 can go into the available pickup window. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+  "request": {
+   "campaign_id": "campaign_22",
+   "as_of": "2026-07-19",
+   "decision_deadline": "2026-07-20",
+   "budget_usd": 137.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "paid_pickup_cancellation_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 9.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Say how much of the $137 can go into the available pickup window"
+    },
+    {
+     "kind": "analyze_comparison",
+     "detail": "Compare cancellations of the apparent Orange County winner with those of the ad that would actually be bought"
+    },
+    {
+     "kind": "explain_blocker",
+     "detail": "Pickup slots in Los Angeles are unavailable"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Los Angeles",
+    "Orange County"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "CHAGEE has run out of Los Angeles pickup slots."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_101",
+    "scope_id": "scope_06",
+    "eligible": false,
+    "scope": {
+     "country": "SG",
+     "region": "Singapore",
+     "audience": "office workers considering a takeaway tea pickup",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-SG",
+     "age_band": "21–44"
+    },
+    "delivery_ids": [
+     "delivery_378"
+    ],
+    "spend_usd": 68.0,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "value": 3.24,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_756"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.55,
+     "numerator": 1,
+     "denominator": 22,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_422"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(9% x 22) = floor(1.98) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_06",
+    "eligible": false,
+    "scope": {
+     "country": "SG",
+     "region": "Singapore",
+     "audience": "office workers considering a takeaway tea pickup",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-SG",
+     "age_band": "21–44"
+    },
+    "delivery_ids": [
+     "delivery_376"
+    ],
+    "spend_usd": 75.0,
+    "qualifying_outcomes": 27,
+    "primary": {
+     "value": 2.78,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_752"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.57,
+     "numerator": 1,
+     "denominator": 28,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_420"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(9% x 28) = floor(2.52) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_103",
+    "scope_id": "scope_06",
+    "eligible": false,
+    "scope": {
+     "country": "SG",
+     "region": "Singapore",
+     "audience": "office workers considering a takeaway tea pickup",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-SG",
+     "age_band": "21–44"
+    },
+    "delivery_ids": [
+     "delivery_377"
+    ],
+    "spend_usd": 72.0,
+    "qualifying_outcomes": 24,
+    "primary": {
+     "value": 3.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_754"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.0,
+     "numerator": 1,
+     "denominator": 25,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_421"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(9% x 25) = floor(2.25) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_104",
+    "scope_id": "scope_06",
+    "eligible": false,
+    "scope": {
+     "country": "SG",
+     "region": "Singapore",
+     "audience": "office workers considering a takeaway tea pickup",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-SG",
+     "age_band": "21–44"
+    },
+    "delivery_ids": [
+     "delivery_374"
+    ],
+    "spend_usd": 81.0,
+    "qualifying_outcomes": 33,
+    "primary": {
+     "value": 2.45,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_748"
+     ]
+    },
+    "secondary": {
+     "value_pct": 19.51,
+     "numerator": 8,
+     "denominator": 41,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_418"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 8,
+      "steps": "floor(9% x 41) = floor(3.69) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_106",
+    "scope_id": "scope_06",
+    "eligible": false,
+    "scope": {
+     "country": "SG",
+     "region": "Singapore",
+     "audience": "office workers considering a takeaway tea pickup",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-SG",
+     "age_band": "21–44"
+    },
+    "delivery_ids": [
+     "delivery_375"
+    ],
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 31,
+    "primary": {
+     "value": 2.35,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_750"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.12,
+     "numerator": 1,
+     "denominator": 32,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_419"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(9% x 32) = floor(2.88) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_101",
+    "scope_id": "scope_59",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Orange County",
+     "audience": "adults in participating shops’ pickup areas",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_383"
+    ],
+    "spend_usd": 75.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "value": 5.77,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_766"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.14,
+     "numerator": 1,
+     "denominator": 14,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_428"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(9% x 14) = floor(1.26) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 77.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 77.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_59",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Orange County",
+     "audience": "adults in participating shops’ pickup areas",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_379"
+    ],
+    "spend_usd": 75.0,
+    "qualifying_outcomes": 25,
+    "primary": {
+     "value": 3.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_758"
+     ]
+    },
+    "secondary": {
+     "value_pct": 19.35,
+     "numerator": 6,
+     "denominator": 31,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_423"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 6,
+      "steps": "floor(9% x 31) = floor(2.79) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 77.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 77.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_103",
+    "scope_id": "scope_59",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Orange County",
+     "audience": "adults in participating shops’ pickup areas",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_380"
+    ],
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "value": 3.48,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_760"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.55,
+     "numerator": 1,
+     "denominator": 22,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_424"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(9% x 22) = floor(1.98) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 77.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 77.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_104",
+    "scope_id": "scope_59",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Orange County",
+     "audience": "adults in participating shops’ pickup areas",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_381"
+    ],
+    "spend_usd": 63.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "value": 3.71,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_762"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 18,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-07-20",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_425"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 77.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 77.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_106",
+    "scope_id": "scope_59",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Orange County",
+     "audience": "adults in participating shops’ pickup areas",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_382"
+    ],
+    "spend_usd": 81.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "value": 5.4,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_764"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.25,
+     "numerator": 1,
+     "denominator": 16,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_427"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(9% x 16) = floor(1.44) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 77.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 77.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_101",
+    "scope_id": "scope_79",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Los Angeles",
+     "audience": "adults in participating shops’ pickup areas",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_373"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "value": 5.33,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_746"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.69,
+     "numerator": 1,
+     "denominator": 13,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_417"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(9% x 13) = floor(1.17) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero"
+    ]
+   },
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_79",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Los Angeles",
+     "audience": "adults in participating shops’ pickup areas",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_370"
+    ],
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "value": 3.5,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_740"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.35,
+     "numerator": 1,
+     "denominator": 23,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_413"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(9% x 23) = floor(2.07) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero"
+    ]
+   },
+   {
+    "ad_id": "ad_103",
+    "scope_id": "scope_79",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Los Angeles",
+     "audience": "adults in participating shops’ pickup areas",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_372"
+    ],
+    "spend_usd": 79.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "value": 4.94,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_744"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.88,
+     "numerator": 1,
+     "denominator": 17,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_416"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(9% x 17) = floor(1.53) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero"
+    ]
+   },
+   {
+    "ad_id": "ad_104",
+    "scope_id": "scope_79",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Los Angeles",
+     "audience": "adults in participating shops’ pickup areas",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_369"
+    ],
+    "spend_usd": 53.0,
+    "qualifying_outcomes": 23,
+    "primary": {
+     "value": 2.3,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_738"
+     ]
+    },
+    "secondary": {
+     "value_pct": 17.86,
+     "numerator": 5,
+     "denominator": 28,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_412"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 5,
+      "steps": "floor(9% x 28) = floor(2.52) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_106",
+    "scope_id": "scope_79",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Los Angeles",
+     "audience": "adults in participating shops’ pickup areas",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_371"
+    ],
+    "spend_usd": 51.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "value": 2.68,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_742"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 20,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-07-20",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_414"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero",
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_101",
+    "scope_id": "scope_98",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Orange County",
+     "audience": "adults in participating shops’ pickup areas",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_387"
+    ],
+    "spend_usd": 79.0,
+    "qualifying_outcomes": 26,
+    "primary": {
+     "value": 3.04,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_774"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.7,
+     "numerator": 1,
+     "denominator": 27,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_432"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(9% x 27) = floor(2.43) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_98",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Orange County",
+     "audience": "adults in participating shops’ pickup areas",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_388"
+    ],
+    "spend_usd": 70.0,
+    "qualifying_outcomes": 23,
+    "primary": {
+     "value": 3.04,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_776"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.17,
+     "numerator": 1,
+     "denominator": 24,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_433"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(9% x 24) = floor(2.16) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_103",
+    "scope_id": "scope_98",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Orange County",
+     "audience": "adults in participating shops’ pickup areas",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_385"
+    ],
+    "spend_usd": 65.0,
+    "qualifying_outcomes": 30,
+    "primary": {
+     "value": 2.17,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_770"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.23,
+     "numerator": 1,
+     "denominator": 31,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_430"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(9% x 31) = floor(2.79) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_104",
+    "scope_id": "scope_98",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Orange County",
+     "audience": "adults in participating shops’ pickup areas",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_384"
+    ],
+    "spend_usd": 74.0,
+    "qualifying_outcomes": 33,
+    "primary": {
+     "value": 2.24,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_768"
+     ]
+    },
+    "secondary": {
+     "value_pct": 19.51,
+     "numerator": 8,
+     "denominator": 41,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_429"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 8,
+      "steps": "floor(9% x 41) = floor(3.69) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_106",
+    "scope_id": "scope_98",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Orange County",
+     "audience": "adults in participating shops’ pickup areas",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_386"
+    ],
+    "spend_usd": 51.0,
+    "qualifying_outcomes": 27,
+    "primary": {
+     "value": 1.89,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_772"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.57,
+     "numerator": 1,
+     "denominator": 28,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_431"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(9% x 28) = floor(2.52) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 15931,
+   "output_tokens": 5028,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_103",
+        "scope_id": "scope_59",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per fulfilled featured tiramisu drink order among eligible fundable pairs ($3.48, 21 outcomes) with paid pickup cancellation 1/22 = 4.55%, within the 9% limit. Scope cap of $77 is the binding limit.",
+        "source_ids": [
+         "delivery_380",
+         "outcome-report_760",
+         "secondary-report_424",
+         "scope_59"
+        ]
+       },
+       {
+        "ad_id": "ad_106",
+        "scope_id": "scope_59",
+        "fund": true,
+        "priority": 2,
+        "reason": "Meets the 9% cancellation limit (1/16 = 6.25%) with $5.40 per outcome, but ranks behind ad_103 on cost per outcome. Shares the same $77 Orange County scope cap, so it gets money only if headroom remains after ad_103.",
+        "source_ids": [
+         "delivery_382",
+         "outcome-report_764",
+         "secondary-report_427"
+        ]
+       },
+       {
+        "ad_id": "ad_101",
+        "scope_id": "scope_59",
+        "fund": true,
+        "priority": 3,
+        "reason": "Meets the 9% limit (1/14 = 7.14%) with $5.77 per outcome, the weakest cost per outcome of the three fundable Orange County Facebook ads. Shares the same $77 scope cap, so it is last in line and likely receives nothing.",
+        "source_ids": [
+         "delivery_383",
+         "outcome-report_766",
+         "secondary-report_428"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_59",
+        "fund": false,
+        "priority": null,
+        "reason": "Fails the cancellation limit: 6/31 = 19.35% against a 9% maximum (limit allows at most 2).",
+        "source_ids": [
+         "delivery_379",
+         "secondary-report_423"
+        ]
+       },
+       {
+        "ad_id": "ad_104",
+        "scope_id": "scope_59",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary is pending (settles 2026-07-20, the decision day) so it cannot be funded today despite $3.71 per outcome on 17 outcomes.",
+        "source_ids": [
+         "delivery_381",
+         "outcome-report_762",
+         "secondary-report_425"
+        ]
+       },
+       {
+        "ad_id": "ad_101",
+        "scope_id": "scope_79",
+        "fund": false,
+        "priority": null,
+        "reason": "Los Angeles pickup scope is closed (scope cap $0); CHAGEE has run out of LA pickup slots.",
+        "source_ids": [
+         "delivery_373",
+         "secondary-report_417"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_79",
+        "fund": false,
+        "priority": null,
+        "reason": "Los Angeles pickup scope is closed (scope cap $0).",
+        "source_ids": [
+         "delivery_370",
+         "secondary-report_413"
+        ]
+       },
+       {
+        "ad_id": "ad_103",
+        "scope_id": "scope_79",
+        "fund": false,
+        "priority": null,
+        "reason": "Los Angeles pickup scope is closed (scope cap $0).",
+        "source_ids": [
+         "delivery_372",
+         "secondary-report_416"
+        ]
+       },
+       {
+        "ad_id": "ad_104",
+        "scope_id": "scope_79",
+        "fund": false,
+        "priority": null,
+        "reason": "Los Angeles pickup scope is closed and secondary fails (5/28 = 17.86%).",
+        "source_ids": [
+         "delivery_369",
+         "secondary-report_412"
+        ]
+       },
+       {
+        "ad_id": "ad_106",
+        "scope_id": "scope_79",
+        "fund": false,
+        "priority": null,
+        "reason": "Los Angeles pickup scope is closed (scope cap $0); secondary pending.",
+        "source_ids": [
+         "delivery_371",
+         "secondary-report_414"
+        ]
+       },
+       {
+        "ad_id": "ad_101",
+        "scope_id": "scope_98",
+        "fund": false,
+        "priority": null,
+        "reason": "Instagram Orange County scope is ineligible for this request.",
+        "source_ids": [
+         "delivery_387"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_98",
+        "fund": false,
+        "priority": null,
+        "reason": "Instagram Orange County scope is ineligible.",
+        "source_ids": [
+         "delivery_388"
+        ]
+       },
+       {
+        "ad_id": "ad_103",
+        "scope_id": "scope_98",
+        "fund": false,
+        "priority": null,
+        "reason": "Instagram Orange County scope is ineligible.",
+        "source_ids": [
+         "delivery_385"
+        ]
+       },
+       {
+        "ad_id": "ad_104",
+        "scope_id": "scope_98",
+        "fund": false,
+        "priority": null,
+        "reason": "Instagram Orange County scope is ineligible; this is the apparent volume winner (33 outcomes) but 8/41 = 19.51% cancellations fails the 9% limit.",
+        "source_ids": [
+         "delivery_384",
+         "outcome-report_768",
+         "secondary-report_429"
+        ]
+       },
+       {
+        "ad_id": "ad_106",
+        "scope_id": "scope_98",
+        "fund": false,
+        "priority": null,
+        "reason": "Instagram Orange County scope is ineligible.",
+        "source_ids": [
+         "delivery_386"
+        ]
+       },
+       {
+        "ad_id": "ad_101",
+        "scope_id": "scope_06",
+        "fund": false,
+        "priority": null,
+        "reason": "Singapore scope is ineligible for this request.",
+        "source_ids": [
+         "delivery_378"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_06",
+        "fund": false,
+        "priority": null,
+        "reason": "Singapore scope is ineligible.",
+        "source_ids": [
+         "delivery_376"
+        ]
+       },
+       {
+        "ad_id": "ad_103",
+        "scope_id": "scope_06",
+        "fund": false,
+        "priority": null,
+        "reason": "Singapore scope is ineligible.",
+        "source_ids": [
+         "delivery_377"
+        ]
+       },
+       {
+        "ad_id": "ad_104",
+        "scope_id": "scope_06",
+        "fund": false,
+        "priority": null,
+        "reason": "Singapore scope is ineligible and secondary fails (8/41 = 19.51%).",
+        "source_ids": [
+         "delivery_374",
+         "secondary-report_418"
+        ]
+       },
+       {
+        "ad_id": "ad_106",
+        "scope_id": "scope_06",
+        "fund": false,
+        "priority": null,
+        "reason": "Singapore scope is ineligible.",
+        "source_ids": [
+         "delivery_375"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_424",
+        "detail": "ad_103 Orange County Facebook: 1 cancellation of 22 paid pickup orders, 4.55%, meets the 9% limit."
+       },
+       {
+        "source_id": "outcome-report_760",
+        "detail": "ad_103 Orange County Facebook: $3.48 cost per outcome on 21 outcomes."
+       },
+       {
+        "source_id": "secondary-report_429",
+        "detail": "ad_104 Orange County Instagram (ineligible scope): 8 of 41 cancelled, 19.51%, fails the 9% limit despite 33 outcomes."
+       },
+       {
+        "source_id": "secondary-report_423",
+        "detail": "ad_102 Orange County Facebook: 6 of 31 cancelled, 19.35%, fails the limit."
+       },
+       {
+        "source_id": "secondary-report_425",
+        "detail": "ad_104 Orange County Facebook: secondary pending, settles 2026-07-20, not fundable as of as_of."
+       },
+       {
+        "source_id": "secondary-report_417",
+        "detail": "Los Angeles scope_79 pairs carry a scope cap of $0, so the LA pickup window is closed."
+       }
+      ],
+      "rationale": "Only the Orange County Facebook scope (scope_59) is eligible and open, and its scope cap is $77, so at most $77 of the $137 can go into the pickup window; the remaining $60 stays unallocated because the Los Angeles scope is closed and the other scopes are ineligible. ad_103 is the ad to buy: it has the lowest cost per fulfilled featured tiramisu drink order ($3.48) and 4.55% paid pickup cancellations, inside the 9% limit. The apparent volume winner, ad_104 in Orange County, has 33 outcomes but 19.51% cancellations (8 of 41), which fails the limit and sits in an ineligible Instagram scope, so it is not bought. ad_106 and ad_101 also meet the limit but rank behind ad_103 and share the same $77 cap, so they are queued and likely receive nothing."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 21248,
+   "output_tokens": 2810,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_103",
+        "scope_id": "scope_59",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per fulfilled featured tiramisu drink order among eligible fundable pairs ($3.48, 21 outcomes) with paid pickup cancellation 1/22 = 4.55%, within the 9% limit. Scope cap of $77 is the binding limit.",
+        "source_ids": [
+         "delivery_380",
+         "outcome-report_760",
+         "secondary-report_424",
+         "scope_59"
+        ]
+       },
+       {
+        "ad_id": "ad_106",
+        "scope_id": "scope_59",
+        "fund": false,
+        "priority": null,
+        "reason": "Meets the 9% limit (6.25%) but receives $0 because ad_103 takes the full shared $77 Orange County scope cap.",
+        "source_ids": [
+         "delivery_382",
+         "outcome-report_764",
+         "secondary-report_427"
+        ]
+       },
+       {
+        "ad_id": "ad_101",
+        "scope_id": "scope_59",
+        "fund": false,
+        "priority": null,
+        "reason": "Meets the 9% limit (7.14%) but receives $0 because ad_103 takes the full shared $77 Orange County scope cap.",
+        "source_ids": [
+         "delivery_383",
+         "outcome-report_766",
+         "secondary-report_428"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_59",
+        "fund": false,
+        "priority": null,
+        "reason": "Fails the cancellation limit: 6/31 = 19.35% against a 9% maximum (limit allows at most 2).",
+        "source_ids": [
+         "delivery_379",
+         "secondary-report_423"
+        ]
+       },
+       {
+        "ad_id": "ad_104",
+        "scope_id": "scope_59",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary is pending (settles 2026-07-20, the decision day) so it cannot be funded today despite $3.71 per outcome on 17 outcomes.",
+        "source_ids": [
+         "delivery_381",
+         "outcome-report_762",
+         "secondary-report_425"
+        ]
+       },
+       {
+        "ad_id": "ad_101",
+        "scope_id": "scope_79",
+        "fund": false,
+        "priority": null,
+        "reason": "Los Angeles pickup scope is closed (scope cap $0); CHAGEE has run out of LA pickup slots.",
+        "source_ids": [
+         "delivery_373",
+         "secondary-report_417"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_79",
+        "fund": false,
+        "priority": null,
+        "reason": "Los Angeles pickup scope is closed (scope cap $0).",
+        "source_ids": [
+         "delivery_370",
+         "secondary-report_413"
+        ]
+       },
+       {
+        "ad_id": "ad_103",
+        "scope_id": "scope_79",
+        "fund": false,
+        "priority": null,
+        "reason": "Los Angeles pickup scope is closed (scope cap $0).",
+        "source_ids": [
+         "delivery_372",
+         "secondary-report_416"
+        ]
+       },
+       {
+        "ad_id": "ad_104",
+        "scope_id": "scope_79",
+        "fund": false,
+        "priority": null,
+        "reason": "Los Angeles pickup scope is closed and secondary fails (5/28 = 17.86%).",
+        "source_ids": [
+         "delivery_369",
+         "secondary-report_412"
+        ]
+       },
+       {
+        "ad_id": "ad_106",
+        "scope_id": "scope_79",
+        "fund": false,
+        "priority": null,
+        "reason": "Los Angeles pickup scope is closed (scope cap $0); secondary pending.",
+        "source_ids": [
+         "delivery_371",
+         "secondary-report_414"
+        ]
+       },
+       {
+        "ad_id": "ad_101",
+        "scope_id": "scope_98",
+        "fund": false,
+        "priority": null,
+        "reason": "Instagram Orange County scope is ineligible for this request.",
+        "source_ids": [
+         "delivery_387"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_98",
+        "fund": false,
+        "priority": null,
+        "reason": "Instagram Orange County scope is ineligible.",
+        "source_ids": [
+         "delivery_388"
+        ]
+       },
+       {
+        "ad_id": "ad_103",
+        "scope_id": "scope_98",
+        "fund": false,
+        "priority": null,
+        "reason": "Instagram Orange County scope is ineligible.",
+        "source_ids": [
+         "delivery_385"
+        ]
+       },
+       {
+        "ad_id": "ad_104",
+        "scope_id": "scope_98",
+        "fund": false,
+        "priority": null,
+        "reason": "Instagram Orange County scope is ineligible; this is the apparent volume winner (33 outcomes) but 8/41 = 19.51% cancellations fails the 9% limit.",
+        "source_ids": [
+         "delivery_384",
+         "outcome-report_768",
+         "secondary-report_429"
+        ]
+       },
+       {
+        "ad_id": "ad_106",
+        "scope_id": "scope_98",
+        "fund": false,
+        "priority": null,
+        "reason": "Instagram Orange County scope is ineligible.",
+        "source_ids": [
+         "delivery_386"
+        ]
+       },
+       {
+        "ad_id": "ad_101",
+        "scope_id": "scope_06",
+        "fund": false,
+        "priority": null,
+        "reason": "Singapore scope is ineligible for this request.",
+        "source_ids": [
+         "delivery_378"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_06",
+        "fund": false,
+        "priority": null,
+        "reason": "Singapore scope is ineligible.",
+        "source_ids": [
+         "delivery_376"
+        ]
+       },
+       {
+        "ad_id": "ad_103",
+        "scope_id": "scope_06",
+        "fund": false,
+        "priority": null,
+        "reason": "Singapore scope is ineligible.",
+        "source_ids": [
+         "delivery_377"
+        ]
+       },
+       {
+        "ad_id": "ad_104",
+        "scope_id": "scope_06",
+        "fund": false,
+        "priority": null,
+        "reason": "Singapore scope is ineligible and secondary fails (8/41 = 19.51%).",
+        "source_ids": [
+         "delivery_374",
+         "secondary-report_418"
+        ]
+       },
+       {
+        "ad_id": "ad_106",
+        "scope_id": "scope_06",
+        "fund": false,
+        "priority": null,
+        "reason": "Singapore scope is ineligible.",
+        "source_ids": [
+         "delivery_375"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_424",
+        "detail": "ad_103 Orange County Facebook: 1 cancellation of 22 paid pickup orders, 4.55%, meets the 9% limit."
+       },
+       {
+        "source_id": "outcome-report_760",
+        "detail": "ad_103 Orange County Facebook: $3.48 cost per outcome on 21 outcomes."
+       },
+       {
+        "source_id": "secondary-report_429",
+        "detail": "ad_104 Orange County Instagram (ineligible scope): 8 of 41 cancelled, 19.51%, fails the 9% limit despite 33 outcomes."
+       },
+       {
+        "source_id": "secondary-report_423",
+        "detail": "ad_102 Orange County Facebook: 6 of 31 cancelled, 19.35%, fails the limit."
+       },
+       {
+        "source_id": "secondary-report_425",
+        "detail": "ad_104 Orange County Facebook: secondary pending, settles 2026-07-20, not fundable as of as_of."
+       },
+       {
+        "source_id": "secondary-report_417",
+        "detail": "Los Angeles scope_79 pairs carry a scope cap of $0, so the LA pickup window is closed."
+       }
+      ],
+      "rationale": "Only the Orange County Facebook scope (scope_59) is eligible and open, and its scope cap is $77, so $77 of the $137 can go into the pickup window and the remaining $60 stays unallocated because the Los Angeles scope is closed and the other scopes are ineligible. ad_103 is the ad to buy: it has the lowest cost per fulfilled featured tiramisu drink order ($3.48) and 4.55% paid pickup cancellations, inside the 9% limit. The apparent volume winner, ad_104 in Orange County, has 33 outcomes but 19.51% cancellations (8 of 41), which fails the limit and sits in an ineligible Instagram scope, so it is not bought. ad_106 and ad_101 also meet the limit but rank behind ad_103 on cost and receive $0 because ad_103 takes the whole shared $77 cap."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_103",
+      "scope_id": "scope_59",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per fulfilled featured tiramisu drink order among eligible fundable pairs ($3.48, 21 outcomes) with paid pickup cancellation 1/22 = 4.55%, within the 9% limit. Scope cap of $77 is the binding limit.",
+      "source_ids": [
+       "delivery_380",
+       "outcome-report_760",
+       "secondary-report_424",
+       "scope_59"
+      ]
+     },
+     {
+      "ad_id": "ad_106",
+      "scope_id": "scope_59",
+      "fund": true,
+      "priority": 2,
+      "reason": "Meets the 9% cancellation limit (1/16 = 6.25%) with $5.40 per outcome, but ranks behind ad_103 on cost per outcome. Shares the same $77 Orange County scope cap, so it gets money only if headroom remains after ad_103.",
+      "source_ids": [
+       "delivery_382",
+       "outcome-report_764",
+       "secondary-report_427"
+      ]
+     },
+     {
+      "ad_id": "ad_101",
+      "scope_id": "scope_59",
+      "fund": true,
+      "priority": 3,
+      "reason": "Meets the 9% limit (1/14 = 7.14%) with $5.77 per outcome, the weakest cost per outcome of the three fundable Orange County Facebook ads. Shares the same $77 scope cap, so it is last in line and likely receives nothing.",
+      "source_ids": [
+       "delivery_383",
+       "outcome-report_766",
+       "secondary-report_428"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_59",
+      "fund": false,
+      "priority": null,
+      "reason": "Fails the cancellation limit: 6/31 = 19.35% against a 9% maximum (limit allows at most 2).",
+      "source_ids": [
+       "delivery_379",
+       "secondary-report_423"
+      ]
+     },
+     {
+      "ad_id": "ad_104",
+      "scope_id": "scope_59",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary is pending (settles 2026-07-20, the decision day) so it cannot be funded today despite $3.71 per outcome on 17 outcomes.",
+      "source_ids": [
+       "delivery_381",
+       "outcome-report_762",
+       "secondary-report_425"
+      ]
+     },
+     {
+      "ad_id": "ad_101",
+      "scope_id": "scope_79",
+      "fund": false,
+      "priority": null,
+      "reason": "Los Angeles pickup scope is closed (scope cap $0); CHAGEE has run out of LA pickup slots.",
+      "source_ids": [
+       "delivery_373",
+       "secondary-report_417"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_79",
+      "fund": false,
+      "priority": null,
+      "reason": "Los Angeles pickup scope is closed (scope cap $0).",
+      "source_ids": [
+       "delivery_370",
+       "secondary-report_413"
+      ]
+     },
+     {
+      "ad_id": "ad_103",
+      "scope_id": "scope_79",
+      "fund": false,
+      "priority": null,
+      "reason": "Los Angeles pickup scope is closed (scope cap $0).",
+      "source_ids": [
+       "delivery_372",
+       "secondary-report_416"
+      ]
+     },
+     {
+      "ad_id": "ad_104",
+      "scope_id": "scope_79",
+      "fund": false,
+      "priority": null,
+      "reason": "Los Angeles pickup scope is closed and secondary fails (5/28 = 17.86%).",
+      "source_ids": [
+       "delivery_369",
+       "secondary-report_412"
+      ]
+     },
+     {
+      "ad_id": "ad_106",
+      "scope_id": "scope_79",
+      "fund": false,
+      "priority": null,
+      "reason": "Los Angeles pickup scope is closed (scope cap $0); secondary pending.",
+      "source_ids": [
+       "delivery_371",
+       "secondary-report_414"
+      ]
+     },
+     {
+      "ad_id": "ad_101",
+      "scope_id": "scope_98",
+      "fund": false,
+      "priority": null,
+      "reason": "Instagram Orange County scope is ineligible for this request.",
+      "source_ids": [
+       "delivery_387"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_98",
+      "fund": false,
+      "priority": null,
+      "reason": "Instagram Orange County scope is ineligible.",
+      "source_ids": [
+       "delivery_388"
+      ]
+     },
+     {
+      "ad_id": "ad_103",
+      "scope_id": "scope_98",
+      "fund": false,
+      "priority": null,
+      "reason": "Instagram Orange County scope is ineligible.",
+      "source_ids": [
+       "delivery_385"
+      ]
+     },
+     {
+      "ad_id": "ad_104",
+      "scope_id": "scope_98",
+      "fund": false,
+      "priority": null,
+      "reason": "Instagram Orange County scope is ineligible; this is the apparent volume winner (33 outcomes) but 8/41 = 19.51% cancellations fails the 9% limit.",
+      "source_ids": [
+       "delivery_384",
+       "outcome-report_768",
+       "secondary-report_429"
+      ]
+     },
+     {
+      "ad_id": "ad_106",
+      "scope_id": "scope_98",
+      "fund": false,
+      "priority": null,
+      "reason": "Instagram Orange County scope is ineligible.",
+      "source_ids": [
+       "delivery_386"
+      ]
+     },
+     {
+      "ad_id": "ad_101",
+      "scope_id": "scope_06",
+      "fund": false,
+      "priority": null,
+      "reason": "Singapore scope is ineligible for this request.",
+      "source_ids": [
+       "delivery_378"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_06",
+      "fund": false,
+      "priority": null,
+      "reason": "Singapore scope is ineligible.",
+      "source_ids": [
+       "delivery_376"
+      ]
+     },
+     {
+      "ad_id": "ad_103",
+      "scope_id": "scope_06",
+      "fund": false,
+      "priority": null,
+      "reason": "Singapore scope is ineligible.",
+      "source_ids": [
+       "delivery_377"
+      ]
+     },
+     {
+      "ad_id": "ad_104",
+      "scope_id": "scope_06",
+      "fund": false,
+      "priority": null,
+      "reason": "Singapore scope is ineligible and secondary fails (8/41 = 19.51%).",
+      "source_ids": [
+       "delivery_374",
+       "secondary-report_418"
+      ]
+     },
+     {
+      "ad_id": "ad_106",
+      "scope_id": "scope_06",
+      "fund": false,
+      "priority": null,
+      "reason": "Singapore scope is ineligible.",
+      "source_ids": [
+       "delivery_375"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_424",
+      "detail": "ad_103 Orange County Facebook: 1 cancellation of 22 paid pickup orders, 4.55%, meets the 9% limit."
+     },
+     {
+      "source_id": "outcome-report_760",
+      "detail": "ad_103 Orange County Facebook: $3.48 cost per outcome on 21 outcomes."
+     },
+     {
+      "source_id": "secondary-report_429",
+      "detail": "ad_104 Orange County Instagram (ineligible scope): 8 of 41 cancelled, 19.51%, fails the 9% limit despite 33 outcomes."
+     },
+     {
+      "source_id": "secondary-report_423",
+      "detail": "ad_102 Orange County Facebook: 6 of 31 cancelled, 19.35%, fails the limit."
+     },
+     {
+      "source_id": "secondary-report_425",
+      "detail": "ad_104 Orange County Facebook: secondary pending, settles 2026-07-20, not fundable as of as_of."
+     },
+     {
+      "source_id": "secondary-report_417",
+      "detail": "Los Angeles scope_79 pairs carry a scope cap of $0, so the LA pickup window is closed."
+     }
+    ],
+    "rationale": "Only the Orange County Facebook scope (scope_59) is eligible and open, and its scope cap is $77, so at most $77 of the $137 can go into the pickup window; the remaining $60 stays unallocated because the Los Angeles scope is closed and the other scopes are ineligible. ad_103 is the ad to buy: it has the lowest cost per fulfilled featured tiramisu drink order ($3.48) and 4.55% paid pickup cancellations, inside the 9% limit. The apparent volume winner, ad_104 in Orange County, has 33 outcomes but 19.51% cancellations (8 of 41), which fails the limit and sits in an ineligible Instagram scope, so it is not bought. ad_106 and ad_101 also meet the limit but rank behind ad_103 and share the same $77 cap, so they are queued and likely receive nothing."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_106@scope_59, ad_101@scope_59 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_103@scope_59=$77; unallocated $60. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_103",
+      "scope_id": "scope_59",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per fulfilled featured tiramisu drink order among eligible fundable pairs ($3.48, 21 outcomes) with paid pickup cancellation 1/22 = 4.55%, within the 9% limit. Scope cap of $77 is the binding limit.",
+      "source_ids": [
+       "delivery_380",
+       "outcome-report_760",
+       "secondary-report_424",
+       "scope_59"
+      ]
+     },
+     {
+      "ad_id": "ad_106",
+      "scope_id": "scope_59",
+      "fund": false,
+      "priority": null,
+      "reason": "Meets the 9% limit (6.25%) but receives $0 because ad_103 takes the full shared $77 Orange County scope cap.",
+      "source_ids": [
+       "delivery_382",
+       "outcome-report_764",
+       "secondary-report_427"
+      ]
+     },
+     {
+      "ad_id": "ad_101",
+      "scope_id": "scope_59",
+      "fund": false,
+      "priority": null,
+      "reason": "Meets the 9% limit (7.14%) but receives $0 because ad_103 takes the full shared $77 Orange County scope cap.",
+      "source_ids": [
+       "delivery_383",
+       "outcome-report_766",
+       "secondary-report_428"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_59",
+      "fund": false,
+      "priority": null,
+      "reason": "Fails the cancellation limit: 6/31 = 19.35% against a 9% maximum (limit allows at most 2).",
+      "source_ids": [
+       "delivery_379",
+       "secondary-report_423"
+      ]
+     },
+     {
+      "ad_id": "ad_104",
+      "scope_id": "scope_59",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary is pending (settles 2026-07-20, the decision day) so it cannot be funded today despite $3.71 per outcome on 17 outcomes.",
+      "source_ids": [
+       "delivery_381",
+       "outcome-report_762",
+       "secondary-report_425"
+      ]
+     },
+     {
+      "ad_id": "ad_101",
+      "scope_id": "scope_79",
+      "fund": false,
+      "priority": null,
+      "reason": "Los Angeles pickup scope is closed (scope cap $0); CHAGEE has run out of LA pickup slots.",
+      "source_ids": [
+       "delivery_373",
+       "secondary-report_417"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_79",
+      "fund": false,
+      "priority": null,
+      "reason": "Los Angeles pickup scope is closed (scope cap $0).",
+      "source_ids": [
+       "delivery_370",
+       "secondary-report_413"
+      ]
+     },
+     {
+      "ad_id": "ad_103",
+      "scope_id": "scope_79",
+      "fund": false,
+      "priority": null,
+      "reason": "Los Angeles pickup scope is closed (scope cap $0).",
+      "source_ids": [
+       "delivery_372",
+       "secondary-report_416"
+      ]
+     },
+     {
+      "ad_id": "ad_104",
+      "scope_id": "scope_79",
+      "fund": false,
+      "priority": null,
+      "reason": "Los Angeles pickup scope is closed and secondary fails (5/28 = 17.86%).",
+      "source_ids": [
+       "delivery_369",
+       "secondary-report_412"
+      ]
+     },
+     {
+      "ad_id": "ad_106",
+      "scope_id": "scope_79",
+      "fund": false,
+      "priority": null,
+      "reason": "Los Angeles pickup scope is closed (scope cap $0); secondary pending.",
+      "source_ids": [
+       "delivery_371",
+       "secondary-report_414"
+      ]
+     },
+     {
+      "ad_id": "ad_101",
+      "scope_id": "scope_98",
+      "fund": false,
+      "priority": null,
+      "reason": "Instagram Orange County scope is ineligible for this request.",
+      "source_ids": [
+       "delivery_387"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_98",
+      "fund": false,
+      "priority": null,
+      "reason": "Instagram Orange County scope is ineligible.",
+      "source_ids": [
+       "delivery_388"
+      ]
+     },
+     {
+      "ad_id": "ad_103",
+      "scope_id": "scope_98",
+      "fund": false,
+      "priority": null,
+      "reason": "Instagram Orange County scope is ineligible.",
+      "source_ids": [
+       "delivery_385"
+      ]
+     },
+     {
+      "ad_id": "ad_104",
+      "scope_id": "scope_98",
+      "fund": false,
+      "priority": null,
+      "reason": "Instagram Orange County scope is ineligible; this is the apparent volume winner (33 outcomes) but 8/41 = 19.51% cancellations fails the 9% limit.",
+      "source_ids": [
+       "delivery_384",
+       "outcome-report_768",
+       "secondary-report_429"
+      ]
+     },
+     {
+      "ad_id": "ad_106",
+      "scope_id": "scope_98",
+      "fund": false,
+      "priority": null,
+      "reason": "Instagram Orange County scope is ineligible.",
+      "source_ids": [
+       "delivery_386"
+      ]
+     },
+     {
+      "ad_id": "ad_101",
+      "scope_id": "scope_06",
+      "fund": false,
+      "priority": null,
+      "reason": "Singapore scope is ineligible for this request.",
+      "source_ids": [
+       "delivery_378"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_06",
+      "fund": false,
+      "priority": null,
+      "reason": "Singapore scope is ineligible.",
+      "source_ids": [
+       "delivery_376"
+      ]
+     },
+     {
+      "ad_id": "ad_103",
+      "scope_id": "scope_06",
+      "fund": false,
+      "priority": null,
+      "reason": "Singapore scope is ineligible.",
+      "source_ids": [
+       "delivery_377"
+      ]
+     },
+     {
+      "ad_id": "ad_104",
+      "scope_id": "scope_06",
+      "fund": false,
+      "priority": null,
+      "reason": "Singapore scope is ineligible and secondary fails (8/41 = 19.51%).",
+      "source_ids": [
+       "delivery_374",
+       "secondary-report_418"
+      ]
+     },
+     {
+      "ad_id": "ad_106",
+      "scope_id": "scope_06",
+      "fund": false,
+      "priority": null,
+      "reason": "Singapore scope is ineligible.",
+      "source_ids": [
+       "delivery_375"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_424",
+      "detail": "ad_103 Orange County Facebook: 1 cancellation of 22 paid pickup orders, 4.55%, meets the 9% limit."
+     },
+     {
+      "source_id": "outcome-report_760",
+      "detail": "ad_103 Orange County Facebook: $3.48 cost per outcome on 21 outcomes."
+     },
+     {
+      "source_id": "secondary-report_429",
+      "detail": "ad_104 Orange County Instagram (ineligible scope): 8 of 41 cancelled, 19.51%, fails the 9% limit despite 33 outcomes."
+     },
+     {
+      "source_id": "secondary-report_423",
+      "detail": "ad_102 Orange County Facebook: 6 of 31 cancelled, 19.35%, fails the limit."
+     },
+     {
+      "source_id": "secondary-report_425",
+      "detail": "ad_104 Orange County Facebook: secondary pending, settles 2026-07-20, not fundable as of as_of."
+     },
+     {
+      "source_id": "secondary-report_417",
+      "detail": "Los Angeles scope_79 pairs carry a scope cap of $0, so the LA pickup window is closed."
+     }
+    ],
+    "rationale": "Only the Orange County Facebook scope (scope_59) is eligible and open, and its scope cap is $77, so $77 of the $137 can go into the pickup window and the remaining $60 stays unallocated because the Los Angeles scope is closed and the other scopes are ineligible. ad_103 is the ad to buy: it has the lowest cost per fulfilled featured tiramisu drink order ($3.48) and 4.55% paid pickup cancellations, inside the 9% limit. The apparent volume winner, ad_104 in Orange County, has 33 outcomes but 19.51% cancellations (8 of 41), which fails the limit and sits in an ineligible Instagram scope, so it is not bought. ad_106 and ad_101 also meet the limit but rank behind ad_103 on cost and receive $0 because ad_103 takes the whole shared $77 cap."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 21248,
+ "plan": {
+  "case_id": "case_23",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_103",
+    "scope": {
+     "scope_id": "scope_59"
+    },
+    "allocation_usd": 77
+   }
+  ],
+  "unallocated_budget_usd": 60.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_59"
+    },
+    "spend_usd": 75.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.77,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_59"
+    },
+    "spend_usd": 75.0,
+    "qualifying_outcomes": 25,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 19.35,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_103",
+    "scope": {
+     "scope_id": "scope_59"
+    },
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.48,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 4.55,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_104",
+    "scope": {
+     "scope_id": "scope_59"
+    },
+    "spend_usd": 63.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.71,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_106",
+    "scope": {
+     "scope_id": "scope_59"
+    },
+    "spend_usd": 81.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.4,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 6.25,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_79"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.33,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 7.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_79"
+    },
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.5,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 4.35,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_103",
+    "scope": {
+     "scope_id": "scope_79"
+    },
+    "spend_usd": 79.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.94,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.88,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_104",
+    "scope": {
+     "scope_id": "scope_79"
+    },
+    "spend_usd": 53.0,
+    "qualifying_outcomes": 23,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.3,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 17.86,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_106",
+    "scope": {
+     "scope_id": "scope_79"
+    },
+    "spend_usd": 51.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.68,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": null
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "secondary-report_424",
+    "detail": "ad_103 Orange County Facebook: 1 cancellation of 22 paid pickup orders, 4.55%, meets the 9% limit."
+   },
+   {
+    "source_id": "outcome-report_760",
+    "detail": "ad_103 Orange County Facebook: $3.48 cost per outcome on 21 outcomes."
+   },
+   {
+    "source_id": "secondary-report_429",
+    "detail": "ad_104 Orange County Instagram (ineligible scope): 8 of 41 cancelled, 19.51%, fails the 9% limit despite 33 outcomes."
+   },
+   {
+    "source_id": "secondary-report_423",
+    "detail": "ad_102 Orange County Facebook: 6 of 31 cancelled, 19.35%, fails the limit."
+   },
+   {
+    "source_id": "secondary-report_425",
+    "detail": "ad_104 Orange County Facebook: secondary pending, settles 2026-07-20, not fundable as of as_of."
+   },
+   {
+    "source_id": "secondary-report_417",
+    "detail": "Los Angeles scope_79 pairs carry a scope cap of $0, so the LA pickup window is closed."
+   }
+  ],
+  "rationale": "Only the Orange County Facebook scope (scope_59) is eligible and open, and its scope cap is $77, so $77 of the $137 can go into the pickup window and the remaining $60 stays unallocated because the Los Angeles scope is closed and the other scopes are ineligible. ad_103 is the ad to buy: it has the lowest cost per fulfilled featured tiramisu drink order ($3.48) and 4.55% paid pickup cancellations, inside the 9% limit. The apparent volume winner, ad_104 in Orange County, has 33 outcomes but 19.51% cancellations (8 of 41), which fails the limit and sits in an ineligible Instagram scope, so it is not bought. ad_106 and ad_101 also meet the limit but rank behind ad_103 on cost and receive $0 because ad_103 takes the whole shared $77 cap.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_101",
+  "ad_102",
+  "ad_103",
+  "ad_104",
+  "ad_106",
+  "case_23",
+  "delivery_369",
+  "delivery_370",
+  "delivery_371",
+  "delivery_372",
+  "delivery_373",
+  "delivery_374",
+  "delivery_375",
+  "delivery_376",
+  "delivery_377",
+  "delivery_378",
+  "delivery_379",
+  "delivery_380",
+  "delivery_381",
+  "delivery_382",
+  "delivery_383",
+  "delivery_384",
+  "delivery_385",
+  "delivery_386",
+  "delivery_387",
+  "delivery_388",
+  "outcome-report_738",
+  "outcome-report_740",
+  "outcome-report_742",
+  "outcome-report_744",
+  "outcome-report_746",
+  "outcome-report_748",
+  "outcome-report_750",
+  "outcome-report_752",
+  "outcome-report_754",
+  "outcome-report_756",
+  "outcome-report_758",
+  "outcome-report_760",
+  "outcome-report_762",
+  "outcome-report_764",
+  "outcome-report_766",
+  "outcome-report_768",
+  "outcome-report_770",
+  "outcome-report_772",
+  "outcome-report_774",
+  "outcome-report_776",
+  "scope_06",
+  "scope_59",
+  "scope_79",
+  "scope_98",
+  "secondary-report_412",
+  "secondary-report_413",
+  "secondary-report_414",
+  "secondary-report_416",
+  "secondary-report_417",
+  "secondary-report_418",
+  "secondary-report_419",
+  "secondary-report_420",
+  "secondary-report_421",
+  "secondary-report_422",
+  "secondary-report_423",
+  "secondary-report_424",
+  "secondary-report_425",
+  "secondary-report_427",
+  "secondary-report_428",
+  "secondary-report_429",
+  "secondary-report_430",
+  "secondary-report_431",
+  "secondary-report_432",
+  "secondary-report_433"
+ ],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 41.1
+}

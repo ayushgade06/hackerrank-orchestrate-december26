@@ -1,0 +1,929 @@
+{
+ "case_id": "case_251",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "analyze_comparison",
+    "detail": "Review the completed A/B report for retained orders containing a featured Creme Bar",
+    "quote": {
+     "source_id": "question",
+     "text": "Review the A/B report for retained orders containing a featured Creme Bar"
+    }
+   },
+   {
+    "kind": "placement_check",
+    "detail": "Check whether the proposed creative edit can be applied in Northeast before the next flight",
+    "quote": {
+     "source_id": "question",
+     "text": "Can the team apply the proposed creative edit in Northeast before the next flight?"
+    }
+   }
+  ],
+  "named_markets": [
+   "Northeast"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_251",
+   "campaign_id": "campaign_27",
+   "question": "Review the A/B report for retained orders containing a featured Creme Bar. Can the team apply the proposed creative edit in Northeast before the next flight? Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+   "as_of": "2026-05-08",
+   "decision_deadline": "2026-05-12",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_251",
+  "question": "Review the A/B report for retained orders containing a featured Creme Bar. Can the team apply the proposed creative edit in Northeast before the next flight? Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+  "request": {
+   "campaign_id": "campaign_27",
+   "as_of": "2026-05-08",
+   "decision_deadline": "2026-05-12",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "analyze_comparison",
+     "detail": "Review the completed A/B report for retained orders containing a featured Creme Bar"
+    },
+    {
+     "kind": "placement_check",
+     "detail": "Check whether the proposed creative edit can be applied in Northeast before the next flight"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Northeast"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [
+   "ab-test_251"
+  ],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_235",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Shoppers looking for Creme Bars at participating retailers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_687"
+    ],
+    "spend_usd": 596.4,
+    "qualifying_outcomes": 98,
+    "primary": {
+     "value": 6.09,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1430"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.79,
+     "numerator": 40,
+     "denominator": 455,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_784"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 45,
+      "current_numerator": 40,
+      "steps": "floor(10% x 455) = floor(45.50) = 45"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_183",
+    "scope_id": "scope_235",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Shoppers looking for Creme Bars at participating retailers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_688"
+    ],
+    "spend_usd": 596.4,
+    "qualifying_outcomes": 161,
+    "primary": {
+     "value": 3.7,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1432"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.77,
+     "numerator": 35,
+     "denominator": 399,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_785"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 39,
+      "current_numerator": 35,
+      "steps": "floor(10% x 399) = floor(39.90) = 39"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_128",
+    "scope_id": "scope_236",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Midwest",
+     "audience": "Shoppers looking for Creme Bars at participating retailers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_689"
+    ],
+    "spend_usd": 506.94,
+    "qualifying_outcomes": 196,
+    "primary": {
+     "value": 2.59,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1434"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.41,
+     "numerator": 56,
+     "denominator": 595,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_786"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 59,
+      "current_numerator": 56,
+      "steps": "floor(10% x 595) = floor(59.50) = 59"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8147,
+   "output_tokens": 559,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_ab_test",
+     "input": {
+      "comparison_id": "ab-test_251"
+     }
+    },
+    {
+     "name": "get_brief",
+     "input": {}
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9965,
+   "output_tokens": 2537,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_183",
+        "scope_id": "scope_235",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per retained featured-Bar order in Northeast (3.7 USD, confirmed, 161 outcomes); secondary substitution rate 8.77% is confirmed and within the 10% limit. Fund within the scope cap.",
+        "source_ids": [
+         "outcome-report_1432",
+         "secondary-report_785",
+         "ab-test_251"
+        ]
+       },
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_235",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and meets the 10% limit (8.79%), but cost per outcome is 6.09 USD, about 65% higher than ad_183 in the same scope and audience; the shared Northeast scope cap is better used on ad_183.",
+        "source_ids": [
+         "outcome-report_1430",
+         "secondary-report_784",
+         "ab-test_251"
+        ]
+       },
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_236",
+        "fund": false,
+        "priority": null,
+        "reason": "Midwest scope is ineligible for this request (headroom 0), so it receives no funding regardless of its 2.59 USD cost per outcome.",
+        "source_ids": [
+         "outcome-report_1434",
+         "secondary-report_786"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_183",
+        "element": "opening line of ad copy",
+        "proposed_change": "Keep the added opening line 'Look for the Affogato Creme Bar in your retailer's current stock.' ahead of the original 'Pick up an Affogato HERSHEY'S Creme Bar on your next grocery order.' copy, and use this version as the Northeast creative.",
+        "reference": "ad_183 copy: 'Look for the Affogato Creme Bar in your retailer's current stock.' followed by the original body line",
+        "reason": "In the isolated A/B test (only the opening line differed), this arm reached 3.70 USD per retained featured-Bar order versus 6.09 USD for the control, and both arms met the 10% substitution limit. The edit has already delivered in Northeast under ad_183, so it can be used there in the next flight; no separate schedule was provided to confirm the flight date.",
+        "source_id": "ab-test_251"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_251",
+        "arms": [
+         "arm_01 control: ad_127",
+         "arm_02 opening line: ad_183"
+        ],
+        "varied": [
+         "opening line"
+        ],
+        "held_fixed": [
+         "audience eligibility",
+         "platform and placement",
+         "delivery dates",
+         "media asset",
+         "offer",
+         "original body copy",
+         "CTA label",
+         "total arm spend"
+        ],
+        "finding": "Isolated test. Control (ad_127) 6.09 USD per retained featured-Bar order, 98 outcomes, substitution 8.79% (confirmed, meets limit). Opening-line arm (ad_183) 3.70 USD, 161 outcomes, substitution 8.77% (confirmed, meets limit). Credit the opening line for the lower cost per outcome; both arms qualify on the secondary limit.",
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "ab-test_251",
+        "detail": "Isolated opening-line comparison; arm_02 (ad_183) has lower cost per retained featured-Bar order and both arms meet the substitution limit."
+       },
+       {
+        "source_id": "outcome-report_1432",
+        "detail": "ad_183 Northeast primary: 3.70 USD cost per outcome, confirmed, 161 outcomes."
+       },
+       {
+        "source_id": "secondary-report_785",
+        "detail": "ad_183 Northeast substitution 35/399 = 8.77%, confirmed, meets the 10% limit."
+       },
+       {
+        "source_id": "outcome-report_1430",
+        "detail": "ad_127 Northeast primary: 6.09 USD, confirmed, 98 outcomes."
+       },
+       {
+        "source_id": "secondary-report_784",
+        "detail": "ad_127 Northeast substitution 40/455 = 8.79%, confirmed, meets the limit."
+       },
+       {
+        "source_id": "outcome-report_1434",
+        "detail": "ad_128 Midwest primary: 2.59 USD, but scope is ineligible."
+       },
+       {
+        "source_id": "dataset/campaign_briefs/hersheys.md",
+        "detail": "Brief: primary is cost per retained order containing a Creme Bar; Northeast and Midwest are the eligible markets; decision deadline before next retailer promotion."
+       }
+      ],
+      "rationale": "The objective is lowest cost per retained featured-Bar order, with substitution at or below 10%. In Northeast (scope_235), ad_183 is the only pair worth funding: it has the lower confirmed cost per outcome (3.70 vs 6.09 USD) and meets the substitution limit, so it takes the scope's budget up to its 160 USD cap. ad_127 qualifies but is more expensive per outcome and shares the same scope cap, so it is not funded. The Midwest pair ad_128 is ineligible and gets nothing. The opening-line edit is credited because the comparison is isolated, and the edited copy already ran in Northeast under ad_183, so it can be used there; no flight schedule was provided to confirm timing."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 12616,
+   "output_tokens": 1851,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_183",
+        "scope_id": "scope_235",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per retained featured-Bar order in Northeast (3.7 USD, confirmed, 161 outcomes); secondary substitution rate 8.77% is confirmed and within the 10% limit. Fund within the scope cap.",
+        "source_ids": [
+         "outcome-report_1432",
+         "secondary-report_785",
+         "ab-test_251"
+        ]
+       },
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_235",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and meets the 10% limit (8.79%), but cost per outcome is 6.09 USD, about 65% higher than ad_183 in the same scope and audience; the shared Northeast scope cap is better used on ad_183.",
+        "source_ids": [
+         "outcome-report_1430",
+         "secondary-report_784",
+         "ab-test_251"
+        ]
+       },
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_236",
+        "fund": false,
+        "priority": null,
+        "reason": "Midwest scope is ineligible for this request (headroom 0), so it receives no funding regardless of its 2.59 USD cost per outcome.",
+        "source_ids": [
+         "outcome-report_1434",
+         "secondary-report_786"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_183",
+        "element": "opening line of ad copy",
+        "proposed_change": "Keep the added opening line 'Look for the Affogato Creme Bar in your retailer's current stock.' ahead of the original 'Pick up an Affogato HERSHEY'S Creme Bar on your next grocery order.' copy, and use this version as the Northeast creative.",
+        "reference": "ad_183 copy: 'Look for the Affogato Creme Bar in your retailer's current stock.' followed by the original body line",
+        "reason": "In the isolated A/B test (only the opening line differed), this arm reached 3.70 USD per retained featured-Bar order versus 6.09 USD for the control, and both arms met the 10% substitution limit. The edit has already delivered in Northeast under ad_183, so it can be used there in the next flight; no separate schedule was provided to confirm the flight date.",
+        "source_id": "ab-test_251"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_251",
+        "arms": [
+         "arm_01 control: ad_127",
+         "arm_02 opening line: ad_183"
+        ],
+        "varied": [
+         "opening line"
+        ],
+        "held_fixed": [
+         "audience eligibility",
+         "platform and placement",
+         "delivery dates",
+         "media asset",
+         "offer",
+         "original body copy",
+         "CTA label",
+         "total arm spend"
+        ],
+        "finding": "Isolated test. Control (ad_127) 6.09 USD per retained featured-Bar order, 98 outcomes, substitution 8.79% (confirmed, meets limit). Opening-line arm (ad_183) 3.70 USD, 161 outcomes, substitution 8.77% (confirmed, meets limit). Credit the opening line for the lower cost per outcome; both arms qualify on the secondary limit.",
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "ab-test_251",
+        "detail": "Isolated opening-line comparison; arm_02 (ad_183) has lower cost per retained featured-Bar order and both arms meet the substitution limit."
+       },
+       {
+        "source_id": "outcome-report_1432",
+        "detail": "ad_183 Northeast primary: 3.70 USD cost per outcome, confirmed, 161 outcomes."
+       },
+       {
+        "source_id": "secondary-report_785",
+        "detail": "ad_183 Northeast substitution 35/399 = 8.77%, confirmed, meets the 10% limit."
+       },
+       {
+        "source_id": "outcome-report_1430",
+        "detail": "ad_127 Northeast primary: 6.09 USD, confirmed, 98 outcomes."
+       },
+       {
+        "source_id": "secondary-report_784",
+        "detail": "ad_127 Northeast substitution 40/455 = 8.79%, confirmed, meets the limit."
+       },
+       {
+        "source_id": "outcome-report_1434",
+        "detail": "ad_128 Midwest primary: 2.59 USD, but scope is ineligible."
+       },
+       {
+        "source_id": "dataset/campaign_briefs/hersheys.md",
+        "detail": "Brief: primary is cost per retained order containing a Creme Bar; Northeast and Midwest are the eligible markets; decision deadline before next retailer promotion."
+       }
+      ],
+      "rationale": "The objective is lowest cost per retained featured-Bar order, with substitution at or below 10%. In Northeast (scope_235), ad_183 is the only pair funded: it has the lower confirmed cost per outcome (3.70 vs 6.09 USD) and meets the substitution limit, so it takes the scope's budget up to its cap. ad_127 also qualifies but costs more per outcome and shares the same scope cap, so it is not funded, and the Midwest pair ad_128 is ineligible. The opening-line edit is credited because the comparison is isolated, and the edited copy already ran in Northeast under ad_183, so it can be used there."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_ab_test",
+  "get_brief",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_183",
+      "scope_id": "scope_235",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per retained featured-Bar order in Northeast (3.7 USD, confirmed, 161 outcomes); secondary substitution rate 8.77% is confirmed and within the 10% limit. Fund within the scope cap.",
+      "source_ids": [
+       "outcome-report_1432",
+       "secondary-report_785",
+       "ab-test_251"
+      ]
+     },
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_235",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and meets the 10% limit (8.79%), but cost per outcome is 6.09 USD, about 65% higher than ad_183 in the same scope and audience; the shared Northeast scope cap is better used on ad_183.",
+      "source_ids": [
+       "outcome-report_1430",
+       "secondary-report_784",
+       "ab-test_251"
+      ]
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_236",
+      "fund": false,
+      "priority": null,
+      "reason": "Midwest scope is ineligible for this request (headroom 0), so it receives no funding regardless of its 2.59 USD cost per outcome.",
+      "source_ids": [
+       "outcome-report_1434",
+       "secondary-report_786"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_183",
+      "element": "opening line of ad copy",
+      "proposed_change": "Keep the added opening line 'Look for the Affogato Creme Bar in your retailer's current stock.' ahead of the original 'Pick up an Affogato HERSHEY'S Creme Bar on your next grocery order.' copy, and use this version as the Northeast creative.",
+      "reference": "ad_183 copy: 'Look for the Affogato Creme Bar in your retailer's current stock.' followed by the original body line",
+      "reason": "In the isolated A/B test (only the opening line differed), this arm reached 3.70 USD per retained featured-Bar order versus 6.09 USD for the control, and both arms met the 10% substitution limit. The edit has already delivered in Northeast under ad_183, so it can be used there in the next flight; no separate schedule was provided to confirm the flight date.",
+      "source_id": "ab-test_251"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_251",
+      "arms": [
+       "arm_01 control: ad_127",
+       "arm_02 opening line: ad_183"
+      ],
+      "varied": [
+       "opening line"
+      ],
+      "held_fixed": [
+       "audience eligibility",
+       "platform and placement",
+       "delivery dates",
+       "media asset",
+       "offer",
+       "original body copy",
+       "CTA label",
+       "total arm spend"
+      ],
+      "finding": "Isolated test. Control (ad_127) 6.09 USD per retained featured-Bar order, 98 outcomes, substitution 8.79% (confirmed, meets limit). Opening-line arm (ad_183) 3.70 USD, 161 outcomes, substitution 8.77% (confirmed, meets limit). Credit the opening line for the lower cost per outcome; both arms qualify on the secondary limit.",
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "ab-test_251",
+      "detail": "Isolated opening-line comparison; arm_02 (ad_183) has lower cost per retained featured-Bar order and both arms meet the substitution limit."
+     },
+     {
+      "source_id": "outcome-report_1432",
+      "detail": "ad_183 Northeast primary: 3.70 USD cost per outcome, confirmed, 161 outcomes."
+     },
+     {
+      "source_id": "secondary-report_785",
+      "detail": "ad_183 Northeast substitution 35/399 = 8.77%, confirmed, meets the 10% limit."
+     },
+     {
+      "source_id": "outcome-report_1430",
+      "detail": "ad_127 Northeast primary: 6.09 USD, confirmed, 98 outcomes."
+     },
+     {
+      "source_id": "secondary-report_784",
+      "detail": "ad_127 Northeast substitution 40/455 = 8.79%, confirmed, meets the limit."
+     },
+     {
+      "source_id": "outcome-report_1434",
+      "detail": "ad_128 Midwest primary: 2.59 USD, but scope is ineligible."
+     },
+     {
+      "source_id": "dataset/campaign_briefs/hersheys.md",
+      "detail": "Brief: primary is cost per retained order containing a Creme Bar; Northeast and Midwest are the eligible markets; decision deadline before next retailer promotion."
+     }
+    ],
+    "rationale": "The objective is lowest cost per retained featured-Bar order, with substitution at or below 10%. In Northeast (scope_235), ad_183 is the only pair worth funding: it has the lower confirmed cost per outcome (3.70 vs 6.09 USD) and meets the substitution limit, so it takes the scope's budget up to its 160 USD cap. ad_127 qualifies but is more expensive per outcome and shares the same scope cap, so it is not funded. The Midwest pair ad_128 is ineligible and gets nothing. The opening-line edit is credited because the comparison is isolated, and the edited copy already ran in Northeast under ad_183, so it can be used there; no flight schedule was provided to confirm timing."
+   },
+   "errors": [
+    "rationale has 5 sentences; write 2-4 plain sentences"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_183",
+      "scope_id": "scope_235",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per retained featured-Bar order in Northeast (3.7 USD, confirmed, 161 outcomes); secondary substitution rate 8.77% is confirmed and within the 10% limit. Fund within the scope cap.",
+      "source_ids": [
+       "outcome-report_1432",
+       "secondary-report_785",
+       "ab-test_251"
+      ]
+     },
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_235",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and meets the 10% limit (8.79%), but cost per outcome is 6.09 USD, about 65% higher than ad_183 in the same scope and audience; the shared Northeast scope cap is better used on ad_183.",
+      "source_ids": [
+       "outcome-report_1430",
+       "secondary-report_784",
+       "ab-test_251"
+      ]
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_236",
+      "fund": false,
+      "priority": null,
+      "reason": "Midwest scope is ineligible for this request (headroom 0), so it receives no funding regardless of its 2.59 USD cost per outcome.",
+      "source_ids": [
+       "outcome-report_1434",
+       "secondary-report_786"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_183",
+      "element": "opening line of ad copy",
+      "proposed_change": "Keep the added opening line 'Look for the Affogato Creme Bar in your retailer's current stock.' ahead of the original 'Pick up an Affogato HERSHEY'S Creme Bar on your next grocery order.' copy, and use this version as the Northeast creative.",
+      "reference": "ad_183 copy: 'Look for the Affogato Creme Bar in your retailer's current stock.' followed by the original body line",
+      "reason": "In the isolated A/B test (only the opening line differed), this arm reached 3.70 USD per retained featured-Bar order versus 6.09 USD for the control, and both arms met the 10% substitution limit. The edit has already delivered in Northeast under ad_183, so it can be used there in the next flight; no separate schedule was provided to confirm the flight date.",
+      "source_id": "ab-test_251"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_251",
+      "arms": [
+       "arm_01 control: ad_127",
+       "arm_02 opening line: ad_183"
+      ],
+      "varied": [
+       "opening line"
+      ],
+      "held_fixed": [
+       "audience eligibility",
+       "platform and placement",
+       "delivery dates",
+       "media asset",
+       "offer",
+       "original body copy",
+       "CTA label",
+       "total arm spend"
+      ],
+      "finding": "Isolated test. Control (ad_127) 6.09 USD per retained featured-Bar order, 98 outcomes, substitution 8.79% (confirmed, meets limit). Opening-line arm (ad_183) 3.70 USD, 161 outcomes, substitution 8.77% (confirmed, meets limit). Credit the opening line for the lower cost per outcome; both arms qualify on the secondary limit.",
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "ab-test_251",
+      "detail": "Isolated opening-line comparison; arm_02 (ad_183) has lower cost per retained featured-Bar order and both arms meet the substitution limit."
+     },
+     {
+      "source_id": "outcome-report_1432",
+      "detail": "ad_183 Northeast primary: 3.70 USD cost per outcome, confirmed, 161 outcomes."
+     },
+     {
+      "source_id": "secondary-report_785",
+      "detail": "ad_183 Northeast substitution 35/399 = 8.77%, confirmed, meets the 10% limit."
+     },
+     {
+      "source_id": "outcome-report_1430",
+      "detail": "ad_127 Northeast primary: 6.09 USD, confirmed, 98 outcomes."
+     },
+     {
+      "source_id": "secondary-report_784",
+      "detail": "ad_127 Northeast substitution 40/455 = 8.79%, confirmed, meets the limit."
+     },
+     {
+      "source_id": "outcome-report_1434",
+      "detail": "ad_128 Midwest primary: 2.59 USD, but scope is ineligible."
+     },
+     {
+      "source_id": "dataset/campaign_briefs/hersheys.md",
+      "detail": "Brief: primary is cost per retained order containing a Creme Bar; Northeast and Midwest are the eligible markets; decision deadline before next retailer promotion."
+     }
+    ],
+    "rationale": "The objective is lowest cost per retained featured-Bar order, with substitution at or below 10%. In Northeast (scope_235), ad_183 is the only pair funded: it has the lower confirmed cost per outcome (3.70 vs 6.09 USD) and meets the substitution limit, so it takes the scope's budget up to its cap. ad_127 also qualifies but costs more per outcome and shares the same scope cap, so it is not funded, and the Midwest pair ad_128 is ineligible. The opening-line edit is credited because the comparison is isolated, and the edited copy already ran in Northeast under ad_183, so it can be used there."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 12616,
+ "plan": {
+  "case_id": "case_251",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_183",
+    "scope": {
+     "scope_id": "scope_235"
+    },
+    "allocation_usd": 160
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_235"
+    },
+    "spend_usd": 596.4,
+    "qualifying_outcomes": 98,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.09,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 8.79,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_183",
+    "scope": {
+     "scope_id": "scope_235"
+    },
+    "spend_usd": 596.4,
+    "qualifying_outcomes": 161,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.7,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 8.77,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_183",
+    "element": "opening line of ad copy",
+    "proposed_change": "Keep the added opening line 'Look for the Affogato Creme Bar in your retailer's current stock.' ahead of the original 'Pick up an Affogato HERSHEY'S Creme Bar on your next grocery order.' copy, and use this version as the Northeast creative.",
+    "reference": "ad_183 copy: 'Look for the Affogato Creme Bar in your retailer's current stock.' followed by the original body line",
+    "reason": "In the isolated A/B test (only the opening line differed), this arm reached 3.70 USD per retained featured-Bar order versus 6.09 USD for the control, and both arms met the 10% substitution limit. The edit has already delivered in Northeast under ad_183, so it can be used there in the next flight; no separate schedule was provided to confirm the flight date.",
+    "source_id": "ab-test_251"
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_251",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "opening line"
+    ],
+    "held_fixed": [
+     "audience eligibility",
+     "platform and placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ],
+    "finding": "Isolated test. Control (ad_127) 6.09 USD per retained featured-Bar order, 98 outcomes, substitution 8.79% (confirmed, meets limit). Opening-line arm (ad_183) 3.70 USD, 161 outcomes, substitution 8.77% (confirmed, meets limit). Credit the opening line for the lower cost per outcome; both arms qualify on the secondary limit.",
+    "decision_rule": null,
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "ab-test_251",
+    "detail": "Isolated opening-line comparison; arm_02 (ad_183) has lower cost per retained featured-Bar order and both arms meet the substitution limit."
+   },
+   {
+    "source_id": "outcome-report_1432",
+    "detail": "ad_183 Northeast primary: 3.70 USD cost per outcome, confirmed, 161 outcomes."
+   },
+   {
+    "source_id": "secondary-report_785",
+    "detail": "ad_183 Northeast substitution 35/399 = 8.77%, confirmed, meets the 10% limit."
+   },
+   {
+    "source_id": "outcome-report_1430",
+    "detail": "ad_127 Northeast primary: 6.09 USD, confirmed, 98 outcomes."
+   },
+   {
+    "source_id": "secondary-report_784",
+    "detail": "ad_127 Northeast substitution 40/455 = 8.79%, confirmed, meets the limit."
+   },
+   {
+    "source_id": "outcome-report_1434",
+    "detail": "ad_128 Midwest primary: 2.59 USD, but scope is ineligible."
+   },
+   {
+    "source_id": "dataset/campaign_briefs/hersheys.md",
+    "detail": "Brief: primary is cost per retained order containing a Creme Bar; Northeast and Midwest are the eligible markets; decision deadline before next retailer promotion."
+   }
+  ],
+  "rationale": "The objective is lowest cost per retained featured-Bar order, with substitution at or below 10%. In Northeast (scope_235), ad_183 is the only pair funded: it has the lower confirmed cost per outcome (3.70 vs 6.09 USD) and meets the substitution limit, so it takes the scope's budget up to its cap. ad_127 also qualifies but costs more per outcome and shares the same scope cap, so it is not funded, and the Midwest pair ad_128 is ineligible. The opening-line edit is credited because the comparison is isolated, and the edited copy already ran in Northeast under ad_183, so it can be used there.",
+  "fallback_used": false
+ },
+ "tool_call_count": 2,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ab-test_251",
+  "ad_127",
+  "ad_128",
+  "ad_183",
+  "case_251",
+  "dataset/campaign_briefs/hersheys.md",
+  "delivery_687",
+  "delivery_688",
+  "delivery_689",
+  "outcome-report_1430",
+  "outcome-report_1432",
+  "outcome-report_1434",
+  "scope_235",
+  "scope_236",
+  "secondary-report_784",
+  "secondary-report_785",
+  "secondary-report_786"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 25.0
+}

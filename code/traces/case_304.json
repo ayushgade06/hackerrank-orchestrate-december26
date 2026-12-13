@@ -1,0 +1,934 @@
+{
+ "case_id": "case_304",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Placement approval requires the shipped creative to use QuietComfort Coastal Collection headphones creative."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Identify which existing ad can be funded under the placement review",
+    "quote": {
+     "source_id": "question",
+     "text": "Which existing ad can we fund under the placement review"
+    }
+   },
+   {
+    "kind": "creative_brief",
+    "detail": "Specify what the ad should keep visible",
+    "quote": {
+     "source_id": "question",
+     "text": "what exactly should we keep visible?"
+    }
+   },
+   {
+    "kind": "creative_brief",
+    "detail": "Test whether putting actual SKU availability before the collection message helps",
+    "quote": {
+     "source_id": "question",
+     "text": "Would putting actual sku availability before the collection message help?"
+    }
+   },
+   {
+    "kind": "placement_check",
+    "detail": "Confirm the shipped creative uses QuietComfort Coastal Collection headphones creative to meet placement approval",
+    "quote": {
+     "source_id": "question",
+     "text": "Placement approval requires the shipped creative to use QuietComfort Coastal Collection headphones creative."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_304",
+   "campaign_id": "campaign_26",
+   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would putting actual sku availability before the collection message help? Placement approval requires the shipped creative to use QuietComfort Coastal Collection headphones creative. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+   "as_of": "2026-06-19",
+   "decision_deadline": "2026-06-22",
+   "budget_usd": 155.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "outcome_value_usd": 42.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_304",
+  "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would putting actual sku availability before the collection message help? Placement approval requires the shipped creative to use QuietComfort Coastal Collection headphones creative. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "request": {
+   "campaign_id": "campaign_26",
+   "as_of": "2026-06-19",
+   "decision_deadline": "2026-06-22",
+   "budget_usd": 155.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "outcome_value_usd": 42.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Identify which existing ad can be funded under the placement review"
+    },
+    {
+     "kind": "creative_brief",
+     "detail": "Specify what the ad should keep visible"
+    },
+    {
+     "kind": "creative_brief",
+     "detail": "Test whether putting actual SKU availability before the collection message helps"
+    },
+    {
+     "kind": "placement_check",
+     "detail": "Confirm the shipped creative uses QuietComfort Coastal Collection headphones creative to meet placement approval"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Placement approval requires the shipped creative to use QuietComfort Coastal Collection headphones creative."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_1227",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "People checking delivery for limited-edition Bose headphones and earbuds",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "55+"
+    },
+    "delivery_ids": [
+     "delivery_2163"
+    ],
+    "spend_usd": 395.22,
+    "qualifying_outcomes": 84,
+    "primary": {
+     "value": 3132.78,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4544"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.0,
+     "numerator": 18,
+     "denominator": 360,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2203"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 28,
+      "current_numerator": 18,
+      "steps": "floor(8% x 360) = floor(28.80) = 28"
+     }
+    },
+    "value_per_dollar": 7.93,
+    "caps": {
+     "headroom_usd": 155.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 155.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_124",
+    "scope_id": "scope_1227",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "People checking delivery for limited-edition Bose headphones and earbuds",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "55+"
+    },
+    "delivery_ids": [
+     "delivery_2164"
+    ],
+    "spend_usd": 395.22,
+    "qualifying_outcomes": 84,
+    "primary": {
+     "value": 3132.78,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4546"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.84,
+     "numerator": 15,
+     "denominator": 310,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2204"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 24,
+      "current_numerator": 15,
+      "steps": "floor(8% x 310) = floor(24.80) = 24"
+     }
+    },
+    "value_per_dollar": 7.93,
+    "caps": {
+     "headroom_usd": 155.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 155.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_126",
+    "scope_id": "scope_1228",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Massachusetts",
+     "audience": "People checking delivery for limited-edition Bose headphones and earbuds",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "55+"
+    },
+    "delivery_ids": [
+     "delivery_2165"
+    ],
+    "spend_usd": 426.72,
+    "qualifying_outcomes": 120,
+    "primary": {
+     "value": 4613.28,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4548"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.65,
+     "numerator": 42,
+     "denominator": 744,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2205"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 59,
+      "current_numerator": 42,
+      "steps": "floor(8% x 744) = floor(59.52) = 59"
+     }
+    },
+    "value_per_dollar": 10.81,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8288,
+   "output_tokens": 455,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_brief",
+     "input": {}
+    },
+    {
+     "name": "inspect_creative",
+     "input": {
+      "ad_id": "ad_123"
+     }
+    },
+    {
+     "name": "inspect_creative",
+     "input": {
+      "ad_id": "ad_124"
+     }
+    },
+    {
+     "name": "get_ad",
+     "input": {
+      "ad_id": "ad_123"
+     }
+    },
+    {
+     "name": "get_ad",
+     "input": {
+      "ad_id": "ad_124"
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 11148,
+   "output_tokens": 576,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_video_segments",
+     "input": {
+      "delivery_id": "delivery_2164"
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 11761,
+   "output_tokens": 1939,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_124",
+        "scope_id": "scope_1227",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only ad that passes the placement check: video shows QuietComfort Headphones in the Coastal Limited-Edition Collection. Secondary return rate 4.84% (15/310) is confirmed and within the 8% limit; it has the highest net value per dollar among eligible pairs and fills the scope cap.",
+        "source_ids": [
+         "outcome-report_4546",
+         "secondary-report_2204",
+         "delivery_2164"
+        ]
+       },
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_1227",
+        "fund": false,
+        "priority": null,
+        "reason": "Fails placement approval: the creative features Bose Sport Open Earbuds, not QuietComfort Coastal Collection headphones. It passes the 8% return limit (5.0%) but cannot be shipped under the review.",
+        "source_ids": [
+         "secondary-report_2203",
+         "outcome-report_4544"
+        ]
+       },
+       {
+        "ad_id": "ad_126",
+        "scope_id": "scope_1228",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Massachusetts, Android); it receives no money regardless of its results.",
+        "source_ids": [
+         "delivery_2165"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_124",
+        "element": "Opening frame and collection line",
+        "proposed_change": "Keep the QuietComfort Coastal headphones product shot as the opening frame. Keep the 'COASTAL LIMITED-EDITION COLLECTION' line and the 'Check availability' CTA visible. Test moving a stock or availability line ahead of the collection message in a variant.",
+        "reference": "Opening scene 00:00-00:01: product shot with 'COASTAL LIMITED-EDITION COLLECTION' text; 'QuietComfort' overlay at 00:06.0; CTA copy 'Check availability'.",
+        "reason": "The placement approval requires the QuietComfort Coastal headphones creative, and ad_124 is the only compliant ad. Its opening already shows the product, so the availability line should be tested as an addition, not a replacement for the product shot.",
+        "source_id": "delivery_2164"
+       },
+       {
+        "ad_variant_id": "ad_123",
+        "element": "Product and headline",
+        "proposed_change": "Do not ship as the placement creative. It shows Bose Sport Open Earbuds, not QuietComfort Coastal headphones.",
+        "reference": "On-screen text 'Sport Open Earbuds' and ad copy 'Check availability for Bose Sport Open Earbuds in the Coastal Collection.'",
+        "reason": "Wrong product for the approved placement, even though its availability-led copy is the closest existing example of availability-first messaging.",
+        "source_id": "ad_123"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current ad_124 (collection line first)",
+         "availability line before collection message"
+        ],
+        "varied": [
+         "order of the availability line and the collection message in the opening frames"
+        ],
+        "held_fixed": [
+         "QuietComfort Coastal headphones product shot",
+         "audience",
+         "placement",
+         "offer",
+         "CTA",
+         "spend per arm"
+        ],
+        "decision_rule": "Switch to the availability-first version if cost per retained eligible Coastal Collection order falls, and the coastal_collection_return_rate stays at or below 8%.",
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_4546",
+        "detail": "ad_124 primary value on scope_1227, confirmed"
+       },
+       {
+        "source_id": "secondary-report_2204",
+        "detail": "ad_124 return rate 4.84% (15/310), confirmed, meets the 8% limit"
+       },
+       {
+        "source_id": "dataset/campaign_briefs/bose.md",
+        "detail": "Brief: sell Coastal Collection in NY and MA, net contribution after returns; decision deadline within three days of cutoff"
+       }
+      ],
+      "rationale": "Fund ad_124 in scope_1227 (New York). It is the only ad whose shipped creative shows QuietComfort Coastal headphones, so it is the only one that clears placement approval. It also has a confirmed return rate of 4.84%, under the 8% limit, and the best net value per dollar among eligible pairs. Ad_123 is not funded because it shows Sport Open Earbuds and fails placement, and ad_126 is ineligible. Availability-first messaging is untested: the proposed split test on ad_124 should decide it, and the rest of the $155 scope cap stays unallocated until that result is in."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 13762,
+   "output_tokens": 1653,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_124",
+        "scope_id": "scope_1227",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only ad that passes the placement check: video shows QuietComfort Headphones in the Coastal Limited-Edition Collection. Secondary return rate 4.84% (15/310) is confirmed and within the 8% limit; it has the highest net value per dollar among eligible pairs and fills the scope cap.",
+        "source_ids": [
+         "outcome-report_4546",
+         "secondary-report_2204",
+         "delivery_2164"
+        ]
+       },
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_1227",
+        "fund": false,
+        "priority": null,
+        "reason": "Fails placement approval: the creative features Bose Sport Open Earbuds, not QuietComfort Coastal Collection headphones. It passes the 8% return limit (5.0%) but cannot be shipped under the review.",
+        "source_ids": [
+         "secondary-report_2203",
+         "outcome-report_4544"
+        ]
+       },
+       {
+        "ad_id": "ad_126",
+        "scope_id": "scope_1228",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Massachusetts, Android); it receives no money regardless of its results.",
+        "source_ids": [
+         "delivery_2165"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_124",
+        "element": "Opening frame and collection line",
+        "proposed_change": "Keep the QuietComfort Coastal headphones product shot as the opening frame. Keep the 'COASTAL LIMITED-EDITION COLLECTION' line and the 'Check availability' CTA visible. Test moving a stock or availability line ahead of the collection message in a variant.",
+        "reference": "Opening scene 00:00-00:01: product shot with 'COASTAL LIMITED-EDITION COLLECTION' text; 'QuietComfort' overlay at 00:06.0; CTA copy 'Check availability'.",
+        "reason": "The placement approval requires the QuietComfort Coastal headphones creative, and ad_124 is the only compliant ad. Its opening already shows the product, so the availability line should be tested as an addition, not a replacement for the product shot.",
+        "source_id": "delivery_2164"
+       },
+       {
+        "ad_variant_id": "ad_123",
+        "element": "Product and headline",
+        "proposed_change": "Do not ship as the placement creative. It shows Bose Sport Open Earbuds, not QuietComfort Coastal headphones.",
+        "reference": "On-screen text 'Sport Open Earbuds' and ad copy 'Check availability for Bose Sport Open Earbuds in the Coastal Collection.'",
+        "reason": "Wrong product for the approved placement, even though its availability-led copy is the closest existing example of availability-first messaging.",
+        "source_id": "ad_123"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current ad_124 (collection line first)",
+         "availability line before collection message"
+        ],
+        "varied": [
+         "order of the availability line and the collection message in the opening frames"
+        ],
+        "held_fixed": [
+         "QuietComfort Coastal headphones product shot",
+         "audience",
+         "placement",
+         "offer",
+         "CTA",
+         "spend per arm"
+        ],
+        "decision_rule": "Switch to the availability-first version if cost per retained eligible Coastal Collection order falls, and the coastal_collection_return_rate stays at or below 8%.",
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_4546",
+        "detail": "ad_124 primary value on scope_1227, confirmed"
+       },
+       {
+        "source_id": "secondary-report_2204",
+        "detail": "ad_124 return rate 4.84% (15/310), confirmed, meets the 8% limit"
+       },
+       {
+        "source_id": "dataset/campaign_briefs/bose.md",
+        "detail": "Brief: sell Coastal Collection in NY and MA, net contribution after returns; decision deadline within three days of cutoff"
+       }
+      ],
+      "rationale": "Fund ad_124 in scope_1227 (New York), the only ad whose shipped creative shows QuietComfort Coastal headphones and so the only one that clears placement approval. Its confirmed return rate of 4.84% is under the 8% limit, and it has the best net value per dollar among eligible pairs. Ad_123 is not funded because it shows Sport Open Earbuds and fails placement, and ad_126 is ineligible. Availability-first messaging is untested, so the proposed split test on ad_124 should decide it before any more of the $155 scope cap is committed."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_brief",
+  "inspect_creative",
+  "inspect_creative",
+  "get_ad",
+  "get_ad",
+  "get_video_segments",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_124",
+      "scope_id": "scope_1227",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only ad that passes the placement check: video shows QuietComfort Headphones in the Coastal Limited-Edition Collection. Secondary return rate 4.84% (15/310) is confirmed and within the 8% limit; it has the highest net value per dollar among eligible pairs and fills the scope cap.",
+      "source_ids": [
+       "outcome-report_4546",
+       "secondary-report_2204",
+       "delivery_2164"
+      ]
+     },
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_1227",
+      "fund": false,
+      "priority": null,
+      "reason": "Fails placement approval: the creative features Bose Sport Open Earbuds, not QuietComfort Coastal Collection headphones. It passes the 8% return limit (5.0%) but cannot be shipped under the review.",
+      "source_ids": [
+       "secondary-report_2203",
+       "outcome-report_4544"
+      ]
+     },
+     {
+      "ad_id": "ad_126",
+      "scope_id": "scope_1228",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Massachusetts, Android); it receives no money regardless of its results.",
+      "source_ids": [
+       "delivery_2165"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_124",
+      "element": "Opening frame and collection line",
+      "proposed_change": "Keep the QuietComfort Coastal headphones product shot as the opening frame. Keep the 'COASTAL LIMITED-EDITION COLLECTION' line and the 'Check availability' CTA visible. Test moving a stock or availability line ahead of the collection message in a variant.",
+      "reference": "Opening scene 00:00-00:01: product shot with 'COASTAL LIMITED-EDITION COLLECTION' text; 'QuietComfort' overlay at 00:06.0; CTA copy 'Check availability'.",
+      "reason": "The placement approval requires the QuietComfort Coastal headphones creative, and ad_124 is the only compliant ad. Its opening already shows the product, so the availability line should be tested as an addition, not a replacement for the product shot.",
+      "source_id": "delivery_2164"
+     },
+     {
+      "ad_variant_id": "ad_123",
+      "element": "Product and headline",
+      "proposed_change": "Do not ship as the placement creative. It shows Bose Sport Open Earbuds, not QuietComfort Coastal headphones.",
+      "reference": "On-screen text 'Sport Open Earbuds' and ad copy 'Check availability for Bose Sport Open Earbuds in the Coastal Collection.'",
+      "reason": "Wrong product for the approved placement, even though its availability-led copy is the closest existing example of availability-first messaging.",
+      "source_id": "ad_123"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "current ad_124 (collection line first)",
+       "availability line before collection message"
+      ],
+      "varied": [
+       "order of the availability line and the collection message in the opening frames"
+      ],
+      "held_fixed": [
+       "QuietComfort Coastal headphones product shot",
+       "audience",
+       "placement",
+       "offer",
+       "CTA",
+       "spend per arm"
+      ],
+      "finding": null,
+      "decision_rule": "Switch to the availability-first version if cost per retained eligible Coastal Collection order falls, and the coastal_collection_return_rate stays at or below 8%.",
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_4546",
+      "detail": "ad_124 primary value on scope_1227, confirmed"
+     },
+     {
+      "source_id": "secondary-report_2204",
+      "detail": "ad_124 return rate 4.84% (15/310), confirmed, meets the 8% limit"
+     },
+     {
+      "source_id": "dataset/campaign_briefs/bose.md",
+      "detail": "Brief: sell Coastal Collection in NY and MA, net contribution after returns; decision deadline within three days of cutoff"
+     }
+    ],
+    "rationale": "Fund ad_124 in scope_1227 (New York). It is the only ad whose shipped creative shows QuietComfort Coastal headphones, so it is the only one that clears placement approval. It also has a confirmed return rate of 4.84%, under the 8% limit, and the best net value per dollar among eligible pairs. Ad_123 is not funded because it shows Sport Open Earbuds and fails placement, and ad_126 is ineligible. Availability-first messaging is untested: the proposed split test on ad_124 should decide it, and the rest of the $155 scope cap stays unallocated until that result is in."
+   },
+   "errors": [
+    "rationale has 5 sentences; write 2-4 plain sentences"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_124",
+      "scope_id": "scope_1227",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only ad that passes the placement check: video shows QuietComfort Headphones in the Coastal Limited-Edition Collection. Secondary return rate 4.84% (15/310) is confirmed and within the 8% limit; it has the highest net value per dollar among eligible pairs and fills the scope cap.",
+      "source_ids": [
+       "outcome-report_4546",
+       "secondary-report_2204",
+       "delivery_2164"
+      ]
+     },
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_1227",
+      "fund": false,
+      "priority": null,
+      "reason": "Fails placement approval: the creative features Bose Sport Open Earbuds, not QuietComfort Coastal Collection headphones. It passes the 8% return limit (5.0%) but cannot be shipped under the review.",
+      "source_ids": [
+       "secondary-report_2203",
+       "outcome-report_4544"
+      ]
+     },
+     {
+      "ad_id": "ad_126",
+      "scope_id": "scope_1228",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Massachusetts, Android); it receives no money regardless of its results.",
+      "source_ids": [
+       "delivery_2165"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_124",
+      "element": "Opening frame and collection line",
+      "proposed_change": "Keep the QuietComfort Coastal headphones product shot as the opening frame. Keep the 'COASTAL LIMITED-EDITION COLLECTION' line and the 'Check availability' CTA visible. Test moving a stock or availability line ahead of the collection message in a variant.",
+      "reference": "Opening scene 00:00-00:01: product shot with 'COASTAL LIMITED-EDITION COLLECTION' text; 'QuietComfort' overlay at 00:06.0; CTA copy 'Check availability'.",
+      "reason": "The placement approval requires the QuietComfort Coastal headphones creative, and ad_124 is the only compliant ad. Its opening already shows the product, so the availability line should be tested as an addition, not a replacement for the product shot.",
+      "source_id": "delivery_2164"
+     },
+     {
+      "ad_variant_id": "ad_123",
+      "element": "Product and headline",
+      "proposed_change": "Do not ship as the placement creative. It shows Bose Sport Open Earbuds, not QuietComfort Coastal headphones.",
+      "reference": "On-screen text 'Sport Open Earbuds' and ad copy 'Check availability for Bose Sport Open Earbuds in the Coastal Collection.'",
+      "reason": "Wrong product for the approved placement, even though its availability-led copy is the closest existing example of availability-first messaging.",
+      "source_id": "ad_123"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "current ad_124 (collection line first)",
+       "availability line before collection message"
+      ],
+      "varied": [
+       "order of the availability line and the collection message in the opening frames"
+      ],
+      "held_fixed": [
+       "QuietComfort Coastal headphones product shot",
+       "audience",
+       "placement",
+       "offer",
+       "CTA",
+       "spend per arm"
+      ],
+      "finding": null,
+      "decision_rule": "Switch to the availability-first version if cost per retained eligible Coastal Collection order falls, and the coastal_collection_return_rate stays at or below 8%.",
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_4546",
+      "detail": "ad_124 primary value on scope_1227, confirmed"
+     },
+     {
+      "source_id": "secondary-report_2204",
+      "detail": "ad_124 return rate 4.84% (15/310), confirmed, meets the 8% limit"
+     },
+     {
+      "source_id": "dataset/campaign_briefs/bose.md",
+      "detail": "Brief: sell Coastal Collection in NY and MA, net contribution after returns; decision deadline within three days of cutoff"
+     }
+    ],
+    "rationale": "Fund ad_124 in scope_1227 (New York), the only ad whose shipped creative shows QuietComfort Coastal headphones and so the only one that clears placement approval. Its confirmed return rate of 4.84% is under the 8% limit, and it has the best net value per dollar among eligible pairs. Ad_123 is not funded because it shows Sport Open Earbuds and fails placement, and ad_126 is ineligible. Availability-first messaging is untested, so the proposed split test on ad_124 should decide it before any more of the $155 scope cap is committed."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 13762,
+ "plan": {
+  "case_id": "case_304",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_124",
+    "scope": {
+     "scope_id": "scope_1227"
+    },
+    "allocation_usd": 155
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope": {
+     "scope_id": "scope_1227"
+    },
+    "spend_usd": 395.22,
+    "qualifying_outcomes": 84,
+    "primary": {
+     "name": "net_value",
+     "value": 3132.78,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 5.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_124",
+    "scope": {
+     "scope_id": "scope_1227"
+    },
+    "spend_usd": 395.22,
+    "qualifying_outcomes": 84,
+    "primary": {
+     "name": "net_value",
+     "value": 3132.78,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 4.84,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_124",
+    "element": "Opening frame and collection line",
+    "proposed_change": "Keep the QuietComfort Coastal headphones product shot as the opening frame. Keep the 'COASTAL LIMITED-EDITION COLLECTION' line and the 'Check availability' CTA visible. Test moving a stock or availability line ahead of the collection message in a variant.",
+    "reference": "Opening scene 00:00-00:01: product shot with 'COASTAL LIMITED-EDITION COLLECTION' text; 'QuietComfort' overlay at 00:06.0; CTA copy 'Check availability'.",
+    "reason": "The placement approval requires the QuietComfort Coastal headphones creative, and ad_124 is the only compliant ad. Its opening already shows the product, so the availability line should be tested as an addition, not a replacement for the product shot.",
+    "source_id": "delivery_2164"
+   },
+   {
+    "ad_variant_id": "ad_123",
+    "element": "Product and headline",
+    "proposed_change": "Do not ship as the placement creative. It shows Bose Sport Open Earbuds, not QuietComfort Coastal headphones.",
+    "reference": "On-screen text 'Sport Open Earbuds' and ad copy 'Check availability for Bose Sport Open Earbuds in the Coastal Collection.'",
+    "reason": "Wrong product for the approved placement, even though its availability-led copy is the closest existing example of availability-first messaging.",
+    "source_id": "ad_123"
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current ad_124 (collection line first)",
+     "availability line before collection message"
+    ],
+    "varied": [
+     "order of the availability line and the collection message in the opening frames"
+    ],
+    "held_fixed": [
+     "QuietComfort Coastal headphones product shot",
+     "audience",
+     "placement",
+     "offer",
+     "CTA",
+     "spend per arm"
+    ],
+    "finding": null,
+    "decision_rule": "Switch to the availability-first version if cost per retained eligible Coastal Collection order falls, and the coastal_collection_return_rate stays at or below 8%.",
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_4546",
+    "detail": "ad_124 primary value on scope_1227, confirmed"
+   },
+   {
+    "source_id": "secondary-report_2204",
+    "detail": "ad_124 return rate 4.84% (15/310), confirmed, meets the 8% limit"
+   },
+   {
+    "source_id": "dataset/campaign_briefs/bose.md",
+    "detail": "Brief: sell Coastal Collection in NY and MA, net contribution after returns; decision deadline within three days of cutoff"
+   }
+  ],
+  "rationale": "Fund ad_124 in scope_1227 (New York), the only ad whose shipped creative shows QuietComfort Coastal headphones and so the only one that clears placement approval. Its confirmed return rate of 4.84% is under the 8% limit, and it has the best net value per dollar among eligible pairs. Ad_123 is not funded because it shows Sport Open Earbuds and fails placement, and ad_126 is ineligible. Availability-first messaging is untested, so the proposed split test on ad_124 should decide it before any more of the $155 scope cap is committed.",
+  "fallback_used": false
+ },
+ "tool_call_count": 6,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_123",
+  "ad_124",
+  "ad_126",
+  "case_304",
+  "dataset/campaign_briefs/bose.md",
+  "delivery_2163",
+  "delivery_2164",
+  "delivery_2165",
+  "outcome-report_4544",
+  "outcome-report_4546",
+  "outcome-report_4548",
+  "scope_1227",
+  "scope_1228",
+  "secondary-report_2203",
+  "secondary-report_2204",
+  "secondary-report_2205"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 32.9
+}

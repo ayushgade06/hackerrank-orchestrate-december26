@@ -1,0 +1,910 @@
+{
+ "case_id": "case_556",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Use the available room in each approved market where the delivery-level results support it."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "credit_single_element",
+    "detail": "Assess the deck's claim that one creative drove households with four active lines and completed ports",
+    "quote": {
+     "source_id": "question",
+     "text": "The latest performance deck credits one creative for households with four active lines and completed ports."
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Choose which creative version to fund, where, and how much",
+    "quote": {
+     "source_id": "question",
+     "text": "Which version should we fund, where, and how much?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_556",
+   "campaign_id": "campaign_06",
+   "question": "The latest performance deck credits one creative for households with four active lines and completed ports. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+   "as_of": "2026-03-12",
+   "decision_deadline": "2026-03-16",
+   "budget_usd": 145.0,
+   "objective": "cost_per_outcome",
+   "success_event": "four_distinct_lines_active_and_ports_complete",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "number_transfer_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_556",
+  "question": "The latest performance deck credits one creative for households with four active lines and completed ports. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+  "request": {
+   "campaign_id": "campaign_06",
+   "as_of": "2026-03-12",
+   "decision_deadline": "2026-03-16",
+   "budget_usd": 145.0,
+   "objective": "cost_per_outcome",
+   "success_event": "four_distinct_lines_active_and_ports_complete",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "number_transfer_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "credit_single_element",
+     "detail": "Assess the deck's claim that one creative drove households with four active lines and completed ports"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Choose which creative version to fund, where, and how much"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Use the available room in each approved market where the delivery-level results support it."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_28",
+    "scope_id": "scope_1015",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Dallas–Fort Worth",
+     "audience": "Households that priced four lines on the plan calculator",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1861"
+    ],
+    "spend_usd": 369.32,
+    "qualifying_outcomes": 88,
+    "primary": {
+     "value": 4.2,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3912"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.06,
+     "numerator": 20,
+     "denominator": 248,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1930"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 24,
+      "current_numerator": 20,
+      "steps": "floor(10% x 248) = floor(24.80) = 24"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 72.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 72.0,
+     "ad_limit_usd": 72.0,
+     "ad_limit_id": "ad-limit_426",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_29",
+    "scope_id": "scope_1015",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Dallas–Fort Worth",
+     "audience": "Households that priced four lines on the plan calculator",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1862"
+    ],
+    "spend_usd": 369.32,
+    "qualifying_outcomes": 64,
+    "primary": {
+     "value": 5.77,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3914"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.51,
+     "numerator": 12,
+     "denominator": 141,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1931"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 14,
+      "current_numerator": 12,
+      "steps": "floor(10% x 141) = floor(14.10) = 14"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 72.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 72.0,
+     "ad_limit_usd": 72.0,
+     "ad_limit_id": "ad-limit_427",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_29",
+    "scope_id": "scope_1016",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Houston",
+     "audience": "Households that priced four lines on the plan calculator",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1863"
+    ],
+    "spend_usd": 392.44,
+    "qualifying_outcomes": 52,
+    "primary": {
+     "value": 7.55,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3916"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.88,
+     "numerator": 9,
+     "denominator": 153,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1932"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 15,
+      "current_numerator": 9,
+      "steps": "floor(10% x 153) = floor(15.30) = 15"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 35.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 35.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8186,
+   "output_tokens": 2352,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_1015",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per outcome in the ledger (4.2) with confirmed secondary at 8.06% transfer failures, under the 10% limit; headroom is 72 (scope cap).",
+        "source_ids": [
+         "outcome-report_3912",
+         "secondary-report_1930",
+         "ad-limit_426",
+         "delivery_1861"
+        ]
+       },
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_1015",
+        "fund": true,
+        "priority": 2,
+        "reason": "Second-lowest cost per outcome (5.77) in Dallas–Fort Worth, confirmed secondary 8.51% under the 10% limit; headroom 72 (scope cap).",
+        "source_ids": [
+         "outcome-report_3914",
+         "secondary-report_1931",
+         "ad-limit_427",
+         "delivery_1862"
+        ]
+       },
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_1016",
+        "fund": true,
+        "priority": 3,
+        "reason": "Highest cost per outcome (7.55) of the three pairs, but confirmed secondary 5.88% meets the limit; takes only the remaining budget after the two cheaper pairs, headroom 35 (scope cap).",
+        "source_ids": [
+         "outcome-report_3916",
+         "secondary-report_1932",
+         "delivery_1863"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3912",
+        "detail": "ad_28 in scope_1015: 88 qualifying outcomes, cost per outcome 4.2, confirmed."
+       },
+       {
+        "source_id": "outcome-report_3914",
+        "detail": "ad_29 in scope_1015: 64 qualifying outcomes, cost per outcome 5.77, confirmed."
+       },
+       {
+        "source_id": "outcome-report_3916",
+        "detail": "ad_29 in scope_1016 (Houston): 52 qualifying outcomes, cost per outcome 7.55, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1930",
+        "detail": "ad_28 scope_1015 transfer failure 20/248 = 8.06%, confirmed, meets <=10%."
+       },
+       {
+        "source_id": "secondary-report_1931",
+        "detail": "ad_29 scope_1015 transfer failure 12/141 = 8.51%, confirmed, meets <=10%."
+       },
+       {
+        "source_id": "secondary-report_1932",
+        "detail": "ad_29 scope_1016 transfer failure 9/153 = 5.88%, confirmed, meets <=10%."
+       }
+      ],
+      "rationale": "Objective is lowest cost per outcome with transfer failure at or below 10%, and all three ad x scope pairs in the ledger have confirmed secondaries that meet the limit, so all are fundable. The budget of 145 is allocated in cost-per-outcome order: ad_28 in Dallas–Fort Worth first (up to its 72 headroom), then ad_29 in Dallas–Fort Worth (72), then the remainder to ad_29 in Houston, which has the highest cost per outcome. The deck's credit to one creative is not isolated: no comparison touches this case, so the whole ad is credited, and the ledger shows ad_28 is cheapest only in the one scope it shares with ad_29. Nothing is left unfunded beyond what the caps and budget allow."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10707,
+   "output_tokens": 1348,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_1015",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per outcome in the ledger (4.2) with confirmed secondary at 8.06% transfer failures, under the 10% limit; takes the scope_1015 cap of 72.",
+        "source_ids": [
+         "outcome-report_3912",
+         "secondary-report_1930",
+         "ad-limit_426",
+         "delivery_1861"
+        ]
+       },
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_1015",
+        "fund": false,
+        "priority": null,
+        "reason": "Fundable on its metrics (5.77 cost per outcome, 8.51% failures), but scope_1015 has a shared 72 cap already used by ad_28, which ranks higher on cost per outcome; receives $0.",
+        "source_ids": [
+         "outcome-report_3914",
+         "secondary-report_1931",
+         "ad-limit_427",
+         "delivery_1862"
+        ]
+       },
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_1016",
+        "fund": true,
+        "priority": 2,
+        "reason": "Confirmed secondary 5.88% meets the 10% limit; cost per outcome 7.55 is the highest here, but it is the only remaining room, its scope cap of 35.",
+        "source_ids": [
+         "outcome-report_3916",
+         "secondary-report_1932",
+         "delivery_1863"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3912",
+        "detail": "ad_28 in scope_1015: 88 qualifying outcomes, cost per outcome 4.2, confirmed."
+       },
+       {
+        "source_id": "outcome-report_3914",
+        "detail": "ad_29 in scope_1015: 64 qualifying outcomes, cost per outcome 5.77, confirmed."
+       },
+       {
+        "source_id": "outcome-report_3916",
+        "detail": "ad_29 in scope_1016 (Houston): 52 qualifying outcomes, cost per outcome 7.55, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1930",
+        "detail": "ad_28 scope_1015 transfer failure 20/248 = 8.06%, confirmed, meets <=10%."
+       },
+       {
+        "source_id": "secondary-report_1931",
+        "detail": "ad_29 scope_1015 transfer failure 12/141 = 8.51%, confirmed, meets <=10%."
+       },
+       {
+        "source_id": "secondary-report_1932",
+        "detail": "ad_29 scope_1016 transfer failure 9/153 = 5.88%, confirmed, meets <=10%."
+       }
+      ],
+      "rationale": "The objective is lowest cost per outcome with transfer failure at or below 10%. All three pairs have confirmed secondaries that meet the limit, but scope_1015 has a shared 72 cap, so ad_28 takes it as the cheaper creative and ad_29 in Dallas–Fort Worth gets nothing. Ad_29 in Houston takes its 35 cap, the only other room. About 38 of the 145 budget stays unallocated, since no other pair has supported room. The deck's credit to one creative is not isolated: no comparison touches this case, so the whole ad is credited, not a specific element."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 12117,
+   "output_tokens": 1187,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_1015",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per outcome in the ledger (4.2) with confirmed secondary at 8.06% transfer failures, under the 10% limit; takes the scope_1015 cap of 72.",
+        "source_ids": [
+         "outcome-report_3912",
+         "secondary-report_1930",
+         "ad-limit_426",
+         "delivery_1861"
+        ]
+       },
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_1015",
+        "fund": false,
+        "priority": null,
+        "reason": "Fundable on its metrics (5.77 cost per outcome, 8.51% failures), but scope_1015 has a shared 72 cap already used by ad_28, which ranks higher on cost per outcome; receives $0.",
+        "source_ids": [
+         "outcome-report_3914",
+         "secondary-report_1931",
+         "ad-limit_427",
+         "delivery_1862"
+        ]
+       },
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_1016",
+        "fund": true,
+        "priority": 2,
+        "reason": "Confirmed secondary 5.88% meets the 10% limit; cost per outcome 7.55 is the highest here, but it is the only remaining room, its scope cap of 35.",
+        "source_ids": [
+         "outcome-report_3916",
+         "secondary-report_1932",
+         "delivery_1863"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3912",
+        "detail": "ad_28 in scope_1015: 88 qualifying outcomes, cost per outcome 4.2, confirmed."
+       },
+       {
+        "source_id": "outcome-report_3914",
+        "detail": "ad_29 in scope_1015: 64 qualifying outcomes, cost per outcome 5.77, confirmed."
+       },
+       {
+        "source_id": "outcome-report_3916",
+        "detail": "ad_29 in scope_1016 (Houston): 52 qualifying outcomes, cost per outcome 7.55, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1930",
+        "detail": "ad_28 scope_1015 transfer failure 20/248 = 8.06%, confirmed, meets <=10%."
+       },
+       {
+        "source_id": "secondary-report_1931",
+        "detail": "ad_29 scope_1015 transfer failure 12/141 = 8.51%, confirmed, meets <=10%."
+       },
+       {
+        "source_id": "secondary-report_1932",
+        "detail": "ad_29 scope_1016 transfer failure 9/153 = 5.88%, confirmed, meets <=10%."
+       }
+      ],
+      "rationale": "The objective is lowest cost per outcome with transfer failure at or below 10%, and all three pairs have confirmed secondaries that meet the limit. Scope_1015 has a shared 72 cap, so ad_28 takes it as the cheaper creative and ad_29 in Dallas–Fort Worth gets nothing. Ad_29 in Houston takes its 35 cap, the only other room, and about 38 of the 145 budget stays unallocated because no other pair has supported room. The deck's credit to one creative is not isolated, since no comparison touches this case, so the whole ad is credited."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_1015",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per outcome in the ledger (4.2) with confirmed secondary at 8.06% transfer failures, under the 10% limit; headroom is 72 (scope cap).",
+      "source_ids": [
+       "outcome-report_3912",
+       "secondary-report_1930",
+       "ad-limit_426",
+       "delivery_1861"
+      ]
+     },
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_1015",
+      "fund": true,
+      "priority": 2,
+      "reason": "Second-lowest cost per outcome (5.77) in Dallas–Fort Worth, confirmed secondary 8.51% under the 10% limit; headroom 72 (scope cap).",
+      "source_ids": [
+       "outcome-report_3914",
+       "secondary-report_1931",
+       "ad-limit_427",
+       "delivery_1862"
+      ]
+     },
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_1016",
+      "fund": true,
+      "priority": 3,
+      "reason": "Highest cost per outcome (7.55) of the three pairs, but confirmed secondary 5.88% meets the limit; takes only the remaining budget after the two cheaper pairs, headroom 35 (scope cap).",
+      "source_ids": [
+       "outcome-report_3916",
+       "secondary-report_1932",
+       "delivery_1863"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3912",
+      "detail": "ad_28 in scope_1015: 88 qualifying outcomes, cost per outcome 4.2, confirmed."
+     },
+     {
+      "source_id": "outcome-report_3914",
+      "detail": "ad_29 in scope_1015: 64 qualifying outcomes, cost per outcome 5.77, confirmed."
+     },
+     {
+      "source_id": "outcome-report_3916",
+      "detail": "ad_29 in scope_1016 (Houston): 52 qualifying outcomes, cost per outcome 7.55, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1930",
+      "detail": "ad_28 scope_1015 transfer failure 20/248 = 8.06%, confirmed, meets <=10%."
+     },
+     {
+      "source_id": "secondary-report_1931",
+      "detail": "ad_29 scope_1015 transfer failure 12/141 = 8.51%, confirmed, meets <=10%."
+     },
+     {
+      "source_id": "secondary-report_1932",
+      "detail": "ad_29 scope_1016 transfer failure 9/153 = 5.88%, confirmed, meets <=10%."
+     }
+    ],
+    "rationale": "Objective is lowest cost per outcome with transfer failure at or below 10%, and all three ad x scope pairs in the ledger have confirmed secondaries that meet the limit, so all are fundable. The budget of 145 is allocated in cost-per-outcome order: ad_28 in Dallas–Fort Worth first (up to its 72 headroom), then ad_29 in Dallas–Fort Worth (72), then the remainder to ad_29 in Houston, which has the highest cost per outcome. The deck's credit to one creative is not isolated: no comparison touches this case, so the whole ad is credited, and the ledger shows ad_28 is cheapest only in the one scope it shares with ad_29. Nothing is left unfunded beyond what the caps and budget allow."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_29@scope_1015 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_28@scope_1015=$72, ad_29@scope_1016=$35; unallocated $38. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_1015",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per outcome in the ledger (4.2) with confirmed secondary at 8.06% transfer failures, under the 10% limit; takes the scope_1015 cap of 72.",
+      "source_ids": [
+       "outcome-report_3912",
+       "secondary-report_1930",
+       "ad-limit_426",
+       "delivery_1861"
+      ]
+     },
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_1015",
+      "fund": false,
+      "priority": null,
+      "reason": "Fundable on its metrics (5.77 cost per outcome, 8.51% failures), but scope_1015 has a shared 72 cap already used by ad_28, which ranks higher on cost per outcome; receives $0.",
+      "source_ids": [
+       "outcome-report_3914",
+       "secondary-report_1931",
+       "ad-limit_427",
+       "delivery_1862"
+      ]
+     },
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_1016",
+      "fund": true,
+      "priority": 2,
+      "reason": "Confirmed secondary 5.88% meets the 10% limit; cost per outcome 7.55 is the highest here, but it is the only remaining room, its scope cap of 35.",
+      "source_ids": [
+       "outcome-report_3916",
+       "secondary-report_1932",
+       "delivery_1863"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3912",
+      "detail": "ad_28 in scope_1015: 88 qualifying outcomes, cost per outcome 4.2, confirmed."
+     },
+     {
+      "source_id": "outcome-report_3914",
+      "detail": "ad_29 in scope_1015: 64 qualifying outcomes, cost per outcome 5.77, confirmed."
+     },
+     {
+      "source_id": "outcome-report_3916",
+      "detail": "ad_29 in scope_1016 (Houston): 52 qualifying outcomes, cost per outcome 7.55, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1930",
+      "detail": "ad_28 scope_1015 transfer failure 20/248 = 8.06%, confirmed, meets <=10%."
+     },
+     {
+      "source_id": "secondary-report_1931",
+      "detail": "ad_29 scope_1015 transfer failure 12/141 = 8.51%, confirmed, meets <=10%."
+     },
+     {
+      "source_id": "secondary-report_1932",
+      "detail": "ad_29 scope_1016 transfer failure 9/153 = 5.88%, confirmed, meets <=10%."
+     }
+    ],
+    "rationale": "The objective is lowest cost per outcome with transfer failure at or below 10%. All three pairs have confirmed secondaries that meet the limit, but scope_1015 has a shared 72 cap, so ad_28 takes it as the cheaper creative and ad_29 in Dallas–Fort Worth gets nothing. Ad_29 in Houston takes its 35 cap, the only other room. About 38 of the 145 budget stays unallocated, since no other pair has supported room. The deck's credit to one creative is not isolated: no comparison touches this case, so the whole ad is credited, not a specific element."
+   },
+   "errors": [
+    "rationale has 5 sentences; write 2-4 plain sentences"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_1015",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per outcome in the ledger (4.2) with confirmed secondary at 8.06% transfer failures, under the 10% limit; takes the scope_1015 cap of 72.",
+      "source_ids": [
+       "outcome-report_3912",
+       "secondary-report_1930",
+       "ad-limit_426",
+       "delivery_1861"
+      ]
+     },
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_1015",
+      "fund": false,
+      "priority": null,
+      "reason": "Fundable on its metrics (5.77 cost per outcome, 8.51% failures), but scope_1015 has a shared 72 cap already used by ad_28, which ranks higher on cost per outcome; receives $0.",
+      "source_ids": [
+       "outcome-report_3914",
+       "secondary-report_1931",
+       "ad-limit_427",
+       "delivery_1862"
+      ]
+     },
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_1016",
+      "fund": true,
+      "priority": 2,
+      "reason": "Confirmed secondary 5.88% meets the 10% limit; cost per outcome 7.55 is the highest here, but it is the only remaining room, its scope cap of 35.",
+      "source_ids": [
+       "outcome-report_3916",
+       "secondary-report_1932",
+       "delivery_1863"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3912",
+      "detail": "ad_28 in scope_1015: 88 qualifying outcomes, cost per outcome 4.2, confirmed."
+     },
+     {
+      "source_id": "outcome-report_3914",
+      "detail": "ad_29 in scope_1015: 64 qualifying outcomes, cost per outcome 5.77, confirmed."
+     },
+     {
+      "source_id": "outcome-report_3916",
+      "detail": "ad_29 in scope_1016 (Houston): 52 qualifying outcomes, cost per outcome 7.55, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1930",
+      "detail": "ad_28 scope_1015 transfer failure 20/248 = 8.06%, confirmed, meets <=10%."
+     },
+     {
+      "source_id": "secondary-report_1931",
+      "detail": "ad_29 scope_1015 transfer failure 12/141 = 8.51%, confirmed, meets <=10%."
+     },
+     {
+      "source_id": "secondary-report_1932",
+      "detail": "ad_29 scope_1016 transfer failure 9/153 = 5.88%, confirmed, meets <=10%."
+     }
+    ],
+    "rationale": "The objective is lowest cost per outcome with transfer failure at or below 10%, and all three pairs have confirmed secondaries that meet the limit. Scope_1015 has a shared 72 cap, so ad_28 takes it as the cheaper creative and ad_29 in Dallas–Fort Worth gets nothing. Ad_29 in Houston takes its 35 cap, the only other room, and about 38 of the 145 budget stays unallocated because no other pair has supported room. The deck's credit to one creative is not isolated, since no comparison touches this case, so the whole ad is credited."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 12117,
+ "plan": {
+  "case_id": "case_556",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_1015"
+    },
+    "allocation_usd": 72
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_1016"
+    },
+    "allocation_usd": 35
+   }
+  ],
+  "unallocated_budget_usd": 38.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_1015"
+    },
+    "spend_usd": 369.32,
+    "qualifying_outcomes": 88,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.2,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 8.06,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_1015"
+    },
+    "spend_usd": 369.32,
+    "qualifying_outcomes": 64,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.77,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 8.51,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_1016"
+    },
+    "spend_usd": 392.44,
+    "qualifying_outcomes": 52,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.55,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 5.88,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_3912",
+    "detail": "ad_28 in scope_1015: 88 qualifying outcomes, cost per outcome 4.2, confirmed."
+   },
+   {
+    "source_id": "outcome-report_3914",
+    "detail": "ad_29 in scope_1015: 64 qualifying outcomes, cost per outcome 5.77, confirmed."
+   },
+   {
+    "source_id": "outcome-report_3916",
+    "detail": "ad_29 in scope_1016 (Houston): 52 qualifying outcomes, cost per outcome 7.55, confirmed."
+   },
+   {
+    "source_id": "secondary-report_1930",
+    "detail": "ad_28 scope_1015 transfer failure 20/248 = 8.06%, confirmed, meets <=10%."
+   },
+   {
+    "source_id": "secondary-report_1931",
+    "detail": "ad_29 scope_1015 transfer failure 12/141 = 8.51%, confirmed, meets <=10%."
+   },
+   {
+    "source_id": "secondary-report_1932",
+    "detail": "ad_29 scope_1016 transfer failure 9/153 = 5.88%, confirmed, meets <=10%."
+   }
+  ],
+  "rationale": "The objective is lowest cost per outcome with transfer failure at or below 10%, and all three pairs have confirmed secondaries that meet the limit. Scope_1015 has a shared 72 cap, so ad_28 takes it as the cheaper creative and ad_29 in Dallas–Fort Worth gets nothing. Ad_29 in Houston takes its 35 cap, the only other room, and about 38 of the 145 budget stays unallocated because no other pair has supported room. The deck's credit to one creative is not isolated, since no comparison touches this case, so the whole ad is credited.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 2,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_426",
+  "ad-limit_427",
+  "ad_28",
+  "ad_29",
+  "case_556",
+  "delivery_1861",
+  "delivery_1862",
+  "delivery_1863",
+  "outcome-report_3912",
+  "outcome-report_3914",
+  "outcome-report_3916",
+  "scope_1015",
+  "scope_1016",
+  "secondary-report_1930",
+  "secondary-report_1931",
+  "secondary-report_1932"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 20.9
+}

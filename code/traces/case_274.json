@@ -1,0 +1,824 @@
+{
+ "case_id": "case_274",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "benchmark_check",
+    "detail": "Say whether the past campaign report is a usable benchmark for this client",
+    "quote": {
+     "source_id": "question",
+     "text": "Does it give us a usable benchmark for this client"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Allocate spend for verified eligible kit requests",
+    "quote": {
+     "source_id": "question",
+     "text": "where should we spend for verified eligible kit requests?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [
+   "delivery_2132"
+  ],
+  "qualifying_outcome_text": "Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_274",
+   "campaign_id": "campaign_01",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for verified eligible kit requests? Use delivery_2132 as the reference extract for this review. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+   "as_of": "2026-01-31",
+   "decision_deadline": "2026-02-03",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "confirmed_eligible_kit_request",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "kit_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_274",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for verified eligible kit requests? Use delivery_2132 as the reference extract for this review. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+  "request": {
+   "campaign_id": "campaign_01",
+   "as_of": "2026-01-31",
+   "decision_deadline": "2026-02-03",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "confirmed_eligible_kit_request",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "kit_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "benchmark_check",
+     "detail": "Say whether the past campaign report is a usable benchmark for this client"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Allocate spend for verified eligible kit requests"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [
+    "delivery_2132"
+   ],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [
+   {
+    "delivery_id": "delivery_2132",
+    "ad_id": "ad_01",
+    "scope_id": "scope_1201",
+    "usable": false,
+    "reasons": [
+     "counts no outcome event, not the client's confirmed_eligible_kit_request",
+     "window unknown days vs the client's [3]"
+    ],
+    "outcome_report_ids": [
+     "outcome-report_4478"
+    ]
+   }
+  ],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_01",
+    "scope_id": "scope_1201",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "New York City",
+     "audience": "Households replacing missing IKEA wall anchors",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2132"
+    ],
+    "spend_usd": 476.15,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": []
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": null,
+     "status": "unavailable",
+     "meets_limit": null,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "primary_unavailable",
+     "secondary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_01",
+    "scope_id": "scope_1202",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York City",
+     "audience": "Households replacing missing IKEA wall anchors",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2129"
+    ],
+    "spend_usd": 504.15,
+    "qualifying_outcomes": 80,
+    "primary": {
+     "value": 6.3,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4472"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.09,
+     "numerator": 20,
+     "denominator": 220,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2176"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 26,
+      "current_numerator": 20,
+      "steps": "floor(12% x 220) = floor(26.40) = 26"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_05",
+    "scope_id": "scope_1202",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York City",
+     "audience": "Households replacing missing IKEA wall anchors",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2130"
+    ],
+    "spend_usd": 504.15,
+    "qualifying_outcomes": 60,
+    "primary": {
+     "value": 8.4,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4474"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.23,
+     "numerator": 30,
+     "denominator": 325,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2177"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 39,
+      "current_numerator": 30,
+      "steps": "floor(12% x 325) = floor(39.00) = 39"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_05",
+    "scope_id": "scope_1203",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "Households replacing missing IKEA wall anchors",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2131"
+    ],
+    "spend_usd": 593.75,
+    "qualifying_outcomes": 130,
+    "primary": {
+     "value": 4.57,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4476"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.45,
+     "numerator": 60,
+     "denominator": 635,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2178"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 76,
+      "current_numerator": 60,
+      "steps": "floor(12% x 635) = floor(76.20) = 76"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8649,
+   "output_tokens": 2000,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_1202",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible US NYC scope; confirmed primary cost per confirmed eligible kit request of 6.3 is the lowest of the eligible pairs, and secondary rejection rate 9.09% is confirmed at or below the 12% limit.",
+        "source_ids": [
+         "outcome-report_4472",
+         "secondary-report_2176"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_1202",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible scope with confirmed secondary 9.23% within the 12% limit, but cost per outcome of 8.4 is higher than ad_01 in the same scope, so it ranks second and takes only what remains.",
+        "source_ids": [
+         "outcome-report_4474",
+         "secondary-report_2177"
+        ]
+       },
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_1201",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible; delivery_2132 is the reference extract and receives no spend.",
+        "source_ids": [
+         "outcome-report_4478"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_1203",
+        "fund": false,
+        "priority": null,
+        "reason": "Chicago Android scope is ineligible for this client despite a confirmed secondary within limit and a 4.57 primary value.",
+        "source_ids": [
+         "outcome-report_4476",
+         "secondary-report_2178"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2132",
+        "detail": "Reference extract for the past campaign report; counts no confirmed_eligible_kit_request event and its window is unknown versus the client's 3-day window, so it is not a usable benchmark."
+       },
+       {
+        "source_id": "outcome-report_4478",
+        "detail": "Outcome report for delivery_2132; does not count the client's success event."
+       },
+       {
+        "source_id": "outcome-report_4472",
+        "detail": "ad_01 in scope_1202 (delivery_2129): confirmed primary 6.3 per outcome, 80 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_2176",
+        "detail": "ad_01 in scope_1202: confirmed rejection rate 9.09% (20/220), within 12% limit; limit allows up to 26 rejections."
+       },
+       {
+        "source_id": "outcome-report_4474",
+        "detail": "ad_05 in scope_1202 (delivery_2130): confirmed primary 8.4 per outcome, 60 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_2177",
+        "detail": "ad_05 in scope_1202: confirmed rejection rate 9.23% (30/325), within 12% limit; limit allows up to 39 rejections."
+       },
+       {
+        "source_id": "outcome-report_4476",
+        "detail": "ad_05 in scope_1203 (delivery_2131): ineligible scope, no funding."
+       }
+      ],
+      "rationale": "The past campaign report (delivery_2132) is not a usable benchmark: it counts no confirmed eligible kit request event and its window does not match the client's 3-day window, so its stronger look should not set expectations. Among eligible pairs, ad_01 in scope_1202 has the lowest confirmed cost per confirmed eligible kit request (6.3) and a confirmed rejection rate of 9.09%, within the 12% limit, so it is funded first. ad_05 in scope_1202 also meets the limit (9.23%) at a higher cost (8.4) and is funded second with whatever budget remains under the scope cap. The ineligible scopes (scope_1201 and scope_1203) receive nothing, and any budget not supported by a confirmed, limit-meeting eligible pair stays unallocated."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10836,
+   "output_tokens": 1361,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_1202",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible US NYC scope; confirmed primary cost per confirmed eligible kit request of 6.3 is the lowest of the eligible pairs, and secondary rejection rate 9.09% is confirmed at or below the 12% limit.",
+        "source_ids": [
+         "outcome-report_4472",
+         "secondary-report_2176"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_1202",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and within the 12% limit (9.23% confirmed), but its cost of 8.4 per outcome ranks below ad_01 in the same capped scope, and the $120 budget is fully used by ad_01.",
+        "source_ids": [
+         "outcome-report_4474",
+         "secondary-report_2177"
+        ]
+       },
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_1201",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible; delivery_2132 is the reference extract and receives no spend.",
+        "source_ids": [
+         "outcome-report_4478"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_1203",
+        "fund": false,
+        "priority": null,
+        "reason": "Chicago Android scope is ineligible for this client despite a confirmed secondary within limit and a 4.57 primary value.",
+        "source_ids": [
+         "outcome-report_4476",
+         "secondary-report_2178"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2132",
+        "detail": "Reference extract for the past campaign report; counts no confirmed_eligible_kit_request event and its window is unknown versus the client's 3-day window, so it is not a usable benchmark."
+       },
+       {
+        "source_id": "outcome-report_4478",
+        "detail": "Outcome report for delivery_2132; does not count the client's success event."
+       },
+       {
+        "source_id": "outcome-report_4472",
+        "detail": "ad_01 in scope_1202 (delivery_2129): confirmed primary 6.3 per outcome, 80 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_2176",
+        "detail": "ad_01 in scope_1202: confirmed rejection rate 9.09% (20/220), within 12% limit; limit allows up to 26 rejections."
+       },
+       {
+        "source_id": "outcome-report_4474",
+        "detail": "ad_05 in scope_1202 (delivery_2130): confirmed primary 8.4 per outcome, 60 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_2177",
+        "detail": "ad_05 in scope_1202: confirmed rejection rate 9.23% (30/325), within 12% limit; limit allows up to 39 rejections."
+       },
+       {
+        "source_id": "outcome-report_4476",
+        "detail": "ad_05 in scope_1203 (delivery_2131): ineligible scope, no funding."
+       }
+      ],
+      "rationale": "The past campaign report (delivery_2132) is not a usable benchmark: it counts no confirmed eligible kit request event and its window does not match the client's 3-day window, so its stronger look should not set expectations. Among eligible pairs, ad_01 in scope_1202 has the lowest confirmed cost per confirmed eligible kit request (6.3) and a confirmed rejection rate of 9.09%, within the 12% limit, so it receives the full $120 budget. ad_05 in scope_1202 also meets the limit but costs more per outcome (8.4) and shares the same capped scope, so it is not funded and receives nothing. The ineligible scopes (scope_1201 and scope_1203) receive nothing."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_1202",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible US NYC scope; confirmed primary cost per confirmed eligible kit request of 6.3 is the lowest of the eligible pairs, and secondary rejection rate 9.09% is confirmed at or below the 12% limit.",
+      "source_ids": [
+       "outcome-report_4472",
+       "secondary-report_2176"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_1202",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible scope with confirmed secondary 9.23% within the 12% limit, but cost per outcome of 8.4 is higher than ad_01 in the same scope, so it ranks second and takes only what remains.",
+      "source_ids": [
+       "outcome-report_4474",
+       "secondary-report_2177"
+      ]
+     },
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_1201",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible; delivery_2132 is the reference extract and receives no spend.",
+      "source_ids": [
+       "outcome-report_4478"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_1203",
+      "fund": false,
+      "priority": null,
+      "reason": "Chicago Android scope is ineligible for this client despite a confirmed secondary within limit and a 4.57 primary value.",
+      "source_ids": [
+       "outcome-report_4476",
+       "secondary-report_2178"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2132",
+      "detail": "Reference extract for the past campaign report; counts no confirmed_eligible_kit_request event and its window is unknown versus the client's 3-day window, so it is not a usable benchmark."
+     },
+     {
+      "source_id": "outcome-report_4478",
+      "detail": "Outcome report for delivery_2132; does not count the client's success event."
+     },
+     {
+      "source_id": "outcome-report_4472",
+      "detail": "ad_01 in scope_1202 (delivery_2129): confirmed primary 6.3 per outcome, 80 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_2176",
+      "detail": "ad_01 in scope_1202: confirmed rejection rate 9.09% (20/220), within 12% limit; limit allows up to 26 rejections."
+     },
+     {
+      "source_id": "outcome-report_4474",
+      "detail": "ad_05 in scope_1202 (delivery_2130): confirmed primary 8.4 per outcome, 60 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_2177",
+      "detail": "ad_05 in scope_1202: confirmed rejection rate 9.23% (30/325), within 12% limit; limit allows up to 39 rejections."
+     },
+     {
+      "source_id": "outcome-report_4476",
+      "detail": "ad_05 in scope_1203 (delivery_2131): ineligible scope, no funding."
+     }
+    ],
+    "rationale": "The past campaign report (delivery_2132) is not a usable benchmark: it counts no confirmed eligible kit request event and its window does not match the client's 3-day window, so its stronger look should not set expectations. Among eligible pairs, ad_01 in scope_1202 has the lowest confirmed cost per confirmed eligible kit request (6.3) and a confirmed rejection rate of 9.09%, within the 12% limit, so it is funded first. ad_05 in scope_1202 also meets the limit (9.23%) at a higher cost (8.4) and is funded second with whatever budget remains under the scope cap. The ineligible scopes (scope_1201 and scope_1203) receive nothing, and any budget not supported by a confirmed, limit-meeting eligible pair stays unallocated."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_05@scope_1202 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_01@scope_1202=$120; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_1202",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible US NYC scope; confirmed primary cost per confirmed eligible kit request of 6.3 is the lowest of the eligible pairs, and secondary rejection rate 9.09% is confirmed at or below the 12% limit.",
+      "source_ids": [
+       "outcome-report_4472",
+       "secondary-report_2176"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_1202",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and within the 12% limit (9.23% confirmed), but its cost of 8.4 per outcome ranks below ad_01 in the same capped scope, and the $120 budget is fully used by ad_01.",
+      "source_ids": [
+       "outcome-report_4474",
+       "secondary-report_2177"
+      ]
+     },
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_1201",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible; delivery_2132 is the reference extract and receives no spend.",
+      "source_ids": [
+       "outcome-report_4478"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_1203",
+      "fund": false,
+      "priority": null,
+      "reason": "Chicago Android scope is ineligible for this client despite a confirmed secondary within limit and a 4.57 primary value.",
+      "source_ids": [
+       "outcome-report_4476",
+       "secondary-report_2178"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2132",
+      "detail": "Reference extract for the past campaign report; counts no confirmed_eligible_kit_request event and its window is unknown versus the client's 3-day window, so it is not a usable benchmark."
+     },
+     {
+      "source_id": "outcome-report_4478",
+      "detail": "Outcome report for delivery_2132; does not count the client's success event."
+     },
+     {
+      "source_id": "outcome-report_4472",
+      "detail": "ad_01 in scope_1202 (delivery_2129): confirmed primary 6.3 per outcome, 80 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_2176",
+      "detail": "ad_01 in scope_1202: confirmed rejection rate 9.09% (20/220), within 12% limit; limit allows up to 26 rejections."
+     },
+     {
+      "source_id": "outcome-report_4474",
+      "detail": "ad_05 in scope_1202 (delivery_2130): confirmed primary 8.4 per outcome, 60 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_2177",
+      "detail": "ad_05 in scope_1202: confirmed rejection rate 9.23% (30/325), within 12% limit; limit allows up to 39 rejections."
+     },
+     {
+      "source_id": "outcome-report_4476",
+      "detail": "ad_05 in scope_1203 (delivery_2131): ineligible scope, no funding."
+     }
+    ],
+    "rationale": "The past campaign report (delivery_2132) is not a usable benchmark: it counts no confirmed eligible kit request event and its window does not match the client's 3-day window, so its stronger look should not set expectations. Among eligible pairs, ad_01 in scope_1202 has the lowest confirmed cost per confirmed eligible kit request (6.3) and a confirmed rejection rate of 9.09%, within the 12% limit, so it receives the full $120 budget. ad_05 in scope_1202 also meets the limit but costs more per outcome (8.4) and shares the same capped scope, so it is not funded and receives nothing. The ineligible scopes (scope_1201 and scope_1203) receive nothing."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10836,
+ "plan": {
+  "case_id": "case_274",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_01",
+    "scope": {
+     "scope_id": "scope_1202"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_01",
+    "scope": {
+     "scope_id": "scope_1202"
+    },
+    "spend_usd": 504.15,
+    "qualifying_outcomes": 80,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.3,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 9.09,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_1202"
+    },
+    "spend_usd": 504.15,
+    "qualifying_outcomes": 60,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.4,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 9.23,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_2132",
+    "detail": "Reference extract for the past campaign report; counts no confirmed_eligible_kit_request event and its window is unknown versus the client's 3-day window, so it is not a usable benchmark."
+   },
+   {
+    "source_id": "outcome-report_4478",
+    "detail": "Outcome report for delivery_2132; does not count the client's success event."
+   },
+   {
+    "source_id": "outcome-report_4472",
+    "detail": "ad_01 in scope_1202 (delivery_2129): confirmed primary 6.3 per outcome, 80 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2176",
+    "detail": "ad_01 in scope_1202: confirmed rejection rate 9.09% (20/220), within 12% limit; limit allows up to 26 rejections."
+   },
+   {
+    "source_id": "outcome-report_4474",
+    "detail": "ad_05 in scope_1202 (delivery_2130): confirmed primary 8.4 per outcome, 60 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2177",
+    "detail": "ad_05 in scope_1202: confirmed rejection rate 9.23% (30/325), within 12% limit; limit allows up to 39 rejections."
+   },
+   {
+    "source_id": "outcome-report_4476",
+    "detail": "ad_05 in scope_1203 (delivery_2131): ineligible scope, no funding."
+   }
+  ],
+  "rationale": "The past campaign report (delivery_2132) is not a usable benchmark: it counts no confirmed eligible kit request event and its window does not match the client's 3-day window, so its stronger look should not set expectations. Among eligible pairs, ad_01 in scope_1202 has the lowest confirmed cost per confirmed eligible kit request (6.3) and a confirmed rejection rate of 9.09%, within the 12% limit, so it receives the full $120 budget. ad_05 in scope_1202 also meets the limit but costs more per outcome (8.4) and shares the same capped scope, so it is not funded and receives nothing. The ineligible scopes (scope_1201 and scope_1203) receive nothing.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_01",
+  "ad_05",
+  "case_274",
+  "delivery_2129",
+  "delivery_2130",
+  "delivery_2131",
+  "delivery_2132",
+  "outcome-report_4472",
+  "outcome-report_4474",
+  "outcome-report_4476",
+  "outcome-report_4478",
+  "scope_1201",
+  "scope_1202",
+  "scope_1203",
+  "secondary-report_2176",
+  "secondary-report_2177",
+  "secondary-report_2178"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 18.8
+}

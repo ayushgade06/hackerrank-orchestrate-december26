@@ -1,0 +1,1372 @@
+{
+ "case_id": "case_565",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide whether Texas should finance the newer LinkedIn sandbox ad for the next enrollment",
+    "quote": {
+     "source_id": "question",
+     "text": "Decide whether Texas should finance the newer LinkedIn sandbox ad for the next enrollment."
+    }
+   },
+   {
+    "kind": "analyze_comparison",
+    "detail": "Reconstruct the assigned-arm readout and verify what has passed the first-publication check",
+    "quote": {
+     "source_id": "question",
+     "text": "Reconstruct the assigned-arm readout and verify what has actually passed the first-publication check."
+    }
+   },
+   {
+    "kind": "propose_test",
+    "detail": "Say how to revise the comparison or what to wait for if the edit is not ready",
+    "quote": {
+     "source_id": "question",
+     "text": "Say how to revise the comparison or what to wait for if the edit is not ready."
+    }
+   }
+  ],
+  "named_markets": [
+   "Texas"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one first sandbox campaign that passes publication verification per eligible marketer.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_565",
+   "campaign_id": "campaign_28",
+   "question": "Decide whether Texas should finance the newer LinkedIn sandbox ad for the next enrollment. Reconstruct the assigned-arm readout and verify what has actually passed the first-publication check. Say how to revise the comparison or what to wait for if the edit is not ready. Count one first sandbox campaign that passes publication verification per eligible marketer.",
+   "as_of": "2026-08-28",
+   "decision_deadline": "2026-08-31",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_sandbox_publish_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_565",
+  "question": "Decide whether Texas should finance the newer LinkedIn sandbox ad for the next enrollment. Reconstruct the assigned-arm readout and verify what has actually passed the first-publication check. Say how to revise the comparison or what to wait for if the edit is not ready. Count one first sandbox campaign that passes publication verification per eligible marketer.",
+  "request": {
+   "campaign_id": "campaign_28",
+   "as_of": "2026-08-28",
+   "decision_deadline": "2026-08-31",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_sandbox_publish_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide whether Texas should finance the newer LinkedIn sandbox ad for the next enrollment"
+    },
+    {
+     "kind": "analyze_comparison",
+     "detail": "Reconstruct the assigned-arm readout and verify what has passed the first-publication check"
+    },
+    {
+     "kind": "propose_test",
+     "detail": "Say how to revise the comparison or what to wait for if the edit is not ready"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Texas"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [
+   "ab-test_565"
+  ],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_239",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "B2B marketers building their first Campaign Manager draft",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_693"
+    ],
+    "spend_usd": 615.9,
+    "qualifying_outcomes": 55,
+    "primary": {
+     "value": 11.2,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1442"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.89,
+     "numerator": 28,
+     "denominator": 315,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_791"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 31,
+      "current_numerator": 28,
+      "steps": "floor(10% x 315) = floor(31.50) = 31"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_184",
+    "scope_id": "scope_239",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "B2B marketers building their first Campaign Manager draft",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_694",
+     "delivery_695"
+    ],
+    "spend_usd": 615.9,
+    "qualifying_outcomes": 110,
+    "primary": {
+     "value": 5.6,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1444",
+      "outcome-report_1446"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.77,
+     "numerator": 50,
+     "denominator": 570,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_792",
+      "secondary-report_793"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 57,
+      "current_numerator": 50,
+      "steps": "floor(10% x 570) = floor(57.00) = 57"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_132",
+    "scope_id": "scope_240",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "B2B marketers building their first Campaign Manager draft",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_696"
+    ],
+    "spend_usd": 510.45,
+    "qualifying_outcomes": 135,
+    "primary": {
+     "value": 3.78,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1448"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.54,
+     "numerator": 35,
+     "denominator": 410,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_794"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 41,
+      "current_numerator": 35,
+      "steps": "floor(10% x 410) = floor(41.00) = 41"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8253,
+   "output_tokens": 170,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_brief",
+     "input": {}
+    },
+    {
+     "name": "get_ab_test",
+     "input": {
+      "comparison_id": "ab-test_565"
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9850,
+   "output_tokens": 3097,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_184",
+        "scope_id": "scope_239",
+        "fund": true,
+        "priority": 1,
+        "reason": "Texas eligible; lowest cost per verified first campaign (5.6 vs 11.2) with confirmed secondary 8.77% failure at or below the 10% limit (50 of 570; limit boundary 57). Credited as a whole ad because the caption-copy comparison is not isolated.",
+        "source_ids": [
+         "outcome-report_1444",
+         "outcome-report_1446",
+         "secondary-report_792",
+         "secondary-report_793",
+         "ab-test_565"
+        ]
+       },
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_239",
+        "fund": false,
+        "priority": null,
+        "reason": "Texas eligible and its secondary (8.89%, confirmed, meets limit) qualifies, but its cost per outcome (11.2) is about twice ad_184's and the scope budget is better spent on the lower-cost ad; it remains the control arm.",
+        "source_ids": [
+         "outcome-report_1442",
+         "secondary-report_791"
+        ]
+       },
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_240",
+        "fund": false,
+        "priority": null,
+        "reason": "New York is not an eligible scope for this request; no funding regardless of its results.",
+        "source_ids": [
+         "secondary-report_794"
+        ]
+       },
+       {
+        "ad_id": "ad_184",
+        "scope_id": "scope_240",
+        "fund": false,
+        "priority": null,
+        "reason": "Not in the ledger for New York; the request's eligible market is Texas only, so no funding.",
+        "source_ids": [
+         "ab-test_565"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_184",
+        "element": "caption copy (added first line 'Create a draft in the sandbox, then publish your first test campaign.')",
+        "proposed_change": "Do not credit the added caption line as the cause of the gain; keep ad_184 as a whole-ad result and re-test the caption alone under a clean design before reusing the line elsewhere.",
+        "reference": "ab-test_565 catalog diff: ad_copy arm_02 adds the first caption sentence",
+        "reason": "The comparison is not isolated: audience, placement and spend were not stated as held fixed, so the arms cannot show the caption line caused the lower cost per outcome.",
+        "source_id": "ab-test_565"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current caption (ad_131)",
+         "two-line caption (ad_184)"
+        ],
+        "varied": [
+         "caption copy"
+        ],
+        "held_fixed": [
+         "audience (Texas B2B first Campaign Manager draft)",
+         "placement (LinkedIn feed, desktop, web)",
+         "offer",
+         "CTA",
+         "media",
+         "body copy",
+         "market",
+         "spend per arm",
+         "delivery dates",
+         "assignment roster",
+         "audit window"
+        ],
+        "finding": "ab-test_565 is analyzed but not isolated: arm_02 pooled two deliveries and its design did not hold audience, placement and spend fixed, so only the whole-ad result is credited.",
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "ab-test_565",
+        "detail": "Comparison not isolated (audience, placement, spend not held fixed); credit whole ad."
+       },
+       {
+        "source_id": "outcome-report_1442",
+        "detail": "ad_131 Texas: 55 confirmed outcomes, cost per outcome 11.2."
+       },
+       {
+        "source_id": "outcome-report_1444",
+        "detail": "ad_184 Texas delivery_694: part of 110 confirmed outcomes, cost per outcome 5.6."
+       },
+       {
+        "source_id": "outcome-report_1446",
+        "detail": "ad_184 Texas delivery_695: part of 110 confirmed outcomes, cost per outcome 5.6."
+       },
+       {
+        "source_id": "secondary-report_792",
+        "detail": "ad_184 failure rate numerator 50 of 570 (confirmed) across deliveries."
+       },
+       {
+        "source_id": "secondary-report_793",
+        "detail": "ad_184 failure rate, second delivery of secondary metric (confirmed)."
+       },
+       {
+        "source_id": "secondary-report_791",
+        "detail": "ad_131 failure rate 28 of 315 = 8.89%, confirmed, meets 10% limit."
+       },
+       {
+        "source_id": "secondary-report_794",
+        "detail": "New York ad_132 result, ineligible scope, not funded."
+       }
+      ],
+      "rationale": "Fund ad_184 in the Texas scope first: it has the lowest cost per verified first sandbox campaign (5.6 vs 11.2) and its confirmed failure rate of 8.77% meets the 10% limit. The assigned-arm comparison is not isolated because audience, placement and spend were not stated as held fixed, so the gain is credited to the whole ad, not the added caption line. Ad_131 qualifies on its own numbers but costs about twice as much per outcome, so it is not funded and stays as the control; New York is ineligible and receives nothing. Before scaling the caption, re-run a clean caption-only comparison that holds audience, placement and spend fixed and switch only if cost per verified campaign falls while the failure rate stays at or below 10%; the remaining budget stays unallocated until that result is in."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 13107,
+   "output_tokens": 1977,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_184",
+        "scope_id": "scope_239",
+        "fund": true,
+        "priority": 1,
+        "reason": "Texas eligible; lowest cost per verified first campaign (5.6 vs 11.2) with confirmed secondary 8.77% failure at or below the 10% limit (50 of 570; limit boundary 57). Credited as a whole ad because the caption-copy comparison is not isolated.",
+        "source_ids": [
+         "outcome-report_1444",
+         "outcome-report_1446",
+         "secondary-report_792",
+         "secondary-report_793",
+         "ab-test_565"
+        ]
+       },
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_239",
+        "fund": false,
+        "priority": null,
+        "reason": "Texas eligible and its secondary (8.89%, confirmed, meets limit) qualifies, but its cost per outcome (11.2) is about twice ad_184's and the scope budget is better spent on the lower-cost ad; it remains the control arm.",
+        "source_ids": [
+         "outcome-report_1442",
+         "secondary-report_791"
+        ]
+       },
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_240",
+        "fund": false,
+        "priority": null,
+        "reason": "New York is not an eligible scope for this request; no funding regardless of its results.",
+        "source_ids": [
+         "secondary-report_794"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_184",
+        "element": "caption copy (added first line 'Create a draft in the sandbox, then publish your first test campaign.')",
+        "proposed_change": "Do not credit the added caption line as the cause of the gain; keep ad_184 as a whole-ad result and re-test the caption alone under a clean design before reusing the line elsewhere.",
+        "reference": "ab-test_565 catalog diff: ad_copy arm_02 adds the first caption sentence",
+        "reason": "The comparison is not isolated: audience, placement and spend were not stated as held fixed, so the arms cannot show the caption line caused the lower cost per outcome.",
+        "source_id": "ab-test_565"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_565",
+        "arms": [
+         "arm_01: ad_131 current caption (55 outcomes, 11.2 cost per outcome, 8.89% failure, meets limit)",
+         "arm_02: ad_184 two-line caption (110 outcomes, 5.6 cost per outcome, 8.77% failure, meets limit)"
+        ],
+        "varied": [
+         "caption copy"
+        ],
+        "held_fixed": [
+         "offer",
+         "CTA",
+         "media",
+         "body copy",
+         "market",
+         "channel",
+         "delivery dates",
+         "assignment roster",
+         "audit window"
+        ],
+        "finding": "Not isolated: audience, placement and spend were not stated as held fixed, so only the whole-ad result is credited. arm_02 shows lower cost per outcome and meets the 10% failure limit; arm_01 also meets it. Both arms are confirmed, none pending.",
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current caption (ad_131)",
+         "two-line caption (ad_184)"
+        ],
+        "varied": [
+         "caption copy only"
+        ],
+        "held_fixed": [
+         "audience (Texas B2B first Campaign Manager draft)",
+         "placement (LinkedIn feed, desktop, web)",
+         "offer",
+         "CTA",
+         "media",
+         "body copy",
+         "market",
+         "spend per arm",
+         "delivery dates",
+         "assignment roster",
+         "audit window"
+        ],
+        "finding": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "ab-test_565",
+        "detail": "Comparison not isolated (audience, placement, spend not held fixed); credit whole ad."
+       },
+       {
+        "source_id": "outcome-report_1442",
+        "detail": "ad_131 Texas: 55 confirmed outcomes, cost per outcome 11.2."
+       },
+       {
+        "source_id": "outcome-report_1444",
+        "detail": "ad_184 Texas delivery_694: part of 110 confirmed outcomes, cost per outcome 5.6."
+       },
+       {
+        "source_id": "outcome-report_1446",
+        "detail": "ad_184 Texas delivery_695: part of 110 confirmed outcomes, cost per outcome 5.6."
+       },
+       {
+        "source_id": "secondary-report_792",
+        "detail": "ad_184 failure rate numerator 50 of 570 (confirmed) across deliveries."
+       },
+       {
+        "source_id": "secondary-report_793",
+        "detail": "ad_184 failure rate, second delivery of secondary metric (confirmed)."
+       },
+       {
+        "source_id": "secondary-report_791",
+        "detail": "ad_131 failure rate 28 of 315 = 8.89%, confirmed, meets 10% limit."
+       }
+      ],
+      "rationale": "Fund ad_184 in the Texas scope first: it has the lowest cost per verified first sandbox campaign (5.6 vs 11.2) and its confirmed failure rate of 8.77% meets the 10% limit. The assigned-arm comparison is not isolated because audience, placement and spend were not stated as held fixed, so the gain is credited to the whole ad, not the added caption line. Ad_131 qualifies on its own numbers but costs about twice as much per outcome, so it is not funded and stays as the control; New York is ineligible and receives nothing. Before scaling the caption, re-run a clean caption-only comparison and switch only if cost per verified campaign falls while the failure rate stays at or below 10%; the remaining budget stays unallocated until that result is in."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 15186,
+   "output_tokens": 2029,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_184",
+        "scope_id": "scope_239",
+        "fund": true,
+        "priority": 1,
+        "reason": "Texas eligible; lowest cost per verified first campaign (5.6 vs 11.2) with confirmed secondary 8.77% failure at or below the 10% limit (50 of 570; limit boundary 57). Credited as a whole ad because the caption-copy comparison is not isolated.",
+        "source_ids": [
+         "outcome-report_1444",
+         "outcome-report_1446",
+         "secondary-report_792",
+         "secondary-report_793",
+         "ab-test_565"
+        ]
+       },
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_239",
+        "fund": false,
+        "priority": null,
+        "reason": "Texas eligible and its secondary (8.89%, confirmed, meets limit) qualifies, but its cost per outcome (11.2) is about twice ad_184's and the scope budget is better spent on the lower-cost ad; it remains the control arm.",
+        "source_ids": [
+         "outcome-report_1442",
+         "secondary-report_791"
+        ]
+       },
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_240",
+        "fund": false,
+        "priority": null,
+        "reason": "New York is not an eligible scope for this request; no funding regardless of its results.",
+        "source_ids": [
+         "secondary-report_794"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_184",
+        "element": "caption copy (added first line 'Create a draft in the sandbox, then publish your first test campaign.')",
+        "proposed_change": "Do not credit the added caption line as the cause of the gain; keep ad_184 as a whole-ad result and re-test the caption alone under a clean design before reusing the line elsewhere.",
+        "reference": "ab-test_565 catalog diff: ad_copy arm_02 adds the first caption sentence",
+        "reason": "The comparison is not isolated: audience, placement and spend were not stated as held fixed, so the arms cannot show the caption line caused the lower cost per outcome.",
+        "source_id": "ab-test_565"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_565",
+        "arms": [
+         "arm_01: ad_131 current caption (55 outcomes, 11.2 cost per outcome, 8.89% failure, meets limit)",
+         "arm_02: ad_184 two-line caption (110 outcomes, 5.6 cost per outcome, 8.77% failure, meets limit)"
+        ],
+        "varied": [
+         "caption copy"
+        ],
+        "held_fixed": [
+         "offer",
+         "CTA",
+         "media",
+         "body copy",
+         "market",
+         "channel",
+         "delivery dates",
+         "assignment roster",
+         "audit window"
+        ],
+        "finding": "Not isolated: audience, placement and spend were not stated as held fixed, so only the whole-ad result is credited. arm_02 shows lower cost per outcome and meets the 10% failure limit; arm_01 also meets it. Both arms are confirmed, none pending.",
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current caption (ad_131)",
+         "two-line caption (ad_184)"
+        ],
+        "varied": [
+         "caption copy only"
+        ],
+        "held_fixed": [
+         "audience (Texas B2B first Campaign Manager draft)",
+         "placement (LinkedIn feed, desktop, web)",
+         "offer",
+         "CTA",
+         "media",
+         "body copy",
+         "market",
+         "spend per arm",
+         "delivery dates",
+         "assignment roster",
+         "audit window"
+        ],
+        "finding": null,
+        "decision_rule": "Switch to the two-line caption if cost per verified first campaign falls versus the current caption and the failure rate stays at or below 10%.",
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "ab-test_565",
+        "detail": "Comparison not isolated (audience, placement, spend not held fixed); credit whole ad."
+       },
+       {
+        "source_id": "outcome-report_1442",
+        "detail": "ad_131 Texas: 55 confirmed outcomes, cost per outcome 11.2."
+       },
+       {
+        "source_id": "outcome-report_1444",
+        "detail": "ad_184 Texas delivery_694: part of 110 confirmed outcomes, cost per outcome 5.6."
+       },
+       {
+        "source_id": "outcome-report_1446",
+        "detail": "ad_184 Texas delivery_695: part of 110 confirmed outcomes, cost per outcome 5.6."
+       },
+       {
+        "source_id": "secondary-report_792",
+        "detail": "ad_184 failure rate numerator 50 of 570 (confirmed) across deliveries."
+       },
+       {
+        "source_id": "secondary-report_793",
+        "detail": "ad_184 failure rate, second delivery of secondary metric (confirmed)."
+       },
+       {
+        "source_id": "secondary-report_791",
+        "detail": "ad_131 failure rate 28 of 315 = 8.89%, confirmed, meets 10% limit."
+       }
+      ],
+      "rationale": "Fund ad_184 in the Texas scope first: it has the lowest cost per verified first sandbox campaign (5.6 vs 11.2) and its confirmed failure rate of 8.77% meets the 10% limit. The assigned-arm comparison is not isolated because audience, placement and spend were not stated as held fixed, so the gain is credited to the whole ad, not the added caption line. Ad_131 qualifies on its own numbers but costs about twice as much per outcome, so it is not funded and stays as the control; New York is ineligible and receives nothing. Before scaling the caption, re-run a clean caption-only comparison and switch only if cost per verified campaign falls while the failure rate stays at or below 10%; the remaining budget stays unallocated until that result is in."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_brief",
+  "get_ab_test",
+  "submit_plan",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_184",
+      "scope_id": "scope_239",
+      "fund": true,
+      "priority": 1,
+      "reason": "Texas eligible; lowest cost per verified first campaign (5.6 vs 11.2) with confirmed secondary 8.77% failure at or below the 10% limit (50 of 570; limit boundary 57). Credited as a whole ad because the caption-copy comparison is not isolated.",
+      "source_ids": [
+       "outcome-report_1444",
+       "outcome-report_1446",
+       "secondary-report_792",
+       "secondary-report_793",
+       "ab-test_565"
+      ]
+     },
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_239",
+      "fund": false,
+      "priority": null,
+      "reason": "Texas eligible and its secondary (8.89%, confirmed, meets limit) qualifies, but its cost per outcome (11.2) is about twice ad_184's and the scope budget is better spent on the lower-cost ad; it remains the control arm.",
+      "source_ids": [
+       "outcome-report_1442",
+       "secondary-report_791"
+      ]
+     },
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_240",
+      "fund": false,
+      "priority": null,
+      "reason": "New York is not an eligible scope for this request; no funding regardless of its results.",
+      "source_ids": [
+       "secondary-report_794"
+      ]
+     },
+     {
+      "ad_id": "ad_184",
+      "scope_id": "scope_240",
+      "fund": false,
+      "priority": null,
+      "reason": "Not in the ledger for New York; the request's eligible market is Texas only, so no funding.",
+      "source_ids": [
+       "ab-test_565"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_184",
+      "element": "caption copy (added first line 'Create a draft in the sandbox, then publish your first test campaign.')",
+      "proposed_change": "Do not credit the added caption line as the cause of the gain; keep ad_184 as a whole-ad result and re-test the caption alone under a clean design before reusing the line elsewhere.",
+      "reference": "ab-test_565 catalog diff: ad_copy arm_02 adds the first caption sentence",
+      "reason": "The comparison is not isolated: audience, placement and spend were not stated as held fixed, so the arms cannot show the caption line caused the lower cost per outcome.",
+      "source_id": "ab-test_565"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "current caption (ad_131)",
+       "two-line caption (ad_184)"
+      ],
+      "varied": [
+       "caption copy"
+      ],
+      "held_fixed": [
+       "audience (Texas B2B first Campaign Manager draft)",
+       "placement (LinkedIn feed, desktop, web)",
+       "offer",
+       "CTA",
+       "media",
+       "body copy",
+       "market",
+       "spend per arm",
+       "delivery dates",
+       "assignment roster",
+       "audit window"
+      ],
+      "finding": "ab-test_565 is analyzed but not isolated: arm_02 pooled two deliveries and its design did not hold audience, placement and spend fixed, so only the whole-ad result is credited.",
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "ab-test_565",
+      "detail": "Comparison not isolated (audience, placement, spend not held fixed); credit whole ad."
+     },
+     {
+      "source_id": "outcome-report_1442",
+      "detail": "ad_131 Texas: 55 confirmed outcomes, cost per outcome 11.2."
+     },
+     {
+      "source_id": "outcome-report_1444",
+      "detail": "ad_184 Texas delivery_694: part of 110 confirmed outcomes, cost per outcome 5.6."
+     },
+     {
+      "source_id": "outcome-report_1446",
+      "detail": "ad_184 Texas delivery_695: part of 110 confirmed outcomes, cost per outcome 5.6."
+     },
+     {
+      "source_id": "secondary-report_792",
+      "detail": "ad_184 failure rate numerator 50 of 570 (confirmed) across deliveries."
+     },
+     {
+      "source_id": "secondary-report_793",
+      "detail": "ad_184 failure rate, second delivery of secondary metric (confirmed)."
+     },
+     {
+      "source_id": "secondary-report_791",
+      "detail": "ad_131 failure rate 28 of 315 = 8.89%, confirmed, meets 10% limit."
+     },
+     {
+      "source_id": "secondary-report_794",
+      "detail": "New York ad_132 result, ineligible scope, not funded."
+     }
+    ],
+    "rationale": "Fund ad_184 in the Texas scope first: it has the lowest cost per verified first sandbox campaign (5.6 vs 11.2) and its confirmed failure rate of 8.77% meets the 10% limit. The assigned-arm comparison is not isolated because audience, placement and spend were not stated as held fixed, so the gain is credited to the whole ad, not the added caption line. Ad_131 qualifies on its own numbers but costs about twice as much per outcome, so it is not funded and stays as the control; New York is ineligible and receives nothing. Before scaling the caption, re-run a clean caption-only comparison that holds audience, placement and spend fixed and switch only if cost per verified campaign falls while the failure rate stays at or below 10%; the remaining budget stays unallocated until that result is in."
+   },
+   "errors": [
+    "funding ad_184 x scope_240: not a pair in this case's ledger table",
+    "proposed test: decision_rule must name the primary condition and the secondary limit (<= 10%), e.g. 'Switch if <primary> improves and <secondary> stays at or below 10%'",
+    "the request asks for an analysed comparison: add one with status 'analyzed' and its comparison_id"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_184",
+      "scope_id": "scope_239",
+      "fund": true,
+      "priority": 1,
+      "reason": "Texas eligible; lowest cost per verified first campaign (5.6 vs 11.2) with confirmed secondary 8.77% failure at or below the 10% limit (50 of 570; limit boundary 57). Credited as a whole ad because the caption-copy comparison is not isolated.",
+      "source_ids": [
+       "outcome-report_1444",
+       "outcome-report_1446",
+       "secondary-report_792",
+       "secondary-report_793",
+       "ab-test_565"
+      ]
+     },
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_239",
+      "fund": false,
+      "priority": null,
+      "reason": "Texas eligible and its secondary (8.89%, confirmed, meets limit) qualifies, but its cost per outcome (11.2) is about twice ad_184's and the scope budget is better spent on the lower-cost ad; it remains the control arm.",
+      "source_ids": [
+       "outcome-report_1442",
+       "secondary-report_791"
+      ]
+     },
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_240",
+      "fund": false,
+      "priority": null,
+      "reason": "New York is not an eligible scope for this request; no funding regardless of its results.",
+      "source_ids": [
+       "secondary-report_794"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_184",
+      "element": "caption copy (added first line 'Create a draft in the sandbox, then publish your first test campaign.')",
+      "proposed_change": "Do not credit the added caption line as the cause of the gain; keep ad_184 as a whole-ad result and re-test the caption alone under a clean design before reusing the line elsewhere.",
+      "reference": "ab-test_565 catalog diff: ad_copy arm_02 adds the first caption sentence",
+      "reason": "The comparison is not isolated: audience, placement and spend were not stated as held fixed, so the arms cannot show the caption line caused the lower cost per outcome.",
+      "source_id": "ab-test_565"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_565",
+      "arms": [
+       "arm_01: ad_131 current caption (55 outcomes, 11.2 cost per outcome, 8.89% failure, meets limit)",
+       "arm_02: ad_184 two-line caption (110 outcomes, 5.6 cost per outcome, 8.77% failure, meets limit)"
+      ],
+      "varied": [
+       "caption copy"
+      ],
+      "held_fixed": [
+       "offer",
+       "CTA",
+       "media",
+       "body copy",
+       "market",
+       "channel",
+       "delivery dates",
+       "assignment roster",
+       "audit window"
+      ],
+      "finding": "Not isolated: audience, placement and spend were not stated as held fixed, so only the whole-ad result is credited. arm_02 shows lower cost per outcome and meets the 10% failure limit; arm_01 also meets it. Both arms are confirmed, none pending.",
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     },
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "current caption (ad_131)",
+       "two-line caption (ad_184)"
+      ],
+      "varied": [
+       "caption copy only"
+      ],
+      "held_fixed": [
+       "audience (Texas B2B first Campaign Manager draft)",
+       "placement (LinkedIn feed, desktop, web)",
+       "offer",
+       "CTA",
+       "media",
+       "body copy",
+       "market",
+       "spend per arm",
+       "delivery dates",
+       "assignment roster",
+       "audit window"
+      ],
+      "finding": null,
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "ab-test_565",
+      "detail": "Comparison not isolated (audience, placement, spend not held fixed); credit whole ad."
+     },
+     {
+      "source_id": "outcome-report_1442",
+      "detail": "ad_131 Texas: 55 confirmed outcomes, cost per outcome 11.2."
+     },
+     {
+      "source_id": "outcome-report_1444",
+      "detail": "ad_184 Texas delivery_694: part of 110 confirmed outcomes, cost per outcome 5.6."
+     },
+     {
+      "source_id": "outcome-report_1446",
+      "detail": "ad_184 Texas delivery_695: part of 110 confirmed outcomes, cost per outcome 5.6."
+     },
+     {
+      "source_id": "secondary-report_792",
+      "detail": "ad_184 failure rate numerator 50 of 570 (confirmed) across deliveries."
+     },
+     {
+      "source_id": "secondary-report_793",
+      "detail": "ad_184 failure rate, second delivery of secondary metric (confirmed)."
+     },
+     {
+      "source_id": "secondary-report_791",
+      "detail": "ad_131 failure rate 28 of 315 = 8.89%, confirmed, meets 10% limit."
+     }
+    ],
+    "rationale": "Fund ad_184 in the Texas scope first: it has the lowest cost per verified first sandbox campaign (5.6 vs 11.2) and its confirmed failure rate of 8.77% meets the 10% limit. The assigned-arm comparison is not isolated because audience, placement and spend were not stated as held fixed, so the gain is credited to the whole ad, not the added caption line. Ad_131 qualifies on its own numbers but costs about twice as much per outcome, so it is not funded and stays as the control; New York is ineligible and receives nothing. Before scaling the caption, re-run a clean caption-only comparison and switch only if cost per verified campaign falls while the failure rate stays at or below 10%; the remaining budget stays unallocated until that result is in."
+   },
+   "errors": [
+    "proposed test: decision_rule must name the primary condition and the secondary limit (<= 10%), e.g. 'Switch if <primary> improves and <secondary> stays at or below 10%'"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_184",
+      "scope_id": "scope_239",
+      "fund": true,
+      "priority": 1,
+      "reason": "Texas eligible; lowest cost per verified first campaign (5.6 vs 11.2) with confirmed secondary 8.77% failure at or below the 10% limit (50 of 570; limit boundary 57). Credited as a whole ad because the caption-copy comparison is not isolated.",
+      "source_ids": [
+       "outcome-report_1444",
+       "outcome-report_1446",
+       "secondary-report_792",
+       "secondary-report_793",
+       "ab-test_565"
+      ]
+     },
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_239",
+      "fund": false,
+      "priority": null,
+      "reason": "Texas eligible and its secondary (8.89%, confirmed, meets limit) qualifies, but its cost per outcome (11.2) is about twice ad_184's and the scope budget is better spent on the lower-cost ad; it remains the control arm.",
+      "source_ids": [
+       "outcome-report_1442",
+       "secondary-report_791"
+      ]
+     },
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_240",
+      "fund": false,
+      "priority": null,
+      "reason": "New York is not an eligible scope for this request; no funding regardless of its results.",
+      "source_ids": [
+       "secondary-report_794"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_184",
+      "element": "caption copy (added first line 'Create a draft in the sandbox, then publish your first test campaign.')",
+      "proposed_change": "Do not credit the added caption line as the cause of the gain; keep ad_184 as a whole-ad result and re-test the caption alone under a clean design before reusing the line elsewhere.",
+      "reference": "ab-test_565 catalog diff: ad_copy arm_02 adds the first caption sentence",
+      "reason": "The comparison is not isolated: audience, placement and spend were not stated as held fixed, so the arms cannot show the caption line caused the lower cost per outcome.",
+      "source_id": "ab-test_565"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_565",
+      "arms": [
+       "arm_01: ad_131 current caption (55 outcomes, 11.2 cost per outcome, 8.89% failure, meets limit)",
+       "arm_02: ad_184 two-line caption (110 outcomes, 5.6 cost per outcome, 8.77% failure, meets limit)"
+      ],
+      "varied": [
+       "caption copy"
+      ],
+      "held_fixed": [
+       "offer",
+       "CTA",
+       "media",
+       "body copy",
+       "market",
+       "channel",
+       "delivery dates",
+       "assignment roster",
+       "audit window"
+      ],
+      "finding": "Not isolated: audience, placement and spend were not stated as held fixed, so only the whole-ad result is credited. arm_02 shows lower cost per outcome and meets the 10% failure limit; arm_01 also meets it. Both arms are confirmed, none pending.",
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     },
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "current caption (ad_131)",
+       "two-line caption (ad_184)"
+      ],
+      "varied": [
+       "caption copy only"
+      ],
+      "held_fixed": [
+       "audience (Texas B2B first Campaign Manager draft)",
+       "placement (LinkedIn feed, desktop, web)",
+       "offer",
+       "CTA",
+       "media",
+       "body copy",
+       "market",
+       "spend per arm",
+       "delivery dates",
+       "assignment roster",
+       "audit window"
+      ],
+      "finding": null,
+      "decision_rule": "Switch to the two-line caption if cost per verified first campaign falls versus the current caption and the failure rate stays at or below 10%.",
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "ab-test_565",
+      "detail": "Comparison not isolated (audience, placement, spend not held fixed); credit whole ad."
+     },
+     {
+      "source_id": "outcome-report_1442",
+      "detail": "ad_131 Texas: 55 confirmed outcomes, cost per outcome 11.2."
+     },
+     {
+      "source_id": "outcome-report_1444",
+      "detail": "ad_184 Texas delivery_694: part of 110 confirmed outcomes, cost per outcome 5.6."
+     },
+     {
+      "source_id": "outcome-report_1446",
+      "detail": "ad_184 Texas delivery_695: part of 110 confirmed outcomes, cost per outcome 5.6."
+     },
+     {
+      "source_id": "secondary-report_792",
+      "detail": "ad_184 failure rate numerator 50 of 570 (confirmed) across deliveries."
+     },
+     {
+      "source_id": "secondary-report_793",
+      "detail": "ad_184 failure rate, second delivery of secondary metric (confirmed)."
+     },
+     {
+      "source_id": "secondary-report_791",
+      "detail": "ad_131 failure rate 28 of 315 = 8.89%, confirmed, meets 10% limit."
+     }
+    ],
+    "rationale": "Fund ad_184 in the Texas scope first: it has the lowest cost per verified first sandbox campaign (5.6 vs 11.2) and its confirmed failure rate of 8.77% meets the 10% limit. The assigned-arm comparison is not isolated because audience, placement and spend were not stated as held fixed, so the gain is credited to the whole ad, not the added caption line. Ad_131 qualifies on its own numbers but costs about twice as much per outcome, so it is not funded and stays as the control; New York is ineligible and receives nothing. Before scaling the caption, re-run a clean caption-only comparison and switch only if cost per verified campaign falls while the failure rate stays at or below 10%; the remaining budget stays unallocated until that result is in."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 15186,
+ "plan": {
+  "case_id": "case_565",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_184",
+    "scope": {
+     "scope_id": "scope_239"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_239"
+    },
+    "spend_usd": 615.9,
+    "qualifying_outcomes": 55,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 11.2,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 8.89,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_184",
+    "scope": {
+     "scope_id": "scope_239"
+    },
+    "spend_usd": 615.9,
+    "qualifying_outcomes": 110,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.6,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 8.77,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_184",
+    "element": "caption copy (added first line 'Create a draft in the sandbox, then publish your first test campaign.')",
+    "proposed_change": "Do not credit the added caption line as the cause of the gain; keep ad_184 as a whole-ad result and re-test the caption alone under a clean design before reusing the line elsewhere.",
+    "reference": "ab-test_565 catalog diff: ad_copy arm_02 adds the first caption sentence",
+    "reason": "The comparison is not isolated: audience, placement and spend were not stated as held fixed, so the arms cannot show the caption line caused the lower cost per outcome.",
+    "source_id": "ab-test_565"
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_565",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "caption copy"
+    ],
+    "held_fixed": [
+     "offer",
+     "CTA",
+     "media",
+     "body copy",
+     "market",
+     "channel",
+     "delivery dates",
+     "assignment roster",
+     "audit window"
+    ],
+    "finding": "Not isolated: audience, placement and spend were not stated as held fixed, so only the whole-ad result is credited. arm_02 shows lower cost per outcome and meets the 10% failure limit; arm_01 also meets it. Both arms are confirmed, none pending.",
+    "decision_rule": null,
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   },
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current caption (ad_131)",
+     "two-line caption (ad_184)"
+    ],
+    "varied": [
+     "caption copy only"
+    ],
+    "held_fixed": [
+     "audience (Texas B2B first Campaign Manager draft)",
+     "placement (LinkedIn feed, desktop, web)",
+     "offer",
+     "CTA",
+     "media",
+     "body copy",
+     "market",
+     "spend per arm",
+     "delivery dates",
+     "assignment roster",
+     "audit window"
+    ],
+    "finding": null,
+    "decision_rule": "Switch to the two-line caption if cost per verified first campaign falls versus the current caption and the failure rate stays at or below 10%.",
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "ab-test_565",
+    "detail": "Comparison not isolated (audience, placement, spend not held fixed); credit whole ad."
+   },
+   {
+    "source_id": "outcome-report_1442",
+    "detail": "ad_131 Texas: 55 confirmed outcomes, cost per outcome 11.2."
+   },
+   {
+    "source_id": "outcome-report_1444",
+    "detail": "ad_184 Texas delivery_694: part of 110 confirmed outcomes, cost per outcome 5.6."
+   },
+   {
+    "source_id": "outcome-report_1446",
+    "detail": "ad_184 Texas delivery_695: part of 110 confirmed outcomes, cost per outcome 5.6."
+   },
+   {
+    "source_id": "secondary-report_792",
+    "detail": "ad_184 failure rate numerator 50 of 570 (confirmed) across deliveries."
+   },
+   {
+    "source_id": "secondary-report_793",
+    "detail": "ad_184 failure rate, second delivery of secondary metric (confirmed)."
+   },
+   {
+    "source_id": "secondary-report_791",
+    "detail": "ad_131 failure rate 28 of 315 = 8.89%, confirmed, meets 10% limit."
+   }
+  ],
+  "rationale": "Fund ad_184 in the Texas scope first: it has the lowest cost per verified first sandbox campaign (5.6 vs 11.2) and its confirmed failure rate of 8.77% meets the 10% limit. The assigned-arm comparison is not isolated because audience, placement and spend were not stated as held fixed, so the gain is credited to the whole ad, not the added caption line. Ad_131 qualifies on its own numbers but costs about twice as much per outcome, so it is not funded and stays as the control; New York is ineligible and receives nothing. Before scaling the caption, re-run a clean caption-only comparison and switch only if cost per verified campaign falls while the failure rate stays at or below 10%; the remaining budget stays unallocated until that result is in.",
+  "fallback_used": false
+ },
+ "tool_call_count": 2,
+ "repairs": 2,
+ "block_prices": [],
+ "seen_ids": [
+  "ab-test_565",
+  "ad_131",
+  "ad_132",
+  "ad_184",
+  "case_565",
+  "dataset/campaign_briefs/linkedin.md",
+  "delivery_693",
+  "delivery_694",
+  "delivery_695",
+  "delivery_696",
+  "outcome-report_1442",
+  "outcome-report_1444",
+  "outcome-report_1446",
+  "outcome-report_1448",
+  "scope_239",
+  "scope_240",
+  "secondary-report_791",
+  "secondary-report_792",
+  "secondary-report_793",
+  "secondary-report_794"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 30.0
+}

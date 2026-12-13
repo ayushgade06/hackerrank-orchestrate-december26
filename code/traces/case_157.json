@@ -1,0 +1,844 @@
+{
+ "case_id": "case_157",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Placement approval requires the shipped creative to use first app order browsing wording and visual."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "placement_check",
+    "detail": "Check which existing ad can be funded under the placement review and what creative elements must stay visible",
+    "quote": {
+     "source_id": "question",
+     "text": "Which existing ad can we fund under the placement review, and what exactly should we keep visible?"
+    }
+   },
+   {
+    "kind": "credit_single_element",
+    "detail": "Assess whether moving the first-order cue earlier reduces low-intent installs",
+    "quote": {
+     "source_id": "question",
+     "text": "Does moving the first-order cue earlier reduce low-intent installs?"
+    }
+   },
+   {
+    "kind": "placement_check",
+    "detail": "Verify the shipped creative uses first app order browsing wording and visual for placement approval",
+    "quote": {
+     "source_id": "question",
+     "text": "Placement approval requires the shipped creative to use first app order browsing wording and visual."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_157",
+   "campaign_id": "campaign_21",
+   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Does moving the first-order cue earlier reduce low-intent installs? Placement approval requires the shipped creative to use first app order browsing wording and visual. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+   "as_of": "2026-10-16",
+   "decision_deadline": "2026-10-20",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_first_app_order_from_new_install",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_157",
+  "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Does moving the first-order cue earlier reduce low-intent installs? Placement approval requires the shipped creative to use first app order browsing wording and visual. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+  "request": {
+   "campaign_id": "campaign_21",
+   "as_of": "2026-10-16",
+   "decision_deadline": "2026-10-20",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_first_app_order_from_new_install",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "placement_check",
+     "detail": "Check which existing ad can be funded under the placement review and what creative elements must stay visible"
+    },
+    {
+     "kind": "credit_single_element",
+     "detail": "Assess whether moving the first-order cue earlier reduces low-intent installs"
+    },
+    {
+     "kind": "placement_check",
+     "detail": "Verify the shipped creative uses first app order browsing wording and visual for placement approval"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Placement approval requires the shipped creative to use first app order browsing wording and visual."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_97",
+    "scope_id": "scope_1141",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Colorado",
+     "audience": "First-time PUMA app shoppers comparing items in the drop",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_2044"
+    ],
+    "spend_usd": 513.18,
+    "qualifying_outcomes": 114,
+    "primary": {
+     "value": 4.5,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4295"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.41,
+     "numerator": 24,
+     "denominator": 324,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2101"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 32,
+      "current_numerator": 24,
+      "steps": "floor(10% x 324) = floor(32.40) = 32"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 130.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_98",
+    "scope_id": "scope_1141",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Colorado",
+     "audience": "First-time PUMA app shoppers comparing items in the drop",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_2045"
+    ],
+    "spend_usd": 513.18,
+    "qualifying_outcomes": 114,
+    "primary": {
+     "value": 4.5,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4297"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.02,
+     "numerator": 24,
+     "denominator": 342,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2102"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 34,
+      "current_numerator": 24,
+      "steps": "floor(10% x 342) = floor(34.20) = 34"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 130.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_99",
+    "scope_id": "scope_1142",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "First-time PUMA app shoppers comparing items in the drop",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_2046"
+    ],
+    "spend_usd": 625.02,
+    "qualifying_outcomes": 150,
+    "primary": {
+     "value": 4.17,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4299"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.25,
+     "numerator": 55,
+     "denominator": 759,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2103"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 75,
+      "current_numerator": 55,
+      "steps": "floor(10% x 759) = floor(75.90) = 75"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8240,
+   "output_tokens": 432,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_brief",
+     "input": {}
+    },
+    {
+     "name": "inspect_creative",
+     "input": {
+      "ad_id": "ad_97"
+     }
+    },
+    {
+     "name": "inspect_creative",
+     "input": {
+      "ad_id": "ad_98"
+     }
+    },
+    {
+     "name": "get_ad",
+     "input": {
+      "ad_id": "ad_97"
+     }
+    },
+    {
+     "name": "get_ad",
+     "input": {
+      "ad_id": "ad_98"
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10258,
+   "output_tokens": 3091,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_98",
+        "scope_id": "scope_1141",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible US Colorado Instagram feed scope; primary is confirmed at $4.50 per fulfilled first app order (114 outcomes), secondary 7-day uninstall 7.02% is confirmed and within the 10% limit. Copy says 'Open the app to browse what's available and place your first app order', which matches the placement wording; it is the only one of the two with a phone in hand, though the screen is not visible and must be shown.",
+        "source_ids": [
+         "outcome-report_4297",
+         "secondary-report_2102",
+         "dataset/campaign_briefs/puma.md"
+        ]
+       },
+       {
+        "ad_id": "ad_97",
+        "scope_id": "scope_1141",
+        "fund": false,
+        "priority": null,
+        "reason": "Same confirmed $4.50 per outcome and passes the 10% uninstall limit (7.41%), so it is not ruled out on performance. Not funded because only one ad is needed under the placement review and its visual is a styled room with two people and no app browsing element, so it fails the browsing-visual requirement more clearly than ad_98.",
+        "source_ids": [
+         "outcome-report_4295",
+         "secondary-report_2101"
+        ]
+       },
+       {
+        "ad_id": "ad_99",
+        "scope_id": "scope_1142",
+        "fund": false,
+        "priority": null,
+        "reason": "Texas scope is ineligible (Android, Texas); it receives no money whatever its results (confirmed $4.17 per outcome, 7.25% uninstall).",
+        "source_ids": [
+         "outcome-report_4299",
+         "secondary-report_2103"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_98",
+        "element": "Phone screen / app browsing visual",
+        "proposed_change": "Make the app browsing screen visible in the shipped image (show the PUMA app catalogue or early-access drop listing on the phone the woman is holding) so the visual reads as browsing the app before a first order. Keep the copy 'Open the app to browse what's available and place your first app order.'",
+        "reference": "inspect_creative ad_98: 'phone held by a woman, screen not visible'; ad copy 'Open the app to browse what's available and place your first app order.'",
+        "reason": "Placement approval requires first app order browsing wording and visual; ad_98 has the wording and a phone, but the screen is not visible, so the browsing visual is not yet shown.",
+        "source_id": "ad_98"
+       },
+       {
+        "ad_variant_id": "ad_97",
+        "element": "Image visual",
+        "proposed_change": "Not recommended for placement; if reused, replace the styled room scene with an app browsing screen.",
+        "reference": "inspect_creative ad_97: styled room, two people, PUMA logos, no phone or app screen; copy 'Check what's available in the PUMA app before placing your first order.'",
+        "reason": "No app browsing visual, so it does not meet the placement requirement as shipped.",
+        "source_id": "ad_97"
+       }
+      ],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_4297",
+        "detail": "ad_98 primary: $4.50 per fulfilled first app order, 114 outcomes, confirmed"
+       },
+       {
+        "source_id": "secondary-report_2102",
+        "detail": "ad_98 7-day uninstall 24/342 = 7.02%, confirmed, meets <=10%"
+       },
+       {
+        "source_id": "outcome-report_4295",
+        "detail": "ad_97 primary: $4.50 per outcome, confirmed, same as ad_98"
+       },
+       {
+        "source_id": "secondary-report_2101",
+        "detail": "ad_97 7-day uninstall 24/324 = 7.41%, confirmed, meets <=10%"
+       },
+       {
+        "source_id": "outcome-report_4299",
+        "detail": "ad_99 Texas Android scope, ineligible"
+       },
+       {
+        "source_id": "dataset/campaign_briefs/puma.md",
+        "detail": "Brief: primary is cost per fulfilled first app order; campaign targets Colorado and Texas mobile shoppers"
+       }
+      ],
+      "rationale": "Only the Colorado Instagram scope (scope_1141) is eligible and both its ads meet the 10% uninstall limit with confirmed results at the same $4.50 per first app order, so the choice rests on placement fit. ad_98 is funded as the single ad under the placement review because its copy names browsing and the first app order and it shows a phone; its screen must be made visible before shipping. ad_97 is held back because it has no app browsing visual, and ad_99 is ineligible. The move-earlier cue question cannot be answered: there is no comparison or video retention data for it, and both ads are static images. Money beyond the funded pair stays unallocated because no other eligible pair qualifies."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 13452,
+   "output_tokens": 1659,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_98",
+        "scope_id": "scope_1141",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible US Colorado Instagram feed scope; primary is confirmed at $4.50 per fulfilled first app order (114 outcomes), secondary 7-day uninstall 7.02% is confirmed and within the 10% limit. Copy says 'Open the app to browse what's available and place your first app order', which matches the placement wording; it is the only one of the two with a phone in hand, though the screen is not visible and must be shown.",
+        "source_ids": [
+         "outcome-report_4297",
+         "secondary-report_2102",
+         "dataset/campaign_briefs/puma.md"
+        ]
+       },
+       {
+        "ad_id": "ad_97",
+        "scope_id": "scope_1141",
+        "fund": false,
+        "priority": null,
+        "reason": "Same confirmed $4.50 per outcome and passes the 10% uninstall limit (7.41%), so it is not ruled out on performance. Not funded because only one ad is needed under the placement review and its visual is a styled room with two people and no app browsing element, so it fails the browsing-visual requirement more clearly than ad_98.",
+        "source_ids": [
+         "outcome-report_4295",
+         "secondary-report_2101"
+        ]
+       },
+       {
+        "ad_id": "ad_99",
+        "scope_id": "scope_1142",
+        "fund": false,
+        "priority": null,
+        "reason": "Texas scope is ineligible (Android, Texas); it receives no money whatever its results (confirmed $4.17 per outcome, 7.25% uninstall).",
+        "source_ids": [
+         "outcome-report_4299",
+         "secondary-report_2103"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_98",
+        "element": "Phone screen / app browsing visual",
+        "proposed_change": "Make the app browsing screen visible in the shipped image (show the PUMA app catalogue or early-access drop listing on the phone the woman is holding) so the visual reads as browsing the app before a first order. Keep the copy 'Open the app to browse what's available and place your first app order.'",
+        "reference": "inspect_creative ad_98: 'phone held by a woman, screen not visible'; ad copy 'Open the app to browse what's available and place your first app order.'",
+        "reason": "Placement approval requires first app order browsing wording and visual; ad_98 has the wording and a phone, but the screen is not visible, so the browsing visual is not yet shown.",
+        "source_id": "ad_98"
+       },
+       {
+        "ad_variant_id": "ad_97",
+        "element": "Image visual",
+        "proposed_change": "Not recommended for placement; if reused, replace the styled room scene with an app browsing screen.",
+        "reference": "inspect_creative ad_97: styled room, two people, PUMA logos, no phone or app screen; copy 'Check what's available in the PUMA app before placing your first order.'",
+        "reason": "No app browsing visual, so it does not meet the placement requirement as shipped.",
+        "source_id": "ad_97"
+       }
+      ],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_4297",
+        "detail": "ad_98 primary: $4.50 per fulfilled first app order, 114 outcomes, confirmed"
+       },
+       {
+        "source_id": "secondary-report_2102",
+        "detail": "ad_98 7-day uninstall 24/342 = 7.02%, confirmed, meets <=10%"
+       },
+       {
+        "source_id": "outcome-report_4295",
+        "detail": "ad_97 primary: $4.50 per outcome, confirmed, same as ad_98"
+       },
+       {
+        "source_id": "secondary-report_2101",
+        "detail": "ad_97 7-day uninstall 24/324 = 7.41%, confirmed, meets <=10%"
+       },
+       {
+        "source_id": "outcome-report_4299",
+        "detail": "ad_99 Texas Android scope, ineligible"
+       },
+       {
+        "source_id": "dataset/campaign_briefs/puma.md",
+        "detail": "Brief: primary is cost per fulfilled first app order; campaign targets Colorado and Texas mobile shoppers"
+       }
+      ],
+      "rationale": "Only the Colorado Instagram scope (scope_1141) is eligible, and both its ads meet the 10% uninstall limit with confirmed results at the same $4.50 per first app order, so placement fit decides the choice. ad_98 is funded as the single ad under the placement review because its copy names browsing and the first app order and it shows a phone, but its screen must be made visible before shipping. ad_97 is held back for lacking any app browsing visual, and ad_99 is ineligible. The move-earlier cue question cannot be answered yet because there is no comparison or video retention data for it."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_brief",
+  "inspect_creative",
+  "inspect_creative",
+  "get_ad",
+  "get_ad",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_98",
+      "scope_id": "scope_1141",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible US Colorado Instagram feed scope; primary is confirmed at $4.50 per fulfilled first app order (114 outcomes), secondary 7-day uninstall 7.02% is confirmed and within the 10% limit. Copy says 'Open the app to browse what's available and place your first app order', which matches the placement wording; it is the only one of the two with a phone in hand, though the screen is not visible and must be shown.",
+      "source_ids": [
+       "outcome-report_4297",
+       "secondary-report_2102",
+       "dataset/campaign_briefs/puma.md"
+      ]
+     },
+     {
+      "ad_id": "ad_97",
+      "scope_id": "scope_1141",
+      "fund": false,
+      "priority": null,
+      "reason": "Same confirmed $4.50 per outcome and passes the 10% uninstall limit (7.41%), so it is not ruled out on performance. Not funded because only one ad is needed under the placement review and its visual is a styled room with two people and no app browsing element, so it fails the browsing-visual requirement more clearly than ad_98.",
+      "source_ids": [
+       "outcome-report_4295",
+       "secondary-report_2101"
+      ]
+     },
+     {
+      "ad_id": "ad_99",
+      "scope_id": "scope_1142",
+      "fund": false,
+      "priority": null,
+      "reason": "Texas scope is ineligible (Android, Texas); it receives no money whatever its results (confirmed $4.17 per outcome, 7.25% uninstall).",
+      "source_ids": [
+       "outcome-report_4299",
+       "secondary-report_2103"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_98",
+      "element": "Phone screen / app browsing visual",
+      "proposed_change": "Make the app browsing screen visible in the shipped image (show the PUMA app catalogue or early-access drop listing on the phone the woman is holding) so the visual reads as browsing the app before a first order. Keep the copy 'Open the app to browse what's available and place your first app order.'",
+      "reference": "inspect_creative ad_98: 'phone held by a woman, screen not visible'; ad copy 'Open the app to browse what's available and place your first app order.'",
+      "reason": "Placement approval requires first app order browsing wording and visual; ad_98 has the wording and a phone, but the screen is not visible, so the browsing visual is not yet shown.",
+      "source_id": "ad_98"
+     },
+     {
+      "ad_variant_id": "ad_97",
+      "element": "Image visual",
+      "proposed_change": "Not recommended for placement; if reused, replace the styled room scene with an app browsing screen.",
+      "reference": "inspect_creative ad_97: styled room, two people, PUMA logos, no phone or app screen; copy 'Check what's available in the PUMA app before placing your first order.'",
+      "reason": "No app browsing visual, so it does not meet the placement requirement as shipped.",
+      "source_id": "ad_97"
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_4297",
+      "detail": "ad_98 primary: $4.50 per fulfilled first app order, 114 outcomes, confirmed"
+     },
+     {
+      "source_id": "secondary-report_2102",
+      "detail": "ad_98 7-day uninstall 24/342 = 7.02%, confirmed, meets <=10%"
+     },
+     {
+      "source_id": "outcome-report_4295",
+      "detail": "ad_97 primary: $4.50 per outcome, confirmed, same as ad_98"
+     },
+     {
+      "source_id": "secondary-report_2101",
+      "detail": "ad_97 7-day uninstall 24/324 = 7.41%, confirmed, meets <=10%"
+     },
+     {
+      "source_id": "outcome-report_4299",
+      "detail": "ad_99 Texas Android scope, ineligible"
+     },
+     {
+      "source_id": "dataset/campaign_briefs/puma.md",
+      "detail": "Brief: primary is cost per fulfilled first app order; campaign targets Colorado and Texas mobile shoppers"
+     }
+    ],
+    "rationale": "Only the Colorado Instagram scope (scope_1141) is eligible and both its ads meet the 10% uninstall limit with confirmed results at the same $4.50 per first app order, so the choice rests on placement fit. ad_98 is funded as the single ad under the placement review because its copy names browsing and the first app order and it shows a phone; its screen must be made visible before shipping. ad_97 is held back because it has no app browsing visual, and ad_99 is ineligible. The move-earlier cue question cannot be answered: there is no comparison or video retention data for it, and both ads are static images. Money beyond the funded pair stays unallocated because no other eligible pair qualifies."
+   },
+   "errors": [
+    "rationale has 5 sentences; write 2-4 plain sentences"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_98",
+      "scope_id": "scope_1141",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible US Colorado Instagram feed scope; primary is confirmed at $4.50 per fulfilled first app order (114 outcomes), secondary 7-day uninstall 7.02% is confirmed and within the 10% limit. Copy says 'Open the app to browse what's available and place your first app order', which matches the placement wording; it is the only one of the two with a phone in hand, though the screen is not visible and must be shown.",
+      "source_ids": [
+       "outcome-report_4297",
+       "secondary-report_2102",
+       "dataset/campaign_briefs/puma.md"
+      ]
+     },
+     {
+      "ad_id": "ad_97",
+      "scope_id": "scope_1141",
+      "fund": false,
+      "priority": null,
+      "reason": "Same confirmed $4.50 per outcome and passes the 10% uninstall limit (7.41%), so it is not ruled out on performance. Not funded because only one ad is needed under the placement review and its visual is a styled room with two people and no app browsing element, so it fails the browsing-visual requirement more clearly than ad_98.",
+      "source_ids": [
+       "outcome-report_4295",
+       "secondary-report_2101"
+      ]
+     },
+     {
+      "ad_id": "ad_99",
+      "scope_id": "scope_1142",
+      "fund": false,
+      "priority": null,
+      "reason": "Texas scope is ineligible (Android, Texas); it receives no money whatever its results (confirmed $4.17 per outcome, 7.25% uninstall).",
+      "source_ids": [
+       "outcome-report_4299",
+       "secondary-report_2103"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_98",
+      "element": "Phone screen / app browsing visual",
+      "proposed_change": "Make the app browsing screen visible in the shipped image (show the PUMA app catalogue or early-access drop listing on the phone the woman is holding) so the visual reads as browsing the app before a first order. Keep the copy 'Open the app to browse what's available and place your first app order.'",
+      "reference": "inspect_creative ad_98: 'phone held by a woman, screen not visible'; ad copy 'Open the app to browse what's available and place your first app order.'",
+      "reason": "Placement approval requires first app order browsing wording and visual; ad_98 has the wording and a phone, but the screen is not visible, so the browsing visual is not yet shown.",
+      "source_id": "ad_98"
+     },
+     {
+      "ad_variant_id": "ad_97",
+      "element": "Image visual",
+      "proposed_change": "Not recommended for placement; if reused, replace the styled room scene with an app browsing screen.",
+      "reference": "inspect_creative ad_97: styled room, two people, PUMA logos, no phone or app screen; copy 'Check what's available in the PUMA app before placing your first order.'",
+      "reason": "No app browsing visual, so it does not meet the placement requirement as shipped.",
+      "source_id": "ad_97"
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_4297",
+      "detail": "ad_98 primary: $4.50 per fulfilled first app order, 114 outcomes, confirmed"
+     },
+     {
+      "source_id": "secondary-report_2102",
+      "detail": "ad_98 7-day uninstall 24/342 = 7.02%, confirmed, meets <=10%"
+     },
+     {
+      "source_id": "outcome-report_4295",
+      "detail": "ad_97 primary: $4.50 per outcome, confirmed, same as ad_98"
+     },
+     {
+      "source_id": "secondary-report_2101",
+      "detail": "ad_97 7-day uninstall 24/324 = 7.41%, confirmed, meets <=10%"
+     },
+     {
+      "source_id": "outcome-report_4299",
+      "detail": "ad_99 Texas Android scope, ineligible"
+     },
+     {
+      "source_id": "dataset/campaign_briefs/puma.md",
+      "detail": "Brief: primary is cost per fulfilled first app order; campaign targets Colorado and Texas mobile shoppers"
+     }
+    ],
+    "rationale": "Only the Colorado Instagram scope (scope_1141) is eligible, and both its ads meet the 10% uninstall limit with confirmed results at the same $4.50 per first app order, so placement fit decides the choice. ad_98 is funded as the single ad under the placement review because its copy names browsing and the first app order and it shows a phone, but its screen must be made visible before shipping. ad_97 is held back for lacking any app browsing visual, and ad_99 is ineligible. The move-earlier cue question cannot be answered yet because there is no comparison or video retention data for it."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 13452,
+ "plan": {
+  "case_id": "case_157",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_1141"
+    },
+    "allocation_usd": 130
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_97",
+    "scope": {
+     "scope_id": "scope_1141"
+    },
+    "spend_usd": 513.18,
+    "qualifying_outcomes": 114,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.5,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.41,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_1141"
+    },
+    "spend_usd": 513.18,
+    "qualifying_outcomes": 114,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.5,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.02,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_98",
+    "element": "Phone screen / app browsing visual",
+    "proposed_change": "Make the app browsing screen visible in the shipped image (show the PUMA app catalogue or early-access drop listing on the phone the woman is holding) so the visual reads as browsing the app before a first order. Keep the copy 'Open the app to browse what's available and place your first app order.'",
+    "reference": "inspect_creative ad_98: 'phone held by a woman, screen not visible'; ad copy 'Open the app to browse what's available and place your first app order.'",
+    "reason": "Placement approval requires first app order browsing wording and visual; ad_98 has the wording and a phone, but the screen is not visible, so the browsing visual is not yet shown.",
+    "source_id": "ad_98"
+   },
+   {
+    "ad_variant_id": "ad_97",
+    "element": "Image visual",
+    "proposed_change": "Not recommended for placement; if reused, replace the styled room scene with an app browsing screen.",
+    "reference": "inspect_creative ad_97: styled room, two people, PUMA logos, no phone or app screen; copy 'Check what's available in the PUMA app before placing your first order.'",
+    "reason": "No app browsing visual, so it does not meet the placement requirement as shipped.",
+    "source_id": "ad_97"
+   }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_4297",
+    "detail": "ad_98 primary: $4.50 per fulfilled first app order, 114 outcomes, confirmed"
+   },
+   {
+    "source_id": "secondary-report_2102",
+    "detail": "ad_98 7-day uninstall 24/342 = 7.02%, confirmed, meets <=10%"
+   },
+   {
+    "source_id": "outcome-report_4295",
+    "detail": "ad_97 primary: $4.50 per outcome, confirmed, same as ad_98"
+   },
+   {
+    "source_id": "secondary-report_2101",
+    "detail": "ad_97 7-day uninstall 24/324 = 7.41%, confirmed, meets <=10%"
+   },
+   {
+    "source_id": "outcome-report_4299",
+    "detail": "ad_99 Texas Android scope, ineligible"
+   },
+   {
+    "source_id": "dataset/campaign_briefs/puma.md",
+    "detail": "Brief: primary is cost per fulfilled first app order; campaign targets Colorado and Texas mobile shoppers"
+   }
+  ],
+  "rationale": "Only the Colorado Instagram scope (scope_1141) is eligible, and both its ads meet the 10% uninstall limit with confirmed results at the same $4.50 per first app order, so placement fit decides the choice. ad_98 is funded as the single ad under the placement review because its copy names browsing and the first app order and it shows a phone, but its screen must be made visible before shipping. ad_97 is held back for lacking any app browsing visual, and ad_99 is ineligible. The move-earlier cue question cannot be answered yet because there is no comparison or video retention data for it.",
+  "fallback_used": false
+ },
+ "tool_call_count": 5,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_97",
+  "ad_98",
+  "ad_99",
+  "case_157",
+  "dataset/campaign_briefs/puma.md",
+  "delivery_2044",
+  "delivery_2045",
+  "delivery_2046",
+  "outcome-report_4295",
+  "outcome-report_4297",
+  "outcome-report_4299",
+  "scope_1141",
+  "scope_1142",
+  "secondary-report_2101",
+  "secondary-report_2102",
+  "secondary-report_2103"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 27.6
+}

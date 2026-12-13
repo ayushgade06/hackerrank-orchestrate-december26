@@ -1,0 +1,455 @@
+{
+ "case_id": "case_254",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide whether to commit the last $160 today and plan spend so retained orders containing a featured Creme Bar are delivered",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $160 today?"
+    }
+   },
+   {
+    "kind": "booking_order",
+    "detail": "Produce a plan before the booking deadline",
+    "quote": {
+     "source_id": "question",
+     "text": "wants a plan before the booking deadline"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+  "min_confirmed_outcomes_unproven": 11,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_254",
+   "campaign_id": "campaign_27",
+   "question": "Can we commit the last $160 today? The client needs retained orders containing a featured Creme Bar and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+   "as_of": "2026-05-05",
+   "decision_deadline": "2026-05-09",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_254",
+  "question": "Can we commit the last $160 today? The client needs retained orders containing a featured Creme Bar and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+  "request": {
+   "campaign_id": "campaign_27",
+   "as_of": "2026-05-05",
+   "decision_deadline": "2026-05-09",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide whether to commit the last $160 today and plan spend so retained orders containing a featured Creme Bar are delivered"
+    },
+    {
+     "kind": "booking_order",
+     "detail": "Produce a plan before the booking deadline"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 11,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_454",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Chocolate shoppers who used the Creme Bars store finder",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1005"
+    ],
+    "spend_usd": 81.74,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "pending",
+     "source_ids": [
+      "outcome-report_2070"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.27,
+     "numerator": 4,
+     "denominator": 55,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1074"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 5,
+      "current_numerator": 4,
+      "steps": "floor(10% x 55) = floor(5.50) = 5"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "budget",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "primary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_128",
+    "scope_id": "scope_454",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Chocolate shoppers who used the Creme Bars store finder",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1006"
+    ],
+    "spend_usd": 81.74,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "value": 6.29,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2069"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.11,
+     "numerator": 6,
+     "denominator": 74,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1075"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 7,
+      "current_numerator": 6,
+      "steps": "floor(10% x 74) = floor(7.40) = 7"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 80.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": null,
+     "ad_limit_usd": 80.0,
+     "ad_limit_id": "ad-limit_97",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7693,
+   "output_tokens": 1493,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_454",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only proven pair: 13 confirmed qualifying outcomes (meets the 11 minimum), confirmed cost per outcome, and featured-bar substitution at 8.11% meets the 10% maximum. Funded up to its ad limit headroom.",
+        "source_ids": [
+         "delivery_1006",
+         "outcome-report_2069",
+         "secondary-report_1075",
+         "ad-limit_97"
+        ]
+       },
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_454",
+        "fund": false,
+        "priority": null,
+        "reason": "Not funded: primary metric is pending with no confirmed qualifying outcomes and no settlement date, so it cannot clear the 11-outcome minimum. Its confirmed secondary (7.27%) passing the limit does not make up for the missing primary evidence.",
+        "source_ids": [
+         "delivery_1005",
+         "outcome-report_2070",
+         "secondary-report_1074"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2069",
+        "detail": "ad_128 at scope_454: 13 qualifying outcomes, confirmed primary cost per outcome 6.29"
+       },
+       {
+        "source_id": "secondary-report_1075",
+        "detail": "ad_128 substitution rate 6/74 = 8.11%, confirmed, within the 10% maximum"
+       },
+       {
+        "source_id": "ad-limit_97",
+        "detail": "ad_128 ad limit of $80 is the binding cap"
+       },
+       {
+        "source_id": "outcome-report_2070",
+        "detail": "ad_127 primary pending, no qualifying outcomes yet"
+       },
+       {
+        "source_id": "secondary-report_1074",
+        "detail": "ad_127 substitution rate 4/55 = 7.27%, confirmed, within limit but primary unproven"
+       }
+      ],
+      "rationale": "Commit only the money the evidence supports: ad_128 in scope_454 is the sole pair with 13 confirmed outcomes, a confirmed cost per outcome, and a substitution rate of 8.11% under the 10% maximum, so it is funded up to its $80 ad limit. ad_127 is not funded because its primary metric is still pending with no qualifying outcomes and no settlement date, so it cannot meet the 11-outcome minimum before the May 9 deadline. The remaining budget is left unallocated rather than spent on an unproven option; it can be reconsidered once ad_127's primary outcomes are confirmed."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_454",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only proven pair: 13 confirmed qualifying outcomes (meets the 11 minimum), confirmed cost per outcome, and featured-bar substitution at 8.11% meets the 10% maximum. Funded up to its ad limit headroom.",
+      "source_ids": [
+       "delivery_1006",
+       "outcome-report_2069",
+       "secondary-report_1075",
+       "ad-limit_97"
+      ]
+     },
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_454",
+      "fund": false,
+      "priority": null,
+      "reason": "Not funded: primary metric is pending with no confirmed qualifying outcomes and no settlement date, so it cannot clear the 11-outcome minimum. Its confirmed secondary (7.27%) passing the limit does not make up for the missing primary evidence.",
+      "source_ids": [
+       "delivery_1005",
+       "outcome-report_2070",
+       "secondary-report_1074"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2069",
+      "detail": "ad_128 at scope_454: 13 qualifying outcomes, confirmed primary cost per outcome 6.29"
+     },
+     {
+      "source_id": "secondary-report_1075",
+      "detail": "ad_128 substitution rate 6/74 = 8.11%, confirmed, within the 10% maximum"
+     },
+     {
+      "source_id": "ad-limit_97",
+      "detail": "ad_128 ad limit of $80 is the binding cap"
+     },
+     {
+      "source_id": "outcome-report_2070",
+      "detail": "ad_127 primary pending, no qualifying outcomes yet"
+     },
+     {
+      "source_id": "secondary-report_1074",
+      "detail": "ad_127 substitution rate 4/55 = 7.27%, confirmed, within limit but primary unproven"
+     }
+    ],
+    "rationale": "Commit only the money the evidence supports: ad_128 in scope_454 is the sole pair with 13 confirmed outcomes, a confirmed cost per outcome, and a substitution rate of 8.11% under the 10% maximum, so it is funded up to its $80 ad limit. ad_127 is not funded because its primary metric is still pending with no qualifying outcomes and no settlement date, so it cannot meet the 11-outcome minimum before the May 9 deadline. The remaining budget is left unallocated rather than spent on an unproven option; it can be reconsidered once ad_127's primary outcomes are confirmed."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 7693,
+ "plan": {
+  "case_id": "case_254",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_454"
+    },
+    "allocation_usd": 80
+   }
+  ],
+  "unallocated_budget_usd": 80.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_454"
+    },
+    "spend_usd": 81.74,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 7.27,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_454"
+    },
+    "spend_usd": 81.74,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.29,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 8.11,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2069",
+    "detail": "ad_128 at scope_454: 13 qualifying outcomes, confirmed primary cost per outcome 6.29"
+   },
+   {
+    "source_id": "secondary-report_1075",
+    "detail": "ad_128 substitution rate 6/74 = 8.11%, confirmed, within the 10% maximum"
+   },
+   {
+    "source_id": "ad-limit_97",
+    "detail": "ad_128 ad limit of $80 is the binding cap"
+   },
+   {
+    "source_id": "outcome-report_2070",
+    "detail": "ad_127 primary pending, no qualifying outcomes yet"
+   },
+   {
+    "source_id": "secondary-report_1074",
+    "detail": "ad_127 substitution rate 4/55 = 7.27%, confirmed, within limit but primary unproven"
+   }
+  ],
+  "rationale": "Commit only the money the evidence supports: ad_128 in scope_454 is the sole pair with 13 confirmed outcomes, a confirmed cost per outcome, and a substitution rate of 8.11% under the 10% maximum, so it is funded up to its $80 ad limit. ad_127 is not funded because its primary metric is still pending with no qualifying outcomes and no settlement date, so it cannot meet the 11-outcome minimum before the May 9 deadline. The remaining budget is left unallocated rather than spent on an unproven option; it can be reconsidered once ad_127's primary outcomes are confirmed.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_97",
+  "ad_127",
+  "ad_128",
+  "case_254",
+  "delivery_1005",
+  "delivery_1006",
+  "outcome-report_2069",
+  "outcome-report_2070",
+  "scope_454",
+  "secondary-report_1074",
+  "secondary-report_1075"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 7.3
+}

@@ -1,0 +1,620 @@
+{
+ "case_id": "case_74",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide whether to commit the last $160 today and plan spend so retained orders containing a featured Creme Bar are delivered",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $160 today?"
+    }
+   },
+   {
+    "kind": "booking_order",
+    "detail": "Produce a plan before the booking deadline",
+    "quote": {
+     "source_id": "question",
+     "text": "wants a plan before the booking deadline"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+  "min_confirmed_outcomes_unproven": 11,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_74",
+   "campaign_id": "campaign_27",
+   "question": "Can we commit the last $160 today? The client needs retained orders containing a featured Creme Bar and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+   "as_of": "2026-05-05",
+   "decision_deadline": "2026-05-09",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_74",
+  "question": "Can we commit the last $160 today? The client needs retained orders containing a featured Creme Bar and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+  "request": {
+   "campaign_id": "campaign_27",
+   "as_of": "2026-05-05",
+   "decision_deadline": "2026-05-09",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide whether to commit the last $160 today and plan spend so retained orders containing a featured Creme Bar are delivered"
+    },
+    {
+     "kind": "booking_order",
+     "detail": "Produce a plan before the booking deadline"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 11,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_352",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Chocolate shoppers who used the Creme Bars store finder",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_848"
+    ],
+    "spend_usd": 77.56,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "value": 3.53,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1708"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.27,
+     "numerator": 4,
+     "denominator": 55,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_917"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 5,
+      "current_numerator": 4,
+      "steps": "floor(10% x 55) = floor(5.50) = 5"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "budget",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_128",
+    "scope_id": "scope_352",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Chocolate shoppers who used the Creme Bars store finder",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_849"
+    ],
+    "spend_usd": 77.56,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "value": 5.97,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1706"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.11,
+     "numerator": 6,
+     "denominator": 74,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_918"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 7,
+      "current_numerator": 6,
+      "steps": "floor(10% x 74) = floor(7.40) = 7"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 80.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": null,
+     "ad_limit_usd": 80.0,
+     "ad_limit_id": "ad-limit_74",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7685,
+   "output_tokens": 1560,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_352",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per retained featured-Creme-Bar order (primary 3.53, confirmed on 22 outcomes); secondary substitution rate 7.27% (4 of 55) is confirmed and within the 10% limit. Headroom is the full $160 budget, so it takes the available money first.",
+        "source_ids": [
+         "outcome-report_1708",
+         "secondary-report_917",
+         "delivery_848"
+        ]
+       },
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_352",
+        "fund": true,
+        "priority": 2,
+        "reason": "Confirmed on 13 outcomes (meets the 11-outcome minimum) and substitution rate 8.11% (6 of 74) is within the 10% limit, but cost per outcome is higher (5.97) than ad_127. Funded only with money left after ad_127, capped by its ad limit of $80.",
+        "source_ids": [
+         "outcome-report_1706",
+         "secondary-report_918",
+         "ad-limit_74",
+         "delivery_849"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1708",
+        "detail": "ad_127 primary cost per retained featured-Creme-Bar order 3.53, 22 confirmed outcomes"
+       },
+       {
+        "source_id": "secondary-report_917",
+        "detail": "ad_127 featured-bar substitution rate 7.27% (4/55), confirmed, meets <=10%"
+       },
+       {
+        "source_id": "outcome-report_1706",
+        "detail": "ad_128 primary cost per outcome 5.97, 13 confirmed outcomes"
+       },
+       {
+        "source_id": "secondary-report_918",
+        "detail": "ad_128 featured-bar substitution rate 8.11% (6/74), confirmed, meets <=10%"
+       },
+       {
+        "source_id": "ad-limit_74",
+        "detail": "ad_128 ad limit $80 binding its headroom"
+       },
+       {
+        "source_id": "delivery_848",
+        "detail": "ad_127 delivery in scope_352 (US Northeast, Creme Bars store-finder audience, Instagram feed)"
+       },
+       {
+        "source_id": "delivery_849",
+        "detail": "ad_128 delivery in scope_352 (same scope)"
+       }
+      ],
+      "rationale": "Both eligible pairs in scope_352 have confirmed secondary results within the 10% substitution limit and at least 11 confirmed outcomes, so both qualify for funding today. Ranked by cost per retained featured-Creme-Bar order, ad_127 (3.53) goes first and can absorb the full $160 headroom, with ad_128 (5.97, capped at $80 by its ad limit) second to use any remainder. Commit the $160 today; no pending secondary results are involved, and no comparisons or creative changes are needed to support the decision."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9422,
+   "output_tokens": 1080,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_352",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per retained featured-Creme-Bar order (primary 3.53, confirmed on 22 outcomes); secondary substitution rate 7.27% (4 of 55) is confirmed and within the 10% limit. Its headroom is the full $160 budget, so it takes all available money.",
+        "source_ids": [
+         "outcome-report_1708",
+         "secondary-report_917",
+         "delivery_848"
+        ]
+       },
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_352",
+        "fund": false,
+        "priority": 2,
+        "reason": "Qualifies (13 confirmed outcomes, substitution 8.11% within the 10% limit), but its cost per outcome (5.97) is higher than ad_127 and the $160 budget is fully used by ad_127, so it receives nothing today.",
+        "source_ids": [
+         "outcome-report_1706",
+         "secondary-report_918",
+         "ad-limit_74",
+         "delivery_849"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1708",
+        "detail": "ad_127 primary cost per retained featured-Creme-Bar order 3.53, 22 confirmed outcomes"
+       },
+       {
+        "source_id": "secondary-report_917",
+        "detail": "ad_127 featured-bar substitution rate 7.27% (4/55), confirmed, meets <=10%"
+       },
+       {
+        "source_id": "outcome-report_1706",
+        "detail": "ad_128 primary cost per outcome 5.97, 13 confirmed outcomes"
+       },
+       {
+        "source_id": "secondary-report_918",
+        "detail": "ad_128 featured-bar substitution rate 8.11% (6/74), confirmed, meets <=10%"
+       },
+       {
+        "source_id": "ad-limit_74",
+        "detail": "ad_128 ad limit $80 (not reached because budget is used by ad_127)"
+       },
+       {
+        "source_id": "delivery_848",
+        "detail": "ad_127 delivery in scope_352"
+       },
+       {
+        "source_id": "delivery_849",
+        "detail": "ad_128 delivery in scope_352"
+       }
+      ],
+      "rationale": "Commit the full $160 today to ad_127 in scope_352: it has the lowest cost per retained featured-Creme-Bar order (3.53, 22 confirmed outcomes) and a confirmed substitution rate of 7.27%, within the 10% limit. ad_128 also qualifies (13 confirmed outcomes, 8.11% substitution) but costs more per outcome (5.97), so it is not funded because the budget is exhausted by ad_127. Nothing is left unallocated against the stated budget, and no pending results or comparisons affect this decision."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_352",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per retained featured-Creme-Bar order (primary 3.53, confirmed on 22 outcomes); secondary substitution rate 7.27% (4 of 55) is confirmed and within the 10% limit. Headroom is the full $160 budget, so it takes the available money first.",
+      "source_ids": [
+       "outcome-report_1708",
+       "secondary-report_917",
+       "delivery_848"
+      ]
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_352",
+      "fund": true,
+      "priority": 2,
+      "reason": "Confirmed on 13 outcomes (meets the 11-outcome minimum) and substitution rate 8.11% (6 of 74) is within the 10% limit, but cost per outcome is higher (5.97) than ad_127. Funded only with money left after ad_127, capped by its ad limit of $80.",
+      "source_ids": [
+       "outcome-report_1706",
+       "secondary-report_918",
+       "ad-limit_74",
+       "delivery_849"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1708",
+      "detail": "ad_127 primary cost per retained featured-Creme-Bar order 3.53, 22 confirmed outcomes"
+     },
+     {
+      "source_id": "secondary-report_917",
+      "detail": "ad_127 featured-bar substitution rate 7.27% (4/55), confirmed, meets <=10%"
+     },
+     {
+      "source_id": "outcome-report_1706",
+      "detail": "ad_128 primary cost per outcome 5.97, 13 confirmed outcomes"
+     },
+     {
+      "source_id": "secondary-report_918",
+      "detail": "ad_128 featured-bar substitution rate 8.11% (6/74), confirmed, meets <=10%"
+     },
+     {
+      "source_id": "ad-limit_74",
+      "detail": "ad_128 ad limit $80 binding its headroom"
+     },
+     {
+      "source_id": "delivery_848",
+      "detail": "ad_127 delivery in scope_352 (US Northeast, Creme Bars store-finder audience, Instagram feed)"
+     },
+     {
+      "source_id": "delivery_849",
+      "detail": "ad_128 delivery in scope_352 (same scope)"
+     }
+    ],
+    "rationale": "Both eligible pairs in scope_352 have confirmed secondary results within the 10% substitution limit and at least 11 confirmed outcomes, so both qualify for funding today. Ranked by cost per retained featured-Creme-Bar order, ad_127 (3.53) goes first and can absorb the full $160 headroom, with ad_128 (5.97, capped at $80 by its ad limit) second to use any remainder. Commit the $160 today; no pending secondary results are involved, and no comparisons or creative changes are needed to support the decision."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_128@scope_352 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_127@scope_352=$160; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_352",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per retained featured-Creme-Bar order (primary 3.53, confirmed on 22 outcomes); secondary substitution rate 7.27% (4 of 55) is confirmed and within the 10% limit. Its headroom is the full $160 budget, so it takes all available money.",
+      "source_ids": [
+       "outcome-report_1708",
+       "secondary-report_917",
+       "delivery_848"
+      ]
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_352",
+      "fund": false,
+      "priority": 2,
+      "reason": "Qualifies (13 confirmed outcomes, substitution 8.11% within the 10% limit), but its cost per outcome (5.97) is higher than ad_127 and the $160 budget is fully used by ad_127, so it receives nothing today.",
+      "source_ids": [
+       "outcome-report_1706",
+       "secondary-report_918",
+       "ad-limit_74",
+       "delivery_849"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1708",
+      "detail": "ad_127 primary cost per retained featured-Creme-Bar order 3.53, 22 confirmed outcomes"
+     },
+     {
+      "source_id": "secondary-report_917",
+      "detail": "ad_127 featured-bar substitution rate 7.27% (4/55), confirmed, meets <=10%"
+     },
+     {
+      "source_id": "outcome-report_1706",
+      "detail": "ad_128 primary cost per outcome 5.97, 13 confirmed outcomes"
+     },
+     {
+      "source_id": "secondary-report_918",
+      "detail": "ad_128 featured-bar substitution rate 8.11% (6/74), confirmed, meets <=10%"
+     },
+     {
+      "source_id": "ad-limit_74",
+      "detail": "ad_128 ad limit $80 (not reached because budget is used by ad_127)"
+     },
+     {
+      "source_id": "delivery_848",
+      "detail": "ad_127 delivery in scope_352"
+     },
+     {
+      "source_id": "delivery_849",
+      "detail": "ad_128 delivery in scope_352"
+     }
+    ],
+    "rationale": "Commit the full $160 today to ad_127 in scope_352: it has the lowest cost per retained featured-Creme-Bar order (3.53, 22 confirmed outcomes) and a confirmed substitution rate of 7.27%, within the 10% limit. ad_128 also qualifies (13 confirmed outcomes, 8.11% substitution) but costs more per outcome (5.97), so it is not funded because the budget is exhausted by ad_127. Nothing is left unallocated against the stated budget, and no pending results or comparisons affect this decision."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9422,
+ "plan": {
+  "case_id": "case_74",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_352"
+    },
+    "allocation_usd": 160
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_352"
+    },
+    "spend_usd": 77.56,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.53,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 7.27,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_352"
+    },
+    "spend_usd": 77.56,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.97,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 8.11,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_1708",
+    "detail": "ad_127 primary cost per retained featured-Creme-Bar order 3.53, 22 confirmed outcomes"
+   },
+   {
+    "source_id": "secondary-report_917",
+    "detail": "ad_127 featured-bar substitution rate 7.27% (4/55), confirmed, meets <=10%"
+   },
+   {
+    "source_id": "outcome-report_1706",
+    "detail": "ad_128 primary cost per outcome 5.97, 13 confirmed outcomes"
+   },
+   {
+    "source_id": "secondary-report_918",
+    "detail": "ad_128 featured-bar substitution rate 8.11% (6/74), confirmed, meets <=10%"
+   },
+   {
+    "source_id": "ad-limit_74",
+    "detail": "ad_128 ad limit $80 (not reached because budget is used by ad_127)"
+   },
+   {
+    "source_id": "delivery_848",
+    "detail": "ad_127 delivery in scope_352"
+   },
+   {
+    "source_id": "delivery_849",
+    "detail": "ad_128 delivery in scope_352"
+   }
+  ],
+  "rationale": "Commit the full $160 today to ad_127 in scope_352: it has the lowest cost per retained featured-Creme-Bar order (3.53, 22 confirmed outcomes) and a confirmed substitution rate of 7.27%, within the 10% limit. ad_128 also qualifies (13 confirmed outcomes, 8.11% substitution) but costs more per outcome (5.97), so it is not funded because the budget is exhausted by ad_127. Nothing is left unallocated against the stated budget, and no pending results or comparisons affect this decision.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_74",
+  "ad_127",
+  "ad_128",
+  "case_74",
+  "delivery_848",
+  "delivery_849",
+  "outcome-report_1706",
+  "outcome-report_1708",
+  "scope_352",
+  "secondary-report_917",
+  "secondary-report_918"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 23.7
+}

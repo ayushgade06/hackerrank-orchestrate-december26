@@ -1,0 +1,996 @@
+{
+ "case_id": "case_482",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Recommend a follow-up creative test for ad_102 only if the current cohort has a settled count of zero."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "creative_brief",
+    "detail": "Decide whether to revise the next creative after a disappointing launch",
+    "quote": {
+     "source_id": "question",
+     "text": "whether to revise the next creative after a disappointing launch"
+    }
+   },
+   {
+    "kind": "propose_test",
+    "detail": "Decide what should happen to the test, including a conditional follow-up creative test for ad_102",
+    "quote": {
+     "source_id": "question",
+     "text": "what should happen to the test"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_482",
+   "campaign_id": "campaign_22",
+   "question": "The client asks whether to revise the next creative after a disappointing launch for fulfilled paid featured-drink orders. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_102 only if the current cohort has a settled count of zero. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+   "as_of": "2026-07-22",
+   "decision_deadline": "2026-07-24",
+   "budget_usd": 135.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "paid_pickup_cancellation_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_482",
+  "question": "The client asks whether to revise the next creative after a disappointing launch for fulfilled paid featured-drink orders. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_102 only if the current cohort has a settled count of zero. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+  "request": {
+   "campaign_id": "campaign_22",
+   "as_of": "2026-07-22",
+   "decision_deadline": "2026-07-24",
+   "budget_usd": 135.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "paid_pickup_cancellation_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "creative_brief",
+     "detail": "Decide whether to revise the next creative after a disappointing launch"
+    },
+    {
+     "kind": "propose_test",
+     "detail": "Decide what should happen to the test, including a conditional follow-up creative test for ad_102"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Recommend a follow-up creative test for ad_102 only if the current cohort has a settled count of zero."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_101",
+    "scope_id": "scope_574",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Los Angeles",
+     "audience": "Nearby tea shoppers who checked the pickup menu",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_1188"
+    ],
+    "spend_usd": 540.0,
+    "qualifying_outcomes": 48,
+    "primary": {
+     "value": 11.25,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2482"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.94,
+     "numerator": 18,
+     "denominator": 303,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1257"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 24,
+      "current_numerator": 18,
+      "steps": "floor(8% x 303) = floor(24.24) = 24"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 67.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 135.0,
+     "ad_limit_usd": 67.0,
+     "ad_limit_id": "ad-limit_113",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_574",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Los Angeles",
+     "audience": "Nearby tea shoppers who checked the pickup menu",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_1187"
+    ],
+    "spend_usd": 454.72,
+    "qualifying_outcomes": 0,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": [
+      "outcome-report_2484"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.56,
+     "numerator": 18,
+     "denominator": 324,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1256"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 25,
+      "current_numerator": 18,
+      "steps": "floor(8% x 324) = floor(25.92) = 25"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 135.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 135.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "primary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_575",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Orange County",
+     "audience": "Nearby tea shoppers who checked the pickup menu",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "tablet",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_1189"
+    ],
+    "spend_usd": 227.36,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "value": 28.42,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2486"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.35,
+     "numerator": 12,
+     "denominator": 276,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1258"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 22,
+      "current_numerator": 12,
+      "steps": "floor(8% x 276) = floor(22.08) = 22"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8230,
+   "output_tokens": 2126,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_101",
+        "scope_id": "scope_574",
+        "fund": true,
+        "priority": 1,
+        "reason": "Primary is confirmed at 11.25 per fulfilled paid featured tiramisu order (48 outcomes), and the secondary cancellation rate is confirmed at 5.94%, under the 8.0% limit. Funding is capped by ad-limit headroom of 67 USD.",
+        "source_ids": [
+         "delivery_1188",
+         "outcome-report_2482",
+         "secondary-report_1257",
+         "ad-limit_113"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_574",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary outcome status is unavailable with 0 qualifying outcomes, so the settled count is not established as zero. The pair cannot be shown to meet the cost-per-outcome objective and is not funded. The secondary is confirmed at 5.56%, but that does not offset the missing primary.",
+        "source_ids": [
+         "delivery_1187",
+         "outcome-report_2484",
+         "secondary-report_1256"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_575",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible, so it receives no funding whatever its results.",
+        "source_ids": [
+         "delivery_1189",
+         "outcome-report_2486",
+         "secondary-report_1258"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2482",
+        "detail": "ad_101 in scope_574: 48 confirmed outcomes, cost per outcome 11.25 USD."
+       },
+       {
+        "source_id": "secondary-report_1257",
+        "detail": "ad_101 in scope_574: cancellation rate 5.94% (18/303), confirmed and within the 8.0% limit."
+       },
+       {
+        "source_id": "ad-limit_113",
+        "detail": "ad_101 ad limit of 67 USD is the binding constraint on its funding."
+       },
+       {
+        "source_id": "outcome-report_2484",
+        "detail": "ad_102 in scope_574: primary unavailable, 0 qualifying outcomes, not settled."
+       },
+       {
+        "source_id": "secondary-report_1256",
+        "detail": "ad_102 in scope_574: cancellation rate 5.56% (18/324), confirmed and within limit, but primary blocks funding."
+       },
+       {
+        "source_id": "delivery_1189",
+        "detail": "ad_102 in scope_575 is ineligible and receives no money."
+       }
+      ],
+      "rationale": "Commit only ad_101 in scope_574: its confirmed primary of 11.25 per fulfilled paid featured tiramisu order and confirmed cancellation rate of 5.94% (under 8.0%) support funding up to its 67 USD ad-limit headroom. ad_102 in scope_574 is not funded because its primary is unavailable with no settled count, and its scope_575 is ineligible. The conditional follow-up creative test for ad_102 is not triggered, because the condition requires a settled count of zero and the current count is unsettled, not confirmed zero; the test should stay paused until the outcome report settles. The remaining budget (135 USD total, 67 USD funded) stays unallocated rather than being spent on unsupported pairs."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10449,
+   "output_tokens": 1604,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_101",
+        "scope_id": "scope_574",
+        "fund": true,
+        "priority": 1,
+        "reason": "Primary is confirmed at 11.25 per fulfilled paid featured tiramisu order (48 outcomes), and the secondary cancellation rate is confirmed at 5.94%, under the 8.0% limit. Funding is capped by ad-limit headroom of 67 USD.",
+        "source_ids": [
+         "delivery_1188",
+         "outcome-report_2482",
+         "secondary-report_1257",
+         "ad-limit_113"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_574",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary outcome status is unavailable with 0 qualifying outcomes, so the settled count is not established as zero. The pair cannot be shown to meet the cost-per-outcome objective and is not funded. The secondary is confirmed at 5.56%, but that does not offset the missing primary.",
+        "source_ids": [
+         "delivery_1187",
+         "outcome-report_2484",
+         "secondary-report_1256"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_575",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible, so it receives no funding whatever its results.",
+        "source_ids": [
+         "delivery_1189",
+         "outcome-report_2486",
+         "secondary-report_1258"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current ad_102",
+         "revised creative"
+        ],
+        "varied": [
+         "creative"
+        ],
+        "held_fixed": [
+         "audience",
+         "placement",
+         "offer",
+         "scope_574",
+         "spend per arm"
+        ],
+        "decision_rule": "Switch to the revised creative if cost per fulfilled paid featured tiramisu order falls and paid pickup cancellation rate stays at or below 8.0%. Run only if the ad_102 settled outcome count in scope_574 is confirmed at zero.",
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2482",
+        "detail": "ad_101 in scope_574: 48 confirmed outcomes, cost per outcome 11.25 USD."
+       },
+       {
+        "source_id": "secondary-report_1257",
+        "detail": "ad_101 in scope_574: cancellation rate 5.94% (18/303), confirmed and within the 8.0% limit."
+       },
+       {
+        "source_id": "ad-limit_113",
+        "detail": "ad_101 ad limit of 67 USD is the binding constraint on its funding."
+       },
+       {
+        "source_id": "outcome-report_2484",
+        "detail": "ad_102 in scope_574: primary unavailable, 0 qualifying outcomes, not settled."
+       },
+       {
+        "source_id": "secondary-report_1256",
+        "detail": "ad_102 in scope_574: cancellation rate 5.56% (18/324), confirmed and within limit, but primary blocks funding."
+       },
+       {
+        "source_id": "delivery_1189",
+        "detail": "ad_102 in scope_575 is ineligible and receives no money."
+       }
+      ],
+      "rationale": "Commit only ad_101 in scope_574: its confirmed primary of 11.25 per fulfilled paid featured tiramisu order and confirmed cancellation rate of 5.94% (under 8.0%) support funding up to its 67 USD ad-limit headroom. ad_102 in scope_574 is not funded because its primary is unavailable with no settled count, and its scope_575 is ineligible. The conditional follow-up creative test for ad_102 is not triggered now, because the condition requires a settled count of zero and the current count is unsettled, not confirmed zero; it is written as a proposed test that runs only if that zero settles. The remaining budget (135 USD total, 67 USD funded) stays unallocated rather than being spent on unsupported pairs."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 12155,
+   "output_tokens": 1389,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_101",
+        "scope_id": "scope_574",
+        "fund": true,
+        "priority": 1,
+        "reason": "Primary is confirmed at 11.25 per fulfilled paid featured tiramisu order (48 outcomes), and the secondary cancellation rate is confirmed at 5.94%, under the 8.0% limit. Funding is capped by ad-limit headroom of 67 USD.",
+        "source_ids": [
+         "delivery_1188",
+         "outcome-report_2482",
+         "secondary-report_1257",
+         "ad-limit_113"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_574",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary outcome status is unavailable with 0 qualifying outcomes, so the settled count is not established as zero. The pair cannot be shown to meet the cost-per-outcome objective and is not funded. The secondary is confirmed at 5.56%, but that does not offset the missing primary.",
+        "source_ids": [
+         "delivery_1187",
+         "outcome-report_2484",
+         "secondary-report_1256"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_575",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible, so it receives no funding whatever its results.",
+        "source_ids": [
+         "delivery_1189",
+         "outcome-report_2486",
+         "secondary-report_1258"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current ad_102",
+         "revised creative"
+        ],
+        "varied": [
+         "creative"
+        ],
+        "held_fixed": [
+         "audience",
+         "placement",
+         "offer",
+         "scope_574",
+         "spend per arm"
+        ],
+        "decision_rule": "Switch if cost per fulfilled paid featured tiramisu order improves and paid pickup cancellation rate stays at or below 8%. Run only if the ad_102 settled outcome count in scope_574 is confirmed at zero.",
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2482",
+        "detail": "ad_101 in scope_574: 48 confirmed outcomes, cost per outcome 11.25 USD."
+       },
+       {
+        "source_id": "secondary-report_1257",
+        "detail": "ad_101 in scope_574: cancellation rate 5.94% (18/303), confirmed and within the 8.0% limit."
+       },
+       {
+        "source_id": "ad-limit_113",
+        "detail": "ad_101 ad limit of 67 USD is the binding constraint on its funding."
+       },
+       {
+        "source_id": "outcome-report_2484",
+        "detail": "ad_102 in scope_574: primary unavailable, 0 qualifying outcomes, not settled."
+       },
+       {
+        "source_id": "secondary-report_1256",
+        "detail": "ad_102 in scope_574: cancellation rate 5.56% (18/324), confirmed and within limit, but primary blocks funding."
+       },
+       {
+        "source_id": "delivery_1189",
+        "detail": "ad_102 in scope_575 is ineligible and receives no money."
+       }
+      ],
+      "rationale": "Commit only ad_101 in scope_574: its confirmed primary of 11.25 per fulfilled paid featured tiramisu order and confirmed cancellation rate of 5.94% (under 8.0%) support funding up to its 67 USD ad-limit headroom. ad_102 in scope_574 is not funded because its primary is unavailable with no settled count, and its scope_575 is ineligible. The conditional follow-up creative test for ad_102 is not triggered now, because the condition requires a settled count of zero and the current count is unsettled, not confirmed zero; it is written as a proposed test that runs only if that zero settles. The remaining budget (135 USD total, 67 USD funded) stays unallocated rather than being spent on unsupported pairs."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_101",
+      "scope_id": "scope_574",
+      "fund": true,
+      "priority": 1,
+      "reason": "Primary is confirmed at 11.25 per fulfilled paid featured tiramisu order (48 outcomes), and the secondary cancellation rate is confirmed at 5.94%, under the 8.0% limit. Funding is capped by ad-limit headroom of 67 USD.",
+      "source_ids": [
+       "delivery_1188",
+       "outcome-report_2482",
+       "secondary-report_1257",
+       "ad-limit_113"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_574",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary outcome status is unavailable with 0 qualifying outcomes, so the settled count is not established as zero. The pair cannot be shown to meet the cost-per-outcome objective and is not funded. The secondary is confirmed at 5.56%, but that does not offset the missing primary.",
+      "source_ids": [
+       "delivery_1187",
+       "outcome-report_2484",
+       "secondary-report_1256"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_575",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible, so it receives no funding whatever its results.",
+      "source_ids": [
+       "delivery_1189",
+       "outcome-report_2486",
+       "secondary-report_1258"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2482",
+      "detail": "ad_101 in scope_574: 48 confirmed outcomes, cost per outcome 11.25 USD."
+     },
+     {
+      "source_id": "secondary-report_1257",
+      "detail": "ad_101 in scope_574: cancellation rate 5.94% (18/303), confirmed and within the 8.0% limit."
+     },
+     {
+      "source_id": "ad-limit_113",
+      "detail": "ad_101 ad limit of 67 USD is the binding constraint on its funding."
+     },
+     {
+      "source_id": "outcome-report_2484",
+      "detail": "ad_102 in scope_574: primary unavailable, 0 qualifying outcomes, not settled."
+     },
+     {
+      "source_id": "secondary-report_1256",
+      "detail": "ad_102 in scope_574: cancellation rate 5.56% (18/324), confirmed and within limit, but primary blocks funding."
+     },
+     {
+      "source_id": "delivery_1189",
+      "detail": "ad_102 in scope_575 is ineligible and receives no money."
+     }
+    ],
+    "rationale": "Commit only ad_101 in scope_574: its confirmed primary of 11.25 per fulfilled paid featured tiramisu order and confirmed cancellation rate of 5.94% (under 8.0%) support funding up to its 67 USD ad-limit headroom. ad_102 in scope_574 is not funded because its primary is unavailable with no settled count, and its scope_575 is ineligible. The conditional follow-up creative test for ad_102 is not triggered, because the condition requires a settled count of zero and the current count is unsettled, not confirmed zero; the test should stay paused until the outcome report settles. The remaining budget (135 USD total, 67 USD funded) stays unallocated rather than being spent on unsupported pairs."
+   },
+   "errors": [
+    "the request involves a test (asked for, or priced in the request or its notes): add a comparison with status 'proposed' that answers whether it can run; code fills its cost and timing"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_101",
+      "scope_id": "scope_574",
+      "fund": true,
+      "priority": 1,
+      "reason": "Primary is confirmed at 11.25 per fulfilled paid featured tiramisu order (48 outcomes), and the secondary cancellation rate is confirmed at 5.94%, under the 8.0% limit. Funding is capped by ad-limit headroom of 67 USD.",
+      "source_ids": [
+       "delivery_1188",
+       "outcome-report_2482",
+       "secondary-report_1257",
+       "ad-limit_113"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_574",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary outcome status is unavailable with 0 qualifying outcomes, so the settled count is not established as zero. The pair cannot be shown to meet the cost-per-outcome objective and is not funded. The secondary is confirmed at 5.56%, but that does not offset the missing primary.",
+      "source_ids": [
+       "delivery_1187",
+       "outcome-report_2484",
+       "secondary-report_1256"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_575",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible, so it receives no funding whatever its results.",
+      "source_ids": [
+       "delivery_1189",
+       "outcome-report_2486",
+       "secondary-report_1258"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "current ad_102",
+       "revised creative"
+      ],
+      "varied": [
+       "creative"
+      ],
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "scope_574",
+       "spend per arm"
+      ],
+      "finding": null,
+      "decision_rule": "Switch to the revised creative if cost per fulfilled paid featured tiramisu order falls and paid pickup cancellation rate stays at or below 8.0%. Run only if the ad_102 settled outcome count in scope_574 is confirmed at zero.",
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2482",
+      "detail": "ad_101 in scope_574: 48 confirmed outcomes, cost per outcome 11.25 USD."
+     },
+     {
+      "source_id": "secondary-report_1257",
+      "detail": "ad_101 in scope_574: cancellation rate 5.94% (18/303), confirmed and within the 8.0% limit."
+     },
+     {
+      "source_id": "ad-limit_113",
+      "detail": "ad_101 ad limit of 67 USD is the binding constraint on its funding."
+     },
+     {
+      "source_id": "outcome-report_2484",
+      "detail": "ad_102 in scope_574: primary unavailable, 0 qualifying outcomes, not settled."
+     },
+     {
+      "source_id": "secondary-report_1256",
+      "detail": "ad_102 in scope_574: cancellation rate 5.56% (18/324), confirmed and within limit, but primary blocks funding."
+     },
+     {
+      "source_id": "delivery_1189",
+      "detail": "ad_102 in scope_575 is ineligible and receives no money."
+     }
+    ],
+    "rationale": "Commit only ad_101 in scope_574: its confirmed primary of 11.25 per fulfilled paid featured tiramisu order and confirmed cancellation rate of 5.94% (under 8.0%) support funding up to its 67 USD ad-limit headroom. ad_102 in scope_574 is not funded because its primary is unavailable with no settled count, and its scope_575 is ineligible. The conditional follow-up creative test for ad_102 is not triggered now, because the condition requires a settled count of zero and the current count is unsettled, not confirmed zero; it is written as a proposed test that runs only if that zero settles. The remaining budget (135 USD total, 67 USD funded) stays unallocated rather than being spent on unsupported pairs."
+   },
+   "errors": [
+    "proposed test: decision_rule must name the primary condition and the secondary limit (<= 8%), e.g. 'Switch if <primary> improves and <secondary> stays at or below 8%'"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_101",
+      "scope_id": "scope_574",
+      "fund": true,
+      "priority": 1,
+      "reason": "Primary is confirmed at 11.25 per fulfilled paid featured tiramisu order (48 outcomes), and the secondary cancellation rate is confirmed at 5.94%, under the 8.0% limit. Funding is capped by ad-limit headroom of 67 USD.",
+      "source_ids": [
+       "delivery_1188",
+       "outcome-report_2482",
+       "secondary-report_1257",
+       "ad-limit_113"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_574",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary outcome status is unavailable with 0 qualifying outcomes, so the settled count is not established as zero. The pair cannot be shown to meet the cost-per-outcome objective and is not funded. The secondary is confirmed at 5.56%, but that does not offset the missing primary.",
+      "source_ids": [
+       "delivery_1187",
+       "outcome-report_2484",
+       "secondary-report_1256"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_575",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible, so it receives no funding whatever its results.",
+      "source_ids": [
+       "delivery_1189",
+       "outcome-report_2486",
+       "secondary-report_1258"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "current ad_102",
+       "revised creative"
+      ],
+      "varied": [
+       "creative"
+      ],
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "scope_574",
+       "spend per arm"
+      ],
+      "finding": null,
+      "decision_rule": "Switch if cost per fulfilled paid featured tiramisu order improves and paid pickup cancellation rate stays at or below 8%. Run only if the ad_102 settled outcome count in scope_574 is confirmed at zero.",
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2482",
+      "detail": "ad_101 in scope_574: 48 confirmed outcomes, cost per outcome 11.25 USD."
+     },
+     {
+      "source_id": "secondary-report_1257",
+      "detail": "ad_101 in scope_574: cancellation rate 5.94% (18/303), confirmed and within the 8.0% limit."
+     },
+     {
+      "source_id": "ad-limit_113",
+      "detail": "ad_101 ad limit of 67 USD is the binding constraint on its funding."
+     },
+     {
+      "source_id": "outcome-report_2484",
+      "detail": "ad_102 in scope_574: primary unavailable, 0 qualifying outcomes, not settled."
+     },
+     {
+      "source_id": "secondary-report_1256",
+      "detail": "ad_102 in scope_574: cancellation rate 5.56% (18/324), confirmed and within limit, but primary blocks funding."
+     },
+     {
+      "source_id": "delivery_1189",
+      "detail": "ad_102 in scope_575 is ineligible and receives no money."
+     }
+    ],
+    "rationale": "Commit only ad_101 in scope_574: its confirmed primary of 11.25 per fulfilled paid featured tiramisu order and confirmed cancellation rate of 5.94% (under 8.0%) support funding up to its 67 USD ad-limit headroom. ad_102 in scope_574 is not funded because its primary is unavailable with no settled count, and its scope_575 is ineligible. The conditional follow-up creative test for ad_102 is not triggered now, because the condition requires a settled count of zero and the current count is unsettled, not confirmed zero; it is written as a proposed test that runs only if that zero settles. The remaining budget (135 USD total, 67 USD funded) stays unallocated rather than being spent on unsupported pairs."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 12155,
+ "plan": {
+  "case_id": "case_482",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_574"
+    },
+    "allocation_usd": 67
+   }
+  ],
+  "unallocated_budget_usd": 68.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_574"
+    },
+    "spend_usd": 540.0,
+    "qualifying_outcomes": 48,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 11.25,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.94,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_574"
+    },
+    "spend_usd": 454.72,
+    "qualifying_outcomes": 0,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "unavailable"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.56,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current ad_102",
+     "revised creative"
+    ],
+    "varied": [
+     "creative"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer",
+     "scope_574",
+     "spend per arm"
+    ],
+    "finding": null,
+    "decision_rule": "Switch if cost per fulfilled paid featured tiramisu order improves and paid pickup cancellation rate stays at or below 8%. Run only if the ad_102 settled outcome count in scope_574 is confirmed at zero.",
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2482",
+    "detail": "ad_101 in scope_574: 48 confirmed outcomes, cost per outcome 11.25 USD."
+   },
+   {
+    "source_id": "secondary-report_1257",
+    "detail": "ad_101 in scope_574: cancellation rate 5.94% (18/303), confirmed and within the 8.0% limit."
+   },
+   {
+    "source_id": "ad-limit_113",
+    "detail": "ad_101 ad limit of 67 USD is the binding constraint on its funding."
+   },
+   {
+    "source_id": "outcome-report_2484",
+    "detail": "ad_102 in scope_574: primary unavailable, 0 qualifying outcomes, not settled."
+   },
+   {
+    "source_id": "secondary-report_1256",
+    "detail": "ad_102 in scope_574: cancellation rate 5.56% (18/324), confirmed and within limit, but primary blocks funding."
+   },
+   {
+    "source_id": "delivery_1189",
+    "detail": "ad_102 in scope_575 is ineligible and receives no money."
+   }
+  ],
+  "rationale": "Commit only ad_101 in scope_574: its confirmed primary of 11.25 per fulfilled paid featured tiramisu order and confirmed cancellation rate of 5.94% (under 8.0%) support funding up to its 67 USD ad-limit headroom. ad_102 in scope_574 is not funded because its primary is unavailable with no settled count, and its scope_575 is ineligible. The conditional follow-up creative test for ad_102 is not triggered now, because the condition requires a settled count of zero and the current count is unsettled, not confirmed zero; it is written as a proposed test that runs only if that zero settles. The remaining budget (135 USD total, 67 USD funded) stays unallocated rather than being spent on unsupported pairs.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 2,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_113",
+  "ad_101",
+  "ad_102",
+  "case_482",
+  "delivery_1187",
+  "delivery_1188",
+  "delivery_1189",
+  "outcome-report_2482",
+  "outcome-report_2484",
+  "outcome-report_2486",
+  "scope_574",
+  "scope_575",
+  "secondary-report_1256",
+  "secondary-report_1257",
+  "secondary-report_1258"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 21.4
+}

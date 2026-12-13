@@ -1,0 +1,734 @@
+{
+ "case_id": "case_102",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Require at least 11 confirmed outcomes before funding an unproven option."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide whether to commit the last $130 today to fund first fulfilled orders",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $130 today?"
+    }
+   },
+   {
+    "kind": "booking_order",
+    "detail": "Provide a plan for the booking before the booking deadline",
+    "quote": {
+     "source_id": "question",
+     "text": "wants a plan before the booking deadline"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+  "min_confirmed_outcomes_unproven": 11,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_102",
+   "campaign_id": "campaign_03",
+   "question": "Can we commit the last $130 today? The client needs first fulfilled orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+   "as_of": "2026-06-02",
+   "decision_deadline": "2026-06-04",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_fulfilled_attributed_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_102",
+  "question": "Can we commit the last $130 today? The client needs first fulfilled orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+  "request": {
+   "campaign_id": "campaign_03",
+   "as_of": "2026-06-02",
+   "decision_deadline": "2026-06-04",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_fulfilled_attributed_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide whether to commit the last $130 today to fund first fulfilled orders"
+    },
+    {
+     "kind": "booking_order",
+     "detail": "Provide a plan for the booking before the booking deadline"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 11,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Require at least 11 confirmed outcomes before funding an unproven option."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_12",
+    "scope_id": "scope_361",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Seattle",
+     "audience": "iPhone users who viewed the pickup menu near work",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_864"
+    ],
+    "spend_usd": 73.99,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "value": 5.69,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1742"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.84,
+     "numerator": 4,
+     "denominator": 51,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_933"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 5,
+      "current_numerator": 4,
+      "steps": "floor(10% x 51) = floor(5.10) = 5"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 65.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": 65.0,
+     "ad_limit_id": "ad-limit_78",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_13",
+    "scope_id": "scope_361",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Seattle",
+     "audience": "iPhone users who viewed the pickup menu near work",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_863"
+    ],
+    "spend_usd": 73.99,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "value": 3.36,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1744"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.38,
+     "numerator": 9,
+     "denominator": 122,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_932"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 12,
+      "current_numerator": 9,
+      "steps": "floor(10% x 122) = floor(12.20) = 12"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 130.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7692,
+   "output_tokens": 1735,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_13",
+        "scope_id": "scope_361",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per confirmed first fulfilled order in the ledger (primary 3.36, confirmed), 22 confirmed outcomes clears the 11-outcome minimum, and seven-day uninstall is confirmed at 7.38% (9/122), within the 10% limit. Scope cap headroom of $130 covers the full remaining budget.",
+        "source_ids": [
+         "outcome-report_1744",
+         "secondary-report_932",
+         "delivery_863"
+        ]
+       },
+       {
+        "ad_id": "ad_12",
+        "scope_id": "scope_361",
+        "fund": true,
+        "priority": 2,
+        "reason": "Fundable on evidence (13 confirmed outcomes, primary 5.69, uninstall 7.84% confirmed within the 10% limit), but it ranks below ad_13 on cost per outcome. Ad_13 takes the full $130 and the shared scope cap, so no money is left for ad_12 today.",
+        "source_ids": [
+         "outcome-report_1742",
+         "secondary-report_933",
+         "ad-limit_78",
+         "delivery_864"
+        ]
+       },
+       {
+        "ad_id": "ad_12",
+        "scope_id": "scope_361",
+        "fund": true,
+        "priority": 2,
+        "reason": "Duplicate placeholder removed in review.",
+        "source_ids": [
+         "delivery_864"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1744",
+        "detail": "ad_13 scope_361 primary confirmed, 22 outcomes, cost per outcome 3.36"
+       },
+       {
+        "source_id": "secondary-report_932",
+        "detail": "ad_13 uninstall 9/122 = 7.38%, confirmed, meets <=10%"
+       },
+       {
+        "source_id": "outcome-report_1742",
+        "detail": "ad_12 scope_361 primary confirmed, 13 outcomes, cost per outcome 5.69"
+       },
+       {
+        "source_id": "secondary-report_933",
+        "detail": "ad_12 uninstall 4/51 = 7.84%, confirmed, meets <=10%"
+       },
+       {
+        "source_id": "ad-limit_78",
+        "detail": "ad_12 ad limit $65 headroom"
+       }
+      ],
+      "rationale": "The $130 goes to ad_13 in scope_361, which has the lower cost per first fulfilled order (3.36 vs 5.69), 22 confirmed outcomes against the 11 minimum, and confirmed uninstall of 7.38% under the 10% limit. Its headroom equals the full remaining budget, so nothing is left for ad_12, which is also fundable but ranks second. No booking options were offered, so no booking choice is needed before the June 4 deadline."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9480,
+   "output_tokens": 957,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_13",
+        "scope_id": "scope_361",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per confirmed first fulfilled order in the ledger (primary 3.36, confirmed), 22 confirmed outcomes clears the 11-outcome minimum, and seven-day uninstall is confirmed at 7.38% (9/122), within the 10% limit. Scope cap headroom of $130 covers the full remaining budget.",
+        "source_ids": [
+         "outcome-report_1744",
+         "secondary-report_932",
+         "delivery_863"
+        ]
+       },
+       {
+        "ad_id": "ad_12",
+        "scope_id": "scope_361",
+        "fund": true,
+        "priority": 2,
+        "reason": "Fundable on evidence (13 confirmed outcomes, primary 5.69, uninstall 7.84% confirmed within the 10% limit), but it ranks below ad_13 on cost per outcome. Ad_13 takes the full $130 and the shared scope cap, so no money is left for ad_12 today.",
+        "source_ids": [
+         "outcome-report_1742",
+         "secondary-report_933",
+         "ad-limit_78",
+         "delivery_864"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1744",
+        "detail": "ad_13 scope_361 primary confirmed, 22 outcomes, cost per outcome 3.36"
+       },
+       {
+        "source_id": "secondary-report_932",
+        "detail": "ad_13 uninstall 9/122 = 7.38%, confirmed, meets <=10%"
+       },
+       {
+        "source_id": "outcome-report_1742",
+        "detail": "ad_12 scope_361 primary confirmed, 13 outcomes, cost per outcome 5.69"
+       },
+       {
+        "source_id": "secondary-report_933",
+        "detail": "ad_12 uninstall 4/51 = 7.84%, confirmed, meets <=10%"
+       },
+       {
+        "source_id": "ad-limit_78",
+        "detail": "ad_12 ad limit $65 headroom"
+       }
+      ],
+      "rationale": "The $130 goes to ad_13 in scope_361, which has the lower cost per first fulfilled order (3.36 vs 5.69), 22 confirmed outcomes against the 11 minimum, and confirmed uninstall of 7.38% under the 10% limit. Its headroom equals the full remaining budget, so nothing is left for ad_12, which is also fundable but ranks second. No booking options were offered, so no booking choice is needed before the June 4 deadline."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10587,
+   "output_tokens": 949,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_13",
+        "scope_id": "scope_361",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per confirmed first fulfilled order in the ledger (primary 3.36, confirmed), 22 confirmed outcomes clears the 11-outcome minimum, and seven-day uninstall is confirmed at 7.38% (9/122), within the 10% limit. Scope cap headroom of $130 covers the full remaining budget.",
+        "source_ids": [
+         "outcome-report_1744",
+         "secondary-report_932",
+         "delivery_863"
+        ]
+       },
+       {
+        "ad_id": "ad_12",
+        "scope_id": "scope_361",
+        "fund": false,
+        "priority": null,
+        "reason": "Fundable on evidence (13 confirmed outcomes, primary 5.69, uninstall 7.84% within the 10% limit) but ranks below ad_13 on cost per outcome, and the shared scope cap and budget are used up by ad_13, so it receives $0 today.",
+        "source_ids": [
+         "outcome-report_1742",
+         "secondary-report_933",
+         "ad-limit_78",
+         "delivery_864"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1744",
+        "detail": "ad_13 scope_361 primary confirmed, 22 outcomes, cost per outcome 3.36"
+       },
+       {
+        "source_id": "secondary-report_932",
+        "detail": "ad_13 uninstall 9/122 = 7.38%, confirmed, meets <=10%"
+       },
+       {
+        "source_id": "outcome-report_1742",
+        "detail": "ad_12 scope_361 primary confirmed, 13 outcomes, cost per outcome 5.69"
+       },
+       {
+        "source_id": "secondary-report_933",
+        "detail": "ad_12 uninstall 4/51 = 7.84%, confirmed, meets <=10%"
+       },
+       {
+        "source_id": "ad-limit_78",
+        "detail": "ad_12 ad limit $65 headroom"
+       }
+      ],
+      "rationale": "The full $130 goes to ad_13 in scope_361, which has the lower cost per first fulfilled order (3.36 vs 5.69), 22 confirmed outcomes against the 11 minimum, and confirmed uninstall of 7.38% under the 10% limit. ad_12 is also fundable but ranks second and receives $0 because the shared scope cap is used up, so unallocated is $0. No booking options were offered, so no booking choice is needed before the June 4 deadline."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_13",
+      "scope_id": "scope_361",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per confirmed first fulfilled order in the ledger (primary 3.36, confirmed), 22 confirmed outcomes clears the 11-outcome minimum, and seven-day uninstall is confirmed at 7.38% (9/122), within the 10% limit. Scope cap headroom of $130 covers the full remaining budget.",
+      "source_ids": [
+       "outcome-report_1744",
+       "secondary-report_932",
+       "delivery_863"
+      ]
+     },
+     {
+      "ad_id": "ad_12",
+      "scope_id": "scope_361",
+      "fund": true,
+      "priority": 2,
+      "reason": "Fundable on evidence (13 confirmed outcomes, primary 5.69, uninstall 7.84% confirmed within the 10% limit), but it ranks below ad_13 on cost per outcome. Ad_13 takes the full $130 and the shared scope cap, so no money is left for ad_12 today.",
+      "source_ids": [
+       "outcome-report_1742",
+       "secondary-report_933",
+       "ad-limit_78",
+       "delivery_864"
+      ]
+     },
+     {
+      "ad_id": "ad_12",
+      "scope_id": "scope_361",
+      "fund": true,
+      "priority": 2,
+      "reason": "Duplicate placeholder removed in review.",
+      "source_ids": [
+       "delivery_864"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1744",
+      "detail": "ad_13 scope_361 primary confirmed, 22 outcomes, cost per outcome 3.36"
+     },
+     {
+      "source_id": "secondary-report_932",
+      "detail": "ad_13 uninstall 9/122 = 7.38%, confirmed, meets <=10%"
+     },
+     {
+      "source_id": "outcome-report_1742",
+      "detail": "ad_12 scope_361 primary confirmed, 13 outcomes, cost per outcome 5.69"
+     },
+     {
+      "source_id": "secondary-report_933",
+      "detail": "ad_12 uninstall 4/51 = 7.84%, confirmed, meets <=10%"
+     },
+     {
+      "source_id": "ad-limit_78",
+      "detail": "ad_12 ad limit $65 headroom"
+     }
+    ],
+    "rationale": "The $130 goes to ad_13 in scope_361, which has the lower cost per first fulfilled order (3.36 vs 5.69), 22 confirmed outcomes against the 11 minimum, and confirmed uninstall of 7.38% under the 10% limit. Its headroom equals the full remaining budget, so nothing is left for ad_12, which is also fundable but ranks second. No booking options were offered, so no booking choice is needed before the June 4 deadline."
+   },
+   "errors": [
+    "list each ad x scope pair once in funding"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_13",
+      "scope_id": "scope_361",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per confirmed first fulfilled order in the ledger (primary 3.36, confirmed), 22 confirmed outcomes clears the 11-outcome minimum, and seven-day uninstall is confirmed at 7.38% (9/122), within the 10% limit. Scope cap headroom of $130 covers the full remaining budget.",
+      "source_ids": [
+       "outcome-report_1744",
+       "secondary-report_932",
+       "delivery_863"
+      ]
+     },
+     {
+      "ad_id": "ad_12",
+      "scope_id": "scope_361",
+      "fund": true,
+      "priority": 2,
+      "reason": "Fundable on evidence (13 confirmed outcomes, primary 5.69, uninstall 7.84% confirmed within the 10% limit), but it ranks below ad_13 on cost per outcome. Ad_13 takes the full $130 and the shared scope cap, so no money is left for ad_12 today.",
+      "source_ids": [
+       "outcome-report_1742",
+       "secondary-report_933",
+       "ad-limit_78",
+       "delivery_864"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1744",
+      "detail": "ad_13 scope_361 primary confirmed, 22 outcomes, cost per outcome 3.36"
+     },
+     {
+      "source_id": "secondary-report_932",
+      "detail": "ad_13 uninstall 9/122 = 7.38%, confirmed, meets <=10%"
+     },
+     {
+      "source_id": "outcome-report_1742",
+      "detail": "ad_12 scope_361 primary confirmed, 13 outcomes, cost per outcome 5.69"
+     },
+     {
+      "source_id": "secondary-report_933",
+      "detail": "ad_12 uninstall 4/51 = 7.84%, confirmed, meets <=10%"
+     },
+     {
+      "source_id": "ad-limit_78",
+      "detail": "ad_12 ad limit $65 headroom"
+     }
+    ],
+    "rationale": "The $130 goes to ad_13 in scope_361, which has the lower cost per first fulfilled order (3.36 vs 5.69), 22 confirmed outcomes against the 11 minimum, and confirmed uninstall of 7.38% under the 10% limit. Its headroom equals the full remaining budget, so nothing is left for ad_12, which is also fundable but ranks second. No booking options were offered, so no booking choice is needed before the June 4 deadline."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_12@scope_361 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_13@scope_361=$130; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_13",
+      "scope_id": "scope_361",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per confirmed first fulfilled order in the ledger (primary 3.36, confirmed), 22 confirmed outcomes clears the 11-outcome minimum, and seven-day uninstall is confirmed at 7.38% (9/122), within the 10% limit. Scope cap headroom of $130 covers the full remaining budget.",
+      "source_ids": [
+       "outcome-report_1744",
+       "secondary-report_932",
+       "delivery_863"
+      ]
+     },
+     {
+      "ad_id": "ad_12",
+      "scope_id": "scope_361",
+      "fund": false,
+      "priority": null,
+      "reason": "Fundable on evidence (13 confirmed outcomes, primary 5.69, uninstall 7.84% within the 10% limit) but ranks below ad_13 on cost per outcome, and the shared scope cap and budget are used up by ad_13, so it receives $0 today.",
+      "source_ids": [
+       "outcome-report_1742",
+       "secondary-report_933",
+       "ad-limit_78",
+       "delivery_864"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1744",
+      "detail": "ad_13 scope_361 primary confirmed, 22 outcomes, cost per outcome 3.36"
+     },
+     {
+      "source_id": "secondary-report_932",
+      "detail": "ad_13 uninstall 9/122 = 7.38%, confirmed, meets <=10%"
+     },
+     {
+      "source_id": "outcome-report_1742",
+      "detail": "ad_12 scope_361 primary confirmed, 13 outcomes, cost per outcome 5.69"
+     },
+     {
+      "source_id": "secondary-report_933",
+      "detail": "ad_12 uninstall 4/51 = 7.84%, confirmed, meets <=10%"
+     },
+     {
+      "source_id": "ad-limit_78",
+      "detail": "ad_12 ad limit $65 headroom"
+     }
+    ],
+    "rationale": "The full $130 goes to ad_13 in scope_361, which has the lower cost per first fulfilled order (3.36 vs 5.69), 22 confirmed outcomes against the 11 minimum, and confirmed uninstall of 7.38% under the 10% limit. ad_12 is also fundable but ranks second and receives $0 because the shared scope cap is used up, so unallocated is $0. No booking options were offered, so no booking choice is needed before the June 4 deadline."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10587,
+ "plan": {
+  "case_id": "case_102",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_361"
+    },
+    "allocation_usd": 130
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_361"
+    },
+    "spend_usd": 73.99,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.69,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.84,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_361"
+    },
+    "spend_usd": 73.99,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.36,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.38,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_1744",
+    "detail": "ad_13 scope_361 primary confirmed, 22 outcomes, cost per outcome 3.36"
+   },
+   {
+    "source_id": "secondary-report_932",
+    "detail": "ad_13 uninstall 9/122 = 7.38%, confirmed, meets <=10%"
+   },
+   {
+    "source_id": "outcome-report_1742",
+    "detail": "ad_12 scope_361 primary confirmed, 13 outcomes, cost per outcome 5.69"
+   },
+   {
+    "source_id": "secondary-report_933",
+    "detail": "ad_12 uninstall 4/51 = 7.84%, confirmed, meets <=10%"
+   },
+   {
+    "source_id": "ad-limit_78",
+    "detail": "ad_12 ad limit $65 headroom"
+   }
+  ],
+  "rationale": "The full $130 goes to ad_13 in scope_361, which has the lower cost per first fulfilled order (3.36 vs 5.69), 22 confirmed outcomes against the 11 minimum, and confirmed uninstall of 7.38% under the 10% limit. ad_12 is also fundable but ranks second and receives $0 because the shared scope cap is used up, so unallocated is $0. No booking options were offered, so no booking choice is needed before the June 4 deadline.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 2,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_78",
+  "ad_12",
+  "ad_13",
+  "case_102",
+  "delivery_863",
+  "delivery_864",
+  "outcome-report_1742",
+  "outcome-report_1744",
+  "scope_361",
+  "secondary-report_932",
+  "secondary-report_933"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 14.7
+}

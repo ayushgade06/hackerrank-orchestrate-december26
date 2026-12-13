@@ -1,0 +1,649 @@
+{
+ "case_id": "case_63",
+ "spec": {
+  "booking_mode": "at_most_one_full_budget",
+  "projection_rule": "floor_price_x_outcomes_per_dollar",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "keep the household transfer-failure ceiling"
+   },
+   {
+    "source_id": "question",
+    "text": "Use the settled historical secondary rate to check eligibility."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Choose which single activation block in Dallas–Fort Worth produces more completed four-line households before the cutoff",
+    "quote": {
+     "source_id": "question",
+     "text": "Which produces more completed four-line households before the cutoff for this offer?"
+    }
+   }
+  ],
+  "named_markets": [
+   "Dallas–Fort Worth"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Credit one eligible household when four distinct lines are active and required transfers finish within seven days of the ad click.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": "Use the settled historical secondary rate to check eligibility.",
+  "columns": {
+   "case_id": "case_63",
+   "campaign_id": "campaign_06",
+   "question": "AT&T can book just one activation block in Dallas–Fort Worth. Which produces more completed four-line households before the cutoff for this offer? Use the signed block quotes and keep the household transfer-failure ceiling. Credit one eligible household when four distinct lines are active and required transfers finish within seven days of the ad click. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+   "as_of": "2026-03-13",
+   "decision_deadline": "2026-03-17",
+   "budget_usd": 145.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "four_distinct_lines_active_and_ports_complete",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "number_transfer_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [
+   {
+    "limit_id": "ad-limit_707",
+    "ad_id": "ad_28",
+    "term_type": "block_price",
+    "amount": 131.0,
+    "status": "signed",
+    "indivisible": true,
+    "quote": {
+     "source_id": "ad-limit_707",
+     "text": "$131 total"
+    },
+    "scope_id": "scope_345",
+    "reported_on": "2026-03-12",
+    "effective_on": "2026-03-12",
+    "grounding_errors": []
+   },
+   {
+    "limit_id": "ad-limit_709",
+    "ad_id": "ad_29",
+    "term_type": "block_price",
+    "amount": 62.0,
+    "status": "signed",
+    "indivisible": true,
+    "quote": {
+     "source_id": "ad-limit_709",
+     "text": "$62 total"
+    },
+    "scope_id": "scope_345",
+    "reported_on": "2026-03-12",
+    "effective_on": "2026-03-12",
+    "grounding_errors": []
+   }
+  ],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_63",
+  "question": "AT&T can book just one activation block in Dallas–Fort Worth. Which produces more completed four-line households before the cutoff for this offer? Use the signed block quotes and keep the household transfer-failure ceiling. Credit one eligible household when four distinct lines are active and required transfers finish within seven days of the ad click. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+  "request": {
+   "campaign_id": "campaign_06",
+   "as_of": "2026-03-13",
+   "decision_deadline": "2026-03-17",
+   "budget_usd": 145.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "four_distinct_lines_active_and_ports_complete",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "number_transfer_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Choose which single activation block in Dallas–Fort Worth produces more completed four-line households before the cutoff"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Dallas–Fort Worth"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "at_most_one_full_budget",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "keep the household transfer-failure ceiling",
+    "Use the settled historical secondary rate to check eligibility."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [
+   {
+    "limit_id": "ad-limit_707",
+    "ad_id": "ad_28",
+    "scope_id": "scope_345",
+    "term": "block_price",
+    "amount": 131.0,
+    "indivisible": true,
+    "quote": "$131 total"
+   },
+   {
+    "limit_id": "ad-limit_709",
+    "ad_id": "ad_29",
+    "scope_id": "scope_345",
+    "term": "block_price",
+    "amount": 62.0,
+    "indivisible": true,
+    "quote": "$62 total"
+   }
+  ],
+  "test_schedules": [],
+  "booking_options": [
+   {
+    "option_id": "ad_28@scope_345",
+    "ad_id": "ad_28",
+    "scope_id": "scope_345",
+    "price_usd": 131.0,
+    "projected_outcomes": 15,
+    "contribution_per_outcome": null,
+    "net_usd": null,
+    "feasible": true,
+    "steps": [
+     "price = 131 (signed block)",
+     "projected = floor(131 x 48 / 414.16) = 15"
+    ],
+    "legs": []
+   },
+   {
+    "option_id": "ad_29@scope_345",
+    "ad_id": "ad_29",
+    "scope_id": "scope_345",
+    "price_usd": 62.0,
+    "projected_outcomes": 9,
+    "contribution_per_outcome": null,
+    "net_usd": null,
+    "feasible": true,
+    "steps": [
+     "price = 62 (signed block)",
+     "projected = floor(62 x 64 / 414.16) = 9"
+    ],
+    "legs": []
+   }
+  ],
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_28",
+    "scope_id": "scope_345",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Dallas–Fort Worth",
+     "audience": "Shoppers checking whether all four phones can switch together",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_837"
+    ],
+    "spend_usd": 414.16,
+    "qualifying_outcomes": 48,
+    "primary": {
+     "value": 48.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1682"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.69,
+     "numerator": 36,
+     "denominator": 468,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_906"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 46,
+      "current_numerator": 36,
+      "steps": "floor(10% x 468) = floor(46.80) = 46"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 131.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": null,
+     "ad_limit_usd": 131.0,
+     "ad_limit_id": "ad-limit_707",
+     "block_usd": 131.0
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_29",
+    "scope_id": "scope_345",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Dallas–Fort Worth",
+     "audience": "Shoppers checking whether all four phones can switch together",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_838"
+    ],
+    "spend_usd": 414.16,
+    "qualifying_outcomes": 64,
+    "primary": {
+     "value": 64.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1681"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.46,
+     "numerator": 20,
+     "denominator": 268,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_907"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 26,
+      "current_numerator": 20,
+      "steps": "floor(10% x 268) = floor(26.80) = 26"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 62.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": null,
+     "ad_limit_usd": 62.0,
+     "ad_limit_id": "ad-limit_709",
+     "block_usd": 62.0
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_28",
+    "scope_id": "scope_346",
+    "eligible": false,
+    "scope": {
+     "country": "MX",
+     "region": "Monterrey",
+     "audience": "Shoppers checking whether all four phones can switch together",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_839"
+    ],
+    "spend_usd": 414.16,
+    "qualifying_outcomes": 108,
+    "primary": {
+     "value": 108.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1684"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.26,
+     "numerator": 27,
+     "denominator": 372,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_908"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 37,
+      "current_numerator": 27,
+      "steps": "floor(10% x 372) = floor(37.20) = 37"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8733,
+   "output_tokens": 1544,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_345",
+        "fund": true,
+        "priority": 1,
+        "reason": "Chosen as the single full block: the $131 signed block projects 15 completed four-line households versus 9 for the $62 block, and its settled transfer-failure rate of 7.69% (36/468) meets the 10% ceiling.",
+        "source_ids": [
+         "delivery_837",
+         "outcome-report_1682",
+         "secondary-report_906",
+         "ad-limit_707"
+        ]
+       },
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_345",
+        "fund": false,
+        "priority": null,
+        "reason": "Not booked: the request allows at most one block, and the $62 block projects only 9 completed households against 15 for ad_28 at $131. Its settled failure rate of 7.46% does meet the ceiling, so it is an alternative, not a failure.",
+        "source_ids": [
+         "delivery_838",
+         "outcome-report_1681",
+         "secondary-report_907",
+         "ad-limit_709"
+        ]
+       },
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_346",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Monterrey, MX); receives no budget regardless of its results.",
+        "source_ids": [
+         "delivery_839",
+         "secondary-report_908"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_837",
+        "detail": "ad_28 in Dallas–Fort Worth: $414.16 spend, 48 qualifying outcomes; basis for the $131 block projection of 15."
+       },
+       {
+        "source_id": "secondary-report_906",
+        "detail": "ad_28 settled transfer-failure rate 7.69% (36/468), confirmed and within the 10% ceiling (max 46 failures)."
+       },
+       {
+        "source_id": "ad-limit_707",
+        "detail": "ad_28 signed indivisible block price $131 total."
+       },
+       {
+        "source_id": "delivery_838",
+        "detail": "ad_29 in Dallas–Fort Worth: $414.16 spend, 64 qualifying outcomes; basis for the $62 block projection of 9."
+       },
+       {
+        "source_id": "secondary-report_907",
+        "detail": "ad_29 settled transfer-failure rate 7.46% (20/268), confirmed and within the 10% ceiling."
+       },
+       {
+        "source_id": "ad-limit_709",
+        "detail": "ad_29 signed indivisible block price $62 total."
+       }
+      ],
+      "rationale": "The request allows one full-budget activation block, so the choice is between ad_28 at $131 (projected 15 completed four-line households) and ad_29 at $62 (projected 9). Both settled transfer-failure rates are confirmed and within the 10% ceiling, so the block with the higher projected count, ad_28 in Dallas–Fort Worth, is funded at its full signed amount. ad_29 is not booked, and the Monterrey scope is ineligible and receives nothing. The remainder of the $145 budget is left unallocated because no partial block is permitted."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_345",
+      "fund": true,
+      "priority": 1,
+      "reason": "Chosen as the single full block: the $131 signed block projects 15 completed four-line households versus 9 for the $62 block, and its settled transfer-failure rate of 7.69% (36/468) meets the 10% ceiling.",
+      "source_ids": [
+       "delivery_837",
+       "outcome-report_1682",
+       "secondary-report_906",
+       "ad-limit_707"
+      ]
+     },
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_345",
+      "fund": false,
+      "priority": null,
+      "reason": "Not booked: the request allows at most one block, and the $62 block projects only 9 completed households against 15 for ad_28 at $131. Its settled failure rate of 7.46% does meet the ceiling, so it is an alternative, not a failure.",
+      "source_ids": [
+       "delivery_838",
+       "outcome-report_1681",
+       "secondary-report_907",
+       "ad-limit_709"
+      ]
+     },
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_346",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Monterrey, MX); receives no budget regardless of its results.",
+      "source_ids": [
+       "delivery_839",
+       "secondary-report_908"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_837",
+      "detail": "ad_28 in Dallas–Fort Worth: $414.16 spend, 48 qualifying outcomes; basis for the $131 block projection of 15."
+     },
+     {
+      "source_id": "secondary-report_906",
+      "detail": "ad_28 settled transfer-failure rate 7.69% (36/468), confirmed and within the 10% ceiling (max 46 failures)."
+     },
+     {
+      "source_id": "ad-limit_707",
+      "detail": "ad_28 signed indivisible block price $131 total."
+     },
+     {
+      "source_id": "delivery_838",
+      "detail": "ad_29 in Dallas–Fort Worth: $414.16 spend, 64 qualifying outcomes; basis for the $62 block projection of 9."
+     },
+     {
+      "source_id": "secondary-report_907",
+      "detail": "ad_29 settled transfer-failure rate 7.46% (20/268), confirmed and within the 10% ceiling."
+     },
+     {
+      "source_id": "ad-limit_709",
+      "detail": "ad_29 signed indivisible block price $62 total."
+     }
+    ],
+    "rationale": "The request allows one full-budget activation block, so the choice is between ad_28 at $131 (projected 15 completed four-line households) and ad_29 at $62 (projected 9). Both settled transfer-failure rates are confirmed and within the 10% ceiling, so the block with the higher projected count, ad_28 in Dallas–Fort Worth, is funded at its full signed amount. ad_29 is not booked, and the Monterrey scope is ineligible and receives nothing. The remainder of the $145 budget is left unallocated because no partial block is permitted."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 8733,
+ "plan": {
+  "case_id": "case_63",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_345"
+    },
+    "allocation_usd": 131
+   }
+  ],
+  "unallocated_budget_usd": 14.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_345"
+    },
+    "spend_usd": 414.16,
+    "qualifying_outcomes": 48,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 48.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 7.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_345"
+    },
+    "spend_usd": 414.16,
+    "qualifying_outcomes": 64,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 64.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 7.46,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_837",
+    "detail": "ad_28 in Dallas–Fort Worth: $414.16 spend, 48 qualifying outcomes; basis for the $131 block projection of 15."
+   },
+   {
+    "source_id": "secondary-report_906",
+    "detail": "ad_28 settled transfer-failure rate 7.69% (36/468), confirmed and within the 10% ceiling (max 46 failures)."
+   },
+   {
+    "source_id": "ad-limit_707",
+    "detail": "ad_28 signed indivisible block price $131 total."
+   },
+   {
+    "source_id": "delivery_838",
+    "detail": "ad_29 in Dallas–Fort Worth: $414.16 spend, 64 qualifying outcomes; basis for the $62 block projection of 9."
+   },
+   {
+    "source_id": "secondary-report_907",
+    "detail": "ad_29 settled transfer-failure rate 7.46% (20/268), confirmed and within the 10% ceiling."
+   },
+   {
+    "source_id": "ad-limit_709",
+    "detail": "ad_29 signed indivisible block price $62 total."
+   }
+  ],
+  "rationale": "The request allows one full-budget activation block, so the choice is between ad_28 at $131 (projected 15 completed four-line households) and ad_29 at $62 (projected 9). Both settled transfer-failure rates are confirmed and within the 10% ceiling, so the block with the higher projected count, ad_28 in Dallas–Fort Worth, is funded at its full signed amount. ad_29 is not booked, and the Monterrey scope is ineligible and receives nothing. The remainder of the $145 budget is left unallocated because no partial block is permitted.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [
+  [
+   "scope_345",
+   "ad_28",
+   131.0
+  ],
+  [
+   "scope_345",
+   "ad_29",
+   62.0
+  ]
+ ],
+ "seen_ids": [
+  "ad-limit_707",
+  "ad-limit_709",
+  "ad_28",
+  "ad_29",
+  "case_63",
+  "delivery_837",
+  "delivery_838",
+  "delivery_839",
+  "outcome-report_1681",
+  "outcome-report_1682",
+  "outcome-report_1684",
+  "scope_345",
+  "scope_346",
+  "secondary-report_906",
+  "secondary-report_907",
+  "secondary-report_908"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 17.2
+}

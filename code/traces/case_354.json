@@ -1,0 +1,825 @@
+{
+ "case_id": "case_354",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "benchmark_check",
+    "detail": "Say whether the past campaign report gives a usable benchmark for this client",
+    "quote": {
+     "source_id": "question",
+     "text": "Does it give us a usable benchmark for this client"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Allocate spend for attended qualified demos",
+    "quote": {
+     "source_id": "question",
+     "text": "where should we spend for attended qualified demos?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [
+   "delivery_2199"
+  ],
+  "qualifying_outcome_text": "Count one attended Token Spend Management demo per qualifying company.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_354",
+   "campaign_id": "campaign_12",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for attended qualified demos? Use delivery_2199 as the reference extract for this review. Count one attended Token Spend Management demo per qualifying company.",
+   "as_of": "2026-01-17",
+   "decision_deadline": "2026-01-21",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "attended_qualified_token_spend_demo",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "qualified_demo_no_show_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 20.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_354",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for attended qualified demos? Use delivery_2199 as the reference extract for this review. Count one attended Token Spend Management demo per qualifying company.",
+  "request": {
+   "campaign_id": "campaign_12",
+   "as_of": "2026-01-17",
+   "decision_deadline": "2026-01-21",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "attended_qualified_token_spend_demo",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "qualified_demo_no_show_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 20.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "benchmark_check",
+     "detail": "Say whether the past campaign report gives a usable benchmark for this client"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Allocate spend for attended qualified demos"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [
+    "delivery_2199"
+   ],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [
+   {
+    "delivery_id": "delivery_2199",
+    "ad_id": "ad_54",
+    "scope_id": "scope_1251",
+    "usable": false,
+    "reasons": [
+     "counts no outcome event, not the client's attended_qualified_token_spend_demo",
+     "window unknown days vs the client's [3]"
+    ],
+    "outcome_report_ids": [
+     "outcome-report_4620"
+    ]
+   }
+  ],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_54",
+    "scope_id": "scope_1251",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Operations teams reviewing bills from supported AI providers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2199"
+    ],
+    "spend_usd": 372.48,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": []
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": null,
+     "status": "unavailable",
+     "meets_limit": null,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "primary_unavailable",
+     "secondary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_54",
+    "scope_id": "scope_1252",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Operations teams reviewing bills from supported AI providers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2196"
+    ],
+    "spend_usd": 394.4,
+    "qualifying_outcomes": 80,
+    "primary": {
+     "value": 4.93,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4614"
+     ]
+    },
+    "secondary": {
+     "value_pct": 18.42,
+     "numerator": 28,
+     "denominator": 152,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2230"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 30,
+      "current_numerator": 28,
+      "steps": "floor(20% x 152) = floor(30.40) = 30"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 130.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_55",
+    "scope_id": "scope_1252",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Operations teams reviewing bills from supported AI providers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2197"
+    ],
+    "spend_usd": 394.4,
+    "qualifying_outcomes": 64,
+    "primary": {
+     "value": 6.16,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4616"
+     ]
+    },
+    "secondary": {
+     "value_pct": 15.69,
+     "numerator": 32,
+     "denominator": 204,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2231"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 40,
+      "current_numerator": 32,
+      "steps": "floor(20% x 204) = floor(40.80) = 40"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 130.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_55",
+    "scope_id": "scope_1253",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "West Coast",
+     "audience": "Operations teams reviewing bills from supported AI providers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2198"
+    ],
+    "spend_usd": 464.52,
+    "qualifying_outcomes": 120,
+    "primary": {
+     "value": 3.87,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4618"
+     ]
+    },
+    "secondary": {
+     "value_pct": 17.89,
+     "numerator": 34,
+     "denominator": 190,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2232"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 38,
+      "current_numerator": 34,
+      "steps": "floor(20% x 190) = floor(38.00) = 38"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8643,
+   "output_tokens": 1988,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_54",
+        "scope_id": "scope_1252",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible; secondary no-show rate 18.42% is confirmed and meets the <=20% limit (limit boundary 30 no-shows, current 28). Lowest cost per qualifying outcome in the fundable set (primary confirmed). Fund first, up to the scope cap.",
+        "source_ids": [
+         "outcome-report_4614",
+         "secondary-report_2230"
+        ]
+       },
+       {
+        "ad_id": "ad_55",
+        "scope_id": "scope_1252",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible; secondary 15.69% confirmed and meets the limit (boundary 40, current 32). Higher cost per outcome than ad_54 in the same scope, so it ranks second and only uses scope_1252 money left after ad_54 within the shared cap.",
+        "source_ids": [
+         "outcome-report_4616",
+         "secondary-report_2231"
+        ]
+       },
+       {
+        "ad_id": "ad_54",
+        "scope_id": "scope_1251",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible. Its delivery_2199 is the reference extract with no qualifying outcome counted and no settled primary or secondary, so it cannot be funded.",
+        "source_ids": [
+         "delivery_2199",
+         "outcome-report_4620"
+        ]
+       },
+       {
+        "ad_id": "ad_55",
+        "scope_id": "scope_1253",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (West Coast) despite confirmed results; it receives no money.",
+        "source_ids": [
+         "secondary-report_2232"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2199",
+        "detail": "Reference extract for the past campaign report (ad_54, scope_1251). Counts no outcome event and its window is unknown, so it is not a usable benchmark."
+       },
+       {
+        "source_id": "outcome-report_4620",
+        "detail": "Outcome report behind delivery_2199; it does not count the client's attended qualified Token Spend demo."
+       },
+       {
+        "source_id": "outcome-report_4614",
+        "detail": "ad_54 scope_1252 primary: 80 qualifying outcomes on 394.40 spend, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2230",
+        "detail": "ad_54 scope_1252 no-show rate 18.42% (28/152), confirmed, meets <=20%."
+       },
+       {
+        "source_id": "outcome-report_4616",
+        "detail": "ad_55 scope_1252 primary: 64 qualifying outcomes on 394.40 spend, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2231",
+        "detail": "ad_55 scope_1252 no-show rate 15.69% (32/204), confirmed, meets <=20%."
+       },
+       {
+        "source_id": "secondary-report_2232",
+        "detail": "ad_55 scope_1253 is ineligible; its confirmed result does not allow funding."
+       }
+      ],
+      "rationale": "The past campaign report is not a usable benchmark: its reference extract (delivery_2199, ad_54 in scope_1251) counts no attended qualified demo and has an unknown window, and that scope is ineligible. For this client, the only fundable pairs are in scope_1252 (US Northeast), where ad_54 has the lowest cost per qualifying outcome and both ads meet the no-show limit of 20% on confirmed data. Ad_54 is ranked first and ad_55 second, and both share the scope_1252 cap of 130 USD, so code allocates within that cap. Ad_55 in scope_1253 is ineligible and receives nothing. Any budget left after the scope_1252 cap stays unallocated, because no other eligible pair is supported by the evidence."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10842,
+   "output_tokens": 1297,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_54",
+        "scope_id": "scope_1252",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible; secondary no-show rate 18.42% is confirmed and meets the <=20% limit (limit boundary 30 no-shows, current 28). Lowest cost per qualifying outcome in the fundable set (primary confirmed). Fund first, up to the scope cap.",
+        "source_ids": [
+         "outcome-report_4614",
+         "secondary-report_2230"
+        ]
+       },
+       {
+        "ad_id": "ad_55",
+        "scope_id": "scope_1252",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and meets the no-show limit, but ranks second on cost per outcome in the same scope; the shared scope_1252 cap of 130 USD is used up by ad_54, so it receives nothing.",
+        "source_ids": [
+         "outcome-report_4616",
+         "secondary-report_2231"
+        ]
+       },
+       {
+        "ad_id": "ad_54",
+        "scope_id": "scope_1251",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible. Its delivery_2199 is the reference extract with no qualifying outcome counted and no settled primary or secondary, so it cannot be funded.",
+        "source_ids": [
+         "delivery_2199",
+         "outcome-report_4620"
+        ]
+       },
+       {
+        "ad_id": "ad_55",
+        "scope_id": "scope_1253",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (West Coast) despite confirmed results; it receives no money.",
+        "source_ids": [
+         "secondary-report_2232"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2199",
+        "detail": "Reference extract for the past campaign report (ad_54, scope_1251). Counts no outcome event and its window is unknown, so it is not a usable benchmark."
+       },
+       {
+        "source_id": "outcome-report_4620",
+        "detail": "Outcome report behind delivery_2199; it does not count the client's attended qualified Token Spend demo."
+       },
+       {
+        "source_id": "outcome-report_4614",
+        "detail": "ad_54 scope_1252 primary: 80 qualifying outcomes on 394.40 spend, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2230",
+        "detail": "ad_54 scope_1252 no-show rate 18.42% (28/152), confirmed, meets <=20%."
+       },
+       {
+        "source_id": "outcome-report_4616",
+        "detail": "ad_55 scope_1252 primary: 64 qualifying outcomes on 394.40 spend, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2231",
+        "detail": "ad_55 scope_1252 no-show rate 15.69% (32/204), confirmed, meets <=20%."
+       },
+       {
+        "source_id": "secondary-report_2232",
+        "detail": "ad_55 scope_1253 is ineligible; its confirmed result does not allow funding."
+       }
+      ],
+      "rationale": "The past campaign report is not a usable benchmark: its reference extract (delivery_2199, ad_54 in scope_1251) counts no attended qualified demo and has an unknown window, and that scope is ineligible. The only fundable pair is ad_54 in scope_1252 (US Northeast), which has the lowest cost per qualifying outcome and meets the 20% no-show limit on confirmed data. It receives the full 130 USD scope cap. Ad_55 in scope_1252 is held back because the shared cap is used up, and ad_55 in scope_1253 is ineligible."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_54",
+      "scope_id": "scope_1252",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible; secondary no-show rate 18.42% is confirmed and meets the <=20% limit (limit boundary 30 no-shows, current 28). Lowest cost per qualifying outcome in the fundable set (primary confirmed). Fund first, up to the scope cap.",
+      "source_ids": [
+       "outcome-report_4614",
+       "secondary-report_2230"
+      ]
+     },
+     {
+      "ad_id": "ad_55",
+      "scope_id": "scope_1252",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible; secondary 15.69% confirmed and meets the limit (boundary 40, current 32). Higher cost per outcome than ad_54 in the same scope, so it ranks second and only uses scope_1252 money left after ad_54 within the shared cap.",
+      "source_ids": [
+       "outcome-report_4616",
+       "secondary-report_2231"
+      ]
+     },
+     {
+      "ad_id": "ad_54",
+      "scope_id": "scope_1251",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible. Its delivery_2199 is the reference extract with no qualifying outcome counted and no settled primary or secondary, so it cannot be funded.",
+      "source_ids": [
+       "delivery_2199",
+       "outcome-report_4620"
+      ]
+     },
+     {
+      "ad_id": "ad_55",
+      "scope_id": "scope_1253",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (West Coast) despite confirmed results; it receives no money.",
+      "source_ids": [
+       "secondary-report_2232"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2199",
+      "detail": "Reference extract for the past campaign report (ad_54, scope_1251). Counts no outcome event and its window is unknown, so it is not a usable benchmark."
+     },
+     {
+      "source_id": "outcome-report_4620",
+      "detail": "Outcome report behind delivery_2199; it does not count the client's attended qualified Token Spend demo."
+     },
+     {
+      "source_id": "outcome-report_4614",
+      "detail": "ad_54 scope_1252 primary: 80 qualifying outcomes on 394.40 spend, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2230",
+      "detail": "ad_54 scope_1252 no-show rate 18.42% (28/152), confirmed, meets <=20%."
+     },
+     {
+      "source_id": "outcome-report_4616",
+      "detail": "ad_55 scope_1252 primary: 64 qualifying outcomes on 394.40 spend, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2231",
+      "detail": "ad_55 scope_1252 no-show rate 15.69% (32/204), confirmed, meets <=20%."
+     },
+     {
+      "source_id": "secondary-report_2232",
+      "detail": "ad_55 scope_1253 is ineligible; its confirmed result does not allow funding."
+     }
+    ],
+    "rationale": "The past campaign report is not a usable benchmark: its reference extract (delivery_2199, ad_54 in scope_1251) counts no attended qualified demo and has an unknown window, and that scope is ineligible. For this client, the only fundable pairs are in scope_1252 (US Northeast), where ad_54 has the lowest cost per qualifying outcome and both ads meet the no-show limit of 20% on confirmed data. Ad_54 is ranked first and ad_55 second, and both share the scope_1252 cap of 130 USD, so code allocates within that cap. Ad_55 in scope_1253 is ineligible and receives nothing. Any budget left after the scope_1252 cap stays unallocated, because no other eligible pair is supported by the evidence."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_55@scope_1252 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_54@scope_1252=$130; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts.",
+    "rationale has 5 sentences; write 2-4 plain sentences"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_54",
+      "scope_id": "scope_1252",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible; secondary no-show rate 18.42% is confirmed and meets the <=20% limit (limit boundary 30 no-shows, current 28). Lowest cost per qualifying outcome in the fundable set (primary confirmed). Fund first, up to the scope cap.",
+      "source_ids": [
+       "outcome-report_4614",
+       "secondary-report_2230"
+      ]
+     },
+     {
+      "ad_id": "ad_55",
+      "scope_id": "scope_1252",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and meets the no-show limit, but ranks second on cost per outcome in the same scope; the shared scope_1252 cap of 130 USD is used up by ad_54, so it receives nothing.",
+      "source_ids": [
+       "outcome-report_4616",
+       "secondary-report_2231"
+      ]
+     },
+     {
+      "ad_id": "ad_54",
+      "scope_id": "scope_1251",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible. Its delivery_2199 is the reference extract with no qualifying outcome counted and no settled primary or secondary, so it cannot be funded.",
+      "source_ids": [
+       "delivery_2199",
+       "outcome-report_4620"
+      ]
+     },
+     {
+      "ad_id": "ad_55",
+      "scope_id": "scope_1253",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (West Coast) despite confirmed results; it receives no money.",
+      "source_ids": [
+       "secondary-report_2232"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2199",
+      "detail": "Reference extract for the past campaign report (ad_54, scope_1251). Counts no outcome event and its window is unknown, so it is not a usable benchmark."
+     },
+     {
+      "source_id": "outcome-report_4620",
+      "detail": "Outcome report behind delivery_2199; it does not count the client's attended qualified Token Spend demo."
+     },
+     {
+      "source_id": "outcome-report_4614",
+      "detail": "ad_54 scope_1252 primary: 80 qualifying outcomes on 394.40 spend, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2230",
+      "detail": "ad_54 scope_1252 no-show rate 18.42% (28/152), confirmed, meets <=20%."
+     },
+     {
+      "source_id": "outcome-report_4616",
+      "detail": "ad_55 scope_1252 primary: 64 qualifying outcomes on 394.40 spend, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2231",
+      "detail": "ad_55 scope_1252 no-show rate 15.69% (32/204), confirmed, meets <=20%."
+     },
+     {
+      "source_id": "secondary-report_2232",
+      "detail": "ad_55 scope_1253 is ineligible; its confirmed result does not allow funding."
+     }
+    ],
+    "rationale": "The past campaign report is not a usable benchmark: its reference extract (delivery_2199, ad_54 in scope_1251) counts no attended qualified demo and has an unknown window, and that scope is ineligible. The only fundable pair is ad_54 in scope_1252 (US Northeast), which has the lowest cost per qualifying outcome and meets the 20% no-show limit on confirmed data. It receives the full 130 USD scope cap. Ad_55 in scope_1252 is held back because the shared cap is used up, and ad_55 in scope_1253 is ineligible."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10842,
+ "plan": {
+  "case_id": "case_354",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_54",
+    "scope": {
+     "scope_id": "scope_1252"
+    },
+    "allocation_usd": 130
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_54",
+    "scope": {
+     "scope_id": "scope_1252"
+    },
+    "spend_usd": 394.4,
+    "qualifying_outcomes": 80,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.93,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "qualified_demo_no_show_rate",
+     "value": 18.42,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 20.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_55",
+    "scope": {
+     "scope_id": "scope_1252"
+    },
+    "spend_usd": 394.4,
+    "qualifying_outcomes": 64,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.16,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "qualified_demo_no_show_rate",
+     "value": 15.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 20.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_2199",
+    "detail": "Reference extract for the past campaign report (ad_54, scope_1251). Counts no outcome event and its window is unknown, so it is not a usable benchmark."
+   },
+   {
+    "source_id": "outcome-report_4620",
+    "detail": "Outcome report behind delivery_2199; it does not count the client's attended qualified Token Spend demo."
+   },
+   {
+    "source_id": "outcome-report_4614",
+    "detail": "ad_54 scope_1252 primary: 80 qualifying outcomes on 394.40 spend, confirmed."
+   },
+   {
+    "source_id": "secondary-report_2230",
+    "detail": "ad_54 scope_1252 no-show rate 18.42% (28/152), confirmed, meets <=20%."
+   },
+   {
+    "source_id": "outcome-report_4616",
+    "detail": "ad_55 scope_1252 primary: 64 qualifying outcomes on 394.40 spend, confirmed."
+   },
+   {
+    "source_id": "secondary-report_2231",
+    "detail": "ad_55 scope_1252 no-show rate 15.69% (32/204), confirmed, meets <=20%."
+   },
+   {
+    "source_id": "secondary-report_2232",
+    "detail": "ad_55 scope_1253 is ineligible; its confirmed result does not allow funding."
+   }
+  ],
+  "rationale": "The past campaign report is not a usable benchmark: its reference extract (delivery_2199, ad_54 in scope_1251) counts no attended qualified demo and has an unknown window, and that scope is ineligible. The only fundable pair is ad_54 in scope_1252 (US Northeast), which has the lowest cost per qualifying outcome and meets the 20% no-show limit on confirmed data. It receives the full 130 USD scope cap. Ad_55 in scope_1252 is held back because the shared cap is used up, and ad_55 in scope_1253 is ineligible.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_54",
+  "ad_55",
+  "case_354",
+  "delivery_2196",
+  "delivery_2197",
+  "delivery_2198",
+  "delivery_2199",
+  "outcome-report_4614",
+  "outcome-report_4616",
+  "outcome-report_4618",
+  "outcome-report_4620",
+  "scope_1251",
+  "scope_1252",
+  "scope_1253",
+  "secondary-report_2230",
+  "secondary-report_2231",
+  "secondary-report_2232"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 16.7
+}

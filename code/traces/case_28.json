@@ -1,0 +1,2233 @@
+{
+ "case_id": "case_28",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Commit only to the strongest eligible placements."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Commit budget only to the strongest eligible Northeast and Midwest Creme Bar placements",
+    "quote": {
+     "source_id": "question",
+     "text": "Commit only to the strongest eligible placements."
+    }
+   },
+   {
+    "kind": "max_tolerable_count",
+    "detail": "Test whether a second substitution in the same reviewed sample for each booked cohort still meets the substitution limit",
+    "quote": {
+     "source_id": "question",
+     "text": "test whether a second substitution inside the same reviewed sample would still meet the limit"
+    }
+   }
+  ],
+  "named_markets": [
+   "Northeast",
+   "Midwest"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_28",
+   "campaign_id": "campaign_27",
+   "question": "Hershey's is checking whether the next Northeast and Midwest Creme Bar buys have enough room for a substitution error. Commit only to the strongest eligible placements. For each booked cohort, test whether a second substitution inside the same reviewed sample would still meet the limit. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+   "as_of": "2026-05-18",
+   "decision_deadline": "2026-05-21",
+   "budget_usd": 177.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 9.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_28",
+  "question": "Hershey's is checking whether the next Northeast and Midwest Creme Bar buys have enough room for a substitution error. Commit only to the strongest eligible placements. For each booked cohort, test whether a second substitution inside the same reviewed sample would still meet the limit. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+  "request": {
+   "campaign_id": "campaign_27",
+   "as_of": "2026-05-18",
+   "decision_deadline": "2026-05-21",
+   "budget_usd": 177.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 9.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Commit budget only to the strongest eligible Northeast and Midwest Creme Bar placements"
+    },
+    {
+     "kind": "max_tolerable_count",
+     "detail": "Test whether a second substitution in the same reviewed sample for each booked cohort still meets the substitution limit"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Northeast",
+    "Midwest"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Commit only to the strongest eligible placements."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_22",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Midwest",
+     "audience": "eligible Creme Bar shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_461"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 23,
+    "primary": {
+     "value": 2.78,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_922"
+     ]
+    },
+    "secondary": {
+     "value_pct": 17.86,
+     "numerator": 5,
+     "denominator": 28,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_515"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 5,
+      "steps": "floor(9% x 28) = floor(2.52) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 78.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 78.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_128",
+    "scope_id": "scope_22",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Midwest",
+     "audience": "eligible Creme Bar shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_462"
+    ],
+    "spend_usd": 82.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "value": 4.1,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_924"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.76,
+     "numerator": 1,
+     "denominator": 21,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_516"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(9% x 21) = floor(1.89) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 78.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 78.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_129",
+    "scope_id": "scope_22",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Midwest",
+     "audience": "eligible Creme Bar shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_464"
+    ],
+    "spend_usd": 62.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "value": 4.77,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_928"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.14,
+     "numerator": 1,
+     "denominator": 14,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_519"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(9% x 14) = floor(1.26) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 78.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 78.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_130",
+    "scope_id": "scope_22",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Midwest",
+     "audience": "eligible Creme Bar shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_463"
+    ],
+    "spend_usd": 67.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "value": 4.47,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_926"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 16,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-05-19",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_517"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 78.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 78.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_62",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Midwest",
+     "audience": "eligible Creme Bar shoppers",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_468"
+    ],
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 24,
+    "primary": {
+     "value": 3.21,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_936"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.0,
+     "numerator": 1,
+     "denominator": 25,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_523"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(9% x 25) = floor(2.25) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_128",
+    "scope_id": "scope_62",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Midwest",
+     "audience": "eligible Creme Bar shoppers",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_465"
+    ],
+    "spend_usd": 53.0,
+    "qualifying_outcomes": 32,
+    "primary": {
+     "value": 1.66,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_930"
+     ]
+    },
+    "secondary": {
+     "value_pct": 20.0,
+     "numerator": 8,
+     "denominator": 40,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_520"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 8,
+      "steps": "floor(9% x 40) = floor(3.60) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_129",
+    "scope_id": "scope_62",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Midwest",
+     "audience": "eligible Creme Bar shoppers",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_466"
+    ],
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 30,
+    "primary": {
+     "value": 2.43,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_932"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.23,
+     "numerator": 1,
+     "denominator": 31,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_521"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(9% x 31) = floor(2.79) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_130",
+    "scope_id": "scope_62",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Midwest",
+     "audience": "eligible Creme Bar shoppers",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_467"
+    ],
+    "spend_usd": 61.0,
+    "qualifying_outcomes": 26,
+    "primary": {
+     "value": 2.35,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_934"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.7,
+     "numerator": 1,
+     "denominator": 27,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_522"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(9% x 27) = floor(2.43) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_81",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "eligible Creme Bar shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_454"
+    ],
+    "spend_usd": 54.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "value": 2.7,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_908"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.76,
+     "numerator": 1,
+     "denominator": 21,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_507"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(9% x 21) = floor(1.89) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 76.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 76.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_128",
+    "scope_id": "scope_81",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "eligible Creme Bar shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_453"
+    ],
+    "spend_usd": 82.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "value": 3.73,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_906"
+     ]
+    },
+    "secondary": {
+     "value_pct": 18.52,
+     "numerator": 5,
+     "denominator": 27,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_506"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 5,
+      "steps": "floor(9% x 27) = floor(2.43) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 76.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 76.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_129",
+    "scope_id": "scope_81",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "eligible Creme Bar shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_456"
+    ],
+    "spend_usd": 69.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "value": 4.93,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_912"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.67,
+     "numerator": 1,
+     "denominator": 15,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_510"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(9% x 15) = floor(1.35) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 76.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 76.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_130",
+    "scope_id": "scope_81",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "eligible Creme Bar shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_455"
+    ],
+    "spend_usd": 51.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "value": 3.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_910"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 18,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-05-19",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_508"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 76.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 76.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_86",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "eligible Creme Bar shoppers",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_458"
+    ],
+    "spend_usd": 74.0,
+    "qualifying_outcomes": 28,
+    "primary": {
+     "value": 2.64,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_916"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.45,
+     "numerator": 1,
+     "denominator": 29,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_512"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(9% x 29) = floor(2.61) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_128",
+    "scope_id": "scope_86",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "eligible Creme Bar shoppers",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_460"
+    ],
+    "spend_usd": 57.0,
+    "qualifying_outcomes": 23,
+    "primary": {
+     "value": 2.48,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_920"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.17,
+     "numerator": 1,
+     "denominator": 24,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_514"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(9% x 24) = floor(2.16) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_129",
+    "scope_id": "scope_86",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "eligible Creme Bar shoppers",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_457"
+    ],
+    "spend_usd": 55.0,
+    "qualifying_outcomes": 32,
+    "primary": {
+     "value": 1.72,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_914"
+     ]
+    },
+    "secondary": {
+     "value_pct": 20.0,
+     "numerator": 8,
+     "denominator": 40,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_511"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 8,
+      "steps": "floor(9% x 40) = floor(3.60) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_130",
+    "scope_id": "scope_86",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "eligible Creme Bar shoppers",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_459"
+    ],
+    "spend_usd": 54.0,
+    "qualifying_outcomes": 26,
+    "primary": {
+     "value": 2.08,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_918"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.7,
+     "numerator": 1,
+     "denominator": 27,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_513"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(9% x 27) = floor(2.43) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 13968,
+   "output_tokens": 4438,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_81",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible Northeast Facebook cohort with confirmed secondary 1/21 (4.76%) within the 9% limit and the lowest confirmed cost per outcome of the fundable pairs. Its boundary is 1 substitution, so a second substitution would fail.",
+        "source_ids": [
+         "outcome-report_908",
+         "secondary-report_507"
+        ]
+       },
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_22",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible Midwest Facebook cohort with confirmed secondary 1/21 (4.76%) within the limit and the next-lowest cost per outcome. Boundary is 1, so a second substitution would fail.",
+        "source_ids": [
+         "outcome-report_924",
+         "secondary-report_516"
+        ]
+       },
+       {
+        "ad_id": "ad_129",
+        "scope_id": "scope_22",
+        "fund": true,
+        "priority": 3,
+        "reason": "Eligible Midwest Facebook cohort with confirmed secondary 1/14 (7.14%) within the limit. Boundary is 1, so a second substitution would fail (2/14 exceeds 9%).",
+        "source_ids": [
+         "outcome-report_928",
+         "secondary-report_519"
+        ]
+       },
+       {
+        "ad_id": "ad_129",
+        "scope_id": "scope_81",
+        "fund": true,
+        "priority": 4,
+        "reason": "Eligible Northeast Facebook cohort with confirmed secondary 1/15 (6.67%) within the limit. Boundary is 1, so a second substitution would fail (2/15 exceeds 9%). Highest cost per outcome of the four, so it gets the last priority.",
+        "source_ids": [
+         "outcome-report_912",
+         "secondary-report_510"
+        ]
+       },
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_22",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed secondary 5/28 (17.86%) fails the 9% limit; boundary is 2 substitutions, already exceeded.",
+        "source_ids": [
+         "outcome-report_922",
+         "secondary-report_515"
+        ]
+       },
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_81",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed secondary 5/27 (18.52%) fails the 9% limit; boundary is 2, already exceeded.",
+        "source_ids": [
+         "outcome-report_906",
+         "secondary-report_506"
+        ]
+       },
+       {
+        "ad_id": "ad_130",
+        "scope_id": "scope_22",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary is pending (settles 2026-05-19, before the 2026-05-21 deadline) and cannot be funded today; re-check after it settles.",
+        "source_ids": [
+         "outcome-report_926",
+         "secondary-report_517"
+        ]
+       },
+       {
+        "ad_id": "ad_130",
+        "scope_id": "scope_81",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary is pending (settles 2026-05-19, before the deadline) and cannot be funded today; re-check after it settles.",
+        "source_ids": [
+         "outcome-report_910",
+         "secondary-report_508"
+        ]
+       },
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_62",
+        "fund": false,
+        "priority": null,
+        "reason": "Instagram Reels placement is ineligible; no money.",
+        "source_ids": [
+         "outcome-report_936",
+         "secondary-report_523"
+        ]
+       },
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_62",
+        "fund": false,
+        "priority": null,
+        "reason": "Instagram Reels placement is ineligible; secondary also fails (8/40, 20%).",
+        "source_ids": [
+         "outcome-report_930",
+         "secondary-report_520"
+        ]
+       },
+       {
+        "ad_id": "ad_129",
+        "scope_id": "scope_62",
+        "fund": false,
+        "priority": null,
+        "reason": "Instagram Reels placement is ineligible; no money.",
+        "source_ids": [
+         "outcome-report_932",
+         "secondary-report_521"
+        ]
+       },
+       {
+        "ad_id": "ad_130",
+        "scope_id": "scope_62",
+        "fund": false,
+        "priority": null,
+        "reason": "Instagram Reels placement is ineligible; no money.",
+        "source_ids": [
+         "outcome-report_934",
+         "secondary-report_522"
+        ]
+       },
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_86",
+        "fund": false,
+        "priority": null,
+        "reason": "Instagram Reels placement is ineligible; no money.",
+        "source_ids": [
+         "outcome-report_916",
+         "secondary-report_512"
+        ]
+       },
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_86",
+        "fund": false,
+        "priority": null,
+        "reason": "Instagram Reels placement is ineligible; no money.",
+        "source_ids": [
+         "outcome-report_920",
+         "secondary-report_514"
+        ]
+       },
+       {
+        "ad_id": "ad_129",
+        "scope_id": "scope_86",
+        "fund": false,
+        "priority": null,
+        "reason": "Instagram Reels placement is ineligible; secondary also fails (8/40, 20%).",
+        "source_ids": [
+         "outcome-report_914",
+         "secondary-report_511"
+        ]
+       },
+       {
+        "ad_id": "ad_130",
+        "scope_id": "scope_86",
+        "fund": false,
+        "priority": null,
+        "reason": "Instagram Reels placement is ineligible; no money.",
+        "source_ids": [
+         "outcome-report_918",
+         "secondary-report_513"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_507",
+        "detail": "ad_127 Northeast Facebook: 1/21 substitutions (4.76%), within 9%"
+       },
+       {
+        "source_id": "secondary-report_516",
+        "detail": "ad_128 Midwest Facebook: 1/21 (4.76%), within 9%"
+       },
+       {
+        "source_id": "secondary-report_519",
+        "detail": "ad_129 Midwest Facebook: 1/14 (7.14%), within 9%"
+       },
+       {
+        "source_id": "secondary-report_510",
+        "detail": "ad_129 Northeast Facebook: 1/15 (6.67%), within 9%"
+       },
+       {
+        "source_id": "secondary-report_515",
+        "detail": "ad_127 Midwest Facebook: 5/28 (17.86%), fails"
+       },
+       {
+        "source_id": "secondary-report_506",
+        "detail": "ad_128 Northeast Facebook: 5/27 (18.52%), fails"
+       },
+       {
+        "source_id": "secondary-report_517",
+        "detail": "ad_130 Midwest Facebook: pending, settles 2026-05-19"
+       },
+       {
+        "source_id": "secondary-report_508",
+        "detail": "ad_130 Northeast Facebook: pending, settles 2026-05-19"
+       }
+      ],
+      "rationale": "Four eligible Facebook cohorts (Northeast and Midwest) have confirmed secondary substitution rates within the 9% limit, and they are funded in order of cost per retained featured-Creme-Bar order: ad_127 Northeast, ad_128 Midwest, ad_129 Midwest, then ad_129 Northeast. For each funded cohort, the limit boundary is exactly one substitution, so a second substitution in the same reviewed sample would push it over 9%; none of the booked cohorts has tolerance for a second substitution. All Instagram Reels scopes are ineligible and get nothing. The two pending Facebook pairs (ad_130 in both regions) settle on 2026-05-19, before the deadline, but cannot be funded until they confirm; the remaining budget stays unallocated unless they pass on re-check."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 18693,
+   "output_tokens": 2760,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_81",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible Northeast Facebook cohort with confirmed secondary 1/21 (4.76%) within the 9% limit and the lowest confirmed cost per outcome of the fundable pairs. Boundary is 1 substitution, so a second substitution would fail.",
+        "source_ids": [
+         "outcome-report_908",
+         "secondary-report_507"
+        ]
+       },
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_22",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible Midwest Facebook cohort with confirmed secondary 1/21 (4.76%) within the limit and the next-lowest cost per outcome. Boundary is 1, so a second substitution would fail.",
+        "source_ids": [
+         "outcome-report_924",
+         "secondary-report_516"
+        ]
+       },
+       {
+        "ad_id": "ad_129",
+        "scope_id": "scope_22",
+        "fund": false,
+        "priority": null,
+        "reason": "Passes the secondary limit (1/14, 7.14%) but receives no money: the Midwest scope cap is used up by higher-priority ad_128. Boundary is 1, so a second substitution would fail.",
+        "source_ids": [
+         "outcome-report_928",
+         "secondary-report_519"
+        ]
+       },
+       {
+        "ad_id": "ad_129",
+        "scope_id": "scope_81",
+        "fund": false,
+        "priority": null,
+        "reason": "Passes the secondary limit (1/15, 6.67%) but receives no money: the Northeast scope cap is used up by higher-priority ad_127. Boundary is 1, so a second substitution would fail.",
+        "source_ids": [
+         "outcome-report_912",
+         "secondary-report_510"
+        ]
+       },
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_22",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed secondary 5/28 (17.86%) fails the 9% limit; boundary is 2 substitutions, already exceeded.",
+        "source_ids": [
+         "outcome-report_922",
+         "secondary-report_515"
+        ]
+       },
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_81",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed secondary 5/27 (18.52%) fails the 9% limit; boundary is 2, already exceeded.",
+        "source_ids": [
+         "outcome-report_906",
+         "secondary-report_506"
+        ]
+       },
+       {
+        "ad_id": "ad_130",
+        "scope_id": "scope_22",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary is pending (settles 2026-05-19, before the 2026-05-21 deadline) and cannot be funded today; re-check after it settles.",
+        "source_ids": [
+         "outcome-report_926",
+         "secondary-report_517"
+        ]
+       },
+       {
+        "ad_id": "ad_130",
+        "scope_id": "scope_81",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary is pending (settles 2026-05-19, before the deadline) and cannot be funded today; re-check after it settles.",
+        "source_ids": [
+         "outcome-report_910",
+         "secondary-report_508"
+        ]
+       },
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_62",
+        "fund": false,
+        "priority": null,
+        "reason": "Instagram Reels placement is ineligible; no money.",
+        "source_ids": [
+         "outcome-report_936",
+         "secondary-report_523"
+        ]
+       },
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_62",
+        "fund": false,
+        "priority": null,
+        "reason": "Instagram Reels placement is ineligible; secondary also fails (8/40, 20%).",
+        "source_ids": [
+         "outcome-report_930",
+         "secondary-report_520"
+        ]
+       },
+       {
+        "ad_id": "ad_129",
+        "scope_id": "scope_62",
+        "fund": false,
+        "priority": null,
+        "reason": "Instagram Reels placement is ineligible; no money.",
+        "source_ids": [
+         "outcome-report_932",
+         "secondary-report_521"
+        ]
+       },
+       {
+        "ad_id": "ad_130",
+        "scope_id": "scope_62",
+        "fund": false,
+        "priority": null,
+        "reason": "Instagram Reels placement is ineligible; no money.",
+        "source_ids": [
+         "outcome-report_934",
+         "secondary-report_522"
+        ]
+       },
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_86",
+        "fund": false,
+        "priority": null,
+        "reason": "Instagram Reels placement is ineligible; no money.",
+        "source_ids": [
+         "outcome-report_916",
+         "secondary-report_512"
+        ]
+       },
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_86",
+        "fund": false,
+        "priority": null,
+        "reason": "Instagram Reels placement is ineligible; no money.",
+        "source_ids": [
+         "outcome-report_920",
+         "secondary-report_514"
+        ]
+       },
+       {
+        "ad_id": "ad_129",
+        "scope_id": "scope_86",
+        "fund": false,
+        "priority": null,
+        "reason": "Instagram Reels placement is ineligible; secondary also fails (8/40, 20%).",
+        "source_ids": [
+         "outcome-report_914",
+         "secondary-report_511"
+        ]
+       },
+       {
+        "ad_id": "ad_130",
+        "scope_id": "scope_86",
+        "fund": false,
+        "priority": null,
+        "reason": "Instagram Reels placement is ineligible; no money.",
+        "source_ids": [
+         "outcome-report_918",
+         "secondary-report_513"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_507",
+        "detail": "ad_127 Northeast Facebook: 1/21 substitutions (4.76%), within 9%"
+       },
+       {
+        "source_id": "secondary-report_516",
+        "detail": "ad_128 Midwest Facebook: 1/21 (4.76%), within 9%"
+       },
+       {
+        "source_id": "secondary-report_519",
+        "detail": "ad_129 Midwest Facebook: 1/14 (7.14%), within 9%, not funded due to scope cap"
+       },
+       {
+        "source_id": "secondary-report_510",
+        "detail": "ad_129 Northeast Facebook: 1/15 (6.67%), within 9%, not funded due to scope cap"
+       },
+       {
+        "source_id": "secondary-report_515",
+        "detail": "ad_127 Midwest Facebook: 5/28 (17.86%), fails"
+       },
+       {
+        "source_id": "secondary-report_506",
+        "detail": "ad_128 Northeast Facebook: 5/27 (18.52%), fails"
+       },
+       {
+        "source_id": "secondary-report_517",
+        "detail": "ad_130 Midwest Facebook: pending, settles 2026-05-19"
+       },
+       {
+        "source_id": "secondary-report_508",
+        "detail": "ad_130 Northeast Facebook: pending, settles 2026-05-19"
+       }
+      ],
+      "rationale": "Only two cohorts are funded: ad_127 in Northeast Facebook at $76 (the scope cap) and ad_128 in Midwest Facebook at $78 (the scope cap), both with confirmed secondary substitution rates within 9% and the lowest cost per outcome among fundable pairs. Each funded cohort has a boundary of one substitution, so a second substitution in the same reviewed sample would fail the limit. The same-scope passing pairs ad_129 (both regions) receive nothing because the scope caps are already used by higher priorities, and the Instagram Reels scopes are ineligible. Ad_130 is pending until 2026-05-19, before the deadline, and it stays unfunded until it confirms; $23 of the $177 budget remains unallocated."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_81",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible Northeast Facebook cohort with confirmed secondary 1/21 (4.76%) within the 9% limit and the lowest confirmed cost per outcome of the fundable pairs. Its boundary is 1 substitution, so a second substitution would fail.",
+      "source_ids": [
+       "outcome-report_908",
+       "secondary-report_507"
+      ]
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_22",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible Midwest Facebook cohort with confirmed secondary 1/21 (4.76%) within the limit and the next-lowest cost per outcome. Boundary is 1, so a second substitution would fail.",
+      "source_ids": [
+       "outcome-report_924",
+       "secondary-report_516"
+      ]
+     },
+     {
+      "ad_id": "ad_129",
+      "scope_id": "scope_22",
+      "fund": true,
+      "priority": 3,
+      "reason": "Eligible Midwest Facebook cohort with confirmed secondary 1/14 (7.14%) within the limit. Boundary is 1, so a second substitution would fail (2/14 exceeds 9%).",
+      "source_ids": [
+       "outcome-report_928",
+       "secondary-report_519"
+      ]
+     },
+     {
+      "ad_id": "ad_129",
+      "scope_id": "scope_81",
+      "fund": true,
+      "priority": 4,
+      "reason": "Eligible Northeast Facebook cohort with confirmed secondary 1/15 (6.67%) within the limit. Boundary is 1, so a second substitution would fail (2/15 exceeds 9%). Highest cost per outcome of the four, so it gets the last priority.",
+      "source_ids": [
+       "outcome-report_912",
+       "secondary-report_510"
+      ]
+     },
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_22",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed secondary 5/28 (17.86%) fails the 9% limit; boundary is 2 substitutions, already exceeded.",
+      "source_ids": [
+       "outcome-report_922",
+       "secondary-report_515"
+      ]
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_81",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed secondary 5/27 (18.52%) fails the 9% limit; boundary is 2, already exceeded.",
+      "source_ids": [
+       "outcome-report_906",
+       "secondary-report_506"
+      ]
+     },
+     {
+      "ad_id": "ad_130",
+      "scope_id": "scope_22",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary is pending (settles 2026-05-19, before the 2026-05-21 deadline) and cannot be funded today; re-check after it settles.",
+      "source_ids": [
+       "outcome-report_926",
+       "secondary-report_517"
+      ]
+     },
+     {
+      "ad_id": "ad_130",
+      "scope_id": "scope_81",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary is pending (settles 2026-05-19, before the deadline) and cannot be funded today; re-check after it settles.",
+      "source_ids": [
+       "outcome-report_910",
+       "secondary-report_508"
+      ]
+     },
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_62",
+      "fund": false,
+      "priority": null,
+      "reason": "Instagram Reels placement is ineligible; no money.",
+      "source_ids": [
+       "outcome-report_936",
+       "secondary-report_523"
+      ]
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_62",
+      "fund": false,
+      "priority": null,
+      "reason": "Instagram Reels placement is ineligible; secondary also fails (8/40, 20%).",
+      "source_ids": [
+       "outcome-report_930",
+       "secondary-report_520"
+      ]
+     },
+     {
+      "ad_id": "ad_129",
+      "scope_id": "scope_62",
+      "fund": false,
+      "priority": null,
+      "reason": "Instagram Reels placement is ineligible; no money.",
+      "source_ids": [
+       "outcome-report_932",
+       "secondary-report_521"
+      ]
+     },
+     {
+      "ad_id": "ad_130",
+      "scope_id": "scope_62",
+      "fund": false,
+      "priority": null,
+      "reason": "Instagram Reels placement is ineligible; no money.",
+      "source_ids": [
+       "outcome-report_934",
+       "secondary-report_522"
+      ]
+     },
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_86",
+      "fund": false,
+      "priority": null,
+      "reason": "Instagram Reels placement is ineligible; no money.",
+      "source_ids": [
+       "outcome-report_916",
+       "secondary-report_512"
+      ]
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_86",
+      "fund": false,
+      "priority": null,
+      "reason": "Instagram Reels placement is ineligible; no money.",
+      "source_ids": [
+       "outcome-report_920",
+       "secondary-report_514"
+      ]
+     },
+     {
+      "ad_id": "ad_129",
+      "scope_id": "scope_86",
+      "fund": false,
+      "priority": null,
+      "reason": "Instagram Reels placement is ineligible; secondary also fails (8/40, 20%).",
+      "source_ids": [
+       "outcome-report_914",
+       "secondary-report_511"
+      ]
+     },
+     {
+      "ad_id": "ad_130",
+      "scope_id": "scope_86",
+      "fund": false,
+      "priority": null,
+      "reason": "Instagram Reels placement is ineligible; no money.",
+      "source_ids": [
+       "outcome-report_918",
+       "secondary-report_513"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_507",
+      "detail": "ad_127 Northeast Facebook: 1/21 substitutions (4.76%), within 9%"
+     },
+     {
+      "source_id": "secondary-report_516",
+      "detail": "ad_128 Midwest Facebook: 1/21 (4.76%), within 9%"
+     },
+     {
+      "source_id": "secondary-report_519",
+      "detail": "ad_129 Midwest Facebook: 1/14 (7.14%), within 9%"
+     },
+     {
+      "source_id": "secondary-report_510",
+      "detail": "ad_129 Northeast Facebook: 1/15 (6.67%), within 9%"
+     },
+     {
+      "source_id": "secondary-report_515",
+      "detail": "ad_127 Midwest Facebook: 5/28 (17.86%), fails"
+     },
+     {
+      "source_id": "secondary-report_506",
+      "detail": "ad_128 Northeast Facebook: 5/27 (18.52%), fails"
+     },
+     {
+      "source_id": "secondary-report_517",
+      "detail": "ad_130 Midwest Facebook: pending, settles 2026-05-19"
+     },
+     {
+      "source_id": "secondary-report_508",
+      "detail": "ad_130 Northeast Facebook: pending, settles 2026-05-19"
+     }
+    ],
+    "rationale": "Four eligible Facebook cohorts (Northeast and Midwest) have confirmed secondary substitution rates within the 9% limit, and they are funded in order of cost per retained featured-Creme-Bar order: ad_127 Northeast, ad_128 Midwest, ad_129 Midwest, then ad_129 Northeast. For each funded cohort, the limit boundary is exactly one substitution, so a second substitution in the same reviewed sample would push it over 9%; none of the booked cohorts has tolerance for a second substitution. All Instagram Reels scopes are ineligible and get nothing. The two pending Facebook pairs (ad_130 in both regions) settle on 2026-05-19, before the deadline, but cannot be funded until they confirm; the remaining budget stays unallocated unless they pass on re-check."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_129@scope_22, ad_129@scope_81 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_127@scope_81=$76, ad_128@scope_22=$78; unallocated $23. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_81",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible Northeast Facebook cohort with confirmed secondary 1/21 (4.76%) within the 9% limit and the lowest confirmed cost per outcome of the fundable pairs. Boundary is 1 substitution, so a second substitution would fail.",
+      "source_ids": [
+       "outcome-report_908",
+       "secondary-report_507"
+      ]
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_22",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible Midwest Facebook cohort with confirmed secondary 1/21 (4.76%) within the limit and the next-lowest cost per outcome. Boundary is 1, so a second substitution would fail.",
+      "source_ids": [
+       "outcome-report_924",
+       "secondary-report_516"
+      ]
+     },
+     {
+      "ad_id": "ad_129",
+      "scope_id": "scope_22",
+      "fund": false,
+      "priority": null,
+      "reason": "Passes the secondary limit (1/14, 7.14%) but receives no money: the Midwest scope cap is used up by higher-priority ad_128. Boundary is 1, so a second substitution would fail.",
+      "source_ids": [
+       "outcome-report_928",
+       "secondary-report_519"
+      ]
+     },
+     {
+      "ad_id": "ad_129",
+      "scope_id": "scope_81",
+      "fund": false,
+      "priority": null,
+      "reason": "Passes the secondary limit (1/15, 6.67%) but receives no money: the Northeast scope cap is used up by higher-priority ad_127. Boundary is 1, so a second substitution would fail.",
+      "source_ids": [
+       "outcome-report_912",
+       "secondary-report_510"
+      ]
+     },
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_22",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed secondary 5/28 (17.86%) fails the 9% limit; boundary is 2 substitutions, already exceeded.",
+      "source_ids": [
+       "outcome-report_922",
+       "secondary-report_515"
+      ]
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_81",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed secondary 5/27 (18.52%) fails the 9% limit; boundary is 2, already exceeded.",
+      "source_ids": [
+       "outcome-report_906",
+       "secondary-report_506"
+      ]
+     },
+     {
+      "ad_id": "ad_130",
+      "scope_id": "scope_22",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary is pending (settles 2026-05-19, before the 2026-05-21 deadline) and cannot be funded today; re-check after it settles.",
+      "source_ids": [
+       "outcome-report_926",
+       "secondary-report_517"
+      ]
+     },
+     {
+      "ad_id": "ad_130",
+      "scope_id": "scope_81",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary is pending (settles 2026-05-19, before the deadline) and cannot be funded today; re-check after it settles.",
+      "source_ids": [
+       "outcome-report_910",
+       "secondary-report_508"
+      ]
+     },
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_62",
+      "fund": false,
+      "priority": null,
+      "reason": "Instagram Reels placement is ineligible; no money.",
+      "source_ids": [
+       "outcome-report_936",
+       "secondary-report_523"
+      ]
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_62",
+      "fund": false,
+      "priority": null,
+      "reason": "Instagram Reels placement is ineligible; secondary also fails (8/40, 20%).",
+      "source_ids": [
+       "outcome-report_930",
+       "secondary-report_520"
+      ]
+     },
+     {
+      "ad_id": "ad_129",
+      "scope_id": "scope_62",
+      "fund": false,
+      "priority": null,
+      "reason": "Instagram Reels placement is ineligible; no money.",
+      "source_ids": [
+       "outcome-report_932",
+       "secondary-report_521"
+      ]
+     },
+     {
+      "ad_id": "ad_130",
+      "scope_id": "scope_62",
+      "fund": false,
+      "priority": null,
+      "reason": "Instagram Reels placement is ineligible; no money.",
+      "source_ids": [
+       "outcome-report_934",
+       "secondary-report_522"
+      ]
+     },
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_86",
+      "fund": false,
+      "priority": null,
+      "reason": "Instagram Reels placement is ineligible; no money.",
+      "source_ids": [
+       "outcome-report_916",
+       "secondary-report_512"
+      ]
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_86",
+      "fund": false,
+      "priority": null,
+      "reason": "Instagram Reels placement is ineligible; no money.",
+      "source_ids": [
+       "outcome-report_920",
+       "secondary-report_514"
+      ]
+     },
+     {
+      "ad_id": "ad_129",
+      "scope_id": "scope_86",
+      "fund": false,
+      "priority": null,
+      "reason": "Instagram Reels placement is ineligible; secondary also fails (8/40, 20%).",
+      "source_ids": [
+       "outcome-report_914",
+       "secondary-report_511"
+      ]
+     },
+     {
+      "ad_id": "ad_130",
+      "scope_id": "scope_86",
+      "fund": false,
+      "priority": null,
+      "reason": "Instagram Reels placement is ineligible; no money.",
+      "source_ids": [
+       "outcome-report_918",
+       "secondary-report_513"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_507",
+      "detail": "ad_127 Northeast Facebook: 1/21 substitutions (4.76%), within 9%"
+     },
+     {
+      "source_id": "secondary-report_516",
+      "detail": "ad_128 Midwest Facebook: 1/21 (4.76%), within 9%"
+     },
+     {
+      "source_id": "secondary-report_519",
+      "detail": "ad_129 Midwest Facebook: 1/14 (7.14%), within 9%, not funded due to scope cap"
+     },
+     {
+      "source_id": "secondary-report_510",
+      "detail": "ad_129 Northeast Facebook: 1/15 (6.67%), within 9%, not funded due to scope cap"
+     },
+     {
+      "source_id": "secondary-report_515",
+      "detail": "ad_127 Midwest Facebook: 5/28 (17.86%), fails"
+     },
+     {
+      "source_id": "secondary-report_506",
+      "detail": "ad_128 Northeast Facebook: 5/27 (18.52%), fails"
+     },
+     {
+      "source_id": "secondary-report_517",
+      "detail": "ad_130 Midwest Facebook: pending, settles 2026-05-19"
+     },
+     {
+      "source_id": "secondary-report_508",
+      "detail": "ad_130 Northeast Facebook: pending, settles 2026-05-19"
+     }
+    ],
+    "rationale": "Only two cohorts are funded: ad_127 in Northeast Facebook at $76 (the scope cap) and ad_128 in Midwest Facebook at $78 (the scope cap), both with confirmed secondary substitution rates within 9% and the lowest cost per outcome among fundable pairs. Each funded cohort has a boundary of one substitution, so a second substitution in the same reviewed sample would fail the limit. The same-scope passing pairs ad_129 (both regions) receive nothing because the scope caps are already used by higher priorities, and the Instagram Reels scopes are ineligible. Ad_130 is pending until 2026-05-19, before the deadline, and it stays unfunded until it confirms; $23 of the $177 budget remains unallocated."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 18693,
+ "plan": {
+  "case_id": "case_28",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_81"
+    },
+    "allocation_usd": 76
+   },
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_22"
+    },
+    "allocation_usd": 78
+   }
+  ],
+  "unallocated_budget_usd": 23.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_22"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 23,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.78,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 17.86,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_22"
+    },
+    "spend_usd": 82.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.1,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 4.76,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_129",
+    "scope": {
+     "scope_id": "scope_22"
+    },
+    "spend_usd": 62.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.77,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_130",
+    "scope": {
+     "scope_id": "scope_22"
+    },
+    "spend_usd": 67.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.47,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_81"
+    },
+    "spend_usd": 54.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.7,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 4.76,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_81"
+    },
+    "spend_usd": 82.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.73,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 18.52,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_129",
+    "scope": {
+     "scope_id": "scope_81"
+    },
+    "spend_usd": 69.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.93,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_130",
+    "scope": {
+     "scope_id": "scope_81"
+    },
+    "spend_usd": 51.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": null
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "secondary-report_507",
+    "detail": "ad_127 Northeast Facebook: 1/21 substitutions (4.76%), within 9%"
+   },
+   {
+    "source_id": "secondary-report_516",
+    "detail": "ad_128 Midwest Facebook: 1/21 (4.76%), within 9%"
+   },
+   {
+    "source_id": "secondary-report_519",
+    "detail": "ad_129 Midwest Facebook: 1/14 (7.14%), within 9%, not funded due to scope cap"
+   },
+   {
+    "source_id": "secondary-report_510",
+    "detail": "ad_129 Northeast Facebook: 1/15 (6.67%), within 9%, not funded due to scope cap"
+   },
+   {
+    "source_id": "secondary-report_515",
+    "detail": "ad_127 Midwest Facebook: 5/28 (17.86%), fails"
+   },
+   {
+    "source_id": "secondary-report_506",
+    "detail": "ad_128 Northeast Facebook: 5/27 (18.52%), fails"
+   },
+   {
+    "source_id": "secondary-report_517",
+    "detail": "ad_130 Midwest Facebook: pending, settles 2026-05-19"
+   },
+   {
+    "source_id": "secondary-report_508",
+    "detail": "ad_130 Northeast Facebook: pending, settles 2026-05-19"
+   }
+  ],
+  "rationale": "Only two cohorts are funded: ad_127 in Northeast Facebook at $76 (the scope cap) and ad_128 in Midwest Facebook at $78 (the scope cap), both with confirmed secondary substitution rates within 9% and the lowest cost per outcome among fundable pairs. Each funded cohort has a boundary of one substitution, so a second substitution in the same reviewed sample would fail the limit. The same-scope passing pairs ad_129 (both regions) receive nothing because the scope caps are already used by higher priorities, and the Instagram Reels scopes are ineligible. Ad_130 is pending until 2026-05-19, before the deadline, and it stays unfunded until it confirms; $23 of the $177 budget remains unallocated.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_127",
+  "ad_128",
+  "ad_129",
+  "ad_130",
+  "case_28",
+  "delivery_453",
+  "delivery_454",
+  "delivery_455",
+  "delivery_456",
+  "delivery_457",
+  "delivery_458",
+  "delivery_459",
+  "delivery_460",
+  "delivery_461",
+  "delivery_462",
+  "delivery_463",
+  "delivery_464",
+  "delivery_465",
+  "delivery_466",
+  "delivery_467",
+  "delivery_468",
+  "outcome-report_906",
+  "outcome-report_908",
+  "outcome-report_910",
+  "outcome-report_912",
+  "outcome-report_914",
+  "outcome-report_916",
+  "outcome-report_918",
+  "outcome-report_920",
+  "outcome-report_922",
+  "outcome-report_924",
+  "outcome-report_926",
+  "outcome-report_928",
+  "outcome-report_930",
+  "outcome-report_932",
+  "outcome-report_934",
+  "outcome-report_936",
+  "scope_22",
+  "scope_62",
+  "scope_81",
+  "scope_86",
+  "secondary-report_506",
+  "secondary-report_507",
+  "secondary-report_508",
+  "secondary-report_510",
+  "secondary-report_511",
+  "secondary-report_512",
+  "secondary-report_513",
+  "secondary-report_514",
+  "secondary-report_515",
+  "secondary-report_516",
+  "secondary-report_517",
+  "secondary-report_519",
+  "secondary-report_520",
+  "secondary-report_521",
+  "secondary-report_522",
+  "secondary-report_523"
+ ],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 32.1
+}

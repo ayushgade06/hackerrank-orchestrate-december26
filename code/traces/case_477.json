@@ -1,0 +1,680 @@
+{
+ "case_id": "case_477",
+ "spec": {
+  "booking_mode": "at_most_one_full_budget",
+  "projection_rule": "floor_price_x_outcomes_per_dollar",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "within the uninstall ceiling"
+   },
+   {
+    "source_id": "question",
+    "text": "No partial blocks."
+   },
+   {
+    "source_id": "question",
+    "text": "Use the settled historical secondary rate to check eligibility."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Pick the one block expected to support the most fulfilled first app orders, within the uninstall ceiling",
+    "quote": {
+     "source_id": "question",
+     "text": "Pick the block expected to support the most fulfilled first app orders, within the uninstall ceiling."
+    }
+   }
+  ],
+  "named_markets": [
+   "Seattle"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count the first paid app order per new customer after an attributed install once a participating store fulfills it.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": "Use the settled historical secondary rate to check eligibility.",
+  "columns": {
+   "case_id": "case_477",
+   "campaign_id": "campaign_03",
+   "question": "Seattle has two fixed Starbucks pickup bookings and can reserve only one. Pick the block expected to support the most fulfilled first app orders, within the uninstall ceiling. Count the first paid app order per new customer after an attributed install once a participating store fulfills it. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+   "as_of": "2026-06-04",
+   "decision_deadline": "2026-06-06",
+   "budget_usd": 130.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "first_fulfilled_attributed_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [
+   {
+    "limit_id": "ad-limit_719",
+    "ad_id": "ad_12",
+    "term_type": "block_price",
+    "amount": 116.0,
+    "status": "signed",
+    "indivisible": true,
+    "quote": {
+     "source_id": "ad-limit_719",
+     "text": "$116 total"
+    },
+    "scope_id": "scope_568",
+    "reported_on": "2026-06-03",
+    "effective_on": "2026-06-03",
+    "grounding_errors": []
+   },
+   {
+    "limit_id": "ad-limit_721",
+    "ad_id": "ad_13",
+    "term_type": "block_price",
+    "amount": 57.0,
+    "status": "signed",
+    "indivisible": true,
+    "quote": {
+     "source_id": "ad-limit_721",
+     "text": "$57 total"
+    },
+    "scope_id": "scope_568",
+    "reported_on": "2026-06-03",
+    "effective_on": "2026-06-03",
+    "grounding_errors": []
+   }
+  ],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_477",
+  "question": "Seattle has two fixed Starbucks pickup bookings and can reserve only one. Pick the block expected to support the most fulfilled first app orders, within the uninstall ceiling. Count the first paid app order per new customer after an attributed install once a participating store fulfills it. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+  "request": {
+   "campaign_id": "campaign_03",
+   "as_of": "2026-06-04",
+   "decision_deadline": "2026-06-06",
+   "budget_usd": 130.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "first_fulfilled_attributed_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Pick the one block expected to support the most fulfilled first app orders, within the uninstall ceiling"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Seattle"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "at_most_one_full_budget",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "within the uninstall ceiling",
+    "No partial blocks.",
+    "Use the settled historical secondary rate to check eligibility."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [
+   {
+    "limit_id": "ad-limit_719",
+    "ad_id": "ad_12",
+    "scope_id": "scope_568",
+    "term": "block_price",
+    "amount": 116.0,
+    "indivisible": true,
+    "quote": "$116 total"
+   },
+   {
+    "limit_id": "ad-limit_721",
+    "ad_id": "ad_13",
+    "scope_id": "scope_568",
+    "term": "block_price",
+    "amount": 57.0,
+    "indivisible": true,
+    "quote": "$57 total"
+   }
+  ],
+  "test_schedules": [],
+  "booking_options": [
+   {
+    "option_id": "ad_12@scope_568",
+    "ad_id": "ad_12",
+    "scope_id": "scope_568",
+    "price_usd": 116.0,
+    "projected_outcomes": 18,
+    "contribution_per_outcome": null,
+    "net_usd": null,
+    "feasible": true,
+    "steps": [
+     "price = 116 (signed block)",
+     "projected = floor(116 x 187 / 1183.49) = 18"
+    ],
+    "legs": []
+   },
+   {
+    "option_id": "ad_13@scope_568",
+    "ad_id": "ad_13",
+    "scope_id": "scope_568",
+    "price_usd": 57.0,
+    "projected_outcomes": 12,
+    "contribution_per_outcome": null,
+    "net_usd": null,
+    "feasible": true,
+    "steps": [
+     "price = 57 (signed block)",
+     "projected = floor(57 x 253 / 1183.49) = 12"
+    ],
+    "legs": []
+   }
+  ],
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_12",
+    "scope_id": "scope_568",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Seattle",
+     "audience": "New iPhone customers checking the Starbucks Rewards offer",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1179"
+    ],
+    "spend_usd": 1183.49,
+    "qualifying_outcomes": 187,
+    "primary": {
+     "value": 187.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2464"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.14,
+     "numerator": 55,
+     "denominator": 770,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1248"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 77,
+      "current_numerator": 55,
+      "steps": "floor(10% x 770) = floor(77.00) = 77"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 116.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": null,
+     "ad_limit_usd": 116.0,
+     "ad_limit_id": "ad-limit_719",
+     "block_usd": 116.0
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_13",
+    "scope_id": "scope_568",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Seattle",
+     "audience": "New iPhone customers checking the Starbucks Rewards offer",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1178"
+    ],
+    "spend_usd": 1183.49,
+    "qualifying_outcomes": 253,
+    "primary": {
+     "value": 253.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2462"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.89,
+     "numerator": 99,
+     "denominator": 1254,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1247"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 125,
+      "current_numerator": 99,
+      "steps": "floor(10% x 1254) = floor(125.40) = 125"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 57.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": null,
+     "ad_limit_usd": 57.0,
+     "ad_limit_id": "ad-limit_721",
+     "block_usd": 57.0
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_13",
+    "scope_id": "scope_569",
+    "eligible": false,
+    "scope": {
+     "country": "CA",
+     "region": "Vancouver",
+     "audience": "New iPhone customers checking the Starbucks Rewards offer",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1180"
+    ],
+    "spend_usd": 1183.49,
+    "qualifying_outcomes": 308,
+    "primary": {
+     "value": 308.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2467"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.82,
+     "numerator": 66,
+     "denominator": 968,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1249"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 96,
+      "current_numerator": 66,
+      "steps": "floor(10% x 968) = floor(96.80) = 96"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8722,
+   "output_tokens": 1735,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_12",
+        "scope_id": "scope_568",
+        "fund": true,
+        "priority": 1,
+        "reason": "Book the $116 Seattle block: projected 18 fulfilled first app orders, the most of the two blocks. Settled 7.14% seven-day uninstall rate (55/770) is within the 10% ceiling, and the block fits the $130 budget.",
+        "source_ids": [
+         "delivery_1179",
+         "outcome-report_2464",
+         "secondary-report_1248",
+         "ad-limit_719"
+        ]
+       },
+       {
+        "ad_id": "ad_13",
+        "scope_id": "scope_568",
+        "fund": false,
+        "priority": null,
+        "reason": "Not booked: only one full block can be reserved, and this $57 block projects 12 orders against 18 for ad_12. Its settled 7.89% uninstall rate passes the ceiling, but it is the lower-yield option.",
+        "source_ids": [
+         "delivery_1178",
+         "outcome-report_2462",
+         "secondary-report_1247",
+         "ad-limit_721"
+        ]
+       },
+       {
+        "ad_id": "ad_13",
+        "scope_id": "scope_569",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Vancouver, CA). It receives no funding regardless of its results.",
+        "source_ids": [
+         "delivery_1180",
+         "outcome-report_2467",
+         "secondary-report_1249"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_1179",
+        "detail": "ad_12 in Seattle scope_568: $1,183.49 spend, 187 qualifying outcomes."
+       },
+       {
+        "source_id": "outcome-report_2464",
+        "detail": "ad_12 primary outcomes confirmed at 187."
+       },
+       {
+        "source_id": "secondary-report_1248",
+        "detail": "ad_12 seven-day uninstall rate confirmed at 7.14% (55/770), meets the 10% limit; floor(10% x 770) = 77 allowed."
+       },
+       {
+        "source_id": "ad-limit_719",
+        "detail": "ad_12 block price $116, indivisible; projected floor(116 x 187 / 1183.49) = 18."
+       },
+       {
+        "source_id": "delivery_1178",
+        "detail": "ad_13 in Seattle scope_568: $1,183.49 spend, 253 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_1247",
+        "detail": "ad_13 uninstall rate confirmed at 7.89% (99/1254), meets the limit."
+       },
+       {
+        "source_id": "ad-limit_721",
+        "detail": "ad_13 block price $57, indivisible; projected floor(57 x 253 / 1183.49) = 12."
+       },
+       {
+        "source_id": "delivery_1180",
+        "detail": "ad_13 Vancouver scope_569 is ineligible (CA market)."
+       }
+      ],
+      "rationale": "Only one of the two Seattle blocks can be booked. The $116 ad_12 block projects 18 fulfilled first app orders, against 12 for the $57 ad_13 block, and both pass the 10% uninstall ceiling on settled data, so ad_12 is booked as the single full block within the $130 budget. ad_13 is not booked because it is the lower-yield block, and the Vancouver scope is ineligible. The remaining budget is left unallocated, since no partial blocks or other eligible pairs are supported."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_12",
+      "scope_id": "scope_568",
+      "fund": true,
+      "priority": 1,
+      "reason": "Book the $116 Seattle block: projected 18 fulfilled first app orders, the most of the two blocks. Settled 7.14% seven-day uninstall rate (55/770) is within the 10% ceiling, and the block fits the $130 budget.",
+      "source_ids": [
+       "delivery_1179",
+       "outcome-report_2464",
+       "secondary-report_1248",
+       "ad-limit_719"
+      ]
+     },
+     {
+      "ad_id": "ad_13",
+      "scope_id": "scope_568",
+      "fund": false,
+      "priority": null,
+      "reason": "Not booked: only one full block can be reserved, and this $57 block projects 12 orders against 18 for ad_12. Its settled 7.89% uninstall rate passes the ceiling, but it is the lower-yield option.",
+      "source_ids": [
+       "delivery_1178",
+       "outcome-report_2462",
+       "secondary-report_1247",
+       "ad-limit_721"
+      ]
+     },
+     {
+      "ad_id": "ad_13",
+      "scope_id": "scope_569",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Vancouver, CA). It receives no funding regardless of its results.",
+      "source_ids": [
+       "delivery_1180",
+       "outcome-report_2467",
+       "secondary-report_1249"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_1179",
+      "detail": "ad_12 in Seattle scope_568: $1,183.49 spend, 187 qualifying outcomes."
+     },
+     {
+      "source_id": "outcome-report_2464",
+      "detail": "ad_12 primary outcomes confirmed at 187."
+     },
+     {
+      "source_id": "secondary-report_1248",
+      "detail": "ad_12 seven-day uninstall rate confirmed at 7.14% (55/770), meets the 10% limit; floor(10% x 770) = 77 allowed."
+     },
+     {
+      "source_id": "ad-limit_719",
+      "detail": "ad_12 block price $116, indivisible; projected floor(116 x 187 / 1183.49) = 18."
+     },
+     {
+      "source_id": "delivery_1178",
+      "detail": "ad_13 in Seattle scope_568: $1,183.49 spend, 253 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_1247",
+      "detail": "ad_13 uninstall rate confirmed at 7.89% (99/1254), meets the limit."
+     },
+     {
+      "source_id": "ad-limit_721",
+      "detail": "ad_13 block price $57, indivisible; projected floor(57 x 253 / 1183.49) = 12."
+     },
+     {
+      "source_id": "delivery_1180",
+      "detail": "ad_13 Vancouver scope_569 is ineligible (CA market)."
+     }
+    ],
+    "rationale": "Only one of the two Seattle blocks can be booked. The $116 ad_12 block projects 18 fulfilled first app orders, against 12 for the $57 ad_13 block, and both pass the 10% uninstall ceiling on settled data, so ad_12 is booked as the single full block within the $130 budget. ad_13 is not booked because it is the lower-yield block, and the Vancouver scope is ineligible. The remaining budget is left unallocated, since no partial blocks or other eligible pairs are supported."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 8722,
+ "plan": {
+  "case_id": "case_477",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_568"
+    },
+    "allocation_usd": 116
+   }
+  ],
+  "unallocated_budget_usd": 14.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_568"
+    },
+    "spend_usd": 1183.49,
+    "qualifying_outcomes": 187,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 187.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_568"
+    },
+    "spend_usd": 1183.49,
+    "qualifying_outcomes": 253,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 253.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.89,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_1179",
+    "detail": "ad_12 in Seattle scope_568: $1,183.49 spend, 187 qualifying outcomes."
+   },
+   {
+    "source_id": "outcome-report_2464",
+    "detail": "ad_12 primary outcomes confirmed at 187."
+   },
+   {
+    "source_id": "secondary-report_1248",
+    "detail": "ad_12 seven-day uninstall rate confirmed at 7.14% (55/770), meets the 10% limit; floor(10% x 770) = 77 allowed."
+   },
+   {
+    "source_id": "ad-limit_719",
+    "detail": "ad_12 block price $116, indivisible; projected floor(116 x 187 / 1183.49) = 18."
+   },
+   {
+    "source_id": "delivery_1178",
+    "detail": "ad_13 in Seattle scope_568: $1,183.49 spend, 253 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1247",
+    "detail": "ad_13 uninstall rate confirmed at 7.89% (99/1254), meets the limit."
+   },
+   {
+    "source_id": "ad-limit_721",
+    "detail": "ad_13 block price $57, indivisible; projected floor(57 x 253 / 1183.49) = 12."
+   },
+   {
+    "source_id": "delivery_1180",
+    "detail": "ad_13 Vancouver scope_569 is ineligible (CA market)."
+   }
+  ],
+  "rationale": "Only one of the two Seattle blocks can be booked. The $116 ad_12 block projects 18 fulfilled first app orders, against 12 for the $57 ad_13 block, and both pass the 10% uninstall ceiling on settled data, so ad_12 is booked as the single full block within the $130 budget. ad_13 is not booked because it is the lower-yield block, and the Vancouver scope is ineligible. The remaining budget is left unallocated, since no partial blocks or other eligible pairs are supported.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [
+  [
+   "scope_568",
+   "ad_12",
+   116.0
+  ],
+  [
+   "scope_568",
+   "ad_13",
+   57.0
+  ]
+ ],
+ "seen_ids": [
+  "ad-limit_719",
+  "ad-limit_721",
+  "ad_12",
+  "ad_13",
+  "case_477",
+  "delivery_1178",
+  "delivery_1179",
+  "delivery_1180",
+  "outcome-report_2462",
+  "outcome-report_2464",
+  "outcome-report_2467",
+  "scope_568",
+  "scope_569",
+  "secondary-report_1247",
+  "secondary-report_1248",
+  "secondary-report_1249"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 20.4
+}

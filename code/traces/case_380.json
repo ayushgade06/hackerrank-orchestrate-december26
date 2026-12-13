@@ -1,0 +1,522 @@
+{
+ "case_id": "case_380",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "The audited rate must be at least 85%."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Pick the lowest-cost eligible cut, or leave the budget open if neither qualifies",
+    "quote": {
+     "source_id": "question",
+     "text": "pick the lowest-cost eligible cut, or leave the budget open if neither qualifies"
+    }
+   }
+  ],
+  "named_markets": [
+   "Greater London"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count an eligible gift claim once it is confirmed for dispatch.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": "Divide audited QR sessions initiated at signed Greater London campaign posters by all audited QR sessions attributed to the ad, including sessions that never submitted a claim.",
+  "columns": {
+   "case_id": "case_380",
+   "campaign_id": "campaign_04",
+   "question": "One London Secret Santa cut brings in more confirmed gifts, but the retailer contract protects traffic from approved posters. Use the current source audit and pick the lowest-cost eligible cut, or leave the budget open if neither qualifies. Count an eligible gift claim once it is confirmed for dispatch. The audited rate must be at least 85%. Divide audited QR sessions initiated at signed Greater London campaign posters by all audited QR sessions attributed to the ad, including sessions that never submitted a claim.",
+   "as_of": "2026-12-11",
+   "decision_deadline": "2026-12-13",
+   "budget_usd": 135.0,
+   "objective": "cost_per_outcome",
+   "success_event": "confirmed_eligible_gift_claim",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "approved_poster_share_of_qr_entries",
+   "secondary_operator": ">=",
+   "secondary_limit_pct": 85.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_380",
+  "question": "One London Secret Santa cut brings in more confirmed gifts, but the retailer contract protects traffic from approved posters. Use the current source audit and pick the lowest-cost eligible cut, or leave the budget open if neither qualifies. Count an eligible gift claim once it is confirmed for dispatch. The audited rate must be at least 85%. Divide audited QR sessions initiated at signed Greater London campaign posters by all audited QR sessions attributed to the ad, including sessions that never submitted a claim.",
+  "request": {
+   "campaign_id": "campaign_04",
+   "as_of": "2026-12-11",
+   "decision_deadline": "2026-12-13",
+   "budget_usd": 135.0,
+   "objective": "cost_per_outcome",
+   "success_event": "confirmed_eligible_gift_claim",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "approved_poster_share_of_qr_entries",
+   "secondary_operator": ">=",
+   "secondary_limit_pct": 85.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Pick the lowest-cost eligible cut, or leave the budget open if neither qualifies"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Greater London"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "The audited rate must be at least 85%."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_21",
+    "scope_id": "scope_521",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "Adults near a participating poster who viewed the claim instructions",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_1107"
+    ],
+    "spend_usd": 538.79,
+    "qualifying_outcomes": 56,
+    "primary": {
+     "value": 9.62,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2306"
+     ]
+    },
+    "secondary": {
+     "value_pct": 88.33,
+     "numerator": 106,
+     "denominator": 120,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2513"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 102,
+      "current_numerator": 106,
+      "steps": "ceil(85% x 120) = ceil(102.00) = 102"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 135.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 135.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_23",
+    "scope_id": "scope_521",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "Adults near a participating poster who viewed the claim instructions",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_1108"
+    ],
+    "spend_usd": 538.79,
+    "qualifying_outcomes": 84,
+    "primary": {
+     "value": 6.41,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2305"
+     ]
+    },
+    "secondary": {
+     "value_pct": 81.67,
+     "numerator": 98,
+     "denominator": 120,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2514"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 102,
+      "current_numerator": 98,
+      "steps": "ceil(85% x 120) = ceil(102.00) = 102"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 135.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 135.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_21",
+    "scope_id": "scope_522",
+    "eligible": false,
+    "scope": {
+     "country": "IE",
+     "region": "Dublin",
+     "audience": "Adults near a participating poster who viewed the claim instructions",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-GB",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_1109"
+    ],
+    "spend_usd": 538.79,
+    "qualifying_outcomes": 161,
+    "primary": {
+     "value": 3.35,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2308"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": null,
+     "status": "unavailable",
+     "meets_limit": null,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_unavailable"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8173,
+   "output_tokens": 1712,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_21",
+        "scope_id": "scope_521",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only eligible pair that meets the 85% approved-poster secondary limit (confirmed, 88.33%, 106 of 120) and has the lowest confirmed cost per outcome among qualifying cuts (9.62).",
+        "source_ids": [
+         "outcome-report_2306",
+         "secondary-report_2513"
+        ]
+       },
+       {
+        "ad_id": "ad_23",
+        "scope_id": "scope_521",
+        "fund": false,
+        "priority": null,
+        "reason": "Fails the secondary limit: confirmed 81.67% (98 of 120) against a required 85%, which needs at least 102 approved-poster entries. Its lower cost per outcome (6.41) does not qualify it.",
+        "source_ids": [
+         "outcome-report_2305",
+         "secondary-report_2514"
+        ]
+       },
+       {
+        "ad_id": "ad_21",
+        "scope_id": "scope_522",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Dublin, IE), and its secondary metric is unavailable, so it cannot receive money whatever its cost per outcome.",
+        "source_ids": [
+         "outcome-report_2308"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2306",
+        "detail": "ad_21 in scope_521: 56 confirmed eligible gift claims, cost per outcome 9.62."
+       },
+       {
+        "source_id": "secondary-report_2513",
+        "detail": "ad_21 in scope_521: approved-poster share of QR entries confirmed at 88.33% (106/120), meets the >=85% limit."
+       },
+       {
+        "source_id": "outcome-report_2305",
+        "detail": "ad_23 in scope_521: 84 confirmed claims, cost per outcome 6.41, but not eligible for funding."
+       },
+       {
+        "source_id": "secondary-report_2514",
+        "detail": "ad_23 in scope_521: approved-poster share confirmed at 81.67% (98/120), below the 85% limit; needs 102."
+       },
+       {
+        "source_id": "outcome-report_2308",
+        "detail": "ad_21 in scope_522 (Dublin, IE) is ineligible; secondary unavailable."
+       }
+      ],
+      "rationale": "The Greater London cut ad_21 in scope_521 is the only eligible pair that meets the 85% approved-poster limit with a confirmed secondary (88.33%), so it takes the budget at a cost of 9.62 per confirmed gift claim. The cheaper cut ad_23 (6.41) fails the limit at 81.67% and is not funded, and ad_21 in the Dublin scope is ineligible. The $135 is allocated to the qualifying pair within its scope cap and nothing goes to the non-qualifying cuts."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_21",
+      "scope_id": "scope_521",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only eligible pair that meets the 85% approved-poster secondary limit (confirmed, 88.33%, 106 of 120) and has the lowest confirmed cost per outcome among qualifying cuts (9.62).",
+      "source_ids": [
+       "outcome-report_2306",
+       "secondary-report_2513"
+      ]
+     },
+     {
+      "ad_id": "ad_23",
+      "scope_id": "scope_521",
+      "fund": false,
+      "priority": null,
+      "reason": "Fails the secondary limit: confirmed 81.67% (98 of 120) against a required 85%, which needs at least 102 approved-poster entries. Its lower cost per outcome (6.41) does not qualify it.",
+      "source_ids": [
+       "outcome-report_2305",
+       "secondary-report_2514"
+      ]
+     },
+     {
+      "ad_id": "ad_21",
+      "scope_id": "scope_522",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Dublin, IE), and its secondary metric is unavailable, so it cannot receive money whatever its cost per outcome.",
+      "source_ids": [
+       "outcome-report_2308"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2306",
+      "detail": "ad_21 in scope_521: 56 confirmed eligible gift claims, cost per outcome 9.62."
+     },
+     {
+      "source_id": "secondary-report_2513",
+      "detail": "ad_21 in scope_521: approved-poster share of QR entries confirmed at 88.33% (106/120), meets the >=85% limit."
+     },
+     {
+      "source_id": "outcome-report_2305",
+      "detail": "ad_23 in scope_521: 84 confirmed claims, cost per outcome 6.41, but not eligible for funding."
+     },
+     {
+      "source_id": "secondary-report_2514",
+      "detail": "ad_23 in scope_521: approved-poster share confirmed at 81.67% (98/120), below the 85% limit; needs 102."
+     },
+     {
+      "source_id": "outcome-report_2308",
+      "detail": "ad_21 in scope_522 (Dublin, IE) is ineligible; secondary unavailable."
+     }
+    ],
+    "rationale": "The Greater London cut ad_21 in scope_521 is the only eligible pair that meets the 85% approved-poster limit with a confirmed secondary (88.33%), so it takes the budget at a cost of 9.62 per confirmed gift claim. The cheaper cut ad_23 (6.41) fails the limit at 81.67% and is not funded, and ad_21 in the Dublin scope is ineligible. The $135 is allocated to the qualifying pair within its scope cap and nothing goes to the non-qualifying cuts."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 8173,
+ "plan": {
+  "case_id": "case_380",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_21",
+    "scope": {
+     "scope_id": "scope_521"
+    },
+    "allocation_usd": 135
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_21",
+    "scope": {
+     "scope_id": "scope_521"
+    },
+    "spend_usd": 538.79,
+    "qualifying_outcomes": 56,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.62,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "approved_poster_share_of_qr_entries",
+     "value": 88.33,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 85.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_23",
+    "scope": {
+     "scope_id": "scope_521"
+    },
+    "spend_usd": 538.79,
+    "qualifying_outcomes": 84,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.41,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "approved_poster_share_of_qr_entries",
+     "value": 81.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 85.0,
+     "meets_limit": false
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2306",
+    "detail": "ad_21 in scope_521: 56 confirmed eligible gift claims, cost per outcome 9.62."
+   },
+   {
+    "source_id": "secondary-report_2513",
+    "detail": "ad_21 in scope_521: approved-poster share of QR entries confirmed at 88.33% (106/120), meets the >=85% limit."
+   },
+   {
+    "source_id": "outcome-report_2305",
+    "detail": "ad_23 in scope_521: 84 confirmed claims, cost per outcome 6.41, but not eligible for funding."
+   },
+   {
+    "source_id": "secondary-report_2514",
+    "detail": "ad_23 in scope_521: approved-poster share confirmed at 81.67% (98/120), below the 85% limit; needs 102."
+   },
+   {
+    "source_id": "outcome-report_2308",
+    "detail": "ad_21 in scope_522 (Dublin, IE) is ineligible; secondary unavailable."
+   }
+  ],
+  "rationale": "The Greater London cut ad_21 in scope_521 is the only eligible pair that meets the 85% approved-poster limit with a confirmed secondary (88.33%), so it takes the budget at a cost of 9.62 per confirmed gift claim. The cheaper cut ad_23 (6.41) fails the limit at 81.67% and is not funded, and ad_21 in the Dublin scope is ineligible. The $135 is allocated to the qualifying pair within its scope cap and nothing goes to the non-qualifying cuts.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_21",
+  "ad_23",
+  "case_380",
+  "delivery_1107",
+  "delivery_1108",
+  "delivery_1109",
+  "outcome-report_2305",
+  "outcome-report_2306",
+  "outcome-report_2308",
+  "scope_521",
+  "scope_522",
+  "secondary-report_2513",
+  "secondary-report_2514"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 16.4
+}

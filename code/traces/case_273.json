@@ -1,0 +1,798 @@
+{
+ "case_id": "case_273",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "benchmark_check",
+    "detail": "Say whether the past campaign report is a usable benchmark for this client",
+    "quote": {
+     "source_id": "question",
+     "text": "Does it give us a usable benchmark for this client"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Allocate spend for net contribution from retained eligible playsets",
+    "quote": {
+     "source_id": "question",
+     "text": "where should we spend for net contribution from retained eligible playsets?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [
+   "delivery_2128"
+  ],
+  "qualifying_outcome_text": "Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_273",
+   "campaign_id": "campaign_11",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for net contribution from retained eligible playsets? Use delivery_2128 as the reference extract for this review. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+   "as_of": "2026-12-20",
+   "decision_deadline": "2026-12-23",
+   "budget_usd": 125.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_playset_order",
+   "outcome_value_usd": 26.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_delivery_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_273",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for net contribution from retained eligible playsets? Use delivery_2128 as the reference extract for this review. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+  "request": {
+   "campaign_id": "campaign_11",
+   "as_of": "2026-12-20",
+   "decision_deadline": "2026-12-23",
+   "budget_usd": 125.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_playset_order",
+   "outcome_value_usd": 26.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_delivery_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "benchmark_check",
+     "detail": "Say whether the past campaign report is a usable benchmark for this client"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Allocate spend for net contribution from retained eligible playsets"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [
+    "delivery_2128"
+   ],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [
+   {
+    "delivery_id": "delivery_2128",
+    "ad_id": "ad_50",
+    "scope_id": "scope_1198",
+    "usable": false,
+    "reasons": [
+     "counts no outcome event, not the client's retained_eligible_playset_order",
+     "window unknown days vs the client's [3]"
+    ],
+    "outcome_report_ids": [
+     "outcome-report_4469",
+     "outcome-report_4470"
+    ]
+   }
+  ],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_1198",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Playset shoppers checking delivery before the holiday",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2128"
+    ],
+    "spend_usd": 1924.0,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": []
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": null,
+     "status": "unavailable",
+     "meets_limit": null,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "primary_unavailable",
+     "secondary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_1199",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Playset shoppers checking delivery before the holiday",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2125"
+    ],
+    "spend_usd": 2037.12,
+    "qualifying_outcomes": 288,
+    "primary": {
+     "value": 5450.88,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4463"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.44,
+     "numerator": 32,
+     "denominator": 720,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2173"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 57,
+      "current_numerator": 32,
+      "steps": "floor(8% x 720) = floor(57.60) = 57"
+     }
+    },
+    "value_per_dollar": 2.68,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_51",
+    "scope_id": "scope_1199",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Playset shoppers checking delivery before the holiday",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2126"
+    ],
+    "spend_usd": 2037.12,
+    "qualifying_outcomes": 224,
+    "primary": {
+     "value": 3786.88,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4465"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.52,
+     "numerator": 48,
+     "denominator": 736,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2174"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 58,
+      "current_numerator": 48,
+      "steps": "floor(8% x 736) = floor(58.88) = 58"
+     }
+    },
+    "value_per_dollar": 1.86,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_51",
+    "scope_id": "scope_1200",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Midwest",
+     "audience": "Playset shoppers checking delivery before the holiday",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2127"
+    ],
+    "spend_usd": 2399.2,
+    "qualifying_outcomes": 448,
+    "primary": {
+     "value": 9248.8,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4467"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.51,
+     "numerator": 112,
+     "denominator": 2032,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2175"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 162,
+      "current_numerator": 112,
+      "steps": "floor(8% x 2032) = floor(162.56) = 162"
+     }
+    },
+    "value_per_dollar": 3.85,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8683,
+   "output_tokens": 2309,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_50",
+        "scope_id": "scope_1199",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible US Northeast scope; primary confirmed (288 outcomes, value per dollar 2.68, highest of the fundable pairs) and secondary late-delivery rate 4.44% meets the 8% limit (confirmed, 32 of 720). Takes the available budget first.",
+        "source_ids": [
+         "outcome-report_4463",
+         "secondary-report_2173",
+         "delivery_2125"
+        ]
+       },
+       {
+        "ad_id": "ad_51",
+        "scope_id": "scope_1199",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible scope with confirmed primary and secondary within limit (6.52% vs 8%), but lower value per dollar (1.86) than ad_50. Funded only with any budget left after ad_50; the scope cap is shared with ad_50, so little or nothing may remain.",
+        "source_ids": [
+         "outcome-report_4465",
+         "secondary-report_2174",
+         "delivery_2126"
+        ]
+       },
+       {
+        "ad_id": "ad_50",
+        "scope_id": "scope_1198",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible; receives no money whatever its results.",
+        "source_ids": [
+         "delivery_2128"
+        ]
+       },
+       {
+        "ad_id": "ad_51",
+        "scope_id": "scope_1200",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Midwest, Android); its strong 3.85 value per dollar and in-limit secondary do not make it fundable.",
+        "source_ids": [
+         "delivery_2127",
+         "outcome-report_4467",
+         "secondary-report_2175"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2128",
+        "detail": "Reference extract is not a usable benchmark: its scope (ad_50 scope_1198) is ineligible, it counts no retained_eligible_playset_order event, and its window is unknown versus the client's 3 days."
+       },
+       {
+        "source_id": "outcome-report_4463",
+        "detail": "ad_50 scope_1199 primary outcomes, 288 qualifying outcomes, value 5450.88."
+       },
+       {
+        "source_id": "secondary-report_2173",
+        "detail": "ad_50 scope_1199 late-delivery rate 4.44% (32/720), within the 8% limit; limit boundary 57 late deliveries."
+       },
+       {
+        "source_id": "outcome-report_4465",
+        "detail": "ad_51 scope_1199 primary outcomes, 224 qualifying outcomes, value 3786.88."
+       },
+       {
+        "source_id": "secondary-report_2174",
+        "detail": "ad_51 scope_1199 late-delivery rate 6.52% (48/736), within the 8% limit; limit boundary 58 late deliveries."
+       }
+      ],
+      "rationale": "The past report (delivery_2128) is not a usable benchmark for this client: its scope is ineligible, it counts a different event than retained_eligible_playset_order, and its window is unknown. Budget goes to the eligible US Northeast scope (scope_1199), where ad_50 has the highest value per dollar (2.68) and both ads meet the 8% late-delivery limit on confirmed data. ad_50 is ranked first and takes the available budget up to its headroom; ad_51 is only a fallback because the scope cap is shared and it earns less per dollar (1.86). The ineligible pairs (scope_1198 and scope_1200) get nothing, and any money the shared cap does not allow stays unallocated."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 11178,
+   "output_tokens": 1227,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_50",
+        "scope_id": "scope_1199",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible US Northeast scope; primary confirmed (288 outcomes, value per dollar 2.68, highest of the fundable pairs) and secondary late-delivery rate 4.44% meets the 8% limit (confirmed, 32 of 720). Takes the available budget first.",
+        "source_ids": [
+         "outcome-report_4463",
+         "secondary-report_2173",
+         "delivery_2125"
+        ]
+       },
+       {
+        "ad_id": "ad_51",
+        "scope_id": "scope_1199",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and within the secondary limit (6.52% vs 8%), but its shared scope cap and the budget are used up by ad_50 at higher priority, and its value per dollar (1.86) is lower.",
+        "source_ids": [
+         "outcome-report_4465",
+         "secondary-report_2174",
+         "delivery_2126"
+        ]
+       },
+       {
+        "ad_id": "ad_50",
+        "scope_id": "scope_1198",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible; receives no money whatever its results.",
+        "source_ids": [
+         "delivery_2128"
+        ]
+       },
+       {
+        "ad_id": "ad_51",
+        "scope_id": "scope_1200",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Midwest, Android); its strong 3.85 value per dollar and in-limit secondary do not make it fundable.",
+        "source_ids": [
+         "delivery_2127",
+         "outcome-report_4467",
+         "secondary-report_2175"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2128",
+        "detail": "Reference extract is not a usable benchmark: its scope (ad_50 scope_1198) is ineligible, it counts no retained_eligible_playset_order event, and its window is unknown versus the client's 3 days."
+       },
+       {
+        "source_id": "outcome-report_4463",
+        "detail": "ad_50 scope_1199 primary outcomes, 288 qualifying outcomes, value 5450.88."
+       },
+       {
+        "source_id": "secondary-report_2173",
+        "detail": "ad_50 scope_1199 late-delivery rate 4.44% (32/720), within the 8% limit; limit boundary 57 late deliveries."
+       },
+       {
+        "source_id": "outcome-report_4465",
+        "detail": "ad_51 scope_1199 primary outcomes, 224 qualifying outcomes, value 3786.88."
+       },
+       {
+        "source_id": "secondary-report_2174",
+        "detail": "ad_51 scope_1199 late-delivery rate 6.52% (48/736), within the 8% limit; limit boundary 58 late deliveries."
+       }
+      ],
+      "rationale": "The past report (delivery_2128) is not a usable benchmark for this client: its scope is ineligible, it counts a different event than retained_eligible_playset_order, and its window is unknown. All $125 goes to ad_50 in the eligible US Northeast scope (scope_1199), which has the highest value per dollar (2.68) and meets the 8% late-delivery limit on confirmed data. ad_51 in the same scope is not funded because the shared cap and budget are used up by ad_50 and it earns less per dollar (1.86). The ineligible pairs get nothing."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_50",
+      "scope_id": "scope_1199",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible US Northeast scope; primary confirmed (288 outcomes, value per dollar 2.68, highest of the fundable pairs) and secondary late-delivery rate 4.44% meets the 8% limit (confirmed, 32 of 720). Takes the available budget first.",
+      "source_ids": [
+       "outcome-report_4463",
+       "secondary-report_2173",
+       "delivery_2125"
+      ]
+     },
+     {
+      "ad_id": "ad_51",
+      "scope_id": "scope_1199",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible scope with confirmed primary and secondary within limit (6.52% vs 8%), but lower value per dollar (1.86) than ad_50. Funded only with any budget left after ad_50; the scope cap is shared with ad_50, so little or nothing may remain.",
+      "source_ids": [
+       "outcome-report_4465",
+       "secondary-report_2174",
+       "delivery_2126"
+      ]
+     },
+     {
+      "ad_id": "ad_50",
+      "scope_id": "scope_1198",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible; receives no money whatever its results.",
+      "source_ids": [
+       "delivery_2128"
+      ]
+     },
+     {
+      "ad_id": "ad_51",
+      "scope_id": "scope_1200",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Midwest, Android); its strong 3.85 value per dollar and in-limit secondary do not make it fundable.",
+      "source_ids": [
+       "delivery_2127",
+       "outcome-report_4467",
+       "secondary-report_2175"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2128",
+      "detail": "Reference extract is not a usable benchmark: its scope (ad_50 scope_1198) is ineligible, it counts no retained_eligible_playset_order event, and its window is unknown versus the client's 3 days."
+     },
+     {
+      "source_id": "outcome-report_4463",
+      "detail": "ad_50 scope_1199 primary outcomes, 288 qualifying outcomes, value 5450.88."
+     },
+     {
+      "source_id": "secondary-report_2173",
+      "detail": "ad_50 scope_1199 late-delivery rate 4.44% (32/720), within the 8% limit; limit boundary 57 late deliveries."
+     },
+     {
+      "source_id": "outcome-report_4465",
+      "detail": "ad_51 scope_1199 primary outcomes, 224 qualifying outcomes, value 3786.88."
+     },
+     {
+      "source_id": "secondary-report_2174",
+      "detail": "ad_51 scope_1199 late-delivery rate 6.52% (48/736), within the 8% limit; limit boundary 58 late deliveries."
+     }
+    ],
+    "rationale": "The past report (delivery_2128) is not a usable benchmark for this client: its scope is ineligible, it counts a different event than retained_eligible_playset_order, and its window is unknown. Budget goes to the eligible US Northeast scope (scope_1199), where ad_50 has the highest value per dollar (2.68) and both ads meet the 8% late-delivery limit on confirmed data. ad_50 is ranked first and takes the available budget up to its headroom; ad_51 is only a fallback because the scope cap is shared and it earns less per dollar (1.86). The ineligible pairs (scope_1198 and scope_1200) get nothing, and any money the shared cap does not allow stays unallocated."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_51@scope_1199 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_50@scope_1199=$125; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_50",
+      "scope_id": "scope_1199",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible US Northeast scope; primary confirmed (288 outcomes, value per dollar 2.68, highest of the fundable pairs) and secondary late-delivery rate 4.44% meets the 8% limit (confirmed, 32 of 720). Takes the available budget first.",
+      "source_ids": [
+       "outcome-report_4463",
+       "secondary-report_2173",
+       "delivery_2125"
+      ]
+     },
+     {
+      "ad_id": "ad_51",
+      "scope_id": "scope_1199",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and within the secondary limit (6.52% vs 8%), but its shared scope cap and the budget are used up by ad_50 at higher priority, and its value per dollar (1.86) is lower.",
+      "source_ids": [
+       "outcome-report_4465",
+       "secondary-report_2174",
+       "delivery_2126"
+      ]
+     },
+     {
+      "ad_id": "ad_50",
+      "scope_id": "scope_1198",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible; receives no money whatever its results.",
+      "source_ids": [
+       "delivery_2128"
+      ]
+     },
+     {
+      "ad_id": "ad_51",
+      "scope_id": "scope_1200",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Midwest, Android); its strong 3.85 value per dollar and in-limit secondary do not make it fundable.",
+      "source_ids": [
+       "delivery_2127",
+       "outcome-report_4467",
+       "secondary-report_2175"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2128",
+      "detail": "Reference extract is not a usable benchmark: its scope (ad_50 scope_1198) is ineligible, it counts no retained_eligible_playset_order event, and its window is unknown versus the client's 3 days."
+     },
+     {
+      "source_id": "outcome-report_4463",
+      "detail": "ad_50 scope_1199 primary outcomes, 288 qualifying outcomes, value 5450.88."
+     },
+     {
+      "source_id": "secondary-report_2173",
+      "detail": "ad_50 scope_1199 late-delivery rate 4.44% (32/720), within the 8% limit; limit boundary 57 late deliveries."
+     },
+     {
+      "source_id": "outcome-report_4465",
+      "detail": "ad_51 scope_1199 primary outcomes, 224 qualifying outcomes, value 3786.88."
+     },
+     {
+      "source_id": "secondary-report_2174",
+      "detail": "ad_51 scope_1199 late-delivery rate 6.52% (48/736), within the 8% limit; limit boundary 58 late deliveries."
+     }
+    ],
+    "rationale": "The past report (delivery_2128) is not a usable benchmark for this client: its scope is ineligible, it counts a different event than retained_eligible_playset_order, and its window is unknown. All $125 goes to ad_50 in the eligible US Northeast scope (scope_1199), which has the highest value per dollar (2.68) and meets the 8% late-delivery limit on confirmed data. ad_51 in the same scope is not funded because the shared cap and budget are used up by ad_50 and it earns less per dollar (1.86). The ineligible pairs get nothing."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 11178,
+ "plan": {
+  "case_id": "case_273",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope": {
+     "scope_id": "scope_1199"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope": {
+     "scope_id": "scope_1199"
+    },
+    "spend_usd": 2037.12,
+    "qualifying_outcomes": 288,
+    "primary": {
+     "name": "net_value",
+     "value": 5450.88,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 4.44,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_51",
+    "scope": {
+     "scope_id": "scope_1199"
+    },
+    "spend_usd": 2037.12,
+    "qualifying_outcomes": 224,
+    "primary": {
+     "name": "net_value",
+     "value": 3786.88,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 6.52,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_2128",
+    "detail": "Reference extract is not a usable benchmark: its scope (ad_50 scope_1198) is ineligible, it counts no retained_eligible_playset_order event, and its window is unknown versus the client's 3 days."
+   },
+   {
+    "source_id": "outcome-report_4463",
+    "detail": "ad_50 scope_1199 primary outcomes, 288 qualifying outcomes, value 5450.88."
+   },
+   {
+    "source_id": "secondary-report_2173",
+    "detail": "ad_50 scope_1199 late-delivery rate 4.44% (32/720), within the 8% limit; limit boundary 57 late deliveries."
+   },
+   {
+    "source_id": "outcome-report_4465",
+    "detail": "ad_51 scope_1199 primary outcomes, 224 qualifying outcomes, value 3786.88."
+   },
+   {
+    "source_id": "secondary-report_2174",
+    "detail": "ad_51 scope_1199 late-delivery rate 6.52% (48/736), within the 8% limit; limit boundary 58 late deliveries."
+   }
+  ],
+  "rationale": "The past report (delivery_2128) is not a usable benchmark for this client: its scope is ineligible, it counts a different event than retained_eligible_playset_order, and its window is unknown. All $125 goes to ad_50 in the eligible US Northeast scope (scope_1199), which has the highest value per dollar (2.68) and meets the 8% late-delivery limit on confirmed data. ad_51 in the same scope is not funded because the shared cap and budget are used up by ad_50 and it earns less per dollar (1.86). The ineligible pairs get nothing.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_50",
+  "ad_51",
+  "case_273",
+  "delivery_2125",
+  "delivery_2126",
+  "delivery_2127",
+  "delivery_2128",
+  "outcome-report_4463",
+  "outcome-report_4465",
+  "outcome-report_4467",
+  "outcome-report_4469",
+  "outcome-report_4470",
+  "scope_1198",
+  "scope_1199",
+  "scope_1200",
+  "secondary-report_2173",
+  "secondary-report_2174",
+  "secondary-report_2175"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 22.5
+}

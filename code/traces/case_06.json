@@ -1,0 +1,1786 @@
+{
+ "case_id": "case_06",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "split the $160 using each market's own failed-delivery check and cap"
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "analyze_comparison",
+    "detail": "Build one cost-per-download figure for the renewed ad across the United States and Canada from the two approved deliveries",
+    "quote": {
+     "source_id": "question",
+     "text": "Build it from the two approved deliveries"
+    }
+   },
+   {
+    "kind": "funnel_vs_outcome",
+    "detail": "Explain how the cost-per-download figure differs from the form-submission story",
+    "quote": {
+     "source_id": "question",
+     "text": "explain how that figure differs from the form-submission story"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Split the $160 across markets using each market's own failed-delivery check and cap",
+    "quote": {
+     "source_id": "question",
+     "text": "split the $160 using each market's own failed-delivery check and cap"
+    }
+   }
+  ],
+  "named_markets": [
+   "United States",
+   "Canada"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_06",
+   "campaign_id": "campaign_05",
+   "question": "Postman's account lead wants one cost-per-download figure for the ad you would renew across the United States and Canada. Build it from the two approved deliveries and explain how that figure differs from the form-submission story. Then split the $160 using each market's own failed-delivery check and cap. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+   "as_of": "2026-02-04",
+   "decision_deadline": "2026-02-07",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "unique_confirmed_intended_guide_download",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "guide_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 7.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_06",
+  "question": "Postman's account lead wants one cost-per-download figure for the ad you would renew across the United States and Canada. Build it from the two approved deliveries and explain how that figure differs from the form-submission story. Then split the $160 using each market's own failed-delivery check and cap. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+  "request": {
+   "campaign_id": "campaign_05",
+   "as_of": "2026-02-04",
+   "decision_deadline": "2026-02-07",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "unique_confirmed_intended_guide_download",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "guide_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 7.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "analyze_comparison",
+     "detail": "Build one cost-per-download figure for the renewed ad across the United States and Canada from the two approved deliveries"
+    },
+    {
+     "kind": "funnel_vs_outcome",
+     "detail": "Explain how the cost-per-download figure differs from the form-submission story"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Split the $160 across markets using each market's own failed-delivery check and cap"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "United States",
+    "Canada"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "split the $160 using each market's own failed-delivery check and cap"
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_24",
+    "scope_id": "scope_02",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "United States",
+     "audience": "platform engineering leads",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_85"
+    ],
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "value": 2.8,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_170"
+     ]
+    },
+    "secondary": {
+     "value_pct": 20.0,
+     "numerator": 5,
+     "denominator": 25,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_94"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 5,
+      "steps": "floor(7% x 25) = floor(1.75) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 74.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 74.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_25",
+    "scope_id": "scope_02",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "United States",
+     "audience": "platform engineering leads",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_87"
+    ],
+    "spend_usd": 63.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "value": 4.5,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_174"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 15,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-02-05",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_96"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 74.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 74.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_26",
+    "scope_id": "scope_02",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "United States",
+     "audience": "platform engineering leads",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_88"
+    ],
+    "spend_usd": 76.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "value": 5.85,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_176"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.14,
+     "numerator": 1,
+     "denominator": 14,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_98"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 0,
+      "current_numerator": 1,
+      "steps": "floor(7% x 14) = floor(0.98) = 0"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 74.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 74.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_27",
+    "scope_id": "scope_02",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "United States",
+     "audience": "platform engineering leads",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_86"
+    ],
+    "spend_usd": 51.0,
+    "qualifying_outcomes": 18,
+    "primary": {
+     "value": 2.83,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_172"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.26,
+     "numerator": 1,
+     "denominator": 19,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_95"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(7% x 19) = floor(1.33) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 74.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 74.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_24",
+    "scope_id": "scope_10",
+    "eligible": false,
+    "scope": {
+     "country": "SG",
+     "region": "Singapore",
+     "audience": "API platform leads at fintech companies",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-SG",
+     "age_band": "25–54"
+    },
+    "delivery_ids": [
+     "delivery_90"
+    ],
+    "spend_usd": 72.0,
+    "qualifying_outcomes": 29,
+    "primary": {
+     "value": 2.48,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_180"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.33,
+     "numerator": 1,
+     "denominator": 30,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_100"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(7% x 30) = floor(2.10) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_25",
+    "scope_id": "scope_10",
+    "eligible": false,
+    "scope": {
+     "country": "SG",
+     "region": "Singapore",
+     "audience": "API platform leads at fintech companies",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-SG",
+     "age_band": "25–54"
+    },
+    "delivery_ids": [
+     "delivery_92"
+    ],
+    "spend_usd": 59.0,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "value": 2.81,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_184"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.55,
+     "numerator": 1,
+     "denominator": 22,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_102"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(7% x 22) = floor(1.54) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_26",
+    "scope_id": "scope_10",
+    "eligible": false,
+    "scope": {
+     "country": "SG",
+     "region": "Singapore",
+     "audience": "API platform leads at fintech companies",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-SG",
+     "age_band": "25–54"
+    },
+    "delivery_ids": [
+     "delivery_89"
+    ],
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 31,
+    "primary": {
+     "value": 2.35,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_178"
+     ]
+    },
+    "secondary": {
+     "value_pct": 18.42,
+     "numerator": 7,
+     "denominator": 38,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_99"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 7,
+      "steps": "floor(7% x 38) = floor(2.66) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_27",
+    "scope_id": "scope_10",
+    "eligible": false,
+    "scope": {
+     "country": "SG",
+     "region": "Singapore",
+     "audience": "API platform leads at fintech companies",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-SG",
+     "age_band": "25–54"
+    },
+    "delivery_ids": [
+     "delivery_91"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 25,
+    "primary": {
+     "value": 2.56,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_182"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.85,
+     "numerator": 1,
+     "denominator": 26,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_101"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(7% x 26) = floor(1.82) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_24",
+    "scope_id": "scope_104",
+    "eligible": true,
+    "scope": {
+     "country": "CA",
+     "region": "Canada",
+     "audience": "platform engineering leads",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-CA",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_95"
+    ],
+    "spend_usd": 71.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "value": 4.73,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_190"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 16,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-02-05",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_105"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 95.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 95.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_25",
+    "scope_id": "scope_104",
+    "eligible": true,
+    "scope": {
+     "country": "CA",
+     "region": "Canada",
+     "audience": "platform engineering leads",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-CA",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_96"
+    ],
+    "spend_usd": 69.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "value": 5.75,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_192"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.69,
+     "numerator": 1,
+     "denominator": 13,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_107"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 0,
+      "current_numerator": 1,
+      "steps": "floor(7% x 13) = floor(0.91) = 0"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 95.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 95.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_26",
+    "scope_id": "scope_104",
+    "eligible": true,
+    "scope": {
+     "country": "CA",
+     "region": "Canada",
+     "audience": "platform engineering leads",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-CA",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_93"
+    ],
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "value": 2.6,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_186"
+     ]
+    },
+    "secondary": {
+     "value_pct": 20.0,
+     "numerator": 5,
+     "denominator": 25,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_103"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 5,
+      "steps": "floor(7% x 25) = floor(1.75) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 95.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 95.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_27",
+    "scope_id": "scope_104",
+    "eligible": true,
+    "scope": {
+     "country": "CA",
+     "region": "Canada",
+     "audience": "platform engineering leads",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-CA",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_94"
+    ],
+    "spend_usd": 54.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "value": 2.84,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_188"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.0,
+     "numerator": 1,
+     "denominator": 20,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_104"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(7% x 20) = floor(1.40) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 95.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 95.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_24",
+    "scope_id": "scope_91",
+    "eligible": false,
+    "scope": {
+     "country": "DE",
+     "region": "Berlin",
+     "audience": "platform engineering teams at software and insurance companies",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en",
+     "age_band": "25–54"
+    },
+    "delivery_ids": [
+     "delivery_97"
+    ],
+    "spend_usd": 55.0,
+    "qualifying_outcomes": 31,
+    "primary": {
+     "value": 1.77,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_194"
+     ]
+    },
+    "secondary": {
+     "value_pct": 18.42,
+     "numerator": 7,
+     "denominator": 38,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_108"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 7,
+      "steps": "floor(7% x 38) = floor(2.66) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_25",
+    "scope_id": "scope_91",
+    "eligible": false,
+    "scope": {
+     "country": "DE",
+     "region": "Berlin",
+     "audience": "platform engineering teams at software and insurance companies",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en",
+     "age_band": "25–54"
+    },
+    "delivery_ids": [
+     "delivery_98"
+    ],
+    "spend_usd": 80.0,
+    "qualifying_outcomes": 28,
+    "primary": {
+     "value": 2.86,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_196"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.45,
+     "numerator": 1,
+     "denominator": 29,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_109"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(7% x 29) = floor(2.03) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_26",
+    "scope_id": "scope_91",
+    "eligible": false,
+    "scope": {
+     "country": "DE",
+     "region": "Berlin",
+     "audience": "platform engineering teams at software and insurance companies",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en",
+     "age_band": "25–54"
+    },
+    "delivery_ids": [
+     "delivery_100"
+    ],
+    "spend_usd": 54.0,
+    "qualifying_outcomes": 23,
+    "primary": {
+     "value": 2.35,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_200"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.17,
+     "numerator": 1,
+     "denominator": 24,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_111"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(7% x 24) = floor(1.68) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_27",
+    "scope_id": "scope_91",
+    "eligible": false,
+    "scope": {
+     "country": "DE",
+     "region": "Berlin",
+     "audience": "platform engineering teams at software and insurance companies",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en",
+     "age_band": "25–54"
+    },
+    "delivery_ids": [
+     "delivery_99"
+    ],
+    "spend_usd": 74.0,
+    "qualifying_outcomes": 26,
+    "primary": {
+     "value": 2.85,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_198"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.7,
+     "numerator": 1,
+     "denominator": 27,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_110"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(7% x 27) = floor(1.89) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 13969,
+   "output_tokens": 1177,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_brief",
+     "input": {}
+    },
+    {
+     "name": "get_ad",
+     "input": {
+      "ad_id": "ad_27"
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 15782,
+   "output_tokens": 2887,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_27",
+        "scope_id": "scope_02",
+        "fund": true,
+        "priority": 1,
+        "reason": "US delivery of ad_27 has confirmed secondary 5.26% (1 of 19) within the 7% limit and the lowest confirmed cost per outcome of the fundable US pairs; fund up to its headroom.",
+        "source_ids": [
+         "outcome-report_172",
+         "secondary-report_95",
+         "dataset/campaign_briefs/postman.md"
+        ]
+       },
+       {
+        "ad_id": "ad_27",
+        "scope_id": "scope_104",
+        "fund": true,
+        "priority": 2,
+        "reason": "Canada delivery of ad_27 has confirmed secondary 5.0% (1 of 20) within the 7% limit and a confirmed cost per outcome close to the US figure; funded with the remaining budget after the US scope.",
+        "source_ids": [
+         "outcome-report_188",
+         "secondary-report_104",
+         "dataset/campaign_briefs/postman.md"
+        ]
+       },
+       {
+        "ad_id": "ad_24",
+        "scope_id": "scope_02",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary confirmed at 20% (5 of 25), above the 7% limit; limit allows at most 1 failure.",
+        "source_ids": [
+         "secondary-report_94"
+        ]
+       },
+       {
+        "ad_id": "ad_25",
+        "scope_id": "scope_02",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary still pending (settles 2026-02-05, before the 2026-02-07 deadline); cannot be funded as of 2026-02-04. Revisit once it settles.",
+        "source_ids": [
+         "secondary-report_96"
+        ]
+       },
+       {
+        "ad_id": "ad_26",
+        "scope_id": "scope_02",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary confirmed at 7.14% (1 of 14), above the 7% limit; allowed failures floor(0.98)=0.",
+        "source_ids": [
+         "secondary-report_98"
+        ]
+       },
+       {
+        "ad_id": "ad_24",
+        "scope_id": "scope_10",
+        "fund": false,
+        "priority": null,
+        "reason": "Singapore scope is ineligible; no funding regardless of results.",
+        "source_ids": [
+         "outcome-report_180"
+        ]
+       },
+       {
+        "ad_id": "ad_25",
+        "scope_id": "scope_10",
+        "fund": false,
+        "priority": null,
+        "reason": "Singapore scope is ineligible; no funding regardless of results.",
+        "source_ids": [
+         "outcome-report_184"
+        ]
+       },
+       {
+        "ad_id": "ad_26",
+        "scope_id": "scope_10",
+        "fund": false,
+        "priority": null,
+        "reason": "Singapore scope is ineligible and secondary fails at 18.42%.",
+        "source_ids": [
+         "outcome-report_178",
+         "secondary-report_99"
+        ]
+       },
+       {
+        "ad_id": "ad_27",
+        "scope_id": "scope_10",
+        "fund": false,
+        "priority": null,
+        "reason": "Singapore scope is ineligible; no funding regardless of results.",
+        "source_ids": [
+         "outcome-report_182"
+        ]
+       },
+       {
+        "ad_id": "ad_24",
+        "scope_id": "scope_104",
+        "fund": false,
+        "priority": null,
+        "reason": "Canada secondary still pending (settles 2026-02-05, before deadline); cannot be funded as of 2026-02-04.",
+        "source_ids": [
+         "secondary-report_105"
+        ]
+       },
+       {
+        "ad_id": "ad_25",
+        "scope_id": "scope_104",
+        "fund": false,
+        "priority": null,
+        "reason": "Canada secondary confirmed at 7.69% (1 of 13), above the 7% limit; allowed failures floor(0.91)=0.",
+        "source_ids": [
+         "secondary-report_107"
+        ]
+       },
+       {
+        "ad_id": "ad_26",
+        "scope_id": "scope_104",
+        "fund": false,
+        "priority": null,
+        "reason": "Canada secondary confirmed at 20% (5 of 25), above the 7% limit.",
+        "source_ids": [
+         "secondary-report_103"
+        ]
+       },
+       {
+        "ad_id": "ad_24",
+        "scope_id": "scope_91",
+        "fund": false,
+        "priority": null,
+        "reason": "Berlin scope is ineligible; secondary also fails at 18.42%.",
+        "source_ids": [
+         "outcome-report_194",
+         "secondary-report_108"
+        ]
+       },
+       {
+        "ad_id": "ad_25",
+        "scope_id": "scope_91",
+        "fund": false,
+        "priority": null,
+        "reason": "Berlin scope is ineligible; no funding regardless of results.",
+        "source_ids": [
+         "outcome-report_196"
+        ]
+       },
+       {
+        "ad_id": "ad_26",
+        "scope_id": "scope_91",
+        "fund": false,
+        "priority": null,
+        "reason": "Berlin scope is ineligible; no funding regardless of results.",
+        "source_ids": [
+         "outcome-report_200"
+        ]
+       },
+       {
+        "ad_id": "ad_27",
+        "scope_id": "scope_91",
+        "fund": false,
+        "priority": null,
+        "reason": "Berlin scope is ineligible; no funding regardless of results.",
+        "source_ids": [
+         "outcome-report_198"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "dataset/campaign_briefs/postman.md",
+        "detail": "Primary metric is cost per unique confirmed guide download; a download counts only when PDF delivery is confirmed."
+       },
+       {
+        "source_id": "outcome-report_172",
+        "detail": "ad_27 US (scope_02, delivery_86): confirmed cost per outcome 2.83 on 18 outcomes."
+       },
+       {
+        "source_id": "outcome-report_188",
+        "detail": "ad_27 Canada (scope_104, delivery_94): confirmed cost per outcome 2.84 on 19 outcomes."
+       },
+       {
+        "source_id": "secondary-report_95",
+        "detail": "ad_27 US guide delivery failure 5.26% (1 of 19), meets 7% limit."
+       },
+       {
+        "source_id": "secondary-report_104",
+        "detail": "ad_27 Canada guide delivery failure 5.0% (1 of 20), meets 7% limit."
+       },
+       {
+        "source_id": "secondary-report_96",
+        "detail": "ad_25 US secondary pending, settles 2026-02-05 before deadline."
+       },
+       {
+        "source_id": "secondary-report_105",
+        "detail": "ad_24 Canada secondary pending, settles 2026-02-05 before deadline."
+       }
+      ],
+      "rationale": "The renewable ad is ad_27: it is the only ad whose confirmed guide-delivery failure rate meets the 7% limit in both eligible markets (US 5.26%, Canada 5.0%), and its cost per confirmed download is 2.83 in the US and 2.84 in Canada, so its two approved deliveries (delivery_86 and delivery_94) pool into one cross-market cost per download. The form-submission story is a different count: it includes people who submitted the form but whose guide PDF delivery was never confirmed, so it overstates downloads; the ledger's primary counts only confirmed deliveries. The $160 goes to the US scope first (priority 1, lowest cost) and then Canada (priority 2), with each market's own headroom as the cap. Ad_24 and ad_25 in the US and Canada are unfunded: their secondary failure rates are above 7% or still pending until 2026-02-05, and Singapore and Berlin are ineligible, so no money goes there."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_brief",
+  "get_ad",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_27",
+      "scope_id": "scope_02",
+      "fund": true,
+      "priority": 1,
+      "reason": "US delivery of ad_27 has confirmed secondary 5.26% (1 of 19) within the 7% limit and the lowest confirmed cost per outcome of the fundable US pairs; fund up to its headroom.",
+      "source_ids": [
+       "outcome-report_172",
+       "secondary-report_95",
+       "dataset/campaign_briefs/postman.md"
+      ]
+     },
+     {
+      "ad_id": "ad_27",
+      "scope_id": "scope_104",
+      "fund": true,
+      "priority": 2,
+      "reason": "Canada delivery of ad_27 has confirmed secondary 5.0% (1 of 20) within the 7% limit and a confirmed cost per outcome close to the US figure; funded with the remaining budget after the US scope.",
+      "source_ids": [
+       "outcome-report_188",
+       "secondary-report_104",
+       "dataset/campaign_briefs/postman.md"
+      ]
+     },
+     {
+      "ad_id": "ad_24",
+      "scope_id": "scope_02",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary confirmed at 20% (5 of 25), above the 7% limit; limit allows at most 1 failure.",
+      "source_ids": [
+       "secondary-report_94"
+      ]
+     },
+     {
+      "ad_id": "ad_25",
+      "scope_id": "scope_02",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary still pending (settles 2026-02-05, before the 2026-02-07 deadline); cannot be funded as of 2026-02-04. Revisit once it settles.",
+      "source_ids": [
+       "secondary-report_96"
+      ]
+     },
+     {
+      "ad_id": "ad_26",
+      "scope_id": "scope_02",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary confirmed at 7.14% (1 of 14), above the 7% limit; allowed failures floor(0.98)=0.",
+      "source_ids": [
+       "secondary-report_98"
+      ]
+     },
+     {
+      "ad_id": "ad_24",
+      "scope_id": "scope_10",
+      "fund": false,
+      "priority": null,
+      "reason": "Singapore scope is ineligible; no funding regardless of results.",
+      "source_ids": [
+       "outcome-report_180"
+      ]
+     },
+     {
+      "ad_id": "ad_25",
+      "scope_id": "scope_10",
+      "fund": false,
+      "priority": null,
+      "reason": "Singapore scope is ineligible; no funding regardless of results.",
+      "source_ids": [
+       "outcome-report_184"
+      ]
+     },
+     {
+      "ad_id": "ad_26",
+      "scope_id": "scope_10",
+      "fund": false,
+      "priority": null,
+      "reason": "Singapore scope is ineligible and secondary fails at 18.42%.",
+      "source_ids": [
+       "outcome-report_178",
+       "secondary-report_99"
+      ]
+     },
+     {
+      "ad_id": "ad_27",
+      "scope_id": "scope_10",
+      "fund": false,
+      "priority": null,
+      "reason": "Singapore scope is ineligible; no funding regardless of results.",
+      "source_ids": [
+       "outcome-report_182"
+      ]
+     },
+     {
+      "ad_id": "ad_24",
+      "scope_id": "scope_104",
+      "fund": false,
+      "priority": null,
+      "reason": "Canada secondary still pending (settles 2026-02-05, before deadline); cannot be funded as of 2026-02-04.",
+      "source_ids": [
+       "secondary-report_105"
+      ]
+     },
+     {
+      "ad_id": "ad_25",
+      "scope_id": "scope_104",
+      "fund": false,
+      "priority": null,
+      "reason": "Canada secondary confirmed at 7.69% (1 of 13), above the 7% limit; allowed failures floor(0.91)=0.",
+      "source_ids": [
+       "secondary-report_107"
+      ]
+     },
+     {
+      "ad_id": "ad_26",
+      "scope_id": "scope_104",
+      "fund": false,
+      "priority": null,
+      "reason": "Canada secondary confirmed at 20% (5 of 25), above the 7% limit.",
+      "source_ids": [
+       "secondary-report_103"
+      ]
+     },
+     {
+      "ad_id": "ad_24",
+      "scope_id": "scope_91",
+      "fund": false,
+      "priority": null,
+      "reason": "Berlin scope is ineligible; secondary also fails at 18.42%.",
+      "source_ids": [
+       "outcome-report_194",
+       "secondary-report_108"
+      ]
+     },
+     {
+      "ad_id": "ad_25",
+      "scope_id": "scope_91",
+      "fund": false,
+      "priority": null,
+      "reason": "Berlin scope is ineligible; no funding regardless of results.",
+      "source_ids": [
+       "outcome-report_196"
+      ]
+     },
+     {
+      "ad_id": "ad_26",
+      "scope_id": "scope_91",
+      "fund": false,
+      "priority": null,
+      "reason": "Berlin scope is ineligible; no funding regardless of results.",
+      "source_ids": [
+       "outcome-report_200"
+      ]
+     },
+     {
+      "ad_id": "ad_27",
+      "scope_id": "scope_91",
+      "fund": false,
+      "priority": null,
+      "reason": "Berlin scope is ineligible; no funding regardless of results.",
+      "source_ids": [
+       "outcome-report_198"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "dataset/campaign_briefs/postman.md",
+      "detail": "Primary metric is cost per unique confirmed guide download; a download counts only when PDF delivery is confirmed."
+     },
+     {
+      "source_id": "outcome-report_172",
+      "detail": "ad_27 US (scope_02, delivery_86): confirmed cost per outcome 2.83 on 18 outcomes."
+     },
+     {
+      "source_id": "outcome-report_188",
+      "detail": "ad_27 Canada (scope_104, delivery_94): confirmed cost per outcome 2.84 on 19 outcomes."
+     },
+     {
+      "source_id": "secondary-report_95",
+      "detail": "ad_27 US guide delivery failure 5.26% (1 of 19), meets 7% limit."
+     },
+     {
+      "source_id": "secondary-report_104",
+      "detail": "ad_27 Canada guide delivery failure 5.0% (1 of 20), meets 7% limit."
+     },
+     {
+      "source_id": "secondary-report_96",
+      "detail": "ad_25 US secondary pending, settles 2026-02-05 before deadline."
+     },
+     {
+      "source_id": "secondary-report_105",
+      "detail": "ad_24 Canada secondary pending, settles 2026-02-05 before deadline."
+     }
+    ],
+    "rationale": "The renewable ad is ad_27: it is the only ad whose confirmed guide-delivery failure rate meets the 7% limit in both eligible markets (US 5.26%, Canada 5.0%), and its cost per confirmed download is 2.83 in the US and 2.84 in Canada, so its two approved deliveries (delivery_86 and delivery_94) pool into one cross-market cost per download. The form-submission story is a different count: it includes people who submitted the form but whose guide PDF delivery was never confirmed, so it overstates downloads; the ledger's primary counts only confirmed deliveries. The $160 goes to the US scope first (priority 1, lowest cost) and then Canada (priority 2), with each market's own headroom as the cap. Ad_24 and ad_25 in the US and Canada are unfunded: their secondary failure rates are above 7% or still pending until 2026-02-05, and Singapore and Berlin are ineligible, so no money goes there."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 15782,
+ "plan": {
+  "case_id": "case_06",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_27",
+    "scope": {
+     "scope_id": "scope_02"
+    },
+    "allocation_usd": 74
+   },
+   {
+    "ad_variant_id": "ad_27",
+    "scope": {
+     "scope_id": "scope_104"
+    },
+    "allocation_usd": 86
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_24",
+    "scope": {
+     "scope_id": "scope_02"
+    },
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.8,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "guide_delivery_failure_rate",
+     "value": 20.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 7.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_25",
+    "scope": {
+     "scope_id": "scope_02"
+    },
+    "spend_usd": 63.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.5,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "guide_delivery_failure_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 7.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_26",
+    "scope": {
+     "scope_id": "scope_02"
+    },
+    "spend_usd": 76.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.85,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "guide_delivery_failure_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 7.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_27",
+    "scope": {
+     "scope_id": "scope_02"
+    },
+    "spend_usd": 51.0,
+    "qualifying_outcomes": 18,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.83,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "guide_delivery_failure_rate",
+     "value": 5.26,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 7.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_24",
+    "scope": {
+     "scope_id": "scope_104"
+    },
+    "spend_usd": 71.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.73,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "guide_delivery_failure_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 7.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_25",
+    "scope": {
+     "scope_id": "scope_104"
+    },
+    "spend_usd": 69.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.75,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "guide_delivery_failure_rate",
+     "value": 7.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 7.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_26",
+    "scope": {
+     "scope_id": "scope_104"
+    },
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.6,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "guide_delivery_failure_rate",
+     "value": 20.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 7.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_27",
+    "scope": {
+     "scope_id": "scope_104"
+    },
+    "spend_usd": 54.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.84,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "guide_delivery_failure_rate",
+     "value": 5.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 7.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "dataset/campaign_briefs/postman.md",
+    "detail": "Primary metric is cost per unique confirmed guide download; a download counts only when PDF delivery is confirmed."
+   },
+   {
+    "source_id": "outcome-report_172",
+    "detail": "ad_27 US (scope_02, delivery_86): confirmed cost per outcome 2.83 on 18 outcomes."
+   },
+   {
+    "source_id": "outcome-report_188",
+    "detail": "ad_27 Canada (scope_104, delivery_94): confirmed cost per outcome 2.84 on 19 outcomes."
+   },
+   {
+    "source_id": "secondary-report_95",
+    "detail": "ad_27 US guide delivery failure 5.26% (1 of 19), meets 7% limit."
+   },
+   {
+    "source_id": "secondary-report_104",
+    "detail": "ad_27 Canada guide delivery failure 5.0% (1 of 20), meets 7% limit."
+   },
+   {
+    "source_id": "secondary-report_96",
+    "detail": "ad_25 US secondary pending, settles 2026-02-05 before deadline."
+   },
+   {
+    "source_id": "secondary-report_105",
+    "detail": "ad_24 Canada secondary pending, settles 2026-02-05 before deadline."
+   }
+  ],
+  "rationale": "The renewable ad is ad_27: it is the only ad whose confirmed guide-delivery failure rate meets the 7% limit in both eligible markets (US 5.26%, Canada 5.0%), and its cost per confirmed download is 2.83 in the US and 2.84 in Canada, so its two approved deliveries (delivery_86 and delivery_94) pool into one cross-market cost per download. The form-submission story is a different count: it includes people who submitted the form but whose guide PDF delivery was never confirmed, so it overstates downloads; the ledger's primary counts only confirmed deliveries. The $160 goes to the US scope first (priority 1, lowest cost) and then Canada (priority 2), with each market's own headroom as the cap. Ad_24 and ad_25 in the US and Canada are unfunded: their secondary failure rates are above 7% or still pending until 2026-02-05, and Singapore and Berlin are ineligible, so no money goes there.",
+  "fallback_used": false
+ },
+ "tool_call_count": 2,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_24",
+  "ad_25",
+  "ad_26",
+  "ad_27",
+  "case_06",
+  "dataset/campaign_briefs/postman.md",
+  "delivery_100",
+  "delivery_85",
+  "delivery_86",
+  "delivery_87",
+  "delivery_88",
+  "delivery_89",
+  "delivery_90",
+  "delivery_91",
+  "delivery_92",
+  "delivery_93",
+  "delivery_94",
+  "delivery_95",
+  "delivery_96",
+  "delivery_97",
+  "delivery_98",
+  "delivery_99",
+  "outcome-report_170",
+  "outcome-report_172",
+  "outcome-report_174",
+  "outcome-report_176",
+  "outcome-report_178",
+  "outcome-report_180",
+  "outcome-report_182",
+  "outcome-report_184",
+  "outcome-report_186",
+  "outcome-report_188",
+  "outcome-report_190",
+  "outcome-report_192",
+  "outcome-report_194",
+  "outcome-report_196",
+  "outcome-report_198",
+  "outcome-report_200",
+  "scope_02",
+  "scope_10",
+  "scope_104",
+  "scope_91",
+  "secondary-report_100",
+  "secondary-report_101",
+  "secondary-report_102",
+  "secondary-report_103",
+  "secondary-report_104",
+  "secondary-report_105",
+  "secondary-report_107",
+  "secondary-report_108",
+  "secondary-report_109",
+  "secondary-report_110",
+  "secondary-report_111",
+  "secondary-report_94",
+  "secondary-report_95",
+  "secondary-report_96",
+  "secondary-report_98",
+  "secondary-report_99"
+ ],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 22.3
+}

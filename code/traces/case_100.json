@@ -1,0 +1,969 @@
+{
+ "case_id": "case_100",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "The test is awaiting approval."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Split $160 across the two approved markets for retained orders containing a featured Creme Bar",
+    "quote": {
+     "source_id": "question",
+     "text": "How should we split $160 across the two approved markets for retained orders containing a featured Creme Bar?"
+    }
+   },
+   {
+    "kind": "propose_test",
+    "detail": "Say whether the proposed creative comparison should affect today's spend",
+    "quote": {
+     "source_id": "question",
+     "text": "Say whether the proposed creative comparison should affect today’s spend."
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Give the current rollout allocation",
+    "quote": {
+     "source_id": "question",
+     "text": "Give the current rollout allocation"
+    }
+   },
+   {
+    "kind": "propose_test",
+    "detail": "Recommend a comparison if it addresses the draft creative question",
+    "quote": {
+     "source_id": "question",
+     "text": "recommend a comparison if it addresses the question"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_100",
+   "campaign_id": "campaign_27",
+   "question": "How should we split $160 across the two approved markets for retained orders containing a featured Creme Bar? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘could an isolated first-flavor shot improve qualified orders?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+   "as_of": "2026-05-05",
+   "decision_deadline": "2026-05-09",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_100",
+  "question": "How should we split $160 across the two approved markets for retained orders containing a featured Creme Bar? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘could an isolated first-flavor shot improve qualified orders?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+  "request": {
+   "campaign_id": "campaign_27",
+   "as_of": "2026-05-05",
+   "decision_deadline": "2026-05-09",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Split $160 across the two approved markets for retained orders containing a featured Creme Bar"
+    },
+    {
+     "kind": "propose_test",
+     "detail": "Say whether the proposed creative comparison should affect today's spend"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Give the current rollout allocation"
+    },
+    {
+     "kind": "propose_test",
+     "detail": "Recommend a comparison if it addresses the draft creative question"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "The test is awaiting approval."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_1383",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Shoppers browsing both featured Creme Bar flavors",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_2378"
+    ],
+    "spend_usd": 661.71,
+    "qualifying_outcomes": 140,
+    "primary": {
+     "value": 4.73,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4992"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.98,
+     "numerator": 65,
+     "denominator": 815,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2389"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 81,
+      "current_numerator": 65,
+      "steps": "floor(10% x 815) = floor(81.50) = 81"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 95.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": 95.0,
+     "ad_limit_id": "ad-limit_494",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_129",
+    "scope_id": "scope_1383",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Shoppers browsing both featured Creme Bar flavors",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_2380"
+    ],
+    "spend_usd": 661.71,
+    "qualifying_outcomes": 196,
+    "primary": {
+     "value": 3.38,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4996"
+     ]
+    },
+    "secondary": {
+     "value_pct": 15.38,
+     "numerator": 78,
+     "denominator": 507,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2391"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 50,
+      "current_numerator": 78,
+      "steps": "floor(10% x 507) = floor(50.70) = 50"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_128",
+    "scope_id": "scope_1384",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Midwest",
+     "audience": "Shoppers browsing both featured Creme Bar flavors",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "tablet",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_2379"
+    ],
+    "spend_usd": 661.71,
+    "qualifying_outcomes": 91,
+    "primary": {
+     "value": 7.27,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4994"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.62,
+     "numerator": 64,
+     "denominator": 840,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2390"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 84,
+      "current_numerator": 64,
+      "steps": "floor(10% x 840) = floor(84.00) = 84"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 90.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": 90.0,
+     "ad_limit_id": "ad-limit_495",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8310,
+   "output_tokens": 2776,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_1383",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest confirmed cost per retained featured-Creme-Bar order (4.73) among pairs whose substitution rate meets the limit (7.98% vs 10% max, confirmed); binding constraint is its ad limit of 95 USD.",
+        "source_ids": [
+         "outcome-report_4992",
+         "secondary-report_2389",
+         "ad-limit_494"
+        ]
+       },
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_1384",
+        "fund": true,
+        "priority": 2,
+        "reason": "Confirmed cost per outcome 7.27 with substitution rate 7.62% within the 10% limit; second-ranked, takes the remaining budget up to its 90 USD ad limit.",
+        "source_ids": [
+         "outcome-report_4994",
+         "secondary-report_2390",
+         "ad-limit_495"
+        ]
+       },
+       {
+        "ad_id": "ad_129",
+        "scope_id": "scope_1383",
+        "fund": false,
+        "priority": null,
+        "reason": "Substitution rate 15.38% (78 of 507) is confirmed above the 10% maximum; it fails the secondary limit (max within limit 50 substitutions), so no funding despite 3.38 cost per outcome.",
+        "source_ids": [
+         "outcome-report_4996",
+         "secondary-report_2391"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": null,
+        "element": "opening shot: isolated first-flavor shot",
+        "proposed_change": "Test an isolated first-flavor shot against the current ad, changing only the opening shot.",
+        "reference": "draft creative question: could an isolated first-flavor shot improve qualified orders?",
+        "reason": "The draft question is a valid creative question and no completed comparison exists yet to answer it; it should be tested before any creative change is credited.",
+        "source_id": null
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current rollout creative",
+         "isolated first-flavor shot"
+        ],
+        "varied": [
+         "opening shot: isolated first-flavor shot vs current opening"
+        ],
+        "held_fixed": [
+         "audience (shoppers browsing both featured Creme Bar flavors)",
+         "placement (Facebook feed, mobile)",
+         "offer",
+         "copy",
+         "markets and spend per arm"
+        ],
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_4992",
+        "detail": "ad_127 in scope_1383: 140 qualifying outcomes, cost per outcome 4.73, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2389",
+        "detail": "ad_127 substitution rate 7.98% (65/815), confirmed, meets the 10% limit."
+       },
+       {
+        "source_id": "outcome-report_4994",
+        "detail": "ad_128 in scope_1384: 91 qualifying outcomes, cost per outcome 7.27, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2390",
+        "detail": "ad_128 substitution rate 7.62% (64/840), confirmed, meets the limit."
+       },
+       {
+        "source_id": "outcome-report_4996",
+        "detail": "ad_129 in scope_1383: 196 outcomes, cost per outcome 3.38, confirmed but substitution 15.38% fails the limit."
+       },
+       {
+        "source_id": "secondary-report_2391",
+        "detail": "ad_129 substitution 78/507 = 15.38%, confirmed, above the 10% maximum."
+       },
+       {
+        "source_id": "ad-limit_494",
+        "detail": "ad_127 ad limit 95 USD, the binding cap."
+       },
+       {
+        "source_id": "ad-limit_495",
+        "detail": "ad_128 ad limit 90 USD, the binding cap."
+       }
+      ],
+      "rationale": "Of the three eligible pairs, only ad_127 in scope_1383 and ad_128 in scope_1384 meet the substitution limit with confirmed results, so they are funded in cost-per-outcome order: ad_127 first (up to its 95 USD ad limit), then ad_128 with the remainder up to its 90 USD limit. ad_129 is not funded because its 15.38% substitution rate fails the 10% maximum even though its cost per outcome is lowest. The proposed first-flavor isolated-shot comparison is awaiting approval and has no results, so it should not change today's spend; the current allocation stands, and the comparison is a proposed test that varies only the opening shot with audience, placement, offer, copy and spend held fixed."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 11186,
+   "output_tokens": 1678,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_1383",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest confirmed cost per retained featured-Creme-Bar order (4.73) among pairs whose substitution rate meets the limit (7.98% vs 10% max, confirmed); binding constraint is its ad limit of 95 USD.",
+        "source_ids": [
+         "outcome-report_4992",
+         "secondary-report_2389",
+         "ad-limit_494"
+        ]
+       },
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_1384",
+        "fund": true,
+        "priority": 2,
+        "reason": "Confirmed cost per outcome 7.27 with substitution rate 7.62% within the 10% limit; second-ranked, takes the remaining budget up to its 90 USD ad limit.",
+        "source_ids": [
+         "outcome-report_4994",
+         "secondary-report_2390",
+         "ad-limit_495"
+        ]
+       },
+       {
+        "ad_id": "ad_129",
+        "scope_id": "scope_1383",
+        "fund": false,
+        "priority": null,
+        "reason": "Substitution rate 15.38% (78 of 507) is confirmed above the 10% maximum; it fails the secondary limit (max within limit 50 substitutions), so no funding despite 3.38 cost per outcome.",
+        "source_ids": [
+         "outcome-report_4996",
+         "secondary-report_2391"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": null,
+        "element": "opening shot: isolated first-flavor shot",
+        "proposed_change": "Test an isolated first-flavor shot against the current ad, changing only the opening shot.",
+        "reference": "draft creative question: could an isolated first-flavor shot improve qualified orders?",
+        "reason": "The draft question is a valid creative question and no completed comparison exists yet to answer it; it should be tested before any creative change is credited.",
+        "source_id": null
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current rollout creative",
+         "isolated first-flavor shot"
+        ],
+        "varied": [
+         "opening shot: isolated first-flavor shot vs current opening"
+        ],
+        "held_fixed": [
+         "audience (shoppers browsing both featured Creme Bar flavors)",
+         "placement (Facebook feed, mobile)",
+         "offer",
+         "copy",
+         "markets and spend per arm"
+        ],
+        "decision_rule": "Switch if cost per retained featured-Creme-Bar order falls versus the current creative and featured-bar substitution rate stays at or below 10%.",
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_4992",
+        "detail": "ad_127 in scope_1383: 140 qualifying outcomes, cost per outcome 4.73, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2389",
+        "detail": "ad_127 substitution rate 7.98% (65/815), confirmed, meets the 10% limit."
+       },
+       {
+        "source_id": "outcome-report_4994",
+        "detail": "ad_128 in scope_1384: 91 qualifying outcomes, cost per outcome 7.27, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2390",
+        "detail": "ad_128 substitution rate 7.62% (64/840), confirmed, meets the limit."
+       },
+       {
+        "source_id": "outcome-report_4996",
+        "detail": "ad_129 in scope_1383: 196 outcomes, cost per outcome 3.38, confirmed but substitution 15.38% fails the limit."
+       },
+       {
+        "source_id": "secondary-report_2391",
+        "detail": "ad_129 substitution 78/507 = 15.38%, confirmed, above the 10% maximum."
+       },
+       {
+        "source_id": "ad-limit_494",
+        "detail": "ad_127 ad limit 95 USD, the binding cap."
+       },
+       {
+        "source_id": "ad-limit_495",
+        "detail": "ad_128 ad limit 90 USD, the binding cap."
+       }
+      ],
+      "rationale": "Of the three eligible pairs, only ad_127 in scope_1383 and ad_128 in scope_1384 meet the substitution limit with confirmed results, so they are funded in cost-per-outcome order: ad_127 first (up to its 95 USD ad limit), then ad_128 with the remainder up to its 90 USD limit. ad_129 is not funded because its 15.38% substitution rate fails the 10% maximum even though its cost per outcome is lowest. The proposed first-flavor isolated-shot comparison is awaiting approval and has no results, so it should not change today's spend; the current allocation stands, and the comparison varies only the opening shot with audience, placement, offer, copy and spend held fixed."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_1383",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest confirmed cost per retained featured-Creme-Bar order (4.73) among pairs whose substitution rate meets the limit (7.98% vs 10% max, confirmed); binding constraint is its ad limit of 95 USD.",
+      "source_ids": [
+       "outcome-report_4992",
+       "secondary-report_2389",
+       "ad-limit_494"
+      ]
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_1384",
+      "fund": true,
+      "priority": 2,
+      "reason": "Confirmed cost per outcome 7.27 with substitution rate 7.62% within the 10% limit; second-ranked, takes the remaining budget up to its 90 USD ad limit.",
+      "source_ids": [
+       "outcome-report_4994",
+       "secondary-report_2390",
+       "ad-limit_495"
+      ]
+     },
+     {
+      "ad_id": "ad_129",
+      "scope_id": "scope_1383",
+      "fund": false,
+      "priority": null,
+      "reason": "Substitution rate 15.38% (78 of 507) is confirmed above the 10% maximum; it fails the secondary limit (max within limit 50 substitutions), so no funding despite 3.38 cost per outcome.",
+      "source_ids": [
+       "outcome-report_4996",
+       "secondary-report_2391"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": null,
+      "element": "opening shot: isolated first-flavor shot",
+      "proposed_change": "Test an isolated first-flavor shot against the current ad, changing only the opening shot.",
+      "reference": "draft creative question: could an isolated first-flavor shot improve qualified orders?",
+      "reason": "The draft question is a valid creative question and no completed comparison exists yet to answer it; it should be tested before any creative change is credited.",
+      "source_id": null
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "current rollout creative",
+       "isolated first-flavor shot"
+      ],
+      "varied": [
+       "opening shot: isolated first-flavor shot vs current opening"
+      ],
+      "held_fixed": [
+       "audience (shoppers browsing both featured Creme Bar flavors)",
+       "placement (Facebook feed, mobile)",
+       "offer",
+       "copy",
+       "markets and spend per arm"
+      ],
+      "finding": null,
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_4992",
+      "detail": "ad_127 in scope_1383: 140 qualifying outcomes, cost per outcome 4.73, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2389",
+      "detail": "ad_127 substitution rate 7.98% (65/815), confirmed, meets the 10% limit."
+     },
+     {
+      "source_id": "outcome-report_4994",
+      "detail": "ad_128 in scope_1384: 91 qualifying outcomes, cost per outcome 7.27, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2390",
+      "detail": "ad_128 substitution rate 7.62% (64/840), confirmed, meets the limit."
+     },
+     {
+      "source_id": "outcome-report_4996",
+      "detail": "ad_129 in scope_1383: 196 outcomes, cost per outcome 3.38, confirmed but substitution 15.38% fails the limit."
+     },
+     {
+      "source_id": "secondary-report_2391",
+      "detail": "ad_129 substitution 78/507 = 15.38%, confirmed, above the 10% maximum."
+     },
+     {
+      "source_id": "ad-limit_494",
+      "detail": "ad_127 ad limit 95 USD, the binding cap."
+     },
+     {
+      "source_id": "ad-limit_495",
+      "detail": "ad_128 ad limit 90 USD, the binding cap."
+     }
+    ],
+    "rationale": "Of the three eligible pairs, only ad_127 in scope_1383 and ad_128 in scope_1384 meet the substitution limit with confirmed results, so they are funded in cost-per-outcome order: ad_127 first (up to its 95 USD ad limit), then ad_128 with the remainder up to its 90 USD limit. ad_129 is not funded because its 15.38% substitution rate fails the 10% maximum even though its cost per outcome is lowest. The proposed first-flavor isolated-shot comparison is awaiting approval and has no results, so it should not change today's spend; the current allocation stands, and the comparison is a proposed test that varies only the opening shot with audience, placement, offer, copy and spend held fixed."
+   },
+   "errors": [
+    "proposed test: decision_rule must name the primary condition and the secondary limit (<= 10%), e.g. 'Switch if <primary> improves and <secondary> stays at or below 10%'"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_1383",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest confirmed cost per retained featured-Creme-Bar order (4.73) among pairs whose substitution rate meets the limit (7.98% vs 10% max, confirmed); binding constraint is its ad limit of 95 USD.",
+      "source_ids": [
+       "outcome-report_4992",
+       "secondary-report_2389",
+       "ad-limit_494"
+      ]
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_1384",
+      "fund": true,
+      "priority": 2,
+      "reason": "Confirmed cost per outcome 7.27 with substitution rate 7.62% within the 10% limit; second-ranked, takes the remaining budget up to its 90 USD ad limit.",
+      "source_ids": [
+       "outcome-report_4994",
+       "secondary-report_2390",
+       "ad-limit_495"
+      ]
+     },
+     {
+      "ad_id": "ad_129",
+      "scope_id": "scope_1383",
+      "fund": false,
+      "priority": null,
+      "reason": "Substitution rate 15.38% (78 of 507) is confirmed above the 10% maximum; it fails the secondary limit (max within limit 50 substitutions), so no funding despite 3.38 cost per outcome.",
+      "source_ids": [
+       "outcome-report_4996",
+       "secondary-report_2391"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": null,
+      "element": "opening shot: isolated first-flavor shot",
+      "proposed_change": "Test an isolated first-flavor shot against the current ad, changing only the opening shot.",
+      "reference": "draft creative question: could an isolated first-flavor shot improve qualified orders?",
+      "reason": "The draft question is a valid creative question and no completed comparison exists yet to answer it; it should be tested before any creative change is credited.",
+      "source_id": null
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "current rollout creative",
+       "isolated first-flavor shot"
+      ],
+      "varied": [
+       "opening shot: isolated first-flavor shot vs current opening"
+      ],
+      "held_fixed": [
+       "audience (shoppers browsing both featured Creme Bar flavors)",
+       "placement (Facebook feed, mobile)",
+       "offer",
+       "copy",
+       "markets and spend per arm"
+      ],
+      "finding": null,
+      "decision_rule": "Switch if cost per retained featured-Creme-Bar order falls versus the current creative and featured-bar substitution rate stays at or below 10%.",
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_4992",
+      "detail": "ad_127 in scope_1383: 140 qualifying outcomes, cost per outcome 4.73, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2389",
+      "detail": "ad_127 substitution rate 7.98% (65/815), confirmed, meets the 10% limit."
+     },
+     {
+      "source_id": "outcome-report_4994",
+      "detail": "ad_128 in scope_1384: 91 qualifying outcomes, cost per outcome 7.27, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2390",
+      "detail": "ad_128 substitution rate 7.62% (64/840), confirmed, meets the limit."
+     },
+     {
+      "source_id": "outcome-report_4996",
+      "detail": "ad_129 in scope_1383: 196 outcomes, cost per outcome 3.38, confirmed but substitution 15.38% fails the limit."
+     },
+     {
+      "source_id": "secondary-report_2391",
+      "detail": "ad_129 substitution 78/507 = 15.38%, confirmed, above the 10% maximum."
+     },
+     {
+      "source_id": "ad-limit_494",
+      "detail": "ad_127 ad limit 95 USD, the binding cap."
+     },
+     {
+      "source_id": "ad-limit_495",
+      "detail": "ad_128 ad limit 90 USD, the binding cap."
+     }
+    ],
+    "rationale": "Of the three eligible pairs, only ad_127 in scope_1383 and ad_128 in scope_1384 meet the substitution limit with confirmed results, so they are funded in cost-per-outcome order: ad_127 first (up to its 95 USD ad limit), then ad_128 with the remainder up to its 90 USD limit. ad_129 is not funded because its 15.38% substitution rate fails the 10% maximum even though its cost per outcome is lowest. The proposed first-flavor isolated-shot comparison is awaiting approval and has no results, so it should not change today's spend; the current allocation stands, and the comparison varies only the opening shot with audience, placement, offer, copy and spend held fixed."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 11186,
+ "plan": {
+  "case_id": "case_100",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_1383"
+    },
+    "allocation_usd": 95
+   },
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_1384"
+    },
+    "allocation_usd": 65
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_1383"
+    },
+    "spend_usd": 661.71,
+    "qualifying_outcomes": 140,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.73,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 7.98,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_129",
+    "scope": {
+     "scope_id": "scope_1383"
+    },
+    "spend_usd": 661.71,
+    "qualifying_outcomes": 196,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.38,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 15.38,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_1384"
+    },
+    "spend_usd": 661.71,
+    "qualifying_outcomes": 91,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.27,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 7.62,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": null,
+    "element": "opening shot: isolated first-flavor shot",
+    "proposed_change": "Test an isolated first-flavor shot against the current ad, changing only the opening shot.",
+    "reference": "draft creative question: could an isolated first-flavor shot improve qualified orders?",
+    "reason": "The draft question is a valid creative question and no completed comparison exists yet to answer it; it should be tested before any creative change is credited.",
+    "source_id": null
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current rollout creative",
+     "isolated first-flavor shot"
+    ],
+    "varied": [
+     "opening shot: isolated first-flavor shot vs current opening"
+    ],
+    "held_fixed": [
+     "audience (shoppers browsing both featured Creme Bar flavors)",
+     "placement (Facebook feed, mobile)",
+     "offer",
+     "copy",
+     "markets and spend per arm"
+    ],
+    "finding": null,
+    "decision_rule": "Switch if cost per retained featured-Creme-Bar order falls versus the current creative and featured-bar substitution rate stays at or below 10%.",
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_4992",
+    "detail": "ad_127 in scope_1383: 140 qualifying outcomes, cost per outcome 4.73, confirmed."
+   },
+   {
+    "source_id": "secondary-report_2389",
+    "detail": "ad_127 substitution rate 7.98% (65/815), confirmed, meets the 10% limit."
+   },
+   {
+    "source_id": "outcome-report_4994",
+    "detail": "ad_128 in scope_1384: 91 qualifying outcomes, cost per outcome 7.27, confirmed."
+   },
+   {
+    "source_id": "secondary-report_2390",
+    "detail": "ad_128 substitution rate 7.62% (64/840), confirmed, meets the limit."
+   },
+   {
+    "source_id": "outcome-report_4996",
+    "detail": "ad_129 in scope_1383: 196 outcomes, cost per outcome 3.38, confirmed but substitution 15.38% fails the limit."
+   },
+   {
+    "source_id": "secondary-report_2391",
+    "detail": "ad_129 substitution 78/507 = 15.38%, confirmed, above the 10% maximum."
+   },
+   {
+    "source_id": "ad-limit_494",
+    "detail": "ad_127 ad limit 95 USD, the binding cap."
+   },
+   {
+    "source_id": "ad-limit_495",
+    "detail": "ad_128 ad limit 90 USD, the binding cap."
+   }
+  ],
+  "rationale": "Of the three eligible pairs, only ad_127 in scope_1383 and ad_128 in scope_1384 meet the substitution limit with confirmed results, so they are funded in cost-per-outcome order: ad_127 first (up to its 95 USD ad limit), then ad_128 with the remainder up to its 90 USD limit. ad_129 is not funded because its 15.38% substitution rate fails the 10% maximum even though its cost per outcome is lowest. The proposed first-flavor isolated-shot comparison is awaiting approval and has no results, so it should not change today's spend; the current allocation stands, and the comparison varies only the opening shot with audience, placement, offer, copy and spend held fixed.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_494",
+  "ad-limit_495",
+  "ad_127",
+  "ad_128",
+  "ad_129",
+  "case_100",
+  "delivery_2378",
+  "delivery_2379",
+  "delivery_2380",
+  "outcome-report_4992",
+  "outcome-report_4994",
+  "outcome-report_4996",
+  "scope_1383",
+  "scope_1384",
+  "secondary-report_2389",
+  "secondary-report_2390",
+  "secondary-report_2391"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 25.4
+}

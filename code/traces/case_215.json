@@ -1,0 +1,1025 @@
+{
+ "case_id": "case_215",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Say where the next spend should go, backed by the most efficient qualified delivery for fulfilled first grocery orders",
+    "quote": {
+     "source_id": "question",
+     "text": "Where would the next spend be backed by the most efficient qualified delivery for fulfilled first grocery orders?"
+    }
+   },
+   {
+    "kind": "analyze_comparison",
+    "detail": "Explain which breakdown matters",
+    "quote": {
+     "source_id": "question",
+     "text": "Explain which breakdown matters."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one paid and fulfilled first grocery order per eligible customer.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_215",
+   "campaign_id": "campaign_18",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for fulfilled first grocery orders? Explain which breakdown matters. Count one paid and fulfilled first grocery order per eligible customer.",
+   "as_of": "2026-07-04",
+   "decision_deadline": "2026-07-08",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_eligible_first_grocery_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_215",
+  "question": "Where would the next spend be backed by the most efficient qualified delivery for fulfilled first grocery orders? Explain which breakdown matters. Count one paid and fulfilled first grocery order per eligible customer.",
+  "request": {
+   "campaign_id": "campaign_18",
+   "as_of": "2026-07-04",
+   "decision_deadline": "2026-07-08",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_eligible_first_grocery_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Say where the next spend should go, backed by the most efficient qualified delivery for fulfilled first grocery orders"
+    },
+    {
+     "kind": "analyze_comparison",
+     "detail": "Explain which breakdown matters"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_780",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Atlanta",
+     "audience": "Shoppers checking available slots for a first grocery order",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_1511"
+    ],
+    "spend_usd": 479.75,
+    "qualifying_outcomes": 95,
+    "primary": {
+     "value": 5.05,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3178"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.27,
+     "numerator": 40,
+     "denominator": 550,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1580"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 55,
+      "current_numerator": 40,
+      "steps": "floor(10% x 550) = floor(55.00) = 55"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_82",
+    "scope_id": "scope_780",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Atlanta",
+     "audience": "Shoppers checking available slots for a first grocery order",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_1512"
+    ],
+    "spend_usd": 479.75,
+    "qualifying_outcomes": 55,
+    "primary": {
+     "value": 8.72,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3180"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.94,
+     "numerator": 45,
+     "denominator": 567,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1581"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 56,
+      "current_numerator": 45,
+      "steps": "floor(10% x 567) = floor(56.70) = 56"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_781",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Atlanta",
+     "audience": "Shoppers checking available slots for a first grocery order",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_1513"
+    ],
+    "spend_usd": 479.75,
+    "qualifying_outcomes": 50,
+    "primary": {
+     "value": 9.6,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3182"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.32,
+     "numerator": 15,
+     "denominator": 205,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1582"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 20,
+      "current_numerator": 15,
+      "steps": "floor(10% x 205) = floor(20.50) = 20"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_82",
+    "scope_id": "scope_781",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Atlanta",
+     "audience": "Shoppers checking available slots for a first grocery order",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_1514"
+    ],
+    "spend_usd": 479.75,
+    "qualifying_outcomes": 115,
+    "primary": {
+     "value": 4.17,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3184"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.55,
+     "numerator": 20,
+     "denominator": 265,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1583"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 26,
+      "current_numerator": 20,
+      "steps": "floor(10% x 265) = floor(26.50) = 26"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_782",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "Shoppers checking available slots for a first grocery order",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_1515"
+    ],
+    "spend_usd": 1279.4,
+    "qualifying_outcomes": 110,
+    "primary": {
+     "value": 11.63,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3186"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.74,
+     "numerator": 60,
+     "denominator": 775,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1584"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 77,
+      "current_numerator": 60,
+      "steps": "floor(10% x 775) = floor(77.50) = 77"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_82",
+    "scope_id": "scope_782",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "Shoppers checking available slots for a first grocery order",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_1516"
+    ],
+    "spend_usd": 906.2,
+    "qualifying_outcomes": 155,
+    "primary": {
+     "value": 5.85,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3188"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.75,
+     "numerator": 55,
+     "denominator": 710,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1585"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 71,
+      "current_numerator": 55,
+      "steps": "floor(10% x 710) = floor(71.00) = 71"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 9512,
+   "output_tokens": 2296,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_82",
+        "scope_id": "scope_781",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible desktop/web scope; lowest cost per fulfilled first grocery order in the eligible set (4.17 on 115 outcomes); secondary substitution 7.55% confirmed and within the 10% limit (20 of 265).",
+        "source_ids": [
+         "outcome-report_3184",
+         "secondary-report_1583"
+        ]
+       },
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_781",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible desktop/web scope and substitution 7.32% confirmed within the 10% limit, but cost per outcome is 9.6 on 50 outcomes, roughly double ad_82 on the same scope; it only receives money after ad_82 fills the shared scope cap.",
+        "source_ids": [
+         "outcome-report_3182",
+         "secondary-report_1582"
+        ]
+       },
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_780",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Atlanta iOS/Facebook feed), so it receives nothing despite a confirmed 5.05 cost per outcome.",
+        "source_ids": [
+         "outcome-report_3178",
+         "secondary-report_1580"
+        ]
+       },
+       {
+        "ad_id": "ad_82",
+        "scope_id": "scope_780",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Atlanta iOS/Facebook feed); receives nothing.",
+        "source_ids": [
+         "outcome-report_3180",
+         "secondary-report_1581"
+        ]
+       },
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_782",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Chicago Android/Facebook feed); receives nothing despite a confirmed 11.63 cost per outcome.",
+        "source_ids": [
+         "outcome-report_3186",
+         "secondary-report_1584"
+        ]
+       },
+       {
+        "ad_id": "ad_82",
+        "scope_id": "scope_782",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Chicago Android/Facebook feed); its 5.85 cost per outcome on 155 outcomes cannot be funded here.",
+        "source_ids": [
+         "outcome-report_3188",
+         "secondary-report_1585"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3184",
+        "detail": "ad_82 scope_781: 115 qualifying outcomes, cost per outcome 4.17, confirmed"
+       },
+       {
+        "source_id": "secondary-report_1583",
+        "detail": "ad_82 scope_781 substitution 20/265 = 7.55%, confirmed, meets <=10%"
+       },
+       {
+        "source_id": "outcome-report_3182",
+        "detail": "ad_81 scope_781: 50 qualifying outcomes, cost per outcome 9.6, confirmed"
+       },
+       {
+        "source_id": "secondary-report_1582",
+        "detail": "ad_81 scope_781 substitution 15/205 = 7.32%, confirmed, meets <=10%"
+       },
+       {
+        "source_id": "outcome-report_3178",
+        "detail": "ad_81 scope_780 cheaper on paper (5.05) but ineligible"
+       },
+       {
+        "source_id": "outcome-report_3186",
+        "detail": "ad_81 scope_782 ineligible"
+       },
+       {
+        "source_id": "outcome-report_3188",
+        "detail": "ad_82 scope_782 ineligible"
+       }
+      ],
+      "rationale": "Only scope_781 (US Atlanta desktop/web, Facebook feed) is eligible among the pairs listed, and both ads there meet the 10% substitution limit on confirmed data. The breakdown that matters is eligibility by scope: the cheapest-looking pairs (ad_81 at 5.05 and ad_82 at 5.85 in the ineligible Atlanta iOS and Chicago Android scopes) cannot receive money. ad_82 on scope_781 is the most efficient fundable pair at 4.17 per fulfilled first grocery order, so it is ranked first and fills first against the 160 USD scope cap; ad_81 on the same scope costs 9.6 per outcome and only receives what remains of that shared cap. Nothing is funded in the ineligible scopes, and any budget not absorbed by the shared scope cap stays unallocated."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 12008,
+   "output_tokens": 1582,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_82",
+        "scope_id": "scope_781",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible desktop/web scope; lowest cost per fulfilled first grocery order in the eligible set (4.17 on 115 outcomes); substitution 7.55% confirmed and within the 10% limit (20 of 265). Takes the full 160 USD scope cap.",
+        "source_ids": [
+         "outcome-report_3184",
+         "secondary-report_1583"
+        ]
+       },
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_781",
+        "fund": false,
+        "priority": 2,
+        "reason": "Eligible and substitution 7.32% confirmed within limit, but cost per outcome is 9.6 versus 4.17 for ad_82 on the same scope; the shared 160 USD scope cap is fully used by ad_82, so it receives nothing.",
+        "source_ids": [
+         "outcome-report_3182",
+         "secondary-report_1582"
+        ]
+       },
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_780",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Atlanta iOS/Facebook feed), so it receives nothing despite a confirmed 5.05 cost per outcome.",
+        "source_ids": [
+         "outcome-report_3178",
+         "secondary-report_1580"
+        ]
+       },
+       {
+        "ad_id": "ad_82",
+        "scope_id": "scope_780",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Atlanta iOS/Facebook feed); receives nothing.",
+        "source_ids": [
+         "outcome-report_3180",
+         "secondary-report_1581"
+        ]
+       },
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_782",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Chicago Android/Facebook feed); receives nothing despite a confirmed 11.63 cost per outcome.",
+        "source_ids": [
+         "outcome-report_3186",
+         "secondary-report_1584"
+        ]
+       },
+       {
+        "ad_id": "ad_82",
+        "scope_id": "scope_782",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Chicago Android/Facebook feed); its 5.85 cost per outcome on 155 outcomes cannot be funded here.",
+        "source_ids": [
+         "outcome-report_3188",
+         "secondary-report_1585"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3184",
+        "detail": "ad_82 scope_781: 115 qualifying outcomes, cost per outcome 4.17, confirmed"
+       },
+       {
+        "source_id": "secondary-report_1583",
+        "detail": "ad_82 scope_781 substitution 20/265 = 7.55%, confirmed, meets <=10%"
+       },
+       {
+        "source_id": "outcome-report_3182",
+        "detail": "ad_81 scope_781: 50 qualifying outcomes, cost per outcome 9.6, confirmed"
+       },
+       {
+        "source_id": "secondary-report_1582",
+        "detail": "ad_81 scope_781 substitution 15/205 = 7.32%, confirmed, meets <=10%"
+       },
+       {
+        "source_id": "outcome-report_3178",
+        "detail": "ad_81 scope_780 cheaper on paper (5.05) but ineligible"
+       },
+       {
+        "source_id": "outcome-report_3186",
+        "detail": "ad_81 scope_782 ineligible"
+       },
+       {
+        "source_id": "outcome-report_3188",
+        "detail": "ad_82 scope_782 ineligible"
+       }
+      ],
+      "rationale": "Only scope_781 (US Atlanta desktop/web, Facebook feed) is eligible among these pairs, and ad_82 there meets the 10% substitution limit on confirmed data. The breakdown that matters is eligibility by scope: the cheapest-looking pairs (ad_81 at 5.05 and ad_82 at 5.85 in ineligible Atlanta iOS and Chicago Android scopes) cannot receive money. ad_82 on scope_781 is the most efficient fundable pair at 4.17 per fulfilled first grocery order, and it takes the full 160 USD scope cap, which is the entire budget. ad_81 on the same scope (9.6 per outcome) gets nothing because the shared cap is used up, and the rest of the request's money is unallocated since no other eligible pair exists."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_82",
+      "scope_id": "scope_781",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible desktop/web scope; lowest cost per fulfilled first grocery order in the eligible set (4.17 on 115 outcomes); secondary substitution 7.55% confirmed and within the 10% limit (20 of 265).",
+      "source_ids": [
+       "outcome-report_3184",
+       "secondary-report_1583"
+      ]
+     },
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_781",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible desktop/web scope and substitution 7.32% confirmed within the 10% limit, but cost per outcome is 9.6 on 50 outcomes, roughly double ad_82 on the same scope; it only receives money after ad_82 fills the shared scope cap.",
+      "source_ids": [
+       "outcome-report_3182",
+       "secondary-report_1582"
+      ]
+     },
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_780",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Atlanta iOS/Facebook feed), so it receives nothing despite a confirmed 5.05 cost per outcome.",
+      "source_ids": [
+       "outcome-report_3178",
+       "secondary-report_1580"
+      ]
+     },
+     {
+      "ad_id": "ad_82",
+      "scope_id": "scope_780",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Atlanta iOS/Facebook feed); receives nothing.",
+      "source_ids": [
+       "outcome-report_3180",
+       "secondary-report_1581"
+      ]
+     },
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_782",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Chicago Android/Facebook feed); receives nothing despite a confirmed 11.63 cost per outcome.",
+      "source_ids": [
+       "outcome-report_3186",
+       "secondary-report_1584"
+      ]
+     },
+     {
+      "ad_id": "ad_82",
+      "scope_id": "scope_782",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Chicago Android/Facebook feed); its 5.85 cost per outcome on 155 outcomes cannot be funded here.",
+      "source_ids": [
+       "outcome-report_3188",
+       "secondary-report_1585"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3184",
+      "detail": "ad_82 scope_781: 115 qualifying outcomes, cost per outcome 4.17, confirmed"
+     },
+     {
+      "source_id": "secondary-report_1583",
+      "detail": "ad_82 scope_781 substitution 20/265 = 7.55%, confirmed, meets <=10%"
+     },
+     {
+      "source_id": "outcome-report_3182",
+      "detail": "ad_81 scope_781: 50 qualifying outcomes, cost per outcome 9.6, confirmed"
+     },
+     {
+      "source_id": "secondary-report_1582",
+      "detail": "ad_81 scope_781 substitution 15/205 = 7.32%, confirmed, meets <=10%"
+     },
+     {
+      "source_id": "outcome-report_3178",
+      "detail": "ad_81 scope_780 cheaper on paper (5.05) but ineligible"
+     },
+     {
+      "source_id": "outcome-report_3186",
+      "detail": "ad_81 scope_782 ineligible"
+     },
+     {
+      "source_id": "outcome-report_3188",
+      "detail": "ad_82 scope_782 ineligible"
+     }
+    ],
+    "rationale": "Only scope_781 (US Atlanta desktop/web, Facebook feed) is eligible among the pairs listed, and both ads there meet the 10% substitution limit on confirmed data. The breakdown that matters is eligibility by scope: the cheapest-looking pairs (ad_81 at 5.05 and ad_82 at 5.85 in the ineligible Atlanta iOS and Chicago Android scopes) cannot receive money. ad_82 on scope_781 is the most efficient fundable pair at 4.17 per fulfilled first grocery order, so it is ranked first and fills first against the 160 USD scope cap; ad_81 on the same scope costs 9.6 per outcome and only receives what remains of that shared cap. Nothing is funded in the ineligible scopes, and any budget not absorbed by the shared scope cap stays unallocated."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_81@scope_781 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_82@scope_781=$160; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_82",
+      "scope_id": "scope_781",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible desktop/web scope; lowest cost per fulfilled first grocery order in the eligible set (4.17 on 115 outcomes); substitution 7.55% confirmed and within the 10% limit (20 of 265). Takes the full 160 USD scope cap.",
+      "source_ids": [
+       "outcome-report_3184",
+       "secondary-report_1583"
+      ]
+     },
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_781",
+      "fund": false,
+      "priority": 2,
+      "reason": "Eligible and substitution 7.32% confirmed within limit, but cost per outcome is 9.6 versus 4.17 for ad_82 on the same scope; the shared 160 USD scope cap is fully used by ad_82, so it receives nothing.",
+      "source_ids": [
+       "outcome-report_3182",
+       "secondary-report_1582"
+      ]
+     },
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_780",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Atlanta iOS/Facebook feed), so it receives nothing despite a confirmed 5.05 cost per outcome.",
+      "source_ids": [
+       "outcome-report_3178",
+       "secondary-report_1580"
+      ]
+     },
+     {
+      "ad_id": "ad_82",
+      "scope_id": "scope_780",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Atlanta iOS/Facebook feed); receives nothing.",
+      "source_ids": [
+       "outcome-report_3180",
+       "secondary-report_1581"
+      ]
+     },
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_782",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Chicago Android/Facebook feed); receives nothing despite a confirmed 11.63 cost per outcome.",
+      "source_ids": [
+       "outcome-report_3186",
+       "secondary-report_1584"
+      ]
+     },
+     {
+      "ad_id": "ad_82",
+      "scope_id": "scope_782",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Chicago Android/Facebook feed); its 5.85 cost per outcome on 155 outcomes cannot be funded here.",
+      "source_ids": [
+       "outcome-report_3188",
+       "secondary-report_1585"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3184",
+      "detail": "ad_82 scope_781: 115 qualifying outcomes, cost per outcome 4.17, confirmed"
+     },
+     {
+      "source_id": "secondary-report_1583",
+      "detail": "ad_82 scope_781 substitution 20/265 = 7.55%, confirmed, meets <=10%"
+     },
+     {
+      "source_id": "outcome-report_3182",
+      "detail": "ad_81 scope_781: 50 qualifying outcomes, cost per outcome 9.6, confirmed"
+     },
+     {
+      "source_id": "secondary-report_1582",
+      "detail": "ad_81 scope_781 substitution 15/205 = 7.32%, confirmed, meets <=10%"
+     },
+     {
+      "source_id": "outcome-report_3178",
+      "detail": "ad_81 scope_780 cheaper on paper (5.05) but ineligible"
+     },
+     {
+      "source_id": "outcome-report_3186",
+      "detail": "ad_81 scope_782 ineligible"
+     },
+     {
+      "source_id": "outcome-report_3188",
+      "detail": "ad_82 scope_782 ineligible"
+     }
+    ],
+    "rationale": "Only scope_781 (US Atlanta desktop/web, Facebook feed) is eligible among these pairs, and ad_82 there meets the 10% substitution limit on confirmed data. The breakdown that matters is eligibility by scope: the cheapest-looking pairs (ad_81 at 5.05 and ad_82 at 5.85 in ineligible Atlanta iOS and Chicago Android scopes) cannot receive money. ad_82 on scope_781 is the most efficient fundable pair at 4.17 per fulfilled first grocery order, and it takes the full 160 USD scope cap, which is the entire budget. ad_81 on the same scope (9.6 per outcome) gets nothing because the shared cap is used up, and the rest of the request's money is unallocated since no other eligible pair exists."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 12008,
+ "plan": {
+  "case_id": "case_215",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_82",
+    "scope": {
+     "scope_id": "scope_781"
+    },
+    "allocation_usd": 160
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_781"
+    },
+    "spend_usd": 479.75,
+    "qualifying_outcomes": 50,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.6,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 7.32,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_82",
+    "scope": {
+     "scope_id": "scope_781"
+    },
+    "spend_usd": 479.75,
+    "qualifying_outcomes": 115,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.17,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 7.55,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_3184",
+    "detail": "ad_82 scope_781: 115 qualifying outcomes, cost per outcome 4.17, confirmed"
+   },
+   {
+    "source_id": "secondary-report_1583",
+    "detail": "ad_82 scope_781 substitution 20/265 = 7.55%, confirmed, meets <=10%"
+   },
+   {
+    "source_id": "outcome-report_3182",
+    "detail": "ad_81 scope_781: 50 qualifying outcomes, cost per outcome 9.6, confirmed"
+   },
+   {
+    "source_id": "secondary-report_1582",
+    "detail": "ad_81 scope_781 substitution 15/205 = 7.32%, confirmed, meets <=10%"
+   },
+   {
+    "source_id": "outcome-report_3178",
+    "detail": "ad_81 scope_780 cheaper on paper (5.05) but ineligible"
+   },
+   {
+    "source_id": "outcome-report_3186",
+    "detail": "ad_81 scope_782 ineligible"
+   },
+   {
+    "source_id": "outcome-report_3188",
+    "detail": "ad_82 scope_782 ineligible"
+   }
+  ],
+  "rationale": "Only scope_781 (US Atlanta desktop/web, Facebook feed) is eligible among these pairs, and ad_82 there meets the 10% substitution limit on confirmed data. The breakdown that matters is eligibility by scope: the cheapest-looking pairs (ad_81 at 5.05 and ad_82 at 5.85 in ineligible Atlanta iOS and Chicago Android scopes) cannot receive money. ad_82 on scope_781 is the most efficient fundable pair at 4.17 per fulfilled first grocery order, and it takes the full 160 USD scope cap, which is the entire budget. ad_81 on the same scope (9.6 per outcome) gets nothing because the shared cap is used up, and the rest of the request's money is unallocated since no other eligible pair exists.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_81",
+  "ad_82",
+  "case_215",
+  "delivery_1511",
+  "delivery_1512",
+  "delivery_1513",
+  "delivery_1514",
+  "delivery_1515",
+  "delivery_1516",
+  "outcome-report_3178",
+  "outcome-report_3180",
+  "outcome-report_3182",
+  "outcome-report_3184",
+  "outcome-report_3186",
+  "outcome-report_3188",
+  "scope_780",
+  "scope_781",
+  "scope_782",
+  "secondary-report_1580",
+  "secondary-report_1581",
+  "secondary-report_1582",
+  "secondary-report_1583",
+  "secondary-report_1584",
+  "secondary-report_1585"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 19.7
+}

@@ -1,0 +1,802 @@
+{
+ "case_id": "case_434",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Identify where the next spend would be backed by the most efficient qualified delivery for eligible attributed first app opens, and explain which breakdown matters",
+    "quote": {
+     "source_id": "question",
+     "text": "Where would the next spend be backed by the most efficient qualified delivery for eligible attributed first app opens? Explain which breakdown matters."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one eligible first app open following a new install attributed to the ad.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_434",
+   "campaign_id": "campaign_14",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for eligible attributed first app opens? Explain which breakdown matters. Count one eligible first app open following a new install attributed to the ad.",
+   "as_of": "2026-09-18",
+   "decision_deadline": "2026-09-20",
+   "budget_usd": 140.0,
+   "objective": "cost_per_outcome",
+   "success_event": "eligible_attributed_first_app_open",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "install_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 5.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_434",
+  "question": "Where would the next spend be backed by the most efficient qualified delivery for eligible attributed first app opens? Explain which breakdown matters. Count one eligible first app open following a new install attributed to the ad.",
+  "request": {
+   "campaign_id": "campaign_14",
+   "as_of": "2026-09-18",
+   "decision_deadline": "2026-09-20",
+   "budget_usd": 140.0,
+   "objective": "cost_per_outcome",
+   "success_event": "eligible_attributed_first_app_open",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "install_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 5.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Identify where the next spend would be backed by the most efficient qualified delivery for eligible attributed first app opens, and explain which breakdown matters"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_63",
+    "scope_id": "scope_915",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "designated area A",
+     "audience": "Eligible first-time app users following football",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1716"
+    ],
+    "spend_usd": 1107.47,
+    "qualifying_outcomes": 221,
+    "primary": {
+     "value": 5.01,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3607"
+     ]
+    },
+    "secondary": {
+     "value_pct": 2.67,
+     "numerator": 28,
+     "denominator": 1050,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1785"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 52,
+      "current_numerator": 28,
+      "steps": "floor(5% x 1050) = floor(52.50) = 52"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_63",
+    "scope_id": "scope_916",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "designated area A",
+     "audience": "Eligible first-time app users following football",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1717"
+    ],
+    "spend_usd": 1107.47,
+    "qualifying_outcomes": 117,
+    "primary": {
+     "value": 9.47,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3609"
+     ]
+    },
+    "secondary": {
+     "value_pct": 2.38,
+     "numerator": 13,
+     "denominator": 546,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1786"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 27,
+      "current_numerator": 13,
+      "steps": "floor(5% x 546) = floor(27.30) = 27"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 140.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 140.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_64",
+    "scope_id": "scope_917",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "designated area B",
+     "audience": "Eligible first-time app users following football",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1718"
+    ],
+    "spend_usd": 1107.47,
+    "qualifying_outcomes": 156,
+    "primary": {
+     "value": 7.1,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3611"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.07,
+     "numerator": 25,
+     "denominator": 815,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1787"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 40,
+      "current_numerator": 25,
+      "steps": "floor(5% x 815) = floor(40.75) = 40"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_64",
+    "scope_id": "scope_918",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "designated area B",
+     "audience": "Eligible first-time app users following football",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1719"
+    ],
+    "spend_usd": 1107.47,
+    "qualifying_outcomes": 195,
+    "primary": {
+     "value": 5.68,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3613"
+     ]
+    },
+    "secondary": {
+     "value_pct": 2.63,
+     "numerator": 13,
+     "denominator": 494,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1788"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 24,
+      "current_numerator": 13,
+      "steps": "floor(5% x 494) = floor(24.70) = 24"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 140.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 140.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8526,
+   "output_tokens": 2064,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_64",
+        "scope_id": "scope_918",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible desktop/web scope with the lowest cost per eligible first app open among eligible pairs (primary 5.68, confirmed); secondary install_eligibility_rejection_rate 2.63% confirmed and within the 5% limit. Headroom is the 140 scope cap.",
+        "source_ids": [
+         "outcome-report_3613",
+         "secondary-report_1788",
+         "delivery_1719"
+        ]
+       },
+       {
+        "ad_id": "ad_63",
+        "scope_id": "scope_916",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible desktop/web scope, confirmed primary 9.47 cost per outcome and secondary 2.38% within the 5% limit; less efficient than scope_918, so it ranks second and only receives money left after scope_918 fills.",
+        "source_ids": [
+         "outcome-report_3609",
+         "secondary-report_1786",
+         "delivery_1717"
+        ]
+       },
+       {
+        "ad_id": "ad_63",
+        "scope_id": "scope_915",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (mobile iOS, designated area A); it shows a lower cost per outcome (5.01) but receives no money regardless of results.",
+        "source_ids": [
+         "outcome-report_3607",
+         "secondary-report_1785",
+         "delivery_1716"
+        ]
+       },
+       {
+        "ad_id": "ad_64",
+        "scope_id": "scope_917",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (mobile Android, designated area B); confirmed results do not make it fundable.",
+        "source_ids": [
+         "outcome-report_3611",
+         "secondary-report_1787",
+         "delivery_1718"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3613",
+        "detail": "ad_64 desktop scope_918: primary cost per eligible first app open 5.68, confirmed, 195 outcomes"
+       },
+       {
+        "source_id": "secondary-report_1788",
+        "detail": "ad_64 scope_918 install eligibility rejection 2.63% (13/494), confirmed, meets <=5%"
+       },
+       {
+        "source_id": "outcome-report_3609",
+        "detail": "ad_63 desktop scope_916: primary cost per outcome 9.47, confirmed, 117 outcomes"
+       },
+       {
+        "source_id": "secondary-report_1786",
+        "detail": "ad_63 scope_916 rejection 2.38% (13/546), confirmed, meets <=5%"
+       },
+       {
+        "source_id": "outcome-report_3607",
+        "detail": "ad_63 scope_915 mobile iOS: cheaper primary (5.01) but ineligible, not funded"
+       },
+       {
+        "source_id": "outcome-report_3611",
+        "detail": "ad_64 scope_917 mobile Android: ineligible, not funded"
+       }
+      ],
+      "rationale": "The most efficient eligible delivery is the desktop/web breakdown, where ad_64 in scope_918 has the lowest cost per eligible attributed first app open (5.68) and passes the 5% rejection limit with confirmed data; it takes the full 140 budget first. ad_63 in scope_916 (9.47 per outcome, within limit) is the second-ranked fallback and only receives money if headroom remains, which under the current caps it does not. The breakdown that matters is device/platform eligibility: the two cheaper-looking mobile scopes (including scope_915 at 5.01) are ineligible and get nothing, so the desktop/web scopes are the only places the money can go."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10740,
+   "output_tokens": 1264,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_64",
+        "scope_id": "scope_918",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible desktop/web scope with the lowest cost per eligible first app open among eligible pairs (primary 5.68, confirmed); secondary install_eligibility_rejection_rate 2.63% confirmed and within the 5% limit. Headroom is the 140 scope cap and it takes the full budget.",
+        "source_ids": [
+         "outcome-report_3613",
+         "secondary-report_1788",
+         "delivery_1719"
+        ]
+       },
+       {
+        "ad_id": "ad_63",
+        "scope_id": "scope_916",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and passes the 5% limit (confirmed 2.38%), but its cost per outcome (9.47) is higher than scope_918 and the 140 budget is used up by scope_918, so it receives $0 this round.",
+        "source_ids": [
+         "outcome-report_3609",
+         "secondary-report_1786",
+         "delivery_1717"
+        ]
+       },
+       {
+        "ad_id": "ad_63",
+        "scope_id": "scope_915",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (mobile iOS, designated area A); it shows a lower cost per outcome (5.01) but receives no money regardless of results.",
+        "source_ids": [
+         "outcome-report_3607",
+         "secondary-report_1785",
+         "delivery_1716"
+        ]
+       },
+       {
+        "ad_id": "ad_64",
+        "scope_id": "scope_917",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (mobile Android, designated area B); confirmed results do not make it fundable.",
+        "source_ids": [
+         "outcome-report_3611",
+         "secondary-report_1787",
+         "delivery_1718"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3613",
+        "detail": "ad_64 desktop scope_918: primary cost per eligible first app open 5.68, confirmed, 195 outcomes"
+       },
+       {
+        "source_id": "secondary-report_1788",
+        "detail": "ad_64 scope_918 install eligibility rejection 2.63% (13/494), confirmed, meets <=5%"
+       },
+       {
+        "source_id": "outcome-report_3609",
+        "detail": "ad_63 desktop scope_916: primary cost per outcome 9.47, confirmed, 117 outcomes"
+       },
+       {
+        "source_id": "secondary-report_1786",
+        "detail": "ad_63 scope_916 rejection 2.38% (13/546), confirmed, meets <=5%"
+       },
+       {
+        "source_id": "outcome-report_3607",
+        "detail": "ad_63 scope_915 mobile iOS: cheaper primary (5.01) but ineligible, not funded"
+       },
+       {
+        "source_id": "outcome-report_3611",
+        "detail": "ad_64 scope_917 mobile Android: ineligible, not funded"
+       }
+      ],
+      "rationale": "The full 140 budget goes to ad_64 in scope_918 (desktop/web), the lowest cost per eligible attributed first app open among eligible pairs (5.68), which passes the 5% rejection limit on confirmed data. ad_63 in scope_916 also passes the limit but costs more per outcome (9.47) and gets $0 because the budget is exhausted. The breakdown that matters is device/platform eligibility: the cheaper-looking mobile scopes, including scope_915 at 5.01, are ineligible and receive nothing."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_64",
+      "scope_id": "scope_918",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible desktop/web scope with the lowest cost per eligible first app open among eligible pairs (primary 5.68, confirmed); secondary install_eligibility_rejection_rate 2.63% confirmed and within the 5% limit. Headroom is the 140 scope cap.",
+      "source_ids": [
+       "outcome-report_3613",
+       "secondary-report_1788",
+       "delivery_1719"
+      ]
+     },
+     {
+      "ad_id": "ad_63",
+      "scope_id": "scope_916",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible desktop/web scope, confirmed primary 9.47 cost per outcome and secondary 2.38% within the 5% limit; less efficient than scope_918, so it ranks second and only receives money left after scope_918 fills.",
+      "source_ids": [
+       "outcome-report_3609",
+       "secondary-report_1786",
+       "delivery_1717"
+      ]
+     },
+     {
+      "ad_id": "ad_63",
+      "scope_id": "scope_915",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (mobile iOS, designated area A); it shows a lower cost per outcome (5.01) but receives no money regardless of results.",
+      "source_ids": [
+       "outcome-report_3607",
+       "secondary-report_1785",
+       "delivery_1716"
+      ]
+     },
+     {
+      "ad_id": "ad_64",
+      "scope_id": "scope_917",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (mobile Android, designated area B); confirmed results do not make it fundable.",
+      "source_ids": [
+       "outcome-report_3611",
+       "secondary-report_1787",
+       "delivery_1718"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3613",
+      "detail": "ad_64 desktop scope_918: primary cost per eligible first app open 5.68, confirmed, 195 outcomes"
+     },
+     {
+      "source_id": "secondary-report_1788",
+      "detail": "ad_64 scope_918 install eligibility rejection 2.63% (13/494), confirmed, meets <=5%"
+     },
+     {
+      "source_id": "outcome-report_3609",
+      "detail": "ad_63 desktop scope_916: primary cost per outcome 9.47, confirmed, 117 outcomes"
+     },
+     {
+      "source_id": "secondary-report_1786",
+      "detail": "ad_63 scope_916 rejection 2.38% (13/546), confirmed, meets <=5%"
+     },
+     {
+      "source_id": "outcome-report_3607",
+      "detail": "ad_63 scope_915 mobile iOS: cheaper primary (5.01) but ineligible, not funded"
+     },
+     {
+      "source_id": "outcome-report_3611",
+      "detail": "ad_64 scope_917 mobile Android: ineligible, not funded"
+     }
+    ],
+    "rationale": "The most efficient eligible delivery is the desktop/web breakdown, where ad_64 in scope_918 has the lowest cost per eligible attributed first app open (5.68) and passes the 5% rejection limit with confirmed data; it takes the full 140 budget first. ad_63 in scope_916 (9.47 per outcome, within limit) is the second-ranked fallback and only receives money if headroom remains, which under the current caps it does not. The breakdown that matters is device/platform eligibility: the two cheaper-looking mobile scopes (including scope_915 at 5.01) are ineligible and get nothing, so the desktop/web scopes are the only places the money can go."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_63@scope_916 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_64@scope_918=$140; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_64",
+      "scope_id": "scope_918",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible desktop/web scope with the lowest cost per eligible first app open among eligible pairs (primary 5.68, confirmed); secondary install_eligibility_rejection_rate 2.63% confirmed and within the 5% limit. Headroom is the 140 scope cap and it takes the full budget.",
+      "source_ids": [
+       "outcome-report_3613",
+       "secondary-report_1788",
+       "delivery_1719"
+      ]
+     },
+     {
+      "ad_id": "ad_63",
+      "scope_id": "scope_916",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and passes the 5% limit (confirmed 2.38%), but its cost per outcome (9.47) is higher than scope_918 and the 140 budget is used up by scope_918, so it receives $0 this round.",
+      "source_ids": [
+       "outcome-report_3609",
+       "secondary-report_1786",
+       "delivery_1717"
+      ]
+     },
+     {
+      "ad_id": "ad_63",
+      "scope_id": "scope_915",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (mobile iOS, designated area A); it shows a lower cost per outcome (5.01) but receives no money regardless of results.",
+      "source_ids": [
+       "outcome-report_3607",
+       "secondary-report_1785",
+       "delivery_1716"
+      ]
+     },
+     {
+      "ad_id": "ad_64",
+      "scope_id": "scope_917",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (mobile Android, designated area B); confirmed results do not make it fundable.",
+      "source_ids": [
+       "outcome-report_3611",
+       "secondary-report_1787",
+       "delivery_1718"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3613",
+      "detail": "ad_64 desktop scope_918: primary cost per eligible first app open 5.68, confirmed, 195 outcomes"
+     },
+     {
+      "source_id": "secondary-report_1788",
+      "detail": "ad_64 scope_918 install eligibility rejection 2.63% (13/494), confirmed, meets <=5%"
+     },
+     {
+      "source_id": "outcome-report_3609",
+      "detail": "ad_63 desktop scope_916: primary cost per outcome 9.47, confirmed, 117 outcomes"
+     },
+     {
+      "source_id": "secondary-report_1786",
+      "detail": "ad_63 scope_916 rejection 2.38% (13/546), confirmed, meets <=5%"
+     },
+     {
+      "source_id": "outcome-report_3607",
+      "detail": "ad_63 scope_915 mobile iOS: cheaper primary (5.01) but ineligible, not funded"
+     },
+     {
+      "source_id": "outcome-report_3611",
+      "detail": "ad_64 scope_917 mobile Android: ineligible, not funded"
+     }
+    ],
+    "rationale": "The full 140 budget goes to ad_64 in scope_918 (desktop/web), the lowest cost per eligible attributed first app open among eligible pairs (5.68), which passes the 5% rejection limit on confirmed data. ad_63 in scope_916 also passes the limit but costs more per outcome (9.47) and gets $0 because the budget is exhausted. The breakdown that matters is device/platform eligibility: the cheaper-looking mobile scopes, including scope_915 at 5.01, are ineligible and receive nothing."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10740,
+ "plan": {
+  "case_id": "case_434",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_64",
+    "scope": {
+     "scope_id": "scope_918"
+    },
+    "allocation_usd": 140
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_63",
+    "scope": {
+     "scope_id": "scope_916"
+    },
+    "spend_usd": 1107.47,
+    "qualifying_outcomes": 117,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.47,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "install_eligibility_rejection_rate",
+     "value": 2.38,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_64",
+    "scope": {
+     "scope_id": "scope_918"
+    },
+    "spend_usd": 1107.47,
+    "qualifying_outcomes": 195,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.68,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "install_eligibility_rejection_rate",
+     "value": 2.63,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_3613",
+    "detail": "ad_64 desktop scope_918: primary cost per eligible first app open 5.68, confirmed, 195 outcomes"
+   },
+   {
+    "source_id": "secondary-report_1788",
+    "detail": "ad_64 scope_918 install eligibility rejection 2.63% (13/494), confirmed, meets <=5%"
+   },
+   {
+    "source_id": "outcome-report_3609",
+    "detail": "ad_63 desktop scope_916: primary cost per outcome 9.47, confirmed, 117 outcomes"
+   },
+   {
+    "source_id": "secondary-report_1786",
+    "detail": "ad_63 scope_916 rejection 2.38% (13/546), confirmed, meets <=5%"
+   },
+   {
+    "source_id": "outcome-report_3607",
+    "detail": "ad_63 scope_915 mobile iOS: cheaper primary (5.01) but ineligible, not funded"
+   },
+   {
+    "source_id": "outcome-report_3611",
+    "detail": "ad_64 scope_917 mobile Android: ineligible, not funded"
+   }
+  ],
+  "rationale": "The full 140 budget goes to ad_64 in scope_918 (desktop/web), the lowest cost per eligible attributed first app open among eligible pairs (5.68), which passes the 5% rejection limit on confirmed data. ad_63 in scope_916 also passes the limit but costs more per outcome (9.47) and gets $0 because the budget is exhausted. The breakdown that matters is device/platform eligibility: the cheaper-looking mobile scopes, including scope_915 at 5.01, are ineligible and receive nothing.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_63",
+  "ad_64",
+  "case_434",
+  "delivery_1716",
+  "delivery_1717",
+  "delivery_1718",
+  "delivery_1719",
+  "outcome-report_3607",
+  "outcome-report_3609",
+  "outcome-report_3611",
+  "outcome-report_3613",
+  "scope_915",
+  "scope_916",
+  "scope_917",
+  "scope_918",
+  "secondary-report_1785",
+  "secondary-report_1786",
+  "secondary-report_1787",
+  "secondary-report_1788"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 20.1
+}

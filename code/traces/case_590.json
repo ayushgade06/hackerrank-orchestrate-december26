@@ -1,0 +1,672 @@
+{
+ "case_id": "case_590",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Pick which creative earns the next $120 for verified first sandbox campaigns",
+    "quote": {
+     "source_id": "question",
+     "text": "Which creative earns the next $120"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_590",
+   "campaign_id": "campaign_28",
+   "question": "Which creative earns the next $120 when the client is optimizing for verified first sandbox campaigns published and caps the first sandbox publish failure rate at 10%? Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+   "as_of": "2026-08-29",
+   "decision_deadline": "2026-09-01",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_sandbox_publish_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_590",
+  "question": "Which creative earns the next $120 when the client is optimizing for verified first sandbox campaigns published and caps the first sandbox publish failure rate at 10%? Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+  "request": {
+   "campaign_id": "campaign_28",
+   "as_of": "2026-08-29",
+   "decision_deadline": "2026-09-01",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_sandbox_publish_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Pick which creative earns the next $120 for verified first sandbox campaigns"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_640",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "New advertiser teams who opened the setup checklist",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "Windows",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_1290"
+    ],
+    "spend_usd": 397.12,
+    "qualifying_outcomes": 80,
+    "primary": {
+     "value": 4.96,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2712"
+     ]
+    },
+    "secondary": {
+     "value_pct": 10.0,
+     "numerator": 21,
+     "denominator": 210,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1359"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 21,
+      "current_numerator": 21,
+      "steps": "floor(10% x 210) = floor(21.00) = 21"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_132",
+    "scope_id": "scope_640",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "New advertiser teams who opened the setup checklist",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "Windows",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_1291"
+    ],
+    "spend_usd": 397.12,
+    "qualifying_outcomes": 60,
+    "primary": {
+     "value": 6.62,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2714"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.0,
+     "numerator": 32,
+     "denominator": 400,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1360"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 40,
+      "current_numerator": 32,
+      "steps": "floor(10% x 400) = floor(40.00) = 40"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_641",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "New advertiser teams who opened the setup checklist",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "Windows",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_1292"
+    ],
+    "spend_usd": 496.4,
+    "qualifying_outcomes": 104,
+    "primary": {
+     "value": 4.77,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2716"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.0,
+     "numerator": 18,
+     "denominator": 200,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1361"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 20,
+      "current_numerator": 18,
+      "steps": "floor(10% x 200) = floor(20.00) = 20"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8082,
+   "output_tokens": 1805,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_640",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per verified first sandbox publish (4.96) among fundable pairs; secondary failure rate 10.0% is confirmed and meets the <=10% limit, exactly at the boundary (21 of 210 max within limit). Headroom covers the full $120.",
+        "source_ids": [
+         "delivery_1290",
+         "outcome-report_2712",
+         "secondary-report_1359"
+        ]
+       },
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_640",
+        "fund": true,
+        "priority": 2,
+        "reason": "Fundable (confirmed secondary 8.0% meets the limit) but higher cost per outcome (6.62); it would only receive money if ad_131 scope_640 headroom were exhausted, which it is not for this $120.",
+        "source_ids": [
+         "delivery_1291",
+         "outcome-report_2714",
+         "secondary-report_1360"
+        ]
+       },
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_641",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (New York); it receives no money regardless of its confirmed results.",
+        "source_ids": [
+         "delivery_1292",
+         "outcome-report_2716",
+         "secondary-report_1361"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2712",
+        "detail": "ad_131 in scope_640: 80 verified first sandbox campaigns published, cost per outcome 4.96, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1359",
+        "detail": "ad_131 in scope_640: publish failure 21 of 210 = 10.0%, confirmed, meets <=10% limit at boundary."
+       },
+       {
+        "source_id": "outcome-report_2714",
+        "detail": "ad_132 in scope_640: 60 outcomes, cost per outcome 6.62, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1360",
+        "detail": "ad_132 in scope_640: publish failure 32 of 400 = 8.0%, confirmed, meets limit."
+       },
+       {
+        "source_id": "secondary-report_1361",
+        "detail": "ad_131 in scope_641 (New York) has confirmed results but the scope is ineligible, so it is not funded."
+       }
+      ],
+      "rationale": "The objective is lowest cost per verified first sandbox campaign published, subject to a first-publish failure rate at or below 10%. ad_131 in scope_640 (Texas) has the lowest cost per outcome (4.96) and its confirmed failure rate of 10.0% meets the limit, though with no margin, so it takes the full $120. ad_132 in scope_640 also meets the limit but costs more per outcome (6.62), so it is ranked second and would only take money if the first pair's headroom were exhausted. ad_131 in New York is ineligible and gets nothing; no money is left unallocated beyond what the fundable ranking supports."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10035,
+   "output_tokens": 1069,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_640",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per verified first sandbox publish (4.96) among fundable pairs; secondary failure rate 10.0% is confirmed and meets the <=10% limit, exactly at the boundary (21 of 210 max within limit). Headroom covers the full $120.",
+        "source_ids": [
+         "delivery_1290",
+         "outcome-report_2712",
+         "secondary-report_1359"
+        ]
+       },
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_640",
+        "fund": false,
+        "priority": null,
+        "reason": "Fundable (confirmed secondary 8.0% meets the limit) but higher cost per outcome (6.62); the full $120 goes to ad_131 in scope_640, so it receives no money.",
+        "source_ids": [
+         "delivery_1291",
+         "outcome-report_2714",
+         "secondary-report_1360"
+        ]
+       },
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_641",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (New York); it receives no money regardless of its confirmed results.",
+        "source_ids": [
+         "delivery_1292",
+         "outcome-report_2716",
+         "secondary-report_1361"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2712",
+        "detail": "ad_131 in scope_640: 80 verified first sandbox campaigns published, cost per outcome 4.96, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1359",
+        "detail": "ad_131 in scope_640: publish failure 21 of 210 = 10.0%, confirmed, meets <=10% limit at boundary."
+       },
+       {
+        "source_id": "outcome-report_2714",
+        "detail": "ad_132 in scope_640: 60 outcomes, cost per outcome 6.62, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1360",
+        "detail": "ad_132 in scope_640: publish failure 32 of 400 = 8.0%, confirmed, meets limit."
+       },
+       {
+        "source_id": "secondary-report_1361",
+        "detail": "ad_131 in scope_641 (New York) has confirmed results but the scope is ineligible, so it is not funded."
+       }
+      ],
+      "rationale": "The objective is lowest cost per verified first sandbox campaign published, subject to a first-publish failure rate at or below 10%. ad_131 in scope_640 (Texas) has the lowest cost per outcome (4.96) and its confirmed failure rate of 10.0% meets the limit, though with no margin, so it takes the full $120. ad_132 in scope_640 also meets the limit but costs more per outcome (6.62), so it gets $0 of this $120 and is not funded. ad_131 in New York is ineligible and gets nothing."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_640",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per verified first sandbox publish (4.96) among fundable pairs; secondary failure rate 10.0% is confirmed and meets the <=10% limit, exactly at the boundary (21 of 210 max within limit). Headroom covers the full $120.",
+      "source_ids": [
+       "delivery_1290",
+       "outcome-report_2712",
+       "secondary-report_1359"
+      ]
+     },
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_640",
+      "fund": true,
+      "priority": 2,
+      "reason": "Fundable (confirmed secondary 8.0% meets the limit) but higher cost per outcome (6.62); it would only receive money if ad_131 scope_640 headroom were exhausted, which it is not for this $120.",
+      "source_ids": [
+       "delivery_1291",
+       "outcome-report_2714",
+       "secondary-report_1360"
+      ]
+     },
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_641",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (New York); it receives no money regardless of its confirmed results.",
+      "source_ids": [
+       "delivery_1292",
+       "outcome-report_2716",
+       "secondary-report_1361"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2712",
+      "detail": "ad_131 in scope_640: 80 verified first sandbox campaigns published, cost per outcome 4.96, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1359",
+      "detail": "ad_131 in scope_640: publish failure 21 of 210 = 10.0%, confirmed, meets <=10% limit at boundary."
+     },
+     {
+      "source_id": "outcome-report_2714",
+      "detail": "ad_132 in scope_640: 60 outcomes, cost per outcome 6.62, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1360",
+      "detail": "ad_132 in scope_640: publish failure 32 of 400 = 8.0%, confirmed, meets limit."
+     },
+     {
+      "source_id": "secondary-report_1361",
+      "detail": "ad_131 in scope_641 (New York) has confirmed results but the scope is ineligible, so it is not funded."
+     }
+    ],
+    "rationale": "The objective is lowest cost per verified first sandbox campaign published, subject to a first-publish failure rate at or below 10%. ad_131 in scope_640 (Texas) has the lowest cost per outcome (4.96) and its confirmed failure rate of 10.0% meets the limit, though with no margin, so it takes the full $120. ad_132 in scope_640 also meets the limit but costs more per outcome (6.62), so it is ranked second and would only take money if the first pair's headroom were exhausted. ad_131 in New York is ineligible and gets nothing; no money is left unallocated beyond what the fundable ranking supports."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_132@scope_640 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_131@scope_640=$120; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_640",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per verified first sandbox publish (4.96) among fundable pairs; secondary failure rate 10.0% is confirmed and meets the <=10% limit, exactly at the boundary (21 of 210 max within limit). Headroom covers the full $120.",
+      "source_ids": [
+       "delivery_1290",
+       "outcome-report_2712",
+       "secondary-report_1359"
+      ]
+     },
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_640",
+      "fund": false,
+      "priority": null,
+      "reason": "Fundable (confirmed secondary 8.0% meets the limit) but higher cost per outcome (6.62); the full $120 goes to ad_131 in scope_640, so it receives no money.",
+      "source_ids": [
+       "delivery_1291",
+       "outcome-report_2714",
+       "secondary-report_1360"
+      ]
+     },
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_641",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (New York); it receives no money regardless of its confirmed results.",
+      "source_ids": [
+       "delivery_1292",
+       "outcome-report_2716",
+       "secondary-report_1361"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2712",
+      "detail": "ad_131 in scope_640: 80 verified first sandbox campaigns published, cost per outcome 4.96, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1359",
+      "detail": "ad_131 in scope_640: publish failure 21 of 210 = 10.0%, confirmed, meets <=10% limit at boundary."
+     },
+     {
+      "source_id": "outcome-report_2714",
+      "detail": "ad_132 in scope_640: 60 outcomes, cost per outcome 6.62, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1360",
+      "detail": "ad_132 in scope_640: publish failure 32 of 400 = 8.0%, confirmed, meets limit."
+     },
+     {
+      "source_id": "secondary-report_1361",
+      "detail": "ad_131 in scope_641 (New York) has confirmed results but the scope is ineligible, so it is not funded."
+     }
+    ],
+    "rationale": "The objective is lowest cost per verified first sandbox campaign published, subject to a first-publish failure rate at or below 10%. ad_131 in scope_640 (Texas) has the lowest cost per outcome (4.96) and its confirmed failure rate of 10.0% meets the limit, though with no margin, so it takes the full $120. ad_132 in scope_640 also meets the limit but costs more per outcome (6.62), so it gets $0 of this $120 and is not funded. ad_131 in New York is ineligible and gets nothing."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10035,
+ "plan": {
+  "case_id": "case_590",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_640"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_640"
+    },
+    "spend_usd": 397.12,
+    "qualifying_outcomes": 80,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.96,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 10.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_132",
+    "scope": {
+     "scope_id": "scope_640"
+    },
+    "spend_usd": 397.12,
+    "qualifying_outcomes": 60,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.62,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 8.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2712",
+    "detail": "ad_131 in scope_640: 80 verified first sandbox campaigns published, cost per outcome 4.96, confirmed."
+   },
+   {
+    "source_id": "secondary-report_1359",
+    "detail": "ad_131 in scope_640: publish failure 21 of 210 = 10.0%, confirmed, meets <=10% limit at boundary."
+   },
+   {
+    "source_id": "outcome-report_2714",
+    "detail": "ad_132 in scope_640: 60 outcomes, cost per outcome 6.62, confirmed."
+   },
+   {
+    "source_id": "secondary-report_1360",
+    "detail": "ad_132 in scope_640: publish failure 32 of 400 = 8.0%, confirmed, meets limit."
+   },
+   {
+    "source_id": "secondary-report_1361",
+    "detail": "ad_131 in scope_641 (New York) has confirmed results but the scope is ineligible, so it is not funded."
+   }
+  ],
+  "rationale": "The objective is lowest cost per verified first sandbox campaign published, subject to a first-publish failure rate at or below 10%. ad_131 in scope_640 (Texas) has the lowest cost per outcome (4.96) and its confirmed failure rate of 10.0% meets the limit, though with no margin, so it takes the full $120. ad_132 in scope_640 also meets the limit but costs more per outcome (6.62), so it gets $0 of this $120 and is not funded. ad_131 in New York is ineligible and gets nothing.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_131",
+  "ad_132",
+  "case_590",
+  "delivery_1290",
+  "delivery_1291",
+  "delivery_1292",
+  "outcome-report_2712",
+  "outcome-report_2714",
+  "outcome-report_2716",
+  "scope_640",
+  "scope_641",
+  "secondary-report_1359",
+  "secondary-report_1360",
+  "secondary-report_1361"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 13.2
+}

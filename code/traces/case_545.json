@@ -1,0 +1,439 @@
+{
+ "case_id": "case_545",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Plan how to commit the last $130 today for fulfilled first app orders",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $130 today?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+  "min_confirmed_outcomes_unproven": 9,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_545",
+   "campaign_id": "campaign_21",
+   "question": "Can we commit the last $130 today? The client needs fulfilled first app orders and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+   "as_of": "2026-10-14",
+   "decision_deadline": "2026-10-18",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_first_app_order_from_new_install",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_545",
+  "question": "Can we commit the last $130 today? The client needs fulfilled first app orders and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+  "request": {
+   "campaign_id": "campaign_21",
+   "as_of": "2026-10-14",
+   "decision_deadline": "2026-10-18",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_first_app_order_from_new_install",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Plan how to commit the last $130 today for fulfilled first app orders"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 9,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_97",
+    "scope_id": "scope_608",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Colorado",
+     "audience": "Early-access subscribers with no PUMA app purchase",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_1240"
+    ],
+    "spend_usd": 118.68,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "pending",
+     "source_ids": [
+      "outcome-report_2601"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.25,
+     "numerator": 5,
+     "denominator": 69,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1309"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 6,
+      "current_numerator": 5,
+      "steps": "floor(10% x 69) = floor(6.90) = 6"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 130.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "primary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_98",
+    "scope_id": "scope_608",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Colorado",
+     "audience": "Early-access subscribers with no PUMA app purchase",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_1241"
+    ],
+    "spend_usd": 118.68,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "value": 10.79,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2600"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.95,
+     "numerator": 7,
+     "denominator": 88,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1310"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 8,
+      "current_numerator": 7,
+      "steps": "floor(10% x 88) = floor(8.80) = 8"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 65.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": 65.0,
+     "ad_limit_id": "ad-limit_119",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7634,
+   "output_tokens": 1543,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_98",
+        "scope_id": "scope_608",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only pair with a confirmed primary (11 qualifying outcomes, at or above the 9 minimum) and a confirmed 7-day uninstall rate of 7.95%, within the 10% limit. Headroom is limited to $65 by ad-limit_119.",
+        "source_ids": [
+         "outcome-report_2600",
+         "secondary-report_1310",
+         "ad-limit_119"
+        ]
+       },
+       {
+        "ad_id": "ad_97",
+        "scope_id": "scope_608",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary outcome is still pending (outcome-report_2601) with no qualifying outcomes confirmed, so it cannot meet the 9-outcome minimum for an unproven option. Its secondary is confirmed at 7.25%, but that does not make it fundable.",
+        "source_ids": [
+         "outcome-report_2601",
+         "secondary-report_1309"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2600",
+        "detail": "ad_98 in scope_608: 11 confirmed qualifying outcomes, primary cost-per-outcome basis confirmed."
+       },
+       {
+        "source_id": "secondary-report_1310",
+        "detail": "ad_98 seven-day uninstall rate 7.95% (7 of 88), confirmed and within the 10% limit."
+       },
+       {
+        "source_id": "ad-limit_119",
+        "detail": "Ad-level limit of $65 on ad_98 is the binding constraint on its headroom."
+       },
+       {
+        "source_id": "outcome-report_2601",
+        "detail": "ad_97 primary still pending; not fundable until it settles."
+       },
+       {
+        "source_id": "secondary-report_1309",
+        "detail": "ad_97 seven-day uninstall rate 7.25% (5 of 69), confirmed and within limit, but primary unproven."
+       }
+      ],
+      "rationale": "The full $130 cannot be committed today on the evidence settled by 2026-10-14. Only ad_98 in scope_608 qualifies: its primary is confirmed with 11 outcomes and its uninstall rate is within the 10% limit, so it is funded up to its $65 ad limit. ad_97 is held because its primary is still pending and it has no confirmed outcomes, and no settlement date is given. The remaining $65 stays unallocated rather than funding an unproven option, and can be reconsidered once ad_97's primary outcome is reported."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_98",
+      "scope_id": "scope_608",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only pair with a confirmed primary (11 qualifying outcomes, at or above the 9 minimum) and a confirmed 7-day uninstall rate of 7.95%, within the 10% limit. Headroom is limited to $65 by ad-limit_119.",
+      "source_ids": [
+       "outcome-report_2600",
+       "secondary-report_1310",
+       "ad-limit_119"
+      ]
+     },
+     {
+      "ad_id": "ad_97",
+      "scope_id": "scope_608",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary outcome is still pending (outcome-report_2601) with no qualifying outcomes confirmed, so it cannot meet the 9-outcome minimum for an unproven option. Its secondary is confirmed at 7.25%, but that does not make it fundable.",
+      "source_ids": [
+       "outcome-report_2601",
+       "secondary-report_1309"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2600",
+      "detail": "ad_98 in scope_608: 11 confirmed qualifying outcomes, primary cost-per-outcome basis confirmed."
+     },
+     {
+      "source_id": "secondary-report_1310",
+      "detail": "ad_98 seven-day uninstall rate 7.95% (7 of 88), confirmed and within the 10% limit."
+     },
+     {
+      "source_id": "ad-limit_119",
+      "detail": "Ad-level limit of $65 on ad_98 is the binding constraint on its headroom."
+     },
+     {
+      "source_id": "outcome-report_2601",
+      "detail": "ad_97 primary still pending; not fundable until it settles."
+     },
+     {
+      "source_id": "secondary-report_1309",
+      "detail": "ad_97 seven-day uninstall rate 7.25% (5 of 69), confirmed and within limit, but primary unproven."
+     }
+    ],
+    "rationale": "The full $130 cannot be committed today on the evidence settled by 2026-10-14. Only ad_98 in scope_608 qualifies: its primary is confirmed with 11 outcomes and its uninstall rate is within the 10% limit, so it is funded up to its $65 ad limit. ad_97 is held because its primary is still pending and it has no confirmed outcomes, and no settlement date is given. The remaining $65 stays unallocated rather than funding an unproven option, and can be reconsidered once ad_97's primary outcome is reported."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 7634,
+ "plan": {
+  "case_id": "case_545",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_608"
+    },
+    "allocation_usd": 65
+   }
+  ],
+  "unallocated_budget_usd": 65.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_97",
+    "scope": {
+     "scope_id": "scope_608"
+    },
+    "spend_usd": 118.68,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.25,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_608"
+    },
+    "spend_usd": 118.68,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 10.79,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.95,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2600",
+    "detail": "ad_98 in scope_608: 11 confirmed qualifying outcomes, primary cost-per-outcome basis confirmed."
+   },
+   {
+    "source_id": "secondary-report_1310",
+    "detail": "ad_98 seven-day uninstall rate 7.95% (7 of 88), confirmed and within the 10% limit."
+   },
+   {
+    "source_id": "ad-limit_119",
+    "detail": "Ad-level limit of $65 on ad_98 is the binding constraint on its headroom."
+   },
+   {
+    "source_id": "outcome-report_2601",
+    "detail": "ad_97 primary still pending; not fundable until it settles."
+   },
+   {
+    "source_id": "secondary-report_1309",
+    "detail": "ad_97 seven-day uninstall rate 7.25% (5 of 69), confirmed and within limit, but primary unproven."
+   }
+  ],
+  "rationale": "The full $130 cannot be committed today on the evidence settled by 2026-10-14. Only ad_98 in scope_608 qualifies: its primary is confirmed with 11 outcomes and its uninstall rate is within the 10% limit, so it is funded up to its $65 ad limit. ad_97 is held because its primary is still pending and it has no confirmed outcomes, and no settlement date is given. The remaining $65 stays unallocated rather than funding an unproven option, and can be reconsidered once ad_97's primary outcome is reported.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_119",
+  "ad_97",
+  "ad_98",
+  "case_545",
+  "delivery_1240",
+  "delivery_1241",
+  "outcome-report_2600",
+  "outcome-report_2601",
+  "scope_608",
+  "secondary-report_1309",
+  "secondary-report_1310"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 16.2
+}

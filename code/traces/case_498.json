@@ -1,0 +1,455 @@
+{
+ "case_id": "case_498",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide how to commit the last $145 to fulfilled featured multipack orders",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $145 today?"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Produce a plan for fulfilled featured multipack orders before the booking deadline",
+    "quote": {
+     "source_id": "question",
+     "text": "wants a plan before the booking deadline"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count each paid order for the featured multipack once it is fulfilled.",
+  "min_confirmed_outcomes_unproven": 11,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_498",
+   "campaign_id": "campaign_15",
+   "question": "Can we commit the last $145 today? The client needs fulfilled featured multipack orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count each paid order for the featured multipack once it is fulfilled.",
+   "as_of": "2026-12-16",
+   "decision_deadline": "2026-12-19",
+   "budget_usd": 145.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_featured_multipack_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "stock_related_cancellation_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_498",
+  "question": "Can we commit the last $145 today? The client needs fulfilled featured multipack orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count each paid order for the featured multipack once it is fulfilled.",
+  "request": {
+   "campaign_id": "campaign_15",
+   "as_of": "2026-12-16",
+   "decision_deadline": "2026-12-19",
+   "budget_usd": 145.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_featured_multipack_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "stock_related_cancellation_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide how to commit the last $145 to fulfilled featured multipack orders"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Produce a plan for fulfilled featured multipack orders before the booking deadline"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 11,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_67",
+    "scope_id": "scope_583",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "Holiday hosts checking Red Bull multipack availability",
+     "platform": "Facebook",
+     "channel": "facebook_stories",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_1201"
+    ],
+    "spend_usd": 111.76,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "pending",
+     "source_ids": [
+      "outcome-report_2514"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.25,
+     "numerator": 5,
+     "denominator": 80,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1270"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 6,
+      "current_numerator": 5,
+      "steps": "floor(8% x 80) = floor(6.40) = 6"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 145.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 145.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "primary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_68",
+    "scope_id": "scope_583",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "Holiday hosts checking Red Bull multipack availability",
+     "platform": "Facebook",
+     "channel": "facebook_stories",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_1202"
+    ],
+    "spend_usd": 111.76,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "value": 8.6,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2513"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.41,
+     "numerator": 4,
+     "denominator": 74,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1271"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 5,
+      "current_numerator": 4,
+      "steps": "floor(8% x 74) = floor(5.92) = 5"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 72.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 145.0,
+     "ad_limit_usd": 72.0,
+     "ad_limit_id": "ad-limit_115",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7683,
+   "output_tokens": 1425,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_68",
+        "scope_id": "scope_583",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only pair that qualifies: 13 confirmed outcomes (meets the 11 minimum), confirmed primary value 8.6 for cost per outcome, and secondary stock-related cancellation at 5.41% (4 of 74) confirmed at or below the 8% limit. Funded up to its ad-limit headroom.",
+        "source_ids": [
+         "delivery_1202",
+         "outcome-report_2513",
+         "secondary-report_1271",
+         "ad-limit_115"
+        ]
+       },
+       {
+        "ad_id": "ad_67",
+        "scope_id": "scope_583",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary metric is pending with no qualifying outcomes reported, so it cannot be funded as an unproven option (blocker: primary_unavailable), even though its secondary (6.25%) is confirmed within the limit.",
+        "source_ids": [
+         "delivery_1201",
+         "outcome-report_2514",
+         "secondary-report_1270"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2513",
+        "detail": "ad_68 scope_583: 13 confirmed qualifying outcomes, primary value 8.6, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1271",
+        "detail": "ad_68 scope_583: stock-related cancellation 4 of 74 = 5.41%, confirmed, meets <=8% limit."
+       },
+       {
+        "source_id": "ad-limit_115",
+        "detail": "Ad limit of $72 on ad_68 is the binding cap for scope_583."
+       },
+       {
+        "source_id": "outcome-report_2514",
+        "detail": "ad_67 scope_583: primary pending, no qualifying outcomes yet."
+       },
+       {
+        "source_id": "secondary-report_1270",
+        "detail": "ad_67 scope_583: 5 of 80 = 6.25%, confirmed, but primary unavailable so not fundable."
+       }
+      ],
+      "rationale": "Only ad_68 in scope_583 qualifies today: it has 13 confirmed outcomes (above the 11 minimum), a confirmed cost per outcome, and a confirmed cancellation rate of 5.41% within the 8% limit. It is funded up to its $72 ad limit, the binding cap. ad_67 is not funded because its primary metric is still pending with no qualifying outcomes, despite a passing secondary. The remaining $73 of the $145 stays unallocated rather than being pushed into an unproven pair; the client can revisit it once ad_67's primary settles."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_68",
+      "scope_id": "scope_583",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only pair that qualifies: 13 confirmed outcomes (meets the 11 minimum), confirmed primary value 8.6 for cost per outcome, and secondary stock-related cancellation at 5.41% (4 of 74) confirmed at or below the 8% limit. Funded up to its ad-limit headroom.",
+      "source_ids": [
+       "delivery_1202",
+       "outcome-report_2513",
+       "secondary-report_1271",
+       "ad-limit_115"
+      ]
+     },
+     {
+      "ad_id": "ad_67",
+      "scope_id": "scope_583",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary metric is pending with no qualifying outcomes reported, so it cannot be funded as an unproven option (blocker: primary_unavailable), even though its secondary (6.25%) is confirmed within the limit.",
+      "source_ids": [
+       "delivery_1201",
+       "outcome-report_2514",
+       "secondary-report_1270"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2513",
+      "detail": "ad_68 scope_583: 13 confirmed qualifying outcomes, primary value 8.6, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1271",
+      "detail": "ad_68 scope_583: stock-related cancellation 4 of 74 = 5.41%, confirmed, meets <=8% limit."
+     },
+     {
+      "source_id": "ad-limit_115",
+      "detail": "Ad limit of $72 on ad_68 is the binding cap for scope_583."
+     },
+     {
+      "source_id": "outcome-report_2514",
+      "detail": "ad_67 scope_583: primary pending, no qualifying outcomes yet."
+     },
+     {
+      "source_id": "secondary-report_1270",
+      "detail": "ad_67 scope_583: 5 of 80 = 6.25%, confirmed, but primary unavailable so not fundable."
+     }
+    ],
+    "rationale": "Only ad_68 in scope_583 qualifies today: it has 13 confirmed outcomes (above the 11 minimum), a confirmed cost per outcome, and a confirmed cancellation rate of 5.41% within the 8% limit. It is funded up to its $72 ad limit, the binding cap. ad_67 is not funded because its primary metric is still pending with no qualifying outcomes, despite a passing secondary. The remaining $73 of the $145 stays unallocated rather than being pushed into an unproven pair; the client can revisit it once ad_67's primary settles."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 7683,
+ "plan": {
+  "case_id": "case_498",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_68",
+    "scope": {
+     "scope_id": "scope_583"
+    },
+    "allocation_usd": 72
+   }
+  ],
+  "unallocated_budget_usd": 73.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_67",
+    "scope": {
+     "scope_id": "scope_583"
+    },
+    "spend_usd": 111.76,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "stock_related_cancellation_rate",
+     "value": 6.25,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_68",
+    "scope": {
+     "scope_id": "scope_583"
+    },
+    "spend_usd": 111.76,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.6,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "stock_related_cancellation_rate",
+     "value": 5.41,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2513",
+    "detail": "ad_68 scope_583: 13 confirmed qualifying outcomes, primary value 8.6, confirmed."
+   },
+   {
+    "source_id": "secondary-report_1271",
+    "detail": "ad_68 scope_583: stock-related cancellation 4 of 74 = 5.41%, confirmed, meets <=8% limit."
+   },
+   {
+    "source_id": "ad-limit_115",
+    "detail": "Ad limit of $72 on ad_68 is the binding cap for scope_583."
+   },
+   {
+    "source_id": "outcome-report_2514",
+    "detail": "ad_67 scope_583: primary pending, no qualifying outcomes yet."
+   },
+   {
+    "source_id": "secondary-report_1270",
+    "detail": "ad_67 scope_583: 5 of 80 = 6.25%, confirmed, but primary unavailable so not fundable."
+   }
+  ],
+  "rationale": "Only ad_68 in scope_583 qualifies today: it has 13 confirmed outcomes (above the 11 minimum), a confirmed cost per outcome, and a confirmed cancellation rate of 5.41% within the 8% limit. It is funded up to its $72 ad limit, the binding cap. ad_67 is not funded because its primary metric is still pending with no qualifying outcomes, despite a passing secondary. The remaining $73 of the $145 stays unallocated rather than being pushed into an unproven pair; the client can revisit it once ad_67's primary settles.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_115",
+  "ad_67",
+  "ad_68",
+  "case_498",
+  "delivery_1201",
+  "delivery_1202",
+  "outcome-report_2513",
+  "outcome-report_2514",
+  "scope_583",
+  "secondary-report_1270",
+  "secondary-report_1271"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 6.6
+}

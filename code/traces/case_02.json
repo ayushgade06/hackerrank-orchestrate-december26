@@ -1,0 +1,2782 @@
+{
+ "case_id": "case_02",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Put together the New York and Chicago allocation with the $171 on hand",
+    "quote": {
+     "source_id": "question",
+     "text": "Put together the New York and Chicago allocation with the $171 on hand"
+    }
+   },
+   {
+    "kind": "explain_blocker",
+    "detail": "Check whether the Chicago audience can be booked, since the city name alone gives the wrong answer",
+    "quote": {
+     "source_id": "question",
+     "text": "check whether that audience can be booked"
+    }
+   },
+   {
+    "kind": "funnel_vs_outcome",
+    "detail": "Show why the city name alone gives the wrong answer",
+    "quote": {
+     "source_id": "question",
+     "text": "show why the city name alone gives the wrong answer"
+    }
+   }
+  ],
+  "named_markets": [
+   "New York",
+   "Chicago"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_02",
+   "campaign_id": "campaign_01",
+   "question": "An IKEA reviewer copied the 30 Chicago kit requests into the approval sheet. Find the delivery those requests came from and check whether that audience can be booked. Put together the New York and Chicago allocation with the $171 on hand and show why the city name alone gives the wrong answer. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+   "as_of": "2026-01-17",
+   "decision_deadline": "2026-01-20",
+   "budget_usd": 171.0,
+   "objective": "cost_per_outcome",
+   "success_event": "confirmed_eligible_kit_request",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "kit_request_rejection_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_02",
+  "question": "An IKEA reviewer copied the 30 Chicago kit requests into the approval sheet. Find the delivery those requests came from and check whether that audience can be booked. Put together the New York and Chicago allocation with the $171 on hand and show why the city name alone gives the wrong answer. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+  "request": {
+   "campaign_id": "campaign_01",
+   "as_of": "2026-01-17",
+   "decision_deadline": "2026-01-20",
+   "budget_usd": 171.0,
+   "objective": "cost_per_outcome",
+   "success_event": "confirmed_eligible_kit_request",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "kit_request_rejection_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Put together the New York and Chicago allocation with the $171 on hand"
+    },
+    {
+     "kind": "explain_blocker",
+     "detail": "Check whether the Chicago audience can be booked, since the city name alone gives the wrong answer"
+    },
+    {
+     "kind": "funnel_vs_outcome",
+     "detail": "Show why the city name alone gives the wrong answer"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "New York",
+    "Chicago"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_01",
+    "scope_id": "scope_35",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "eligible dresser owners",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18–24"
+    },
+    "delivery_ids": [
+     "delivery_23"
+    ],
+    "spend_usd": 68.0,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "value": 3.24,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_46"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.55,
+     "numerator": 1,
+     "denominator": 22,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_26"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(8% x 22) = floor(1.76) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_02",
+    "scope_id": "scope_35",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "eligible dresser owners",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18–24"
+    },
+    "delivery_ids": [
+     "delivery_21"
+    ],
+    "spend_usd": 75.0,
+    "qualifying_outcomes": 27,
+    "primary": {
+     "value": 2.78,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_42"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.57,
+     "numerator": 1,
+     "denominator": 28,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_24"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(8% x 28) = floor(2.24) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_03",
+    "scope_id": "scope_35",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "eligible dresser owners",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18–24"
+    },
+    "delivery_ids": [
+     "delivery_20"
+    ],
+    "spend_usd": 63.0,
+    "qualifying_outcomes": 30,
+    "primary": {
+     "value": 2.1,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_40"
+     ]
+    },
+    "secondary": {
+     "value_pct": 18.92,
+     "numerator": 7,
+     "denominator": 37,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_23"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 7,
+      "steps": "floor(8% x 37) = floor(2.96) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_04",
+    "scope_id": "scope_35",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "eligible dresser owners",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18–24"
+    },
+    "delivery_ids": [
+     "delivery_24"
+    ],
+    "spend_usd": 59.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "value": 3.11,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_48"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.0,
+     "numerator": 1,
+     "denominator": 20,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_27"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(8% x 20) = floor(1.60) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_05",
+    "scope_id": "scope_35",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "eligible dresser owners",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18–24"
+    },
+    "delivery_ids": [
+     "delivery_22"
+    ],
+    "spend_usd": 68.0,
+    "qualifying_outcomes": 24,
+    "primary": {
+     "value": 2.83,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_44"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.0,
+     "numerator": 1,
+     "denominator": 25,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_25"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(8% x 25) = floor(2.00) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_01",
+    "scope_id": "scope_40",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "eligible dresser owners",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_18"
+    ],
+    "spend_usd": 62.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "value": 4.77,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_36"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.14,
+     "numerator": 1,
+     "denominator": 14,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_21"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(8% x 14) = floor(1.12) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 77.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 77.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_02",
+    "scope_id": "scope_40",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "eligible dresser owners",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_17"
+    ],
+    "spend_usd": 82.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "value": 5.12,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_34"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 17,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-01-18",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_19"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 77.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 77.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_03",
+    "scope_id": "scope_40",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "eligible dresser owners",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_19"
+    ],
+    "spend_usd": 58.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "value": 5.8,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_38"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.09,
+     "numerator": 1,
+     "denominator": 11,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_22"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 0,
+      "current_numerator": 1,
+      "steps": "floor(8% x 11) = floor(0.88) = 0"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 77.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 77.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_04",
+    "scope_id": "scope_40",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "eligible dresser owners",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_16"
+    ],
+    "spend_usd": 75.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "value": 3.95,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_32"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.0,
+     "numerator": 1,
+     "denominator": 20,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_18"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(8% x 20) = floor(1.60) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 77.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 77.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_05",
+    "scope_id": "scope_40",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "eligible dresser owners",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_15"
+    ],
+    "spend_usd": 72.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "value": 3.6,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_30"
+     ]
+    },
+    "secondary": {
+     "value_pct": 20.0,
+     "numerator": 5,
+     "denominator": 25,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_17"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 5,
+      "steps": "floor(8% x 25) = floor(2.00) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 77.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 77.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_01",
+    "scope_id": "scope_54",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York City",
+     "audience": "eligible dresser owners",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_09"
+    ],
+    "spend_usd": 79.0,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "value": 9.88,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_18"
+     ]
+    },
+    "secondary": {
+     "value_pct": 11.11,
+     "numerator": 1,
+     "denominator": 9,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_11"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 0,
+      "current_numerator": 1,
+      "steps": "floor(8% x 9) = floor(0.72) = 0"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 77.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 77.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_02",
+    "scope_id": "scope_54",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York City",
+     "audience": "eligible dresser owners",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_05"
+    ],
+    "spend_usd": 68.0,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "value": 3.24,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_10"
+     ]
+    },
+    "secondary": {
+     "value_pct": 19.23,
+     "numerator": 5,
+     "denominator": 26,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_06"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 5,
+      "steps": "floor(8% x 26) = floor(2.08) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 77.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 77.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_03",
+    "scope_id": "scope_54",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York City",
+     "audience": "eligible dresser owners",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_08"
+    ],
+    "spend_usd": 65.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "value": 5.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_16"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.14,
+     "numerator": 1,
+     "denominator": 14,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_10"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(8% x 14) = floor(1.12) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 77.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 77.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_04",
+    "scope_id": "scope_54",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York City",
+     "audience": "eligible dresser owners",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_07"
+    ],
+    "spend_usd": 82.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "value": 5.12,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_14"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 17,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-01-18",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_08"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 77.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 77.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_05",
+    "scope_id": "scope_54",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York City",
+     "audience": "eligible dresser owners",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_06"
+    ],
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "value": 2.74,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_12"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.0,
+     "numerator": 1,
+     "denominator": 20,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_07"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(8% x 20) = floor(1.60) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 77.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 77.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_01",
+    "scope_id": "scope_64",
+    "eligible": false,
+    "scope": {
+     "country": "SE",
+     "region": "Stockholm",
+     "audience": "apartment residents researching furniture installation",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "sv-SE",
+     "age_band": "25–44"
+    },
+    "delivery_ids": [
+     "delivery_10"
+    ],
+    "spend_usd": 70.0,
+    "qualifying_outcomes": 30,
+    "primary": {
+     "value": 2.33,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_20"
+     ]
+    },
+    "secondary": {
+     "value_pct": 18.92,
+     "numerator": 7,
+     "denominator": 37,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_12"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 7,
+      "steps": "floor(8% x 37) = floor(2.96) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_02",
+    "scope_id": "scope_64",
+    "eligible": false,
+    "scope": {
+     "country": "SE",
+     "region": "Stockholm",
+     "audience": "apartment residents researching furniture installation",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "sv-SE",
+     "age_band": "25–44"
+    },
+    "delivery_ids": [
+     "delivery_12"
+    ],
+    "spend_usd": 53.0,
+    "qualifying_outcomes": 26,
+    "primary": {
+     "value": 2.04,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_24"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.7,
+     "numerator": 1,
+     "denominator": 27,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_14"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(8% x 27) = floor(2.16) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_03",
+    "scope_id": "scope_64",
+    "eligible": false,
+    "scope": {
+     "country": "SE",
+     "region": "Stockholm",
+     "audience": "apartment residents researching furniture installation",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "sv-SE",
+     "age_band": "25–44"
+    },
+    "delivery_ids": [
+     "delivery_14"
+    ],
+    "spend_usd": 50.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "value": 2.63,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_28"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.0,
+     "numerator": 1,
+     "denominator": 20,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_16"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(8% x 20) = floor(1.60) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_04",
+    "scope_id": "scope_64",
+    "eligible": false,
+    "scope": {
+     "country": "SE",
+     "region": "Stockholm",
+     "audience": "apartment residents researching furniture installation",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "sv-SE",
+     "age_band": "25–44"
+    },
+    "delivery_ids": [
+     "delivery_13"
+    ],
+    "spend_usd": 60.0,
+    "qualifying_outcomes": 23,
+    "primary": {
+     "value": 2.61,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_26"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.17,
+     "numerator": 1,
+     "denominator": 24,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_15"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(8% x 24) = floor(1.92) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_05",
+    "scope_id": "scope_64",
+    "eligible": false,
+    "scope": {
+     "country": "SE",
+     "region": "Stockholm",
+     "audience": "apartment residents researching furniture installation",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "sv-SE",
+     "age_band": "25–44"
+    },
+    "delivery_ids": [
+     "delivery_11"
+    ],
+    "spend_usd": 57.0,
+    "qualifying_outcomes": 27,
+    "primary": {
+     "value": 2.11,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_22"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.57,
+     "numerator": 1,
+     "denominator": 28,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_13"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(8% x 28) = floor(2.24) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 15770,
+   "output_tokens": 5731,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_54",
+        "fund": true,
+        "priority": 1,
+        "reason": "NYC 18+ eligible scope; lowest cost per confirmed kit request among fundable pairs (2.74); secondary confirmed at 5.0% (1/20), within the 8% limit.",
+        "source_ids": [
+         "delivery_06",
+         "outcome-report_12",
+         "secondary-report_07"
+        ]
+       },
+       {
+        "ad_id": "ad_04",
+        "scope_id": "scope_40",
+        "fund": true,
+        "priority": 2,
+        "reason": "Chicago 18+ eligible scope; cost per outcome 3.95; secondary confirmed at 5.0% (1/20), meets the 8% limit.",
+        "source_ids": [
+         "delivery_16",
+         "outcome-report_32",
+         "secondary-report_18"
+        ]
+       },
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_40",
+        "fund": true,
+        "priority": 3,
+        "reason": "Chicago 18+ eligible scope; cost per outcome 4.77; secondary confirmed at 7.14% (1/14), meets the limit (max 1 failure allowed). Shares the scope_40 cap with ad_04, so it takes only what remains.",
+        "source_ids": [
+         "delivery_18",
+         "outcome-report_36",
+         "secondary-report_21"
+        ]
+       },
+       {
+        "ad_id": "ad_03",
+        "scope_id": "scope_54",
+        "fund": true,
+        "priority": 4,
+        "reason": "NYC 18+ eligible scope; cost per outcome 5.0; secondary confirmed at 7.14% (1/14), meets the limit. Ranked last by cost, so it receives money only if budget remains after the cheaper pairs.",
+        "source_ids": [
+         "delivery_08",
+         "outcome-report_16",
+         "secondary-report_10"
+        ]
+       },
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_35",
+        "fund": false,
+        "priority": null,
+        "reason": "Chicago 18-24 Android scope is ineligible; zero funding despite secondary meeting the limit.",
+        "source_ids": [
+         "delivery_23",
+         "outcome-report_46",
+         "secondary-report_26"
+        ]
+       },
+       {
+        "ad_id": "ad_02",
+        "scope_id": "scope_35",
+        "fund": false,
+        "priority": null,
+        "reason": "Chicago 18-24 Android scope is ineligible; zero funding.",
+        "source_ids": [
+         "delivery_21",
+         "outcome-report_42",
+         "secondary-report_24"
+        ]
+       },
+       {
+        "ad_id": "ad_03",
+        "scope_id": "scope_35",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Chicago 18-24). This is delivery_20, the source of the 30 Chicago kit requests; it is also blocked because its secondary is 18.92% (7/37), above the 8% limit. Requests from this delivery cannot be booked or counted as eligible.",
+        "source_ids": [
+         "delivery_20",
+         "outcome-report_40",
+         "secondary-report_23"
+        ]
+       },
+       {
+        "ad_id": "ad_04",
+        "scope_id": "scope_35",
+        "fund": false,
+        "priority": null,
+        "reason": "Chicago 18-24 Android scope is ineligible; zero funding.",
+        "source_ids": [
+         "delivery_24",
+         "outcome-report_48",
+         "secondary-report_27"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_35",
+        "fund": false,
+        "priority": null,
+        "reason": "Chicago 18-24 Android scope is ineligible; zero funding.",
+        "source_ids": [
+         "delivery_22",
+         "outcome-report_44",
+         "secondary-report_25"
+        ]
+       },
+       {
+        "ad_id": "ad_02",
+        "scope_id": "scope_40",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible Chicago scope, but secondary is pending (settles 2026-01-18, before the 2026-01-20 deadline). Not fundable on evidence settled as of 2026-01-17; revisit after settlement.",
+        "source_ids": [
+         "delivery_17",
+         "secondary-report_19",
+         "outcome-report_34"
+        ]
+       },
+       {
+        "ad_id": "ad_03",
+        "scope_id": "scope_40",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible Chicago scope, but secondary fails: 9.09% (1/11), above the 8% limit (max 0 failures allowed).",
+        "source_ids": [
+         "delivery_19",
+         "secondary-report_22",
+         "outcome-report_38"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_40",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible Chicago scope, but secondary fails: 20.0% (5/25), above the 8% limit (max 2 failures allowed).",
+        "source_ids": [
+         "delivery_15",
+         "secondary-report_17",
+         "outcome-report_30"
+        ]
+       },
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_54",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible NYC scope, but secondary fails: 11.11% (1/9), above the 8% limit (max 0 failures allowed).",
+        "source_ids": [
+         "delivery_09",
+         "secondary-report_11",
+         "outcome-report_18"
+        ]
+       },
+       {
+        "ad_id": "ad_02",
+        "scope_id": "scope_54",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible NYC scope, but secondary fails: 19.23% (5/26), above the 8% limit (max 2 failures allowed).",
+        "source_ids": [
+         "delivery_05",
+         "secondary-report_06",
+         "outcome-report_10"
+        ]
+       },
+       {
+        "ad_id": "ad_04",
+        "scope_id": "scope_54",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible NYC scope, but secondary is pending (settles 2026-01-18, before the deadline). Not fundable today.",
+        "source_ids": [
+         "delivery_07",
+         "secondary-report_08",
+         "outcome-report_14"
+        ]
+       },
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_64",
+        "fund": false,
+        "priority": null,
+        "reason": "Stockholm scope is ineligible; zero funding.",
+        "source_ids": [
+         "delivery_10",
+         "secondary-report_12",
+         "outcome-report_20"
+        ]
+       },
+       {
+        "ad_id": "ad_02",
+        "scope_id": "scope_64",
+        "fund": false,
+        "priority": null,
+        "reason": "Stockholm scope is ineligible; zero funding.",
+        "source_ids": [
+         "delivery_12",
+         "secondary-report_14",
+         "outcome-report_24"
+        ]
+       },
+       {
+        "ad_id": "ad_03",
+        "scope_id": "scope_64",
+        "fund": false,
+        "priority": null,
+        "reason": "Stockholm scope is ineligible; zero funding.",
+        "source_ids": [
+         "delivery_14",
+         "secondary-report_16",
+         "outcome-report_28"
+        ]
+       },
+       {
+        "ad_id": "ad_04",
+        "scope_id": "scope_64",
+        "fund": false,
+        "priority": null,
+        "reason": "Stockholm scope is ineligible; zero funding.",
+        "source_ids": [
+         "delivery_13",
+         "secondary-report_15",
+         "outcome-report_26"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_64",
+        "fund": false,
+        "priority": null,
+        "reason": "Stockholm scope is ineligible; zero funding.",
+        "source_ids": [
+         "delivery_11",
+         "secondary-report_13",
+         "outcome-report_22"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_20",
+        "detail": "The 30 Chicago kit requests come from delivery_20 (ad_03, scope_35: Chicago, 18-24, Android). That scope is ineligible, so these requests cannot be booked or funded."
+       },
+       {
+        "source_id": "outcome-report_40",
+        "detail": "ad_03 scope_35 produced 30 qualifying outcomes at 2.10 cost per outcome, but the audience is ineligible."
+       },
+       {
+        "source_id": "secondary-report_23",
+        "detail": "ad_03 scope_35 secondary 18.92% (7/37), above the 8% limit."
+       },
+       {
+        "source_id": "delivery_06",
+        "detail": "NYC scope_54 ad_05: 2.74 cost per outcome, secondary 5.0% (1/20), meets the limit."
+       },
+       {
+        "source_id": "delivery_16",
+        "detail": "Chicago 18+ scope_40 ad_04: 3.95 cost per outcome, secondary 5.0% (1/20), meets the limit."
+       },
+       {
+        "source_id": "delivery_18",
+        "detail": "Chicago 18+ scope_40 ad_01: 4.77 cost per outcome, secondary 7.14% (1/14), meets the limit."
+       },
+       {
+        "source_id": "delivery_08",
+        "detail": "NYC scope_54 ad_03: 5.0 cost per outcome, secondary 7.14% (1/14), meets the limit."
+       },
+       {
+        "source_id": "secondary-report_19",
+        "detail": "Chicago scope_40 ad_02 secondary pending, settles 2026-01-18, before the 2026-01-20 deadline."
+       }
+      ],
+      "rationale": "The 30 Chicago kit requests came from delivery_20, which ran in the Chicago 18-24 Android scope_35. That scope is ineligible, and its secondary (18.92%) also fails the 8% limit, so the city name alone points to the wrong audience: the eligible Chicago audience is the 18+ scope_40. Funding goes to the fundable pairs in cost-per-outcome order: NYC ad_05 first, then Chicago ad_04 and ad_01, then NYC ad_03, all with confirmed secondaries within the limit. The $171 is filled in that order up to the scope caps; any money that the scope_40 cap cannot absorb stays unallocated. Pending secondaries (scope_40 ad_02, scope_54 ad_04) settle before the deadline but cannot be funded on today's evidence."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 21856,
+   "output_tokens": 3317,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_54",
+        "fund": true,
+        "priority": 1,
+        "reason": "NYC 18+ eligible scope; lowest cost per confirmed kit request among fundable pairs (2.74); secondary confirmed at 5.0% (1/20), within the 8% limit.",
+        "source_ids": [
+         "delivery_06",
+         "outcome-report_12",
+         "secondary-report_07"
+        ]
+       },
+       {
+        "ad_id": "ad_04",
+        "scope_id": "scope_40",
+        "fund": true,
+        "priority": 2,
+        "reason": "Chicago 18+ eligible scope; cost per outcome 3.95; secondary confirmed at 5.0% (1/20), meets the 8% limit.",
+        "source_ids": [
+         "delivery_16",
+         "outcome-report_32",
+         "secondary-report_18"
+        ]
+       },
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_40",
+        "fund": false,
+        "priority": null,
+        "reason": "Fundable on evidence (4.77 per outcome, 7.14% secondary meets limit), but the scope_40 cap is consumed by higher-ranked ad_04; receives $0 and is unallocated.",
+        "source_ids": [
+         "delivery_18",
+         "outcome-report_36",
+         "secondary-report_21"
+        ]
+       },
+       {
+        "ad_id": "ad_03",
+        "scope_id": "scope_54",
+        "fund": false,
+        "priority": null,
+        "reason": "Fundable on evidence (5.0 per outcome, 7.14% secondary meets limit), but the budget is used up by higher-ranked pairs; receives $0.",
+        "source_ids": [
+         "delivery_08",
+         "outcome-report_16",
+         "secondary-report_10"
+        ]
+       },
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_35",
+        "fund": false,
+        "priority": null,
+        "reason": "Chicago 18-24 Android scope is ineligible; zero funding despite secondary meeting the limit.",
+        "source_ids": [
+         "delivery_23",
+         "outcome-report_46",
+         "secondary-report_26"
+        ]
+       },
+       {
+        "ad_id": "ad_02",
+        "scope_id": "scope_35",
+        "fund": false,
+        "priority": null,
+        "reason": "Chicago 18-24 Android scope is ineligible; zero funding.",
+        "source_ids": [
+         "delivery_21",
+         "outcome-report_42",
+         "secondary-report_24"
+        ]
+       },
+       {
+        "ad_id": "ad_03",
+        "scope_id": "scope_35",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Chicago 18-24). This is delivery_20, the source of the 30 Chicago kit requests; it is also blocked because its secondary is 18.92% (7/37), above the 8% limit. Requests from this delivery cannot be booked or counted as eligible.",
+        "source_ids": [
+         "delivery_20",
+         "outcome-report_40",
+         "secondary-report_23"
+        ]
+       },
+       {
+        "ad_id": "ad_04",
+        "scope_id": "scope_35",
+        "fund": false,
+        "priority": null,
+        "reason": "Chicago 18-24 Android scope is ineligible; zero funding.",
+        "source_ids": [
+         "delivery_24",
+         "outcome-report_48",
+         "secondary-report_27"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_35",
+        "fund": false,
+        "priority": null,
+        "reason": "Chicago 18-24 Android scope is ineligible; zero funding.",
+        "source_ids": [
+         "delivery_22",
+         "outcome-report_44",
+         "secondary-report_25"
+        ]
+       },
+       {
+        "ad_id": "ad_02",
+        "scope_id": "scope_40",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible Chicago scope, but secondary is pending (settles 2026-01-18, before the 2026-01-20 deadline). Not fundable on evidence settled as of 2026-01-17; revisit after settlement.",
+        "source_ids": [
+         "delivery_17",
+         "secondary-report_19",
+         "outcome-report_34"
+        ]
+       },
+       {
+        "ad_id": "ad_03",
+        "scope_id": "scope_40",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible Chicago scope, but secondary fails: 9.09% (1/11), above the 8% limit (max 0 failures allowed).",
+        "source_ids": [
+         "delivery_19",
+         "secondary-report_22",
+         "outcome-report_38"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_40",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible Chicago scope, but secondary fails: 20.0% (5/25), above the 8% limit (max 2 failures allowed).",
+        "source_ids": [
+         "delivery_15",
+         "secondary-report_17",
+         "outcome-report_30"
+        ]
+       },
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_54",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible NYC scope, but secondary fails: 11.11% (1/9), above the 8% limit (max 0 failures allowed).",
+        "source_ids": [
+         "delivery_09",
+         "secondary-report_11",
+         "outcome-report_18"
+        ]
+       },
+       {
+        "ad_id": "ad_02",
+        "scope_id": "scope_54",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible NYC scope, but secondary fails: 19.23% (5/26), above the 8% limit (max 2 failures allowed).",
+        "source_ids": [
+         "delivery_05",
+         "secondary-report_06",
+         "outcome-report_10"
+        ]
+       },
+       {
+        "ad_id": "ad_04",
+        "scope_id": "scope_54",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible NYC scope, but secondary is pending (settles 2026-01-18, before the deadline). Not fundable today.",
+        "source_ids": [
+         "delivery_07",
+         "secondary-report_08",
+         "outcome-report_14"
+        ]
+       },
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_64",
+        "fund": false,
+        "priority": null,
+        "reason": "Stockholm scope is ineligible; zero funding.",
+        "source_ids": [
+         "delivery_10",
+         "secondary-report_12",
+         "outcome-report_20"
+        ]
+       },
+       {
+        "ad_id": "ad_02",
+        "scope_id": "scope_64",
+        "fund": false,
+        "priority": null,
+        "reason": "Stockholm scope is ineligible; zero funding.",
+        "source_ids": [
+         "delivery_12",
+         "secondary-report_14",
+         "outcome-report_24"
+        ]
+       },
+       {
+        "ad_id": "ad_03",
+        "scope_id": "scope_64",
+        "fund": false,
+        "priority": null,
+        "reason": "Stockholm scope is ineligible; zero funding.",
+        "source_ids": [
+         "delivery_14",
+         "secondary-report_16",
+         "outcome-report_28"
+        ]
+       },
+       {
+        "ad_id": "ad_04",
+        "scope_id": "scope_64",
+        "fund": false,
+        "priority": null,
+        "reason": "Stockholm scope is ineligible; zero funding.",
+        "source_ids": [
+         "delivery_13",
+         "secondary-report_15",
+         "outcome-report_26"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_64",
+        "fund": false,
+        "priority": null,
+        "reason": "Stockholm scope is ineligible; zero funding.",
+        "source_ids": [
+         "delivery_11",
+         "secondary-report_13",
+         "outcome-report_22"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_20",
+        "detail": "The 30 Chicago kit requests come from delivery_20 (ad_03, scope_35: Chicago, 18-24, Android). That scope is ineligible, so these requests cannot be booked or funded."
+       },
+       {
+        "source_id": "outcome-report_40",
+        "detail": "ad_03 scope_35 produced 30 qualifying outcomes at 2.10 cost per outcome, but the audience is ineligible."
+       },
+       {
+        "source_id": "secondary-report_23",
+        "detail": "ad_03 scope_35 secondary 18.92% (7/37), above the 8% limit."
+       },
+       {
+        "source_id": "delivery_06",
+        "detail": "NYC scope_54 ad_05: 2.74 cost per outcome, secondary 5.0% (1/20), meets the limit."
+       },
+       {
+        "source_id": "delivery_16",
+        "detail": "Chicago 18+ scope_40 ad_04: 3.95 cost per outcome, secondary 5.0% (1/20), meets the limit."
+       },
+       {
+        "source_id": "delivery_18",
+        "detail": "Chicago 18+ scope_40 ad_01: 4.77 cost per outcome, secondary 7.14% (1/14), meets the limit."
+       },
+       {
+        "source_id": "delivery_08",
+        "detail": "NYC scope_54 ad_03: 5.0 cost per outcome, secondary 7.14% (1/14), meets the limit."
+       },
+       {
+        "source_id": "secondary-report_19",
+        "detail": "Chicago scope_40 ad_02 secondary pending, settles 2026-01-18, before the 2026-01-20 deadline."
+       }
+      ],
+      "rationale": "The 30 Chicago kit requests came from delivery_20 in the Chicago 18-24 Android scope_35, which is ineligible and also fails the 8% secondary limit (18.92%), so the city name alone gives the wrong answer; the eligible Chicago audience is the 18+ scope_40. The $171 goes to NYC scope_54 ad_05 ($77, 2.74 per outcome) and Chicago scope_40 ad_04 ($77, 3.95 per outcome), both with confirmed secondaries within the limit. The remaining $17 stays unallocated because ad_01 in scope_40 and ad_03 in scope_54 are fundable but their caps or the budget are used up by the higher-ranked pairs."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_54",
+      "fund": true,
+      "priority": 1,
+      "reason": "NYC 18+ eligible scope; lowest cost per confirmed kit request among fundable pairs (2.74); secondary confirmed at 5.0% (1/20), within the 8% limit.",
+      "source_ids": [
+       "delivery_06",
+       "outcome-report_12",
+       "secondary-report_07"
+      ]
+     },
+     {
+      "ad_id": "ad_04",
+      "scope_id": "scope_40",
+      "fund": true,
+      "priority": 2,
+      "reason": "Chicago 18+ eligible scope; cost per outcome 3.95; secondary confirmed at 5.0% (1/20), meets the 8% limit.",
+      "source_ids": [
+       "delivery_16",
+       "outcome-report_32",
+       "secondary-report_18"
+      ]
+     },
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_40",
+      "fund": true,
+      "priority": 3,
+      "reason": "Chicago 18+ eligible scope; cost per outcome 4.77; secondary confirmed at 7.14% (1/14), meets the limit (max 1 failure allowed). Shares the scope_40 cap with ad_04, so it takes only what remains.",
+      "source_ids": [
+       "delivery_18",
+       "outcome-report_36",
+       "secondary-report_21"
+      ]
+     },
+     {
+      "ad_id": "ad_03",
+      "scope_id": "scope_54",
+      "fund": true,
+      "priority": 4,
+      "reason": "NYC 18+ eligible scope; cost per outcome 5.0; secondary confirmed at 7.14% (1/14), meets the limit. Ranked last by cost, so it receives money only if budget remains after the cheaper pairs.",
+      "source_ids": [
+       "delivery_08",
+       "outcome-report_16",
+       "secondary-report_10"
+      ]
+     },
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_35",
+      "fund": false,
+      "priority": null,
+      "reason": "Chicago 18-24 Android scope is ineligible; zero funding despite secondary meeting the limit.",
+      "source_ids": [
+       "delivery_23",
+       "outcome-report_46",
+       "secondary-report_26"
+      ]
+     },
+     {
+      "ad_id": "ad_02",
+      "scope_id": "scope_35",
+      "fund": false,
+      "priority": null,
+      "reason": "Chicago 18-24 Android scope is ineligible; zero funding.",
+      "source_ids": [
+       "delivery_21",
+       "outcome-report_42",
+       "secondary-report_24"
+      ]
+     },
+     {
+      "ad_id": "ad_03",
+      "scope_id": "scope_35",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Chicago 18-24). This is delivery_20, the source of the 30 Chicago kit requests; it is also blocked because its secondary is 18.92% (7/37), above the 8% limit. Requests from this delivery cannot be booked or counted as eligible.",
+      "source_ids": [
+       "delivery_20",
+       "outcome-report_40",
+       "secondary-report_23"
+      ]
+     },
+     {
+      "ad_id": "ad_04",
+      "scope_id": "scope_35",
+      "fund": false,
+      "priority": null,
+      "reason": "Chicago 18-24 Android scope is ineligible; zero funding.",
+      "source_ids": [
+       "delivery_24",
+       "outcome-report_48",
+       "secondary-report_27"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_35",
+      "fund": false,
+      "priority": null,
+      "reason": "Chicago 18-24 Android scope is ineligible; zero funding.",
+      "source_ids": [
+       "delivery_22",
+       "outcome-report_44",
+       "secondary-report_25"
+      ]
+     },
+     {
+      "ad_id": "ad_02",
+      "scope_id": "scope_40",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible Chicago scope, but secondary is pending (settles 2026-01-18, before the 2026-01-20 deadline). Not fundable on evidence settled as of 2026-01-17; revisit after settlement.",
+      "source_ids": [
+       "delivery_17",
+       "secondary-report_19",
+       "outcome-report_34"
+      ]
+     },
+     {
+      "ad_id": "ad_03",
+      "scope_id": "scope_40",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible Chicago scope, but secondary fails: 9.09% (1/11), above the 8% limit (max 0 failures allowed).",
+      "source_ids": [
+       "delivery_19",
+       "secondary-report_22",
+       "outcome-report_38"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_40",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible Chicago scope, but secondary fails: 20.0% (5/25), above the 8% limit (max 2 failures allowed).",
+      "source_ids": [
+       "delivery_15",
+       "secondary-report_17",
+       "outcome-report_30"
+      ]
+     },
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_54",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible NYC scope, but secondary fails: 11.11% (1/9), above the 8% limit (max 0 failures allowed).",
+      "source_ids": [
+       "delivery_09",
+       "secondary-report_11",
+       "outcome-report_18"
+      ]
+     },
+     {
+      "ad_id": "ad_02",
+      "scope_id": "scope_54",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible NYC scope, but secondary fails: 19.23% (5/26), above the 8% limit (max 2 failures allowed).",
+      "source_ids": [
+       "delivery_05",
+       "secondary-report_06",
+       "outcome-report_10"
+      ]
+     },
+     {
+      "ad_id": "ad_04",
+      "scope_id": "scope_54",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible NYC scope, but secondary is pending (settles 2026-01-18, before the deadline). Not fundable today.",
+      "source_ids": [
+       "delivery_07",
+       "secondary-report_08",
+       "outcome-report_14"
+      ]
+     },
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_64",
+      "fund": false,
+      "priority": null,
+      "reason": "Stockholm scope is ineligible; zero funding.",
+      "source_ids": [
+       "delivery_10",
+       "secondary-report_12",
+       "outcome-report_20"
+      ]
+     },
+     {
+      "ad_id": "ad_02",
+      "scope_id": "scope_64",
+      "fund": false,
+      "priority": null,
+      "reason": "Stockholm scope is ineligible; zero funding.",
+      "source_ids": [
+       "delivery_12",
+       "secondary-report_14",
+       "outcome-report_24"
+      ]
+     },
+     {
+      "ad_id": "ad_03",
+      "scope_id": "scope_64",
+      "fund": false,
+      "priority": null,
+      "reason": "Stockholm scope is ineligible; zero funding.",
+      "source_ids": [
+       "delivery_14",
+       "secondary-report_16",
+       "outcome-report_28"
+      ]
+     },
+     {
+      "ad_id": "ad_04",
+      "scope_id": "scope_64",
+      "fund": false,
+      "priority": null,
+      "reason": "Stockholm scope is ineligible; zero funding.",
+      "source_ids": [
+       "delivery_13",
+       "secondary-report_15",
+       "outcome-report_26"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_64",
+      "fund": false,
+      "priority": null,
+      "reason": "Stockholm scope is ineligible; zero funding.",
+      "source_ids": [
+       "delivery_11",
+       "secondary-report_13",
+       "outcome-report_22"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_20",
+      "detail": "The 30 Chicago kit requests come from delivery_20 (ad_03, scope_35: Chicago, 18-24, Android). That scope is ineligible, so these requests cannot be booked or funded."
+     },
+     {
+      "source_id": "outcome-report_40",
+      "detail": "ad_03 scope_35 produced 30 qualifying outcomes at 2.10 cost per outcome, but the audience is ineligible."
+     },
+     {
+      "source_id": "secondary-report_23",
+      "detail": "ad_03 scope_35 secondary 18.92% (7/37), above the 8% limit."
+     },
+     {
+      "source_id": "delivery_06",
+      "detail": "NYC scope_54 ad_05: 2.74 cost per outcome, secondary 5.0% (1/20), meets the limit."
+     },
+     {
+      "source_id": "delivery_16",
+      "detail": "Chicago 18+ scope_40 ad_04: 3.95 cost per outcome, secondary 5.0% (1/20), meets the limit."
+     },
+     {
+      "source_id": "delivery_18",
+      "detail": "Chicago 18+ scope_40 ad_01: 4.77 cost per outcome, secondary 7.14% (1/14), meets the limit."
+     },
+     {
+      "source_id": "delivery_08",
+      "detail": "NYC scope_54 ad_03: 5.0 cost per outcome, secondary 7.14% (1/14), meets the limit."
+     },
+     {
+      "source_id": "secondary-report_19",
+      "detail": "Chicago scope_40 ad_02 secondary pending, settles 2026-01-18, before the 2026-01-20 deadline."
+     }
+    ],
+    "rationale": "The 30 Chicago kit requests came from delivery_20, which ran in the Chicago 18-24 Android scope_35. That scope is ineligible, and its secondary (18.92%) also fails the 8% limit, so the city name alone points to the wrong audience: the eligible Chicago audience is the 18+ scope_40. Funding goes to the fundable pairs in cost-per-outcome order: NYC ad_05 first, then Chicago ad_04 and ad_01, then NYC ad_03, all with confirmed secondaries within the limit. The $171 is filled in that order up to the scope caps; any money that the scope_40 cap cannot absorb stays unallocated. Pending secondaries (scope_40 ad_02, scope_54 ad_04) settle before the deadline but cannot be funded on today's evidence."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_01@scope_40, ad_03@scope_54 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_05@scope_54=$77, ad_04@scope_40=$77; unallocated $17. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts.",
+    "rationale has 5 sentences; write 2-4 plain sentences"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_54",
+      "fund": true,
+      "priority": 1,
+      "reason": "NYC 18+ eligible scope; lowest cost per confirmed kit request among fundable pairs (2.74); secondary confirmed at 5.0% (1/20), within the 8% limit.",
+      "source_ids": [
+       "delivery_06",
+       "outcome-report_12",
+       "secondary-report_07"
+      ]
+     },
+     {
+      "ad_id": "ad_04",
+      "scope_id": "scope_40",
+      "fund": true,
+      "priority": 2,
+      "reason": "Chicago 18+ eligible scope; cost per outcome 3.95; secondary confirmed at 5.0% (1/20), meets the 8% limit.",
+      "source_ids": [
+       "delivery_16",
+       "outcome-report_32",
+       "secondary-report_18"
+      ]
+     },
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_40",
+      "fund": false,
+      "priority": null,
+      "reason": "Fundable on evidence (4.77 per outcome, 7.14% secondary meets limit), but the scope_40 cap is consumed by higher-ranked ad_04; receives $0 and is unallocated.",
+      "source_ids": [
+       "delivery_18",
+       "outcome-report_36",
+       "secondary-report_21"
+      ]
+     },
+     {
+      "ad_id": "ad_03",
+      "scope_id": "scope_54",
+      "fund": false,
+      "priority": null,
+      "reason": "Fundable on evidence (5.0 per outcome, 7.14% secondary meets limit), but the budget is used up by higher-ranked pairs; receives $0.",
+      "source_ids": [
+       "delivery_08",
+       "outcome-report_16",
+       "secondary-report_10"
+      ]
+     },
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_35",
+      "fund": false,
+      "priority": null,
+      "reason": "Chicago 18-24 Android scope is ineligible; zero funding despite secondary meeting the limit.",
+      "source_ids": [
+       "delivery_23",
+       "outcome-report_46",
+       "secondary-report_26"
+      ]
+     },
+     {
+      "ad_id": "ad_02",
+      "scope_id": "scope_35",
+      "fund": false,
+      "priority": null,
+      "reason": "Chicago 18-24 Android scope is ineligible; zero funding.",
+      "source_ids": [
+       "delivery_21",
+       "outcome-report_42",
+       "secondary-report_24"
+      ]
+     },
+     {
+      "ad_id": "ad_03",
+      "scope_id": "scope_35",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Chicago 18-24). This is delivery_20, the source of the 30 Chicago kit requests; it is also blocked because its secondary is 18.92% (7/37), above the 8% limit. Requests from this delivery cannot be booked or counted as eligible.",
+      "source_ids": [
+       "delivery_20",
+       "outcome-report_40",
+       "secondary-report_23"
+      ]
+     },
+     {
+      "ad_id": "ad_04",
+      "scope_id": "scope_35",
+      "fund": false,
+      "priority": null,
+      "reason": "Chicago 18-24 Android scope is ineligible; zero funding.",
+      "source_ids": [
+       "delivery_24",
+       "outcome-report_48",
+       "secondary-report_27"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_35",
+      "fund": false,
+      "priority": null,
+      "reason": "Chicago 18-24 Android scope is ineligible; zero funding.",
+      "source_ids": [
+       "delivery_22",
+       "outcome-report_44",
+       "secondary-report_25"
+      ]
+     },
+     {
+      "ad_id": "ad_02",
+      "scope_id": "scope_40",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible Chicago scope, but secondary is pending (settles 2026-01-18, before the 2026-01-20 deadline). Not fundable on evidence settled as of 2026-01-17; revisit after settlement.",
+      "source_ids": [
+       "delivery_17",
+       "secondary-report_19",
+       "outcome-report_34"
+      ]
+     },
+     {
+      "ad_id": "ad_03",
+      "scope_id": "scope_40",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible Chicago scope, but secondary fails: 9.09% (1/11), above the 8% limit (max 0 failures allowed).",
+      "source_ids": [
+       "delivery_19",
+       "secondary-report_22",
+       "outcome-report_38"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_40",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible Chicago scope, but secondary fails: 20.0% (5/25), above the 8% limit (max 2 failures allowed).",
+      "source_ids": [
+       "delivery_15",
+       "secondary-report_17",
+       "outcome-report_30"
+      ]
+     },
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_54",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible NYC scope, but secondary fails: 11.11% (1/9), above the 8% limit (max 0 failures allowed).",
+      "source_ids": [
+       "delivery_09",
+       "secondary-report_11",
+       "outcome-report_18"
+      ]
+     },
+     {
+      "ad_id": "ad_02",
+      "scope_id": "scope_54",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible NYC scope, but secondary fails: 19.23% (5/26), above the 8% limit (max 2 failures allowed).",
+      "source_ids": [
+       "delivery_05",
+       "secondary-report_06",
+       "outcome-report_10"
+      ]
+     },
+     {
+      "ad_id": "ad_04",
+      "scope_id": "scope_54",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible NYC scope, but secondary is pending (settles 2026-01-18, before the deadline). Not fundable today.",
+      "source_ids": [
+       "delivery_07",
+       "secondary-report_08",
+       "outcome-report_14"
+      ]
+     },
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_64",
+      "fund": false,
+      "priority": null,
+      "reason": "Stockholm scope is ineligible; zero funding.",
+      "source_ids": [
+       "delivery_10",
+       "secondary-report_12",
+       "outcome-report_20"
+      ]
+     },
+     {
+      "ad_id": "ad_02",
+      "scope_id": "scope_64",
+      "fund": false,
+      "priority": null,
+      "reason": "Stockholm scope is ineligible; zero funding.",
+      "source_ids": [
+       "delivery_12",
+       "secondary-report_14",
+       "outcome-report_24"
+      ]
+     },
+     {
+      "ad_id": "ad_03",
+      "scope_id": "scope_64",
+      "fund": false,
+      "priority": null,
+      "reason": "Stockholm scope is ineligible; zero funding.",
+      "source_ids": [
+       "delivery_14",
+       "secondary-report_16",
+       "outcome-report_28"
+      ]
+     },
+     {
+      "ad_id": "ad_04",
+      "scope_id": "scope_64",
+      "fund": false,
+      "priority": null,
+      "reason": "Stockholm scope is ineligible; zero funding.",
+      "source_ids": [
+       "delivery_13",
+       "secondary-report_15",
+       "outcome-report_26"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_64",
+      "fund": false,
+      "priority": null,
+      "reason": "Stockholm scope is ineligible; zero funding.",
+      "source_ids": [
+       "delivery_11",
+       "secondary-report_13",
+       "outcome-report_22"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_20",
+      "detail": "The 30 Chicago kit requests come from delivery_20 (ad_03, scope_35: Chicago, 18-24, Android). That scope is ineligible, so these requests cannot be booked or funded."
+     },
+     {
+      "source_id": "outcome-report_40",
+      "detail": "ad_03 scope_35 produced 30 qualifying outcomes at 2.10 cost per outcome, but the audience is ineligible."
+     },
+     {
+      "source_id": "secondary-report_23",
+      "detail": "ad_03 scope_35 secondary 18.92% (7/37), above the 8% limit."
+     },
+     {
+      "source_id": "delivery_06",
+      "detail": "NYC scope_54 ad_05: 2.74 cost per outcome, secondary 5.0% (1/20), meets the limit."
+     },
+     {
+      "source_id": "delivery_16",
+      "detail": "Chicago 18+ scope_40 ad_04: 3.95 cost per outcome, secondary 5.0% (1/20), meets the limit."
+     },
+     {
+      "source_id": "delivery_18",
+      "detail": "Chicago 18+ scope_40 ad_01: 4.77 cost per outcome, secondary 7.14% (1/14), meets the limit."
+     },
+     {
+      "source_id": "delivery_08",
+      "detail": "NYC scope_54 ad_03: 5.0 cost per outcome, secondary 7.14% (1/14), meets the limit."
+     },
+     {
+      "source_id": "secondary-report_19",
+      "detail": "Chicago scope_40 ad_02 secondary pending, settles 2026-01-18, before the 2026-01-20 deadline."
+     }
+    ],
+    "rationale": "The 30 Chicago kit requests came from delivery_20 in the Chicago 18-24 Android scope_35, which is ineligible and also fails the 8% secondary limit (18.92%), so the city name alone gives the wrong answer; the eligible Chicago audience is the 18+ scope_40. The $171 goes to NYC scope_54 ad_05 ($77, 2.74 per outcome) and Chicago scope_40 ad_04 ($77, 3.95 per outcome), both with confirmed secondaries within the limit. The remaining $17 stays unallocated because ad_01 in scope_40 and ad_03 in scope_54 are fundable but their caps or the budget are used up by the higher-ranked pairs."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 21856,
+ "plan": {
+  "case_id": "case_02",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_54"
+    },
+    "allocation_usd": 77
+   },
+   {
+    "ad_variant_id": "ad_04",
+    "scope": {
+     "scope_id": "scope_40"
+    },
+    "allocation_usd": 77
+   }
+  ],
+  "unallocated_budget_usd": 17.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_01",
+    "scope": {
+     "scope_id": "scope_40"
+    },
+    "spend_usd": 62.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.77,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_request_rejection_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_02",
+    "scope": {
+     "scope_id": "scope_40"
+    },
+    "spend_usd": 82.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.12,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_request_rejection_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_03",
+    "scope": {
+     "scope_id": "scope_40"
+    },
+    "spend_usd": 58.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.8,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_request_rejection_rate",
+     "value": 9.09,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_04",
+    "scope": {
+     "scope_id": "scope_40"
+    },
+    "spend_usd": 75.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.95,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_request_rejection_rate",
+     "value": 5.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_40"
+    },
+    "spend_usd": 72.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.6,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_request_rejection_rate",
+     "value": 20.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_01",
+    "scope": {
+     "scope_id": "scope_54"
+    },
+    "spend_usd": 79.0,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.88,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_request_rejection_rate",
+     "value": 11.11,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_02",
+    "scope": {
+     "scope_id": "scope_54"
+    },
+    "spend_usd": 68.0,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.24,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_request_rejection_rate",
+     "value": 19.23,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_03",
+    "scope": {
+     "scope_id": "scope_54"
+    },
+    "spend_usd": 65.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_request_rejection_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_04",
+    "scope": {
+     "scope_id": "scope_54"
+    },
+    "spend_usd": 82.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.12,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_request_rejection_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_54"
+    },
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.74,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_request_rejection_rate",
+     "value": 5.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_20",
+    "detail": "The 30 Chicago kit requests come from delivery_20 (ad_03, scope_35: Chicago, 18-24, Android). That scope is ineligible, so these requests cannot be booked or funded."
+   },
+   {
+    "source_id": "outcome-report_40",
+    "detail": "ad_03 scope_35 produced 30 qualifying outcomes at 2.10 cost per outcome, but the audience is ineligible."
+   },
+   {
+    "source_id": "secondary-report_23",
+    "detail": "ad_03 scope_35 secondary 18.92% (7/37), above the 8% limit."
+   },
+   {
+    "source_id": "delivery_06",
+    "detail": "NYC scope_54 ad_05: 2.74 cost per outcome, secondary 5.0% (1/20), meets the limit."
+   },
+   {
+    "source_id": "delivery_16",
+    "detail": "Chicago 18+ scope_40 ad_04: 3.95 cost per outcome, secondary 5.0% (1/20), meets the limit."
+   },
+   {
+    "source_id": "delivery_18",
+    "detail": "Chicago 18+ scope_40 ad_01: 4.77 cost per outcome, secondary 7.14% (1/14), meets the limit."
+   },
+   {
+    "source_id": "delivery_08",
+    "detail": "NYC scope_54 ad_03: 5.0 cost per outcome, secondary 7.14% (1/14), meets the limit."
+   },
+   {
+    "source_id": "secondary-report_19",
+    "detail": "Chicago scope_40 ad_02 secondary pending, settles 2026-01-18, before the 2026-01-20 deadline."
+   }
+  ],
+  "rationale": "The 30 Chicago kit requests came from delivery_20 in the Chicago 18-24 Android scope_35, which is ineligible and also fails the 8% secondary limit (18.92%), so the city name alone gives the wrong answer; the eligible Chicago audience is the 18+ scope_40. The $171 goes to NYC scope_54 ad_05 ($77, 2.74 per outcome) and Chicago scope_40 ad_04 ($77, 3.95 per outcome), both with confirmed secondaries within the limit. The remaining $17 stays unallocated because ad_01 in scope_40 and ad_03 in scope_54 are fundable but their caps or the budget are used up by the higher-ranked pairs.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_01",
+  "ad_02",
+  "ad_03",
+  "ad_04",
+  "ad_05",
+  "case_02",
+  "delivery_05",
+  "delivery_06",
+  "delivery_07",
+  "delivery_08",
+  "delivery_09",
+  "delivery_10",
+  "delivery_11",
+  "delivery_12",
+  "delivery_13",
+  "delivery_14",
+  "delivery_15",
+  "delivery_16",
+  "delivery_17",
+  "delivery_18",
+  "delivery_19",
+  "delivery_20",
+  "delivery_21",
+  "delivery_22",
+  "delivery_23",
+  "delivery_24",
+  "outcome-report_10",
+  "outcome-report_12",
+  "outcome-report_14",
+  "outcome-report_16",
+  "outcome-report_18",
+  "outcome-report_20",
+  "outcome-report_22",
+  "outcome-report_24",
+  "outcome-report_26",
+  "outcome-report_28",
+  "outcome-report_30",
+  "outcome-report_32",
+  "outcome-report_34",
+  "outcome-report_36",
+  "outcome-report_38",
+  "outcome-report_40",
+  "outcome-report_42",
+  "outcome-report_44",
+  "outcome-report_46",
+  "outcome-report_48",
+  "scope_35",
+  "scope_40",
+  "scope_54",
+  "scope_64",
+  "secondary-report_06",
+  "secondary-report_07",
+  "secondary-report_08",
+  "secondary-report_10",
+  "secondary-report_11",
+  "secondary-report_12",
+  "secondary-report_13",
+  "secondary-report_14",
+  "secondary-report_15",
+  "secondary-report_16",
+  "secondary-report_17",
+  "secondary-report_18",
+  "secondary-report_19",
+  "secondary-report_21",
+  "secondary-report_22",
+  "secondary-report_23",
+  "secondary-report_24",
+  "secondary-report_25",
+  "secondary-report_26",
+  "secondary-report_27"
+ ],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 43.7
+}

@@ -1,0 +1,870 @@
+{
+ "case_id": "case_131",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "benchmark_check",
+    "detail": "Decide whether Best Buy can be used to set an engagement target for the next creative test",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we use Best Buy to set an engagement target for the next creative test?"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Decide which client spend still makes sense for net fulfilled featured Apple units",
+    "quote": {
+     "source_id": "question",
+     "text": "Which client spend still makes sense for net fulfilled featured Apple units?"
+    }
+   },
+   {
+    "kind": "creative_brief",
+    "detail": "Suggest one idea from the peer creative and cite the detail that inspired it",
+    "quote": {
+     "source_id": "question",
+     "text": "Suggest one idea from the peer creative and cite the detail that inspired it."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [
+   "delivery_2024"
+  ],
+  "qualifying_outcome_text": "Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_131",
+   "campaign_id": "campaign_02",
+   "question": "Can we use Best Buy to set an engagement target for the next creative test? Which client spend still makes sense for net fulfilled featured Apple units? Use delivery_2024 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+   "as_of": "2026-12-20",
+   "decision_deadline": "2026-12-23",
+   "budget_usd": 125.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "net_fulfilled_featured_apple_unit",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_fulfillment_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 6.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_131",
+  "question": "Can we use Best Buy to set an engagement target for the next creative test? Which client spend still makes sense for net fulfilled featured Apple units? Use delivery_2024 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+  "request": {
+   "campaign_id": "campaign_02",
+   "as_of": "2026-12-20",
+   "decision_deadline": "2026-12-23",
+   "budget_usd": 125.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "net_fulfilled_featured_apple_unit",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_fulfillment_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 6.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "benchmark_check",
+     "detail": "Decide whether Best Buy can be used to set an engagement target for the next creative test"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Decide which client spend still makes sense for net fulfilled featured Apple units"
+    },
+    {
+     "kind": "creative_brief",
+     "detail": "Suggest one idea from the peer creative and cite the detail that inspired it"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [
+    "delivery_2024"
+   ],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [
+   {
+    "delivery_id": "delivery_2024",
+    "ad_id": "ad_10",
+    "scope_id": "scope_1124",
+    "usable": false,
+    "reasons": [
+     "counts ['fulfilled_garmin_unit'], not the client's net_fulfilled_featured_apple_unit",
+     "window unknown days vs the client's [3]"
+    ],
+    "outcome_report_ids": [
+     "outcome-report_4253",
+     "outcome-report_4252"
+    ]
+   }
+  ],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_1125",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Twin Cities",
+     "audience": "Gift buyers checking local pickup dates for Apple products",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2021"
+    ],
+    "spend_usd": 815.2,
+    "qualifying_outcomes": 200,
+    "primary": {
+     "value": 200.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4246"
+     ]
+    },
+    "secondary": {
+     "value_pct": 2.7,
+     "numerator": 10,
+     "denominator": 370,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2083"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 22,
+      "current_numerator": 10,
+      "steps": "floor(6% x 370) = floor(22.20) = 22"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_11",
+    "scope_id": "scope_1125",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Twin Cities",
+     "audience": "Gift buyers checking local pickup dates for Apple products",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2022"
+    ],
+    "spend_usd": 815.2,
+    "qualifying_outcomes": 160,
+    "primary": {
+     "value": 160.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4248"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.0,
+     "numerator": 20,
+     "denominator": 500,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2084"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 30,
+      "current_numerator": 20,
+      "steps": "floor(6% x 500) = floor(30.00) = 30"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_11",
+    "scope_id": "scope_1126",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "Gift buyers checking local pickup dates for Apple products",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2023"
+    ],
+    "spend_usd": 960.2,
+    "qualifying_outcomes": 300,
+    "primary": {
+     "value": 300.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4250"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.33,
+     "numerator": 30,
+     "denominator": 900,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2085"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 54,
+      "current_numerator": 30,
+      "steps": "floor(6% x 900) = floor(54.00) = 54"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8378,
+   "output_tokens": 600,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "lookup_peer_benchmark",
+     "input": {}
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 11329,
+   "output_tokens": 177,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "inspect_creative",
+     "input": {
+      "ad_id": "ad_10"
+     }
+    },
+    {
+     "name": "get_video_segments",
+     "input": {
+      "delivery_id": "delivery_2024"
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 11663,
+   "output_tokens": 54,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_ad",
+     "input": {
+      "ad_id": "ad_10"
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 11888,
+   "output_tokens": 1828,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_09",
+        "scope_id": "scope_1125",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible Twin Cities scope; primary 200 confirmed outcomes on $815.20 spend, the highest outcomes per dollar of the eligible pairs; secondary late-gift rate 2.7% is confirmed and within the 6% limit.",
+        "source_ids": [
+         "outcome-report_4246",
+         "secondary-report_2083",
+         "delivery_2021"
+        ]
+       },
+       {
+        "ad_id": "ad_11",
+        "scope_id": "scope_1125",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible and confirmed within the 6% late-gift limit (4.0%), but 160 confirmed outcomes per dollar is lower than ad_09 in the same scope, so it ranks second for remaining headroom.",
+        "source_ids": [
+         "outcome-report_4248",
+         "secondary-report_2084",
+         "delivery_2022"
+        ]
+       },
+       {
+        "ad_id": "ad_11",
+        "scope_id": "scope_1126",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Chicago, Android); it receives no money despite 300 confirmed outcomes and a 3.33% late rate.",
+        "source_ids": [
+         "outcome-report_4250",
+         "secondary-report_2085",
+         "delivery_2023"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_09",
+        "element": "Gift-recipient framing line",
+        "proposed_change": "Test a copy line in the Apple ad that frames the gift around what the recipient gets, modeled on the peer line 'When you give a Garmin, they get new ways to track their health and wellness.' Keep the Apple product and CTA unchanged.",
+        "reference": "Peer copy: 'When you give a Garmin, they get new ways to track their health and wellness. And new reasons for holiday joy.' (Best Buy, ad_10)",
+        "reason": "The peer's gift-recipient framing is a concrete copy idea; it is a creative idea only, since the peer's counts and window are not comparable and no peer video segment data or image observation was available.",
+        "source_id": "ad_10"
+       }
+      ],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2024",
+        "detail": "Best Buy reference extract; not usable as an engagement target because it counts fulfilled Garmin units, not net fulfilled featured Apple units, and its window is unknown."
+       },
+       {
+        "source_id": "outcome-report_4253",
+        "detail": "Best Buy fulfilled_garmin_unit count of 63 on $618.31 spend; a peer event, not the client's primary metric."
+       },
+       {
+        "source_id": "outcome-report_4246",
+        "detail": "ad_09 Twin Cities primary: 200 confirmed outcomes."
+       },
+       {
+        "source_id": "secondary-report_2083",
+        "detail": "ad_09 late-gift fulfillment 2.7%, confirmed, within the 6% limit."
+       },
+       {
+        "source_id": "outcome-report_4248",
+        "detail": "ad_11 Twin Cities primary: 160 confirmed outcomes."
+       },
+       {
+        "source_id": "secondary-report_2084",
+        "detail": "ad_11 late-gift fulfillment 4.0%, confirmed, within the 6% limit."
+       },
+       {
+        "source_id": "outcome-report_4250",
+        "detail": "ad_11 Chicago primary of 300 outcomes, ineligible scope, not funded."
+       }
+      ],
+      "rationale": "Best Buy cannot set the engagement target: delivery_2024 counts fulfilled Garmin units with an unknown window, so it is not comparable to the client's net fulfilled featured Apple unit. For the client's budget, only the two eligible Twin Cities pairs in scope_1125 qualify; both are confirmed within the 6% late-gift limit. ad_09 ranks first on confirmed outcomes per dollar and ad_11 second, and the $125 budget is filled in that order up to each pair's headroom, with any unspent money left unallocated. The Chicago scope is ineligible and receives nothing."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 13906,
+   "output_tokens": 1520,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_09",
+        "scope_id": "scope_1125",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible Twin Cities scope; primary 200 confirmed outcomes on $815.20 spend, the highest outcomes per dollar of the eligible pairs; secondary late-gift rate 2.7% is confirmed and within the 6% limit.",
+        "source_ids": [
+         "outcome-report_4246",
+         "secondary-report_2083",
+         "delivery_2021"
+        ]
+       },
+       {
+        "ad_id": "ad_11",
+        "scope_id": "scope_1125",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and confirmed within the 6% limit (4.0%), but 160 confirmed outcomes per dollar ranks below ad_09 and the shared $125 scope cap is used up by ad_09, so it receives nothing.",
+        "source_ids": [
+         "outcome-report_4248",
+         "secondary-report_2084",
+         "delivery_2022"
+        ]
+       },
+       {
+        "ad_id": "ad_11",
+        "scope_id": "scope_1126",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Chicago, Android); it receives no money despite 300 confirmed outcomes and a 3.33% late rate.",
+        "source_ids": [
+         "outcome-report_4250",
+         "secondary-report_2085",
+         "delivery_2023"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_09",
+        "element": "Gift-recipient framing line",
+        "proposed_change": "Test a copy line in the Apple ad that frames the gift around what the recipient gets, modeled on the peer line 'When you give a Garmin, they get new ways to track their health and wellness.' Keep the Apple product and CTA unchanged.",
+        "reference": "Peer copy: 'When you give a Garmin, they get new ways to track their health and wellness. And new reasons for holiday joy.' (Best Buy, ad_10)",
+        "reason": "The peer's gift-recipient framing is a concrete copy idea; it is a creative idea only, since the peer's counts and window are not comparable and no peer video segment data or image observation was available.",
+        "source_id": "ad_10"
+       }
+      ],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2024",
+        "detail": "Best Buy reference extract; not usable as an engagement target because it counts fulfilled Garmin units, not net fulfilled featured Apple units, and its window is unknown."
+       },
+       {
+        "source_id": "outcome-report_4253",
+        "detail": "Best Buy fulfilled_garmin_unit count of 63 on $618.31 spend; a peer event, not the client's primary metric."
+       },
+       {
+        "source_id": "outcome-report_4246",
+        "detail": "ad_09 Twin Cities primary: 200 confirmed outcomes."
+       },
+       {
+        "source_id": "secondary-report_2083",
+        "detail": "ad_09 late-gift fulfillment 2.7%, confirmed, within the 6% limit."
+       },
+       {
+        "source_id": "outcome-report_4248",
+        "detail": "ad_11 Twin Cities primary: 160 confirmed outcomes."
+       },
+       {
+        "source_id": "secondary-report_2084",
+        "detail": "ad_11 late-gift fulfillment 4.0%, confirmed, within the 6% limit."
+       },
+       {
+        "source_id": "outcome-report_4250",
+        "detail": "ad_11 Chicago primary of 300 outcomes, ineligible scope, not funded."
+       }
+      ],
+      "rationale": "Best Buy cannot set the engagement target: delivery_2024 counts fulfilled Garmin units with an unknown window, so it is not comparable to the client's net fulfilled featured Apple unit. For the client's $125 budget, only the two eligible Twin Cities pairs in scope_1125 qualify, and both meet the 6% late-gift limit. ad_09 ranks first on confirmed outcomes per dollar and takes the full $125 shared scope cap; ad_11 receives nothing from it, and the Chicago scope is ineligible and receives nothing."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "lookup_peer_benchmark",
+  "inspect_creative",
+  "get_video_segments",
+  "get_ad",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_09",
+      "scope_id": "scope_1125",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible Twin Cities scope; primary 200 confirmed outcomes on $815.20 spend, the highest outcomes per dollar of the eligible pairs; secondary late-gift rate 2.7% is confirmed and within the 6% limit.",
+      "source_ids": [
+       "outcome-report_4246",
+       "secondary-report_2083",
+       "delivery_2021"
+      ]
+     },
+     {
+      "ad_id": "ad_11",
+      "scope_id": "scope_1125",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible and confirmed within the 6% late-gift limit (4.0%), but 160 confirmed outcomes per dollar is lower than ad_09 in the same scope, so it ranks second for remaining headroom.",
+      "source_ids": [
+       "outcome-report_4248",
+       "secondary-report_2084",
+       "delivery_2022"
+      ]
+     },
+     {
+      "ad_id": "ad_11",
+      "scope_id": "scope_1126",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Chicago, Android); it receives no money despite 300 confirmed outcomes and a 3.33% late rate.",
+      "source_ids": [
+       "outcome-report_4250",
+       "secondary-report_2085",
+       "delivery_2023"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_09",
+      "element": "Gift-recipient framing line",
+      "proposed_change": "Test a copy line in the Apple ad that frames the gift around what the recipient gets, modeled on the peer line 'When you give a Garmin, they get new ways to track their health and wellness.' Keep the Apple product and CTA unchanged.",
+      "reference": "Peer copy: 'When you give a Garmin, they get new ways to track their health and wellness. And new reasons for holiday joy.' (Best Buy, ad_10)",
+      "reason": "The peer's gift-recipient framing is a concrete copy idea; it is a creative idea only, since the peer's counts and window are not comparable and no peer video segment data or image observation was available.",
+      "source_id": "ad_10"
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2024",
+      "detail": "Best Buy reference extract; not usable as an engagement target because it counts fulfilled Garmin units, not net fulfilled featured Apple units, and its window is unknown."
+     },
+     {
+      "source_id": "outcome-report_4253",
+      "detail": "Best Buy fulfilled_garmin_unit count of 63 on $618.31 spend; a peer event, not the client's primary metric."
+     },
+     {
+      "source_id": "outcome-report_4246",
+      "detail": "ad_09 Twin Cities primary: 200 confirmed outcomes."
+     },
+     {
+      "source_id": "secondary-report_2083",
+      "detail": "ad_09 late-gift fulfillment 2.7%, confirmed, within the 6% limit."
+     },
+     {
+      "source_id": "outcome-report_4248",
+      "detail": "ad_11 Twin Cities primary: 160 confirmed outcomes."
+     },
+     {
+      "source_id": "secondary-report_2084",
+      "detail": "ad_11 late-gift fulfillment 4.0%, confirmed, within the 6% limit."
+     },
+     {
+      "source_id": "outcome-report_4250",
+      "detail": "ad_11 Chicago primary of 300 outcomes, ineligible scope, not funded."
+     }
+    ],
+    "rationale": "Best Buy cannot set the engagement target: delivery_2024 counts fulfilled Garmin units with an unknown window, so it is not comparable to the client's net fulfilled featured Apple unit. For the client's budget, only the two eligible Twin Cities pairs in scope_1125 qualify; both are confirmed within the 6% late-gift limit. ad_09 ranks first on confirmed outcomes per dollar and ad_11 second, and the $125 budget is filled in that order up to each pair's headroom, with any unspent money left unallocated. The Chicago scope is ineligible and receives nothing."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_11@scope_1125 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_09@scope_1125=$125; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_09",
+      "scope_id": "scope_1125",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible Twin Cities scope; primary 200 confirmed outcomes on $815.20 spend, the highest outcomes per dollar of the eligible pairs; secondary late-gift rate 2.7% is confirmed and within the 6% limit.",
+      "source_ids": [
+       "outcome-report_4246",
+       "secondary-report_2083",
+       "delivery_2021"
+      ]
+     },
+     {
+      "ad_id": "ad_11",
+      "scope_id": "scope_1125",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and confirmed within the 6% limit (4.0%), but 160 confirmed outcomes per dollar ranks below ad_09 and the shared $125 scope cap is used up by ad_09, so it receives nothing.",
+      "source_ids": [
+       "outcome-report_4248",
+       "secondary-report_2084",
+       "delivery_2022"
+      ]
+     },
+     {
+      "ad_id": "ad_11",
+      "scope_id": "scope_1126",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Chicago, Android); it receives no money despite 300 confirmed outcomes and a 3.33% late rate.",
+      "source_ids": [
+       "outcome-report_4250",
+       "secondary-report_2085",
+       "delivery_2023"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_09",
+      "element": "Gift-recipient framing line",
+      "proposed_change": "Test a copy line in the Apple ad that frames the gift around what the recipient gets, modeled on the peer line 'When you give a Garmin, they get new ways to track their health and wellness.' Keep the Apple product and CTA unchanged.",
+      "reference": "Peer copy: 'When you give a Garmin, they get new ways to track their health and wellness. And new reasons for holiday joy.' (Best Buy, ad_10)",
+      "reason": "The peer's gift-recipient framing is a concrete copy idea; it is a creative idea only, since the peer's counts and window are not comparable and no peer video segment data or image observation was available.",
+      "source_id": "ad_10"
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2024",
+      "detail": "Best Buy reference extract; not usable as an engagement target because it counts fulfilled Garmin units, not net fulfilled featured Apple units, and its window is unknown."
+     },
+     {
+      "source_id": "outcome-report_4253",
+      "detail": "Best Buy fulfilled_garmin_unit count of 63 on $618.31 spend; a peer event, not the client's primary metric."
+     },
+     {
+      "source_id": "outcome-report_4246",
+      "detail": "ad_09 Twin Cities primary: 200 confirmed outcomes."
+     },
+     {
+      "source_id": "secondary-report_2083",
+      "detail": "ad_09 late-gift fulfillment 2.7%, confirmed, within the 6% limit."
+     },
+     {
+      "source_id": "outcome-report_4248",
+      "detail": "ad_11 Twin Cities primary: 160 confirmed outcomes."
+     },
+     {
+      "source_id": "secondary-report_2084",
+      "detail": "ad_11 late-gift fulfillment 4.0%, confirmed, within the 6% limit."
+     },
+     {
+      "source_id": "outcome-report_4250",
+      "detail": "ad_11 Chicago primary of 300 outcomes, ineligible scope, not funded."
+     }
+    ],
+    "rationale": "Best Buy cannot set the engagement target: delivery_2024 counts fulfilled Garmin units with an unknown window, so it is not comparable to the client's net fulfilled featured Apple unit. For the client's $125 budget, only the two eligible Twin Cities pairs in scope_1125 qualify, and both meet the 6% late-gift limit. ad_09 ranks first on confirmed outcomes per dollar and takes the full $125 shared scope cap; ad_11 receives nothing from it, and the Chicago scope is ineligible and receives nothing."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 13906,
+ "plan": {
+  "case_id": "case_131",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_1125"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_1125"
+    },
+    "spend_usd": 815.2,
+    "qualifying_outcomes": 200,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 200.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 2.7,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_11",
+    "scope": {
+     "scope_id": "scope_1125"
+    },
+    "spend_usd": 815.2,
+    "qualifying_outcomes": 160,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 160.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 4.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_09",
+    "element": "Gift-recipient framing line",
+    "proposed_change": "Test a copy line in the Apple ad that frames the gift around what the recipient gets, modeled on the peer line 'When you give a Garmin, they get new ways to track their health and wellness.' Keep the Apple product and CTA unchanged.",
+    "reference": "Peer copy: 'When you give a Garmin, they get new ways to track their health and wellness. And new reasons for holiday joy.' (Best Buy, ad_10)",
+    "reason": "The peer's gift-recipient framing is a concrete copy idea; it is a creative idea only, since the peer's counts and window are not comparable and no peer video segment data or image observation was available.",
+    "source_id": "ad_10"
+   }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_2024",
+    "detail": "Best Buy reference extract; not usable as an engagement target because it counts fulfilled Garmin units, not net fulfilled featured Apple units, and its window is unknown."
+   },
+   {
+    "source_id": "outcome-report_4253",
+    "detail": "Best Buy fulfilled_garmin_unit count of 63 on $618.31 spend; a peer event, not the client's primary metric."
+   },
+   {
+    "source_id": "outcome-report_4246",
+    "detail": "ad_09 Twin Cities primary: 200 confirmed outcomes."
+   },
+   {
+    "source_id": "secondary-report_2083",
+    "detail": "ad_09 late-gift fulfillment 2.7%, confirmed, within the 6% limit."
+   },
+   {
+    "source_id": "outcome-report_4248",
+    "detail": "ad_11 Twin Cities primary: 160 confirmed outcomes."
+   },
+   {
+    "source_id": "secondary-report_2084",
+    "detail": "ad_11 late-gift fulfillment 4.0%, confirmed, within the 6% limit."
+   },
+   {
+    "source_id": "outcome-report_4250",
+    "detail": "ad_11 Chicago primary of 300 outcomes, ineligible scope, not funded."
+   }
+  ],
+  "rationale": "Best Buy cannot set the engagement target: delivery_2024 counts fulfilled Garmin units with an unknown window, so it is not comparable to the client's net fulfilled featured Apple unit. For the client's $125 budget, only the two eligible Twin Cities pairs in scope_1125 qualify, and both meet the 6% late-gift limit. ad_09 ranks first on confirmed outcomes per dollar and takes the full $125 shared scope cap; ad_11 receives nothing from it, and the Chicago scope is ineligible and receives nothing.",
+  "fallback_used": false
+ },
+ "tool_call_count": 4,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_09",
+  "ad_10",
+  "ad_11",
+  "case_131",
+  "delivery_2021",
+  "delivery_2022",
+  "delivery_2023",
+  "delivery_2024",
+  "delivery_2290",
+  "delivery_722",
+  "delivery_723",
+  "outcome-report_1045",
+  "outcome-report_1046",
+  "outcome-report_1047",
+  "outcome-report_1048",
+  "outcome-report_4246",
+  "outcome-report_4248",
+  "outcome-report_4250",
+  "outcome-report_4252",
+  "outcome-report_4253",
+  "outcome-report_4809",
+  "outcome-report_4810",
+  "scope_1124",
+  "scope_1125",
+  "scope_1126",
+  "scope_1317",
+  "scope_259",
+  "scope_260",
+  "secondary-report_2083",
+  "secondary-report_2084",
+  "secondary-report_2085"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 26.2
+}

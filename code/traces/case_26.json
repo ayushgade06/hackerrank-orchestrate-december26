@@ -1,0 +1,1759 @@
+{
+ "case_id": "case_26",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "JBL's Florida stock note limits one Clips variant"
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "booking_order",
+    "detail": "Spending order that uses the Florida ad cap once, fills the best California slot, then identifies the remaining Florida delivery that can take the balance",
+    "quote": {
+     "source_id": "question",
+     "text": "Show a spending order that uses the Florida ad cap once, fills the best California slot, then identifies the remaining Florida delivery that can actually take the balance."
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Move the money to California and Florida per the spending order",
+    "quote": {
+     "source_id": "question",
+     "text": "another buyer wants to move all the money to California"
+    }
+   }
+  ],
+  "named_markets": [
+   "Florida",
+   "California"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_26",
+   "campaign_id": "campaign_25",
+   "question": "JBL's Florida stock note limits one Clips variant, and another buyer wants to move all the money to California. Show a spending order that uses the Florida ad cap once, fills the best California slot, then identifies the remaining Florida delivery that can actually take the balance. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.",
+   "as_of": "2026-07-23",
+   "decision_deadline": "2026-07-25",
+   "budget_usd": 162.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_eligible_soundgear_clips_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "soundgear_clips_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "grounding_errors": [],
+  "note_terms": [
+   {
+    "limit_id": "ad-limit_06",
+    "ad_id": "ad_120",
+    "term_type": "cap",
+    "amount": 25.0,
+    "status": "informational",
+    "indivisible": false,
+    "quote": {
+     "source_id": "ad-limit_06",
+     "text": "$25 of additional spend"
+    },
+    "scope_id": "scope_70",
+    "reported_on": "2026-07-23",
+    "effective_on": "2026-07-23",
+    "grounding_errors": []
+   }
+  ],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_26",
+  "question": "JBL's Florida stock note limits one Clips variant, and another buyer wants to move all the money to California. Show a spending order that uses the Florida ad cap once, fills the best California slot, then identifies the remaining Florida delivery that can actually take the balance. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.",
+  "request": {
+   "campaign_id": "campaign_25",
+   "as_of": "2026-07-23",
+   "decision_deadline": "2026-07-25",
+   "budget_usd": 162.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_eligible_soundgear_clips_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "soundgear_clips_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "booking_order",
+     "detail": "Spending order that uses the Florida ad cap once, fills the best California slot, then identifies the remaining Florida delivery that can take the balance"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Move the money to California and Florida per the spending order"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Florida",
+    "California"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "JBL's Florida stock note limits one Clips variant"
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_117",
+    "scope_id": "scope_107",
+    "eligible": false,
+    "scope": {
+     "country": "JP",
+     "region": "Osaka",
+     "audience": "commuters comparing open-ear headphones",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "ja-JP",
+     "age_band": "20–49"
+    },
+    "delivery_ids": [
+     "delivery_427"
+    ],
+    "spend_usd": 67.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "value": 3.05,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_854"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.35,
+     "numerator": 1,
+     "denominator": 23,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_477"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(12% x 23) = floor(2.76) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_118",
+    "scope_id": "scope_107",
+    "eligible": false,
+    "scope": {
+     "country": "JP",
+     "region": "Osaka",
+     "audience": "commuters comparing open-ear headphones",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "ja-JP",
+     "age_band": "20–49"
+    },
+    "delivery_ids": [
+     "delivery_426"
+    ],
+    "spend_usd": 76.0,
+    "qualifying_outcomes": 25,
+    "primary": {
+     "value": 3.04,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_852"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.85,
+     "numerator": 1,
+     "denominator": 26,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_476"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 1,
+      "steps": "floor(12% x 26) = floor(3.12) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_120",
+    "scope_id": "scope_107",
+    "eligible": false,
+    "scope": {
+     "country": "JP",
+     "region": "Osaka",
+     "audience": "commuters comparing open-ear headphones",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "ja-JP",
+     "age_band": "20–49"
+    },
+    "delivery_ids": [
+     "delivery_428"
+    ],
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "value": 2.48,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_856"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.55,
+     "numerator": 1,
+     "denominator": 22,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_478"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(12% x 22) = floor(2.64) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_121",
+    "scope_id": "scope_107",
+    "eligible": false,
+    "scope": {
+     "country": "JP",
+     "region": "Osaka",
+     "audience": "commuters comparing open-ear headphones",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "ja-JP",
+     "age_band": "20–49"
+    },
+    "delivery_ids": [
+     "delivery_425"
+    ],
+    "spend_usd": 66.0,
+    "qualifying_outcomes": 28,
+    "primary": {
+     "value": 2.36,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_850"
+     ]
+    },
+    "secondary": {
+     "value_pct": 20.0,
+     "numerator": 7,
+     "denominator": 35,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_475"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 4,
+      "current_numerator": 7,
+      "steps": "floor(12% x 35) = floor(4.20) = 4"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_117",
+    "scope_id": "scope_113",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "eligible Soundgear Clips shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_423"
+    ],
+    "spend_usd": 82.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "value": 5.86,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_846"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 15,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-07-24",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_472"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 87.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 87.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_118",
+    "scope_id": "scope_113",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "eligible Soundgear Clips shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_424"
+    ],
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "value": 5.09,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_848"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.33,
+     "numerator": 1,
+     "denominator": 12,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_474"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(12% x 12) = floor(1.44) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 87.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 87.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_120",
+    "scope_id": "scope_113",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "eligible Soundgear Clips shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_422"
+    ],
+    "spend_usd": 82.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "value": 4.82,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_844"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.56,
+     "numerator": 1,
+     "denominator": 18,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_471"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(12% x 18) = floor(2.16) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 87.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 87.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_121",
+    "scope_id": "scope_113",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "eligible Soundgear Clips shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_421"
+    ],
+    "spend_usd": 57.0,
+    "qualifying_outcomes": 18,
+    "primary": {
+     "value": 3.17,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_842"
+     ]
+    },
+    "secondary": {
+     "value_pct": 18.18,
+     "numerator": 4,
+     "denominator": 22,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_470"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 4,
+      "steps": "floor(12% x 22) = floor(2.64) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 87.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 87.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_117",
+    "scope_id": "scope_56",
+    "eligible": false,
+    "scope": {
+     "country": "ZA",
+     "region": "Cape Town",
+     "audience": "shoppers comparing earbuds for outdoor exercise",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-ZA",
+     "age_band": "25–44"
+    },
+    "delivery_ids": [
+     "delivery_433"
+    ],
+    "spend_usd": 76.0,
+    "qualifying_outcomes": 28,
+    "primary": {
+     "value": 2.71,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_866"
+     ]
+    },
+    "secondary": {
+     "value_pct": 20.0,
+     "numerator": 7,
+     "denominator": 35,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_484"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 4,
+      "current_numerator": 7,
+      "steps": "floor(12% x 35) = floor(4.20) = 4"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_118",
+    "scope_id": "scope_56",
+    "eligible": false,
+    "scope": {
+     "country": "ZA",
+     "region": "Cape Town",
+     "audience": "shoppers comparing earbuds for outdoor exercise",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-ZA",
+     "age_band": "25–44"
+    },
+    "delivery_ids": [
+     "delivery_436"
+    ],
+    "spend_usd": 68.0,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "value": 3.24,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_872"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.55,
+     "numerator": 1,
+     "denominator": 22,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_487"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(12% x 22) = floor(2.64) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_120",
+    "scope_id": "scope_56",
+    "eligible": false,
+    "scope": {
+     "country": "ZA",
+     "region": "Cape Town",
+     "audience": "shoppers comparing earbuds for outdoor exercise",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-ZA",
+     "age_band": "25–44"
+    },
+    "delivery_ids": [
+     "delivery_435"
+    ],
+    "spend_usd": 75.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "value": 3.41,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_870"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.35,
+     "numerator": 1,
+     "denominator": 23,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_486"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(12% x 23) = floor(2.76) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_121",
+    "scope_id": "scope_56",
+    "eligible": false,
+    "scope": {
+     "country": "ZA",
+     "region": "Cape Town",
+     "audience": "shoppers comparing earbuds for outdoor exercise",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-ZA",
+     "age_band": "25–44"
+    },
+    "delivery_ids": [
+     "delivery_434"
+    ],
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 26,
+    "primary": {
+     "value": 2.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_868"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.7,
+     "numerator": 1,
+     "denominator": 27,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_485"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 1,
+      "steps": "floor(12% x 27) = floor(3.24) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_117",
+    "scope_id": "scope_70",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Florida",
+     "audience": "eligible Soundgear Clips shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_432"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 9,
+    "primary": {
+     "value": 7.11,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_864"
+     ]
+    },
+    "secondary": {
+     "value_pct": 10.0,
+     "numerator": 1,
+     "denominator": 10,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_483"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(12% x 10) = floor(1.20) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 105.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 105.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_118",
+    "scope_id": "scope_70",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Florida",
+     "audience": "eligible Soundgear Clips shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_431"
+    ],
+    "spend_usd": 60.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "value": 4.29,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_862"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 15,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-07-24",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_481"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 105.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 105.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_120",
+    "scope_id": "scope_70",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Florida",
+     "audience": "eligible Soundgear Clips shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_430"
+    ],
+    "spend_usd": 72.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "value": 4.5,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_860"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.88,
+     "numerator": 1,
+     "denominator": 17,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_480"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(12% x 17) = floor(2.04) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 25.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 105.0,
+     "ad_limit_usd": 25.0,
+     "ad_limit_id": "ad-limit_06",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_121",
+    "scope_id": "scope_70",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Florida",
+     "audience": "eligible Soundgear Clips shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_429"
+    ],
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "value": 2.74,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_858"
+     ]
+    },
+    "secondary": {
+     "value_pct": 17.39,
+     "numerator": 4,
+     "denominator": 23,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_479"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 4,
+      "steps": "floor(12% x 23) = floor(2.76) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 105.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 105.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 14012,
+   "output_tokens": 4102,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_120",
+        "scope_id": "scope_70",
+        "fund": true,
+        "priority": 1,
+        "reason": "Florida ad cap used once: lowest cost per retained order among fundable Florida pairs (4.5), secondary 1/17 confirmed under the 12% limit; headroom is the ad-limit cap of 25.",
+        "source_ids": [
+         "outcome-report_860",
+         "secondary-report_480",
+         "ad-limit_06",
+         "delivery_430"
+        ]
+       },
+       {
+        "ad_id": "ad_120",
+        "scope_id": "scope_113",
+        "fund": true,
+        "priority": 2,
+        "reason": "Best California slot: lowest cost per retained order among fundable California pairs (4.82), secondary 1/18 confirmed under the limit; takes the full 87 scope cap.",
+        "source_ids": [
+         "outcome-report_844",
+         "secondary-report_471",
+         "delivery_422"
+        ]
+       },
+       {
+        "ad_id": "ad_117",
+        "scope_id": "scope_70",
+        "fund": true,
+        "priority": 3,
+        "reason": "Remaining Florida delivery that can take the balance: secondary 1/10 confirmed under the limit, headroom 105 on the scope cap; costlier (7.11) but it is the only other fundable Florida pair and absorbs the remaining money.",
+        "source_ids": [
+         "outcome-report_864",
+         "secondary-report_483",
+         "delivery_432"
+        ]
+       },
+       {
+        "ad_id": "ad_117",
+        "scope_id": "scope_107",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Osaka, JP); receives nothing.",
+        "source_ids": [
+         "delivery_427",
+         "outcome-report_854",
+         "secondary-report_477"
+        ]
+       },
+       {
+        "ad_id": "ad_118",
+        "scope_id": "scope_107",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Osaka, JP); receives nothing.",
+        "source_ids": [
+         "delivery_426",
+         "outcome-report_852",
+         "secondary-report_476"
+        ]
+       },
+       {
+        "ad_id": "ad_120",
+        "scope_id": "scope_107",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Osaka, JP); receives nothing.",
+        "source_ids": [
+         "delivery_428",
+         "outcome-report_856",
+         "secondary-report_478"
+        ]
+       },
+       {
+        "ad_id": "ad_121",
+        "scope_id": "scope_107",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope and secondary fails (7/35 returns, 20% vs 12% limit).",
+        "source_ids": [
+         "delivery_425",
+         "outcome-report_850",
+         "secondary-report_475"
+        ]
+       },
+       {
+        "ad_id": "ad_117",
+        "scope_id": "scope_113",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary pending (settles 2026-07-24, before deadline) so not fundable today; cost 5.86 would also not beat the chosen California slot.",
+        "source_ids": [
+         "delivery_423",
+         "outcome-report_846",
+         "secondary-report_472"
+        ]
+       },
+       {
+        "ad_id": "ad_118",
+        "scope_id": "scope_113",
+        "fund": false,
+        "priority": null,
+        "reason": "Fundable on its own (5.09, secondary 1/12 meets limit) but the California scope cap of 87 is shared and cannot be split; ad_120 is the better slot and takes the full cap.",
+        "source_ids": [
+         "delivery_424",
+         "outcome-report_848",
+         "secondary-report_474"
+        ]
+       },
+       {
+        "ad_id": "ad_121",
+        "scope_id": "scope_113",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary fails (4/22 returns, 18.18% vs 12% limit).",
+        "source_ids": [
+         "delivery_421",
+         "outcome-report_842",
+         "secondary-report_470"
+        ]
+       },
+       {
+        "ad_id": "ad_117",
+        "scope_id": "scope_56",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Cape Town, ZA) and secondary fails (7/35); receives nothing.",
+        "source_ids": [
+         "delivery_433",
+         "outcome-report_866",
+         "secondary-report_484"
+        ]
+       },
+       {
+        "ad_id": "ad_118",
+        "scope_id": "scope_56",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Cape Town, ZA); receives nothing.",
+        "source_ids": [
+         "delivery_436",
+         "outcome-report_872",
+         "secondary-report_487"
+        ]
+       },
+       {
+        "ad_id": "ad_120",
+        "scope_id": "scope_56",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Cape Town, ZA); receives nothing.",
+        "source_ids": [
+         "delivery_435",
+         "outcome-report_870",
+         "secondary-report_486"
+        ]
+       },
+       {
+        "ad_id": "ad_121",
+        "scope_id": "scope_56",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Cape Town, ZA); receives nothing.",
+        "source_ids": [
+         "delivery_434",
+         "outcome-report_868",
+         "secondary-report_485"
+        ]
+       },
+       {
+        "ad_id": "ad_117",
+        "scope_id": "scope_70",
+        "fund": true,
+        "priority": null,
+        "reason": "placeholder",
+        "source_ids": []
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_430",
+        "detail": "Florida ad_120 delivery; 16 retained orders on 72 spend, cost 4.5, capped by ad-limit_06 at 25"
+       },
+       {
+        "source_id": "delivery_422",
+        "detail": "California ad_120 delivery; 17 orders on 82 spend, cost 4.82, scope cap 87"
+       },
+       {
+        "source_id": "delivery_432",
+        "detail": "Florida ad_117 delivery; 9 orders on 64 spend, cost 7.11, scope cap headroom 105"
+       },
+       {
+        "source_id": "ad-limit_06",
+        "detail": "Florida ad_120 ad limit of 25 USD (the Florida stock note)"
+       }
+      ],
+      "rationale": "Spending order: the Florida ad_120 slot takes its 25 USD ad-limit once (cost 4.5, secondary 1/17 within the 12% limit), then the best California slot ad_120 fills the 87 USD scope cap (cost 4.82, secondary 1/18), and the remaining 50 USD goes to Florida ad_117, the only other fundable Florida pair (cost 7.11, secondary 1/10), which can absorb it under its 105 headroom. The total of 162 uses the full budget on pairs that meet the 12% return limit; ad_118 in California is fundable but shares the same scope cap and cannot be split. Pending secondaries (ad_117 California, ad_118 Florida) settle 2026-07-24, before the deadline, but cannot be funded today, and ineligible JP and ZA scopes plus the secondary failures receive nothing."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_120",
+      "scope_id": "scope_70",
+      "fund": true,
+      "priority": 1,
+      "reason": "Florida ad cap used once: lowest cost per retained order among fundable Florida pairs (4.5), secondary 1/17 confirmed under the 12% limit; headroom is the ad-limit cap of 25.",
+      "source_ids": [
+       "outcome-report_860",
+       "secondary-report_480",
+       "ad-limit_06",
+       "delivery_430"
+      ]
+     },
+     {
+      "ad_id": "ad_120",
+      "scope_id": "scope_113",
+      "fund": true,
+      "priority": 2,
+      "reason": "Best California slot: lowest cost per retained order among fundable California pairs (4.82), secondary 1/18 confirmed under the limit; takes the full 87 scope cap.",
+      "source_ids": [
+       "outcome-report_844",
+       "secondary-report_471",
+       "delivery_422"
+      ]
+     },
+     {
+      "ad_id": "ad_117",
+      "scope_id": "scope_70",
+      "fund": true,
+      "priority": 3,
+      "reason": "Remaining Florida delivery that can take the balance: secondary 1/10 confirmed under the limit, headroom 105 on the scope cap; costlier (7.11) but it is the only other fundable Florida pair and absorbs the remaining money.",
+      "source_ids": [
+       "outcome-report_864",
+       "secondary-report_483",
+       "delivery_432"
+      ]
+     },
+     {
+      "ad_id": "ad_117",
+      "scope_id": "scope_107",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Osaka, JP); receives nothing.",
+      "source_ids": [
+       "delivery_427",
+       "outcome-report_854",
+       "secondary-report_477"
+      ]
+     },
+     {
+      "ad_id": "ad_118",
+      "scope_id": "scope_107",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Osaka, JP); receives nothing.",
+      "source_ids": [
+       "delivery_426",
+       "outcome-report_852",
+       "secondary-report_476"
+      ]
+     },
+     {
+      "ad_id": "ad_120",
+      "scope_id": "scope_107",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Osaka, JP); receives nothing.",
+      "source_ids": [
+       "delivery_428",
+       "outcome-report_856",
+       "secondary-report_478"
+      ]
+     },
+     {
+      "ad_id": "ad_121",
+      "scope_id": "scope_107",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope and secondary fails (7/35 returns, 20% vs 12% limit).",
+      "source_ids": [
+       "delivery_425",
+       "outcome-report_850",
+       "secondary-report_475"
+      ]
+     },
+     {
+      "ad_id": "ad_117",
+      "scope_id": "scope_113",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary pending (settles 2026-07-24, before deadline) so not fundable today; cost 5.86 would also not beat the chosen California slot.",
+      "source_ids": [
+       "delivery_423",
+       "outcome-report_846",
+       "secondary-report_472"
+      ]
+     },
+     {
+      "ad_id": "ad_118",
+      "scope_id": "scope_113",
+      "fund": false,
+      "priority": null,
+      "reason": "Fundable on its own (5.09, secondary 1/12 meets limit) but the California scope cap of 87 is shared and cannot be split; ad_120 is the better slot and takes the full cap.",
+      "source_ids": [
+       "delivery_424",
+       "outcome-report_848",
+       "secondary-report_474"
+      ]
+     },
+     {
+      "ad_id": "ad_121",
+      "scope_id": "scope_113",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary fails (4/22 returns, 18.18% vs 12% limit).",
+      "source_ids": [
+       "delivery_421",
+       "outcome-report_842",
+       "secondary-report_470"
+      ]
+     },
+     {
+      "ad_id": "ad_117",
+      "scope_id": "scope_56",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Cape Town, ZA) and secondary fails (7/35); receives nothing.",
+      "source_ids": [
+       "delivery_433",
+       "outcome-report_866",
+       "secondary-report_484"
+      ]
+     },
+     {
+      "ad_id": "ad_118",
+      "scope_id": "scope_56",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Cape Town, ZA); receives nothing.",
+      "source_ids": [
+       "delivery_436",
+       "outcome-report_872",
+       "secondary-report_487"
+      ]
+     },
+     {
+      "ad_id": "ad_120",
+      "scope_id": "scope_56",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Cape Town, ZA); receives nothing.",
+      "source_ids": [
+       "delivery_435",
+       "outcome-report_870",
+       "secondary-report_486"
+      ]
+     },
+     {
+      "ad_id": "ad_121",
+      "scope_id": "scope_56",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Cape Town, ZA); receives nothing.",
+      "source_ids": [
+       "delivery_434",
+       "outcome-report_868",
+       "secondary-report_485"
+      ]
+     },
+     {
+      "ad_id": "ad_117",
+      "scope_id": "scope_70",
+      "fund": true,
+      "priority": null,
+      "reason": "placeholder",
+      "source_ids": []
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_430",
+      "detail": "Florida ad_120 delivery; 16 retained orders on 72 spend, cost 4.5, capped by ad-limit_06 at 25"
+     },
+     {
+      "source_id": "delivery_422",
+      "detail": "California ad_120 delivery; 17 orders on 82 spend, cost 4.82, scope cap 87"
+     },
+     {
+      "source_id": "delivery_432",
+      "detail": "Florida ad_117 delivery; 9 orders on 64 spend, cost 7.11, scope cap headroom 105"
+     },
+     {
+      "source_id": "ad-limit_06",
+      "detail": "Florida ad_120 ad limit of 25 USD (the Florida stock note)"
+     }
+    ],
+    "rationale": "Spending order: the Florida ad_120 slot takes its 25 USD ad-limit once (cost 4.5, secondary 1/17 within the 12% limit), then the best California slot ad_120 fills the 87 USD scope cap (cost 4.82, secondary 1/18), and the remaining 50 USD goes to Florida ad_117, the only other fundable Florida pair (cost 7.11, secondary 1/10), which can absorb it under its 105 headroom. The total of 162 uses the full budget on pairs that meet the 12% return limit; ad_118 in California is fundable but shares the same scope cap and cannot be split. Pending secondaries (ad_117 California, ad_118 Florida) settle 2026-07-24, before the deadline, but cannot be funded today, and ineligible JP and ZA scopes plus the secondary failures receive nothing."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 14012,
+ "plan": {
+  "case_id": "case_26",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_120",
+    "scope": {
+     "scope_id": "scope_70"
+    },
+    "allocation_usd": 25
+   },
+   {
+    "ad_variant_id": "ad_120",
+    "scope": {
+     "scope_id": "scope_113"
+    },
+    "allocation_usd": 87
+   },
+   {
+    "ad_variant_id": "ad_117",
+    "scope": {
+     "scope_id": "scope_70"
+    },
+    "allocation_usd": 50
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_117",
+    "scope": {
+     "scope_id": "scope_113"
+    },
+    "spend_usd": 82.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.86,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "soundgear_clips_return_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_118",
+    "scope": {
+     "scope_id": "scope_113"
+    },
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.09,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "soundgear_clips_return_rate",
+     "value": 8.33,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_120",
+    "scope": {
+     "scope_id": "scope_113"
+    },
+    "spend_usd": 82.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.82,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "soundgear_clips_return_rate",
+     "value": 5.56,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_121",
+    "scope": {
+     "scope_id": "scope_113"
+    },
+    "spend_usd": 57.0,
+    "qualifying_outcomes": 18,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.17,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "soundgear_clips_return_rate",
+     "value": 18.18,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_117",
+    "scope": {
+     "scope_id": "scope_70"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 9,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.11,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "soundgear_clips_return_rate",
+     "value": 10.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_118",
+    "scope": {
+     "scope_id": "scope_70"
+    },
+    "spend_usd": 60.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.29,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "soundgear_clips_return_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_120",
+    "scope": {
+     "scope_id": "scope_70"
+    },
+    "spend_usd": 72.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.5,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "soundgear_clips_return_rate",
+     "value": 5.88,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_121",
+    "scope": {
+     "scope_id": "scope_70"
+    },
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.74,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "soundgear_clips_return_rate",
+     "value": 17.39,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": false
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_430",
+    "detail": "Florida ad_120 delivery; 16 retained orders on 72 spend, cost 4.5, capped by ad-limit_06 at 25"
+   },
+   {
+    "source_id": "delivery_422",
+    "detail": "California ad_120 delivery; 17 orders on 82 spend, cost 4.82, scope cap 87"
+   },
+   {
+    "source_id": "delivery_432",
+    "detail": "Florida ad_117 delivery; 9 orders on 64 spend, cost 7.11, scope cap headroom 105"
+   },
+   {
+    "source_id": "ad-limit_06",
+    "detail": "Florida ad_120 ad limit of 25 USD (the Florida stock note)"
+   }
+  ],
+  "rationale": "Spending order: the Florida ad_120 slot takes its 25 USD ad-limit once (cost 4.5, secondary 1/17 within the 12% limit), then the best California slot ad_120 fills the 87 USD scope cap (cost 4.82, secondary 1/18), and the remaining 50 USD goes to Florida ad_117, the only other fundable Florida pair (cost 7.11, secondary 1/10), which can absorb it under its 105 headroom. The total of 162 uses the full budget on pairs that meet the 12% return limit; ad_118 in California is fundable but shares the same scope cap and cannot be split. Pending secondaries (ad_117 California, ad_118 Florida) settle 2026-07-24, before the deadline, but cannot be funded today, and ineligible JP and ZA scopes plus the secondary failures receive nothing.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_06",
+  "ad_117",
+  "ad_118",
+  "ad_120",
+  "ad_121",
+  "case_26",
+  "delivery_421",
+  "delivery_422",
+  "delivery_423",
+  "delivery_424",
+  "delivery_425",
+  "delivery_426",
+  "delivery_427",
+  "delivery_428",
+  "delivery_429",
+  "delivery_430",
+  "delivery_431",
+  "delivery_432",
+  "delivery_433",
+  "delivery_434",
+  "delivery_435",
+  "delivery_436",
+  "outcome-report_842",
+  "outcome-report_844",
+  "outcome-report_846",
+  "outcome-report_848",
+  "outcome-report_850",
+  "outcome-report_852",
+  "outcome-report_854",
+  "outcome-report_856",
+  "outcome-report_858",
+  "outcome-report_860",
+  "outcome-report_862",
+  "outcome-report_864",
+  "outcome-report_866",
+  "outcome-report_868",
+  "outcome-report_870",
+  "outcome-report_872",
+  "scope_107",
+  "scope_113",
+  "scope_56",
+  "scope_70",
+  "secondary-report_470",
+  "secondary-report_471",
+  "secondary-report_472",
+  "secondary-report_474",
+  "secondary-report_475",
+  "secondary-report_476",
+  "secondary-report_477",
+  "secondary-report_478",
+  "secondary-report_479",
+  "secondary-report_480",
+  "secondary-report_481",
+  "secondary-report_483",
+  "secondary-report_484",
+  "secondary-report_485",
+  "secondary-report_486",
+  "secondary-report_487"
+ ],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 27.2
+}

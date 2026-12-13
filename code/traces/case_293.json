@@ -1,0 +1,1058 @@
+{
+ "case_id": "case_293",
+ "spec": {
+  "booking_mode": "fixed_options",
+  "projection_rule": "stated_in_options",
+  "contribution_terms": [],
+  "booking_options": [
+   {
+    "option_id": "seattle_video",
+    "legs": [
+     {
+      "ad_id": "ad_13",
+      "scope_hint": "Seattle",
+      "price_usd": 60.0,
+      "projected_outcomes": 12,
+      "projected_secondary_num": 3,
+      "projected_secondary_den": 20
+     }
+    ],
+    "indivisible": true,
+    "quote": {
+     "source_id": "question",
+     "text": "spend $60 on ad_13 in Seattle for 12 qualifying orders from 20 installs with 3 expected uninstalls"
+    }
+   },
+   {
+    "option_id": "boston_text",
+    "legs": [
+     {
+      "ad_id": "ad_12",
+      "scope_hint": "Boston",
+      "price_usd": 60.0,
+      "projected_outcomes": 8,
+      "projected_secondary_num": 1,
+      "projected_secondary_den": 20
+     }
+    ],
+    "indivisible": true,
+    "quote": {
+     "source_id": "question",
+     "text": "spend $60 on ad_12 in Boston for 8 qualifying orders from 20 installs with 1 expected uninstall"
+    }
+   },
+   {
+    "option_id": "two_market_bundle",
+    "legs": [
+     {
+      "ad_id": "ad_13",
+      "scope_hint": "Seattle",
+      "price_usd": 42.0,
+      "projected_outcomes": 10,
+      "projected_secondary_num": 1,
+      "projected_secondary_den": 12
+     },
+     {
+      "ad_id": "ad_12",
+      "scope_hint": "Boston",
+      "price_usd": 58.0,
+      "projected_outcomes": 7,
+      "projected_secondary_num": 1,
+      "projected_secondary_den": 18
+     }
+    ],
+    "indivisible": true,
+    "quote": {
+     "source_id": "question",
+     "text": "Two-market bundle: spend $42 on Seattle ad_13 for 10 qualifying orders and $58 on Boston ad_12 for 7. The bundle projects 1 uninstall from 12 Seattle installs and 1 from 18 Boston installs."
+    }
+   }
+  ],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Buy each option at most once."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Build tomorrow's Starbucks rollout to maximize expected first fulfilled app orders with $120 available",
+    "quote": {
+     "source_id": "question",
+     "text": "Build tomorrow’s Starbucks rollout to maximize expected first fulfilled app orders with $120 available."
+    }
+   }
+  ],
+  "named_markets": [
+   "Seattle",
+   "Boston"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": "Apply the 10% secondary limit to the rollout using its combined projected uninstall and install counts.",
+  "columns": {
+   "case_id": "case_293",
+   "campaign_id": "campaign_03",
+   "question": "Build tomorrow’s Starbucks rollout to maximize expected first fulfilled app orders with $120 available. The signed media plan offers three fixed booking options. Seattle video: spend $60 on ad_13 in Seattle for 12 qualifying orders from 20 installs with 3 expected uninstalls. Boston text: spend $60 on ad_12 in Boston for 8 qualifying orders from 20 installs with 1 expected uninstall. Two-market bundle: spend $42 on Seattle ad_13 for 10 qualifying orders and $58 on Boston ad_12 for 7. The bundle projects 1 uninstall from 12 Seattle installs and 1 from 18 Boston installs. Buy each option at most once. The bundle overlaps both standalone buys. The booking options and projected counts are fixed and cannot be prorated. Use the SQLite scope and current ad caps. Apply the 10% secondary limit to the rollout using its combined projected uninstall and install counts. The signed plan uses the account-wide 10% rate for rollout approval. State the planned counts and which option you would book. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+   "as_of": "2026-06-02",
+   "decision_deadline": "2026-06-04",
+   "budget_usd": 120.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "first_fulfilled_attributed_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_293",
+  "question": "Build tomorrow’s Starbucks rollout to maximize expected first fulfilled app orders with $120 available. The signed media plan offers three fixed booking options. Seattle video: spend $60 on ad_13 in Seattle for 12 qualifying orders from 20 installs with 3 expected uninstalls. Boston text: spend $60 on ad_12 in Boston for 8 qualifying orders from 20 installs with 1 expected uninstall. Two-market bundle: spend $42 on Seattle ad_13 for 10 qualifying orders and $58 on Boston ad_12 for 7. The bundle projects 1 uninstall from 12 Seattle installs and 1 from 18 Boston installs. Buy each option at most once. The bundle overlaps both standalone buys. The booking options and projected counts are fixed and cannot be prorated. Use the SQLite scope and current ad caps. Apply the 10% secondary limit to the rollout using its combined projected uninstall and install counts. The signed plan uses the account-wide 10% rate for rollout approval. State the planned counts and which option you would book. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+  "request": {
+   "campaign_id": "campaign_03",
+   "as_of": "2026-06-02",
+   "decision_deadline": "2026-06-04",
+   "budget_usd": 120.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "first_fulfilled_attributed_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Build tomorrow's Starbucks rollout to maximize expected first fulfilled app orders with $120 available"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Seattle",
+    "Boston"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "fixed_options",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Buy each option at most once."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": [
+   {
+    "option_id": "seattle_video",
+    "ad_id": "ad_13",
+    "scope_id": "scope_291",
+    "price_usd": 60.0,
+    "projected_outcomes": 12,
+    "contribution_per_outcome": null,
+    "net_usd": null,
+    "feasible": false,
+    "steps": [
+     "price = 60 = 60 (question)",
+     "combined projected secondary = 3 / 20 = 15.00% (<= 10)",
+     "projected = 12 = 12 (question)",
+     "infeasible: combined projected secondary 15.00% misses the limit"
+    ],
+    "legs": [
+     [
+      "ad_13",
+      "scope_291",
+      60.0
+     ]
+    ]
+   },
+   {
+    "option_id": "boston_text",
+    "ad_id": "ad_12",
+    "scope_id": "scope_292",
+    "price_usd": 60.0,
+    "projected_outcomes": 8,
+    "contribution_per_outcome": null,
+    "net_usd": null,
+    "feasible": true,
+    "steps": [
+     "price = 60 = 60 (question)",
+     "combined projected secondary = 1 / 20 = 5.00% (<= 10)",
+     "projected = 8 = 8 (question)"
+    ],
+    "legs": [
+     [
+      "ad_12",
+      "scope_292",
+      60.0
+     ]
+    ]
+   },
+   {
+    "option_id": "two_market_bundle",
+    "ad_id": "ad_13",
+    "scope_id": "scope_291",
+    "price_usd": 100.0,
+    "projected_outcomes": 17,
+    "contribution_per_outcome": null,
+    "net_usd": null,
+    "feasible": true,
+    "steps": [
+     "price = 42 + 58 = 100 (question)",
+     "combined projected secondary = 2 / 30 = 6.67% (<= 10)",
+     "projected = 10 + 7 = 17 (question)"
+    ],
+    "legs": [
+     [
+      "ad_13",
+      "scope_291",
+      42.0
+     ],
+     [
+      "ad_12",
+      "scope_292",
+      58.0
+     ]
+    ]
+   },
+   {
+    "option_id": "seattle_video+boston_text",
+    "ad_id": "ad_13",
+    "scope_id": "scope_291",
+    "price_usd": 120.0,
+    "projected_outcomes": 20,
+    "contribution_per_outcome": null,
+    "net_usd": null,
+    "feasible": true,
+    "steps": [
+     "price = 60 + 60 = 120 (question)",
+     "combined projected secondary = 4 / 40 = 10.00% (<= 10)",
+     "projected = 12 + 8 = 20 (question)"
+    ],
+    "legs": [
+     [
+      "ad_13",
+      "scope_291",
+      60.0
+     ],
+     [
+      "ad_12",
+      "scope_292",
+      60.0
+     ]
+    ]
+   }
+  ],
+  "booking_choice": "set booking_option_id to one option_id (or null to book nothing); fund flags are ignored",
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_12",
+    "scope_id": "scope_291",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Seattle",
+     "audience": "new eligible iPhone customers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_758"
+    ],
+    "spend_usd": 105.0,
+    "qualifying_outcomes": 30,
+    "primary": {
+     "value": 30.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1515"
+     ]
+    },
+    "secondary": {
+     "value_pct": 12.07,
+     "numerator": 7,
+     "denominator": 58,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_827"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 5,
+      "current_numerator": 7,
+      "steps": "floor(10% x 58) = floor(5.80) = 5"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 80.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 80.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_13",
+    "scope_id": "scope_291",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Seattle",
+     "audience": "new eligible iPhone customers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_756"
+    ],
+    "spend_usd": 105.0,
+    "qualifying_outcomes": 23,
+    "primary": {
+     "value": 23.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1511"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.0,
+     "numerator": 4,
+     "denominator": 50,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_825"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 5,
+      "current_numerator": 4,
+      "steps": "floor(10% x 50) = floor(5.00) = 5"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 62.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 80.0,
+     "ad_limit_usd": 62.0,
+     "ad_limit_id": "ad-limit_16",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_12",
+    "scope_id": "scope_292",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Boston",
+     "audience": "new eligible iPhone customers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_757"
+    ],
+    "spend_usd": 105.0,
+    "qualifying_outcomes": 18,
+    "primary": {
+     "value": 18.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1513"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.33,
+     "numerator": 4,
+     "denominator": 48,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_826"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 4,
+      "current_numerator": 4,
+      "steps": "floor(10% x 48) = floor(4.80) = 4"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 64.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 64.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 9239,
+   "output_tokens": 2738,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_13",
+        "scope_id": "scope_291",
+        "fund": true,
+        "priority": 1,
+        "reason": "Seattle video leg of the seattle_video+boston_text booking; confirmed secondary 8.0% (4/50) meets the 10% limit and the ad-limit headroom covers the $60 leg.",
+        "source_ids": [
+         "secondary-report_825",
+         "outcome-report_1511",
+         "ad-limit_16",
+         "delivery_756"
+        ]
+       },
+       {
+        "ad_id": "ad_12",
+        "scope_id": "scope_292",
+        "fund": true,
+        "priority": 2,
+        "reason": "Boston text leg of the seattle_video+boston_text booking; confirmed secondary 8.33% (4/48) meets the limit and scope headroom covers the $60 leg.",
+        "source_ids": [
+         "secondary-report_826",
+         "outcome-report_1513",
+         "delivery_757"
+        ]
+       },
+       {
+        "ad_id": "ad_12",
+        "scope_id": "scope_291",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed secondary 12.07% (7/58) fails the 10% limit (max 5 uninstalls allowed); not in any booking option.",
+        "source_ids": [
+         "secondary-report_827",
+         "delivery_758"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_825",
+        "detail": "ad_13 Seattle: 4/50 = 8.0% confirmed, meets limit."
+       },
+       {
+        "source_id": "secondary-report_826",
+        "detail": "ad_12 Boston: 4/48 = 8.33% confirmed, meets limit."
+       },
+       {
+        "source_id": "secondary-report_827",
+        "detail": "ad_12 Seattle: 7/58 = 12.07% confirmed, fails limit."
+       },
+       {
+        "source_id": "outcome-report_1511",
+        "detail": "ad_13 Seattle: 23 confirmed primary outcomes."
+       },
+       {
+        "source_id": "outcome-report_1513",
+        "detail": "ad_12 Boston: 18 confirmed primary outcomes."
+       },
+       {
+        "source_id": "ad-limit_16",
+        "detail": "ad_13 Seattle ad limit $62 headroom, enough for the $60 leg."
+       }
+      ],
+      "rationale": "The seattle_video+boston_text option is the only option that reaches 20 projected first fulfilled orders within $120 while passing the rollout check: combined projected uninstalls of 4 over 40 installs is 10.00%, which meets the <=10% limit exactly with no margin. Seattle video alone is infeasible at 15%, and the two-market bundle gives fewer projected orders (17 for $100) and cannot be combined with the standalone buys since it overlaps both. Boston text alone (8 orders) leaves money unused and is dominated. Both funded legs have confirmed secondaries under the limit, and ad_12 in Seattle is not funded because its confirmed 12.07% fails. Booking the combined option uses the full $120 with no money left over."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 12068,
+   "output_tokens": 1053,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_13",
+        "scope_id": "scope_291",
+        "fund": true,
+        "priority": 1,
+        "reason": "Seattle video leg of the seattle_video+boston_text booking; confirmed secondary 8.0% (4/50) meets the 10% limit and the ad-limit headroom covers the $60 leg.",
+        "source_ids": [
+         "secondary-report_825",
+         "outcome-report_1511",
+         "ad-limit_16",
+         "delivery_756"
+        ]
+       },
+       {
+        "ad_id": "ad_12",
+        "scope_id": "scope_292",
+        "fund": true,
+        "priority": 2,
+        "reason": "Boston text leg of the seattle_video+boston_text booking; confirmed secondary 8.33% (4/48) meets the limit and scope headroom covers the $60 leg.",
+        "source_ids": [
+         "secondary-report_826",
+         "outcome-report_1513",
+         "delivery_757"
+        ]
+       },
+       {
+        "ad_id": "ad_12",
+        "scope_id": "scope_291",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed secondary 12.07% (7/58) fails the 10% limit (max 5 uninstalls allowed); not in any booking option.",
+        "source_ids": [
+         "secondary-report_827",
+         "delivery_758"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_825",
+        "detail": "ad_13 Seattle: 4/50 = 8.0% confirmed, meets limit."
+       },
+       {
+        "source_id": "secondary-report_826",
+        "detail": "ad_12 Boston: 4/48 = 8.33% confirmed, meets limit."
+       },
+       {
+        "source_id": "secondary-report_827",
+        "detail": "ad_12 Seattle: 7/58 = 12.07% confirmed, fails limit."
+       },
+       {
+        "source_id": "outcome-report_1511",
+        "detail": "ad_13 Seattle: 23 confirmed primary outcomes."
+       },
+       {
+        "source_id": "outcome-report_1513",
+        "detail": "ad_12 Boston: 18 confirmed primary outcomes."
+       },
+       {
+        "source_id": "ad-limit_16",
+        "detail": "ad_13 Seattle ad limit $62 headroom, enough for the $60 leg."
+       }
+      ],
+      "rationale": "Book the seattle_video+boston_text option: it is the only option that projects 20 first fulfilled orders within $120 and passes the rollout check, with combined uninstalls of 4 over 40 installs at exactly 10.00%, which meets the <=10% limit with no margin. Seattle video alone is infeasible at 15%, and the two-market bundle gives fewer orders (17 for $100) and overlaps both standalone buys. Ad_12 in Seattle is not funded because its confirmed 12.07% fails the limit, and the full $120 is used with nothing left over."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 13188,
+   "output_tokens": 1100,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_13",
+        "scope_id": "scope_291",
+        "fund": true,
+        "priority": 1,
+        "reason": "Seattle video leg of the seattle_video+boston_text booking; confirmed secondary 8.0% (4/50) meets the 10% limit and the ad-limit headroom covers the $60 leg.",
+        "source_ids": [
+         "secondary-report_825",
+         "outcome-report_1511",
+         "ad-limit_16",
+         "delivery_756"
+        ]
+       },
+       {
+        "ad_id": "ad_12",
+        "scope_id": "scope_292",
+        "fund": true,
+        "priority": 2,
+        "reason": "Boston text leg of the seattle_video+boston_text booking; confirmed secondary 8.33% (4/48) meets the limit and scope headroom covers the $60 leg.",
+        "source_ids": [
+         "secondary-report_826",
+         "outcome-report_1513",
+         "delivery_757"
+        ]
+       },
+       {
+        "ad_id": "ad_12",
+        "scope_id": "scope_291",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed secondary 12.07% (7/58) fails the 10% limit (max 5 uninstalls allowed); not in any booking option.",
+        "source_ids": [
+         "secondary-report_827",
+         "delivery_758"
+        ]
+       }
+      ],
+      "booking_option_id": "seattle_video+boston_text",
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_825",
+        "detail": "ad_13 Seattle: 4/50 = 8.0% confirmed, meets limit."
+       },
+       {
+        "source_id": "secondary-report_826",
+        "detail": "ad_12 Boston: 4/48 = 8.33% confirmed, meets limit."
+       },
+       {
+        "source_id": "secondary-report_827",
+        "detail": "ad_12 Seattle: 7/58 = 12.07% confirmed, fails limit."
+       },
+       {
+        "source_id": "outcome-report_1511",
+        "detail": "ad_13 Seattle: 23 confirmed primary outcomes."
+       },
+       {
+        "source_id": "outcome-report_1513",
+        "detail": "ad_12 Boston: 18 confirmed primary outcomes."
+       },
+       {
+        "source_id": "ad-limit_16",
+        "detail": "ad_13 Seattle ad limit $62 headroom, enough for the $60 leg."
+       }
+      ],
+      "rationale": "Book the seattle_video+boston_text option: it is the only option that projects 20 first fulfilled orders within $120 and passes the rollout check, with combined uninstalls of 4 over 40 installs at exactly 10.00%, which meets the <=10% limit with no margin. Seattle video alone is infeasible at 15%, and the two-market bundle gives fewer orders (17 for $100) and overlaps both standalone buys. Ad_12 in Seattle is not funded because its confirmed 12.07% fails the limit, and the full $120 is used with nothing left over."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_13",
+      "scope_id": "scope_291",
+      "fund": true,
+      "priority": 1,
+      "reason": "Seattle video leg of the seattle_video+boston_text booking; confirmed secondary 8.0% (4/50) meets the 10% limit and the ad-limit headroom covers the $60 leg.",
+      "source_ids": [
+       "secondary-report_825",
+       "outcome-report_1511",
+       "ad-limit_16",
+       "delivery_756"
+      ]
+     },
+     {
+      "ad_id": "ad_12",
+      "scope_id": "scope_292",
+      "fund": true,
+      "priority": 2,
+      "reason": "Boston text leg of the seattle_video+boston_text booking; confirmed secondary 8.33% (4/48) meets the limit and scope headroom covers the $60 leg.",
+      "source_ids": [
+       "secondary-report_826",
+       "outcome-report_1513",
+       "delivery_757"
+      ]
+     },
+     {
+      "ad_id": "ad_12",
+      "scope_id": "scope_291",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed secondary 12.07% (7/58) fails the 10% limit (max 5 uninstalls allowed); not in any booking option.",
+      "source_ids": [
+       "secondary-report_827",
+       "delivery_758"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_825",
+      "detail": "ad_13 Seattle: 4/50 = 8.0% confirmed, meets limit."
+     },
+     {
+      "source_id": "secondary-report_826",
+      "detail": "ad_12 Boston: 4/48 = 8.33% confirmed, meets limit."
+     },
+     {
+      "source_id": "secondary-report_827",
+      "detail": "ad_12 Seattle: 7/58 = 12.07% confirmed, fails limit."
+     },
+     {
+      "source_id": "outcome-report_1511",
+      "detail": "ad_13 Seattle: 23 confirmed primary outcomes."
+     },
+     {
+      "source_id": "outcome-report_1513",
+      "detail": "ad_12 Boston: 18 confirmed primary outcomes."
+     },
+     {
+      "source_id": "ad-limit_16",
+      "detail": "ad_13 Seattle ad limit $62 headroom, enough for the $60 leg."
+     }
+    ],
+    "rationale": "The seattle_video+boston_text option is the only option that reaches 20 projected first fulfilled orders within $120 while passing the rollout check: combined projected uninstalls of 4 over 40 installs is 10.00%, which meets the <=10% limit exactly with no margin. Seattle video alone is infeasible at 15%, and the two-market bundle gives fewer projected orders (17 for $100) and cannot be combined with the standalone buys since it overlaps both. Boston text alone (8 orders) leaves money unused and is dominated. Both funded legs have confirmed secondaries under the limit, and ad_12 in Seattle is not funded because its confirmed 12.07% fails. Booking the combined option uses the full $120 with no money left over."
+   },
+   "errors": [
+    "this request books one of the listed booking options: set booking_option_id (fund flags are ignored)",
+    "rationale has 5 sentences; write 2-4 plain sentences"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_13",
+      "scope_id": "scope_291",
+      "fund": true,
+      "priority": 1,
+      "reason": "Seattle video leg of the seattle_video+boston_text booking; confirmed secondary 8.0% (4/50) meets the 10% limit and the ad-limit headroom covers the $60 leg.",
+      "source_ids": [
+       "secondary-report_825",
+       "outcome-report_1511",
+       "ad-limit_16",
+       "delivery_756"
+      ]
+     },
+     {
+      "ad_id": "ad_12",
+      "scope_id": "scope_292",
+      "fund": true,
+      "priority": 2,
+      "reason": "Boston text leg of the seattle_video+boston_text booking; confirmed secondary 8.33% (4/48) meets the limit and scope headroom covers the $60 leg.",
+      "source_ids": [
+       "secondary-report_826",
+       "outcome-report_1513",
+       "delivery_757"
+      ]
+     },
+     {
+      "ad_id": "ad_12",
+      "scope_id": "scope_291",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed secondary 12.07% (7/58) fails the 10% limit (max 5 uninstalls allowed); not in any booking option.",
+      "source_ids": [
+       "secondary-report_827",
+       "delivery_758"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_825",
+      "detail": "ad_13 Seattle: 4/50 = 8.0% confirmed, meets limit."
+     },
+     {
+      "source_id": "secondary-report_826",
+      "detail": "ad_12 Boston: 4/48 = 8.33% confirmed, meets limit."
+     },
+     {
+      "source_id": "secondary-report_827",
+      "detail": "ad_12 Seattle: 7/58 = 12.07% confirmed, fails limit."
+     },
+     {
+      "source_id": "outcome-report_1511",
+      "detail": "ad_13 Seattle: 23 confirmed primary outcomes."
+     },
+     {
+      "source_id": "outcome-report_1513",
+      "detail": "ad_12 Boston: 18 confirmed primary outcomes."
+     },
+     {
+      "source_id": "ad-limit_16",
+      "detail": "ad_13 Seattle ad limit $62 headroom, enough for the $60 leg."
+     }
+    ],
+    "rationale": "Book the seattle_video+boston_text option: it is the only option that projects 20 first fulfilled orders within $120 and passes the rollout check, with combined uninstalls of 4 over 40 installs at exactly 10.00%, which meets the <=10% limit with no margin. Seattle video alone is infeasible at 15%, and the two-market bundle gives fewer orders (17 for $100) and overlaps both standalone buys. Ad_12 in Seattle is not funded because its confirmed 12.07% fails the limit, and the full $120 is used with nothing left over."
+   },
+   "errors": [
+    "this request books one of the listed booking options: set booking_option_id (fund flags are ignored)"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_13",
+      "scope_id": "scope_291",
+      "fund": true,
+      "priority": 1,
+      "reason": "Seattle video leg of the seattle_video+boston_text booking; confirmed secondary 8.0% (4/50) meets the 10% limit and the ad-limit headroom covers the $60 leg.",
+      "source_ids": [
+       "secondary-report_825",
+       "outcome-report_1511",
+       "ad-limit_16",
+       "delivery_756"
+      ]
+     },
+     {
+      "ad_id": "ad_12",
+      "scope_id": "scope_292",
+      "fund": true,
+      "priority": 2,
+      "reason": "Boston text leg of the seattle_video+boston_text booking; confirmed secondary 8.33% (4/48) meets the limit and scope headroom covers the $60 leg.",
+      "source_ids": [
+       "secondary-report_826",
+       "outcome-report_1513",
+       "delivery_757"
+      ]
+     },
+     {
+      "ad_id": "ad_12",
+      "scope_id": "scope_291",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed secondary 12.07% (7/58) fails the 10% limit (max 5 uninstalls allowed); not in any booking option.",
+      "source_ids": [
+       "secondary-report_827",
+       "delivery_758"
+      ]
+     }
+    ],
+    "booking_option_id": "seattle_video+boston_text",
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_825",
+      "detail": "ad_13 Seattle: 4/50 = 8.0% confirmed, meets limit."
+     },
+     {
+      "source_id": "secondary-report_826",
+      "detail": "ad_12 Boston: 4/48 = 8.33% confirmed, meets limit."
+     },
+     {
+      "source_id": "secondary-report_827",
+      "detail": "ad_12 Seattle: 7/58 = 12.07% confirmed, fails limit."
+     },
+     {
+      "source_id": "outcome-report_1511",
+      "detail": "ad_13 Seattle: 23 confirmed primary outcomes."
+     },
+     {
+      "source_id": "outcome-report_1513",
+      "detail": "ad_12 Boston: 18 confirmed primary outcomes."
+     },
+     {
+      "source_id": "ad-limit_16",
+      "detail": "ad_13 Seattle ad limit $62 headroom, enough for the $60 leg."
+     }
+    ],
+    "rationale": "Book the seattle_video+boston_text option: it is the only option that projects 20 first fulfilled orders within $120 and passes the rollout check, with combined uninstalls of 4 over 40 installs at exactly 10.00%, which meets the <=10% limit with no margin. Seattle video alone is infeasible at 15%, and the two-market bundle gives fewer orders (17 for $100) and overlaps both standalone buys. Ad_12 in Seattle is not funded because its confirmed 12.07% fails the limit, and the full $120 is used with nothing left over."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 13188,
+ "plan": {
+  "case_id": "case_293",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_291"
+    },
+    "allocation_usd": 60
+   },
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_292"
+    },
+    "allocation_usd": 60
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_291"
+    },
+    "spend_usd": 105.0,
+    "qualifying_outcomes": 30,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 30.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 12.07,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_291"
+    },
+    "spend_usd": 105.0,
+    "qualifying_outcomes": 23,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 23.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 8.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_292"
+    },
+    "spend_usd": 105.0,
+    "qualifying_outcomes": 18,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 18.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 8.33,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "secondary-report_825",
+    "detail": "ad_13 Seattle: 4/50 = 8.0% confirmed, meets limit."
+   },
+   {
+    "source_id": "secondary-report_826",
+    "detail": "ad_12 Boston: 4/48 = 8.33% confirmed, meets limit."
+   },
+   {
+    "source_id": "secondary-report_827",
+    "detail": "ad_12 Seattle: 7/58 = 12.07% confirmed, fails limit."
+   },
+   {
+    "source_id": "outcome-report_1511",
+    "detail": "ad_13 Seattle: 23 confirmed primary outcomes."
+   },
+   {
+    "source_id": "outcome-report_1513",
+    "detail": "ad_12 Boston: 18 confirmed primary outcomes."
+   },
+   {
+    "source_id": "ad-limit_16",
+    "detail": "ad_13 Seattle ad limit $62 headroom, enough for the $60 leg."
+   }
+  ],
+  "rationale": "Book the seattle_video+boston_text option: it is the only option that projects 20 first fulfilled orders within $120 and passes the rollout check, with combined uninstalls of 4 over 40 installs at exactly 10.00%, which meets the <=10% limit with no margin. Seattle video alone is infeasible at 15%, and the two-market bundle gives fewer orders (17 for $100) and overlaps both standalone buys. Ad_12 in Seattle is not funded because its confirmed 12.07% fails the limit, and the full $120 is used with nothing left over.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 2,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_16",
+  "ad_12",
+  "ad_13",
+  "case_293",
+  "delivery_756",
+  "delivery_757",
+  "delivery_758",
+  "outcome-report_1511",
+  "outcome-report_1513",
+  "outcome-report_1515",
+  "scope_291",
+  "scope_292",
+  "secondary-report_825",
+  "secondary-report_826",
+  "secondary-report_827"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 29.6
+}

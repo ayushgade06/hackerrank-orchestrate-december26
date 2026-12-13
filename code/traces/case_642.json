@@ -1,0 +1,966 @@
+{
+ "case_id": "case_642",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Require the Spanish variant’s worst-case rate to be at or below the 2% limit before spending today."
+   },
+   {
+    "source_id": "question",
+    "text": "For today’s authorization, assume no new reports after the request cutoff."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide whether to commit today's budget to the US Eastern Payment Link rollout, given the Spanish variant's worst-case rate",
+    "quote": {
+     "source_id": "question",
+     "text": "Stripe must commit today’s budget for the US Eastern Payment Link rollout."
+    }
+   },
+   {
+    "kind": "max_tolerable_count",
+    "detail": "Report the most additional misroutes the option can tolerate under the 2% limit",
+    "quote": {
+     "source_id": "question",
+     "text": "the most additional misroutes the option can tolerate"
+    }
+   },
+   {
+    "kind": "explain_blocker",
+    "detail": "Report best- and worst-case rates for the Spanish variant and the evidence that would change the decision",
+    "quote": {
+     "source_id": "question",
+     "text": "Report the best- and worst-case rates"
+    }
+   },
+   {
+    "kind": "credit_single_element",
+    "detail": "Verdict on crediting the first completed checkout on the assigned Payment Link in test mode",
+    "quote": {
+     "source_id": "question",
+     "text": "Credit the merchant’s first completed checkout on the assigned Payment Link in test mode."
+    }
+   }
+  ],
+  "named_markets": [
+   "US Eastern"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": "Require the Spanish variant’s worst-case rate to be at or below the 2% limit before spending today.",
+  "columns": {
+   "case_id": "case_642",
+   "campaign_id": "campaign_23",
+   "question": "Stripe must commit today’s budget for the US Eastern Payment Link rollout. Both English and Spanish arms used the same video. Find the latest routing audit for the Spanish delivery. It covers a fixed 100-checkout cohort: 98 have been adjudicated and two are unresolved. The reconciler confirmed that each unresolved checkout can add at most one misroute and that the denominator stays 100. The audit handoff records 0 misroutes among the 98 adjudicated checkouts. Require the Spanish variant’s worst-case rate to be at or below the 2% limit before spending today. For today’s authorization, assume no new reports after the request cutoff. Report the best- and worst-case rates, the most additional misroutes the option can tolerate, and what evidence would change your decision. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+   "as_of": "2026-10-24",
+   "decision_deadline": "2026-10-27",
+   "budget_usd": 140.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_completed_assigned_test_mode_checkout",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "live_mode_misrouting_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 2.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_642",
+  "question": "Stripe must commit today’s budget for the US Eastern Payment Link rollout. Both English and Spanish arms used the same video. Find the latest routing audit for the Spanish delivery. It covers a fixed 100-checkout cohort: 98 have been adjudicated and two are unresolved. The reconciler confirmed that each unresolved checkout can add at most one misroute and that the denominator stays 100. The audit handoff records 0 misroutes among the 98 adjudicated checkouts. Require the Spanish variant’s worst-case rate to be at or below the 2% limit before spending today. For today’s authorization, assume no new reports after the request cutoff. Report the best- and worst-case rates, the most additional misroutes the option can tolerate, and what evidence would change your decision. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+  "request": {
+   "campaign_id": "campaign_23",
+   "as_of": "2026-10-24",
+   "decision_deadline": "2026-10-27",
+   "budget_usd": 140.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_completed_assigned_test_mode_checkout",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "live_mode_misrouting_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 2.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide whether to commit today's budget to the US Eastern Payment Link rollout, given the Spanish variant's worst-case rate"
+    },
+    {
+     "kind": "max_tolerable_count",
+     "detail": "Report the most additional misroutes the option can tolerate under the 2% limit"
+    },
+    {
+     "kind": "explain_blocker",
+     "detail": "Report best- and worst-case rates for the Spanish variant and the evidence that would change the decision"
+    },
+    {
+     "kind": "credit_single_element",
+     "detail": "Verdict on crediting the first completed checkout on the assigned Payment Link in test mode"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "US Eastern"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Require the Spanish variant’s worst-case rate to be at or below the 2% limit before spending today.",
+    "For today’s authorization, assume no new reports after the request cutoff."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [
+   "ab-test_642"
+  ],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_107",
+    "scope_id": "scope_1462",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "US Eastern",
+     "audience": "eligible small merchants in the test exercise. Preferred language: Spanish",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "es-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2482"
+    ],
+    "spend_usd": 112.7,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "value": 8.05,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_5200"
+     ]
+    },
+    "secondary": {
+     "value_pct": 0.99,
+     "numerator": 1,
+     "denominator": 101,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2493"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(2% x 101) = floor(2.02) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 140.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 140.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_191",
+    "scope_id": "scope_1462",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "US Eastern",
+     "audience": "eligible small merchants in the test exercise. Preferred language: Spanish",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "es-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2483"
+    ],
+    "spend_usd": 112.7,
+    "qualifying_outcomes": 28,
+    "primary": {
+     "value": 4.03,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_5202"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 100,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-10-26",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_2494"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 140.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 140.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_108",
+    "scope_id": "scope_1463",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "US Pacific",
+     "audience": "eligible small merchants in the test exercise",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2484"
+    ],
+    "spend_usd": 95.79,
+    "qualifying_outcomes": 33,
+    "primary": {
+     "value": 2.9,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_5204"
+     ]
+    },
+    "secondary": {
+     "value_pct": 1.12,
+     "numerator": 1,
+     "denominator": 89,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2495"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(2% x 89) = floor(1.78) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8491,
+   "output_tokens": 990,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_ab_test",
+     "input": {
+      "comparison_id": "ab-test_642"
+     }
+    },
+    {
+     "name": "get_ad",
+     "input": {
+      "ad_id": "ad_191"
+     }
+    },
+    {
+     "name": "get_ad",
+     "input": {
+      "ad_id": "ad_107"
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10722,
+   "output_tokens": 3241,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_107",
+        "scope_id": "scope_1462",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; secondary confirmed at 0.99% (1/101) and meets the 2% limit; cost per outcome 8.05 with 14 confirmed outcomes. Only pair with a confirmed passing secondary today.",
+        "source_ids": [
+         "outcome-report_5200",
+         "secondary-report_2493",
+         "ab-test_642"
+        ]
+       },
+       {
+        "ad_id": "ad_191",
+        "scope_id": "scope_1462",
+        "fund": false,
+        "priority": null,
+        "reason": "Spanish variant: secondary (live-mode misrouting) is pending, settles 2026-10-26. Under the no-new-reports-after-cutoff rule it cannot be funded today. Its audit worst case of 2/100 (2.0%) is at the limit, leaving no room for further misroutes, so it is not authorized before the report lands.",
+        "source_ids": [
+         "secondary-report_2494",
+         "outcome-report_5202",
+         "ab-test_642"
+        ]
+       },
+       {
+        "ad_id": "ad_108",
+        "scope_id": "scope_1463",
+        "fund": false,
+        "priority": null,
+        "reason": "US Pacific scope is ineligible for the US Eastern rollout; receives no money regardless of its confirmed 1.12% secondary.",
+        "source_ids": [
+         "secondary-report_2495"
+        ]
+       },
+       {
+        "ad_id": "ad_107",
+        "scope_id": "scope_1463",
+        "fund": false,
+        "priority": null,
+        "reason": "Ledger has no row for this pair; no delivery in an eligible scope; not funded.",
+        "source_ids": []
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_191",
+        "element": "ad copy language (Spanish)",
+        "proposed_change": "Hold ad_191 out of funding until its secondary report settles; if it settles at or below 2% misrouting, re-evaluate it for the next cycle rather than today.",
+        "reference": "Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un cliente y completa tu primer pago de prueba.",
+        "reason": "Spanish copy gives 4.03 cost per outcome (28 outcomes) versus 8.05 for English copy, but its secondary is unsettled, so the cheaper result cannot yet be funded.",
+        "source_id": "ab-test_642"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_642",
+        "arms": [
+         "arm_01: ad_107 English copy",
+         "arm_02: ad_191 Spanish copy"
+        ],
+        "varied": [
+         "copy language"
+        ],
+        "held_fixed": [
+         "audience",
+         "platform and placement",
+         "delivery dates",
+         "media asset",
+         "offer",
+         "destination",
+         "CTA label",
+         "total arm spend"
+        ],
+        "finding": "Isolated comparison of copy language. Arm_01 (English): cost per outcome 8.05, secondary 0.99% confirmed and meets limit. Arm_02 (Spanish): cost per outcome 4.03, secondary pending (settles 2026-10-26, before the 2026-10-27 deadline), so it is not fundable today. Credit the copy-language difference only once the Spanish secondary settles.",
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_5200",
+        "detail": "ad_107 / scope_1462: 14 confirmed outcomes, cost per outcome 8.05 on 112.7 spend."
+       },
+       {
+        "source_id": "secondary-report_2493",
+        "detail": "ad_107 / scope_1462: misrouting 1/101 = 0.99%, confirmed, meets the 2% limit; limit boundary allows 2 misroutes."
+       },
+       {
+        "source_id": "outcome-report_5202",
+        "detail": "ad_191 / scope_1462: 28 confirmed outcomes, cost per outcome 4.03; primary is confirmed."
+       },
+       {
+        "source_id": "secondary-report_2494",
+        "detail": "ad_191 / scope_1462: misrouting secondary pending, denominator 100, settles 2026-10-26 (before deadline) but after the as_of cutoff of 2026-10-24."
+       },
+       {
+        "source_id": "secondary-report_2495",
+        "detail": "ad_108 / scope_1463 (US Pacific, ineligible): 1/89 misrouting, confirmed, but out of scope."
+       },
+       {
+        "source_id": "ab-test_642",
+        "detail": "Isolated copy-language comparison; both arms share audience, placement, media, offer and destination."
+       }
+      ],
+      "rationale": "Only ad_107 in the eligible US Eastern scope has a confirmed secondary that meets the 2% limit, so it is funded within its scope cap for the cost-per-outcome objective. The Spanish variant ad_191 is not funded today: its misrouting secondary is pending until 2026-10-26, and with no reports after the 2026-10-24 cutoff it cannot qualify. The audit's worst case (2 unresolved checkouts both misrouted, 2/100 = 2.0%) sits exactly at the limit, so the option tolerates 2 misroutes in total and none beyond the unresolved pair; the audit figures are from the request handoff, not a ledger report. The US Pacific pair is ineligible and receives nothing, and the remaining budget stays unallocated until the Spanish secondary settles. Crediting the first completed assigned test-mode checkout is the client's defined success event and should be credited to the whole ad, since no single element was isolated beyond the copy-language test.\""
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 14056,
+   "output_tokens": 1870,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_107",
+        "scope_id": "scope_1462",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; secondary confirmed at 0.99% (1/101) and meets the 2% limit; cost per outcome 8.05 with 14 confirmed outcomes. Only pair with a confirmed passing secondary today.",
+        "source_ids": [
+         "outcome-report_5200",
+         "secondary-report_2493",
+         "ab-test_642"
+        ]
+       },
+       {
+        "ad_id": "ad_191",
+        "scope_id": "scope_1462",
+        "fund": false,
+        "priority": null,
+        "reason": "Spanish variant: secondary (live-mode misrouting) is pending, settles 2026-10-26. Under the no-new-reports-after-cutoff rule it cannot be funded today. Its audit worst case of 2/100 (2.0%) is at the limit, leaving no room for further misroutes, so it is not authorized before the report lands.",
+        "source_ids": [
+         "secondary-report_2494",
+         "outcome-report_5202",
+         "ab-test_642"
+        ]
+       },
+       {
+        "ad_id": "ad_108",
+        "scope_id": "scope_1463",
+        "fund": false,
+        "priority": null,
+        "reason": "US Pacific scope is ineligible for the US Eastern rollout; receives no money regardless of its confirmed 1.12% secondary.",
+        "source_ids": [
+         "secondary-report_2495"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_191",
+        "element": "ad copy language (Spanish)",
+        "proposed_change": "Hold ad_191 out of funding until its secondary report settles; if it settles at or below 2% misrouting, re-evaluate it for the next cycle rather than today.",
+        "reference": "Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un cliente y completa tu primer pago de prueba.",
+        "reason": "Spanish copy gives 4.03 cost per outcome (28 outcomes) versus 8.05 for English copy, but its secondary is unsettled, so the cheaper result cannot yet be funded.",
+        "source_id": "ab-test_642"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_642",
+        "arms": [
+         "arm_01: ad_107 English copy",
+         "arm_02: ad_191 Spanish copy"
+        ],
+        "varied": [
+         "copy language"
+        ],
+        "held_fixed": [
+         "audience",
+         "platform and placement",
+         "delivery dates",
+         "media asset",
+         "offer",
+         "destination",
+         "CTA label",
+         "total arm spend"
+        ],
+        "finding": "Isolated comparison of copy language. Arm_01 (English): cost per outcome 8.05, secondary 0.99% confirmed and meets limit. Arm_02 (Spanish): cost per outcome 4.03, secondary pending (settles 2026-10-26, before the 2026-10-27 deadline), so it is not fundable today. Credit the copy-language difference only once the Spanish secondary settles.",
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_5200",
+        "detail": "ad_107 / scope_1462: 14 confirmed outcomes, cost per outcome 8.05 on 112.7 spend."
+       },
+       {
+        "source_id": "secondary-report_2493",
+        "detail": "ad_107 / scope_1462: misrouting 1/101 = 0.99%, confirmed, meets the 2% limit; limit boundary allows 2 misroutes."
+       },
+       {
+        "source_id": "outcome-report_5202",
+        "detail": "ad_191 / scope_1462: 28 confirmed outcomes, cost per outcome 4.03; primary is confirmed."
+       },
+       {
+        "source_id": "secondary-report_2494",
+        "detail": "ad_191 / scope_1462: misrouting secondary pending, denominator 100, settles 2026-10-26 (before deadline) but after the as_of cutoff of 2026-10-24."
+       },
+       {
+        "source_id": "secondary-report_2495",
+        "detail": "ad_108 / scope_1463 (US Pacific, ineligible): 1/89 misrouting, confirmed, but out of scope."
+       },
+       {
+        "source_id": "ab-test_642",
+        "detail": "Isolated copy-language comparison; both arms share audience, placement, media, offer and destination."
+       }
+      ],
+      "rationale": "Only ad_107 in the eligible US Eastern scope has a confirmed secondary within the 2% limit, so it is funded up to its scope cap for the cost-per-outcome objective. The Spanish variant ad_191 is not funded today because its misrouting secondary is pending until 2026-10-26, after the no-new-reports cutoff. The audit's worst case (2 unresolved checkouts both misrouted, 2/100 = 2.0%) sits exactly at the limit, so the option tolerates 2 misroutes in total and none beyond the unresolved pair, with the audit figures taken from the request handoff rather than a ledger report. The US Pacific pair is ineligible and receives nothing, and the rest of the budget stays unallocated until the Spanish secondary settles."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_ab_test",
+  "get_ad",
+  "get_ad",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_107",
+      "scope_id": "scope_1462",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; secondary confirmed at 0.99% (1/101) and meets the 2% limit; cost per outcome 8.05 with 14 confirmed outcomes. Only pair with a confirmed passing secondary today.",
+      "source_ids": [
+       "outcome-report_5200",
+       "secondary-report_2493",
+       "ab-test_642"
+      ]
+     },
+     {
+      "ad_id": "ad_191",
+      "scope_id": "scope_1462",
+      "fund": false,
+      "priority": null,
+      "reason": "Spanish variant: secondary (live-mode misrouting) is pending, settles 2026-10-26. Under the no-new-reports-after-cutoff rule it cannot be funded today. Its audit worst case of 2/100 (2.0%) is at the limit, leaving no room for further misroutes, so it is not authorized before the report lands.",
+      "source_ids": [
+       "secondary-report_2494",
+       "outcome-report_5202",
+       "ab-test_642"
+      ]
+     },
+     {
+      "ad_id": "ad_108",
+      "scope_id": "scope_1463",
+      "fund": false,
+      "priority": null,
+      "reason": "US Pacific scope is ineligible for the US Eastern rollout; receives no money regardless of its confirmed 1.12% secondary.",
+      "source_ids": [
+       "secondary-report_2495"
+      ]
+     },
+     {
+      "ad_id": "ad_107",
+      "scope_id": "scope_1463",
+      "fund": false,
+      "priority": null,
+      "reason": "Ledger has no row for this pair; no delivery in an eligible scope; not funded.",
+      "source_ids": []
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_191",
+      "element": "ad copy language (Spanish)",
+      "proposed_change": "Hold ad_191 out of funding until its secondary report settles; if it settles at or below 2% misrouting, re-evaluate it for the next cycle rather than today.",
+      "reference": "Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un cliente y completa tu primer pago de prueba.",
+      "reason": "Spanish copy gives 4.03 cost per outcome (28 outcomes) versus 8.05 for English copy, but its secondary is unsettled, so the cheaper result cannot yet be funded.",
+      "source_id": "ab-test_642"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_642",
+      "arms": [
+       "arm_01: ad_107 English copy",
+       "arm_02: ad_191 Spanish copy"
+      ],
+      "varied": [
+       "copy language"
+      ],
+      "held_fixed": [
+       "audience",
+       "platform and placement",
+       "delivery dates",
+       "media asset",
+       "offer",
+       "destination",
+       "CTA label",
+       "total arm spend"
+      ],
+      "finding": "Isolated comparison of copy language. Arm_01 (English): cost per outcome 8.05, secondary 0.99% confirmed and meets limit. Arm_02 (Spanish): cost per outcome 4.03, secondary pending (settles 2026-10-26, before the 2026-10-27 deadline), so it is not fundable today. Credit the copy-language difference only once the Spanish secondary settles.",
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_5200",
+      "detail": "ad_107 / scope_1462: 14 confirmed outcomes, cost per outcome 8.05 on 112.7 spend."
+     },
+     {
+      "source_id": "secondary-report_2493",
+      "detail": "ad_107 / scope_1462: misrouting 1/101 = 0.99%, confirmed, meets the 2% limit; limit boundary allows 2 misroutes."
+     },
+     {
+      "source_id": "outcome-report_5202",
+      "detail": "ad_191 / scope_1462: 28 confirmed outcomes, cost per outcome 4.03; primary is confirmed."
+     },
+     {
+      "source_id": "secondary-report_2494",
+      "detail": "ad_191 / scope_1462: misrouting secondary pending, denominator 100, settles 2026-10-26 (before deadline) but after the as_of cutoff of 2026-10-24."
+     },
+     {
+      "source_id": "secondary-report_2495",
+      "detail": "ad_108 / scope_1463 (US Pacific, ineligible): 1/89 misrouting, confirmed, but out of scope."
+     },
+     {
+      "source_id": "ab-test_642",
+      "detail": "Isolated copy-language comparison; both arms share audience, placement, media, offer and destination."
+     }
+    ],
+    "rationale": "Only ad_107 in the eligible US Eastern scope has a confirmed secondary that meets the 2% limit, so it is funded within its scope cap for the cost-per-outcome objective. The Spanish variant ad_191 is not funded today: its misrouting secondary is pending until 2026-10-26, and with no reports after the 2026-10-24 cutoff it cannot qualify. The audit's worst case (2 unresolved checkouts both misrouted, 2/100 = 2.0%) sits exactly at the limit, so the option tolerates 2 misroutes in total and none beyond the unresolved pair; the audit figures are from the request handoff, not a ledger report. The US Pacific pair is ineligible and receives nothing, and the remaining budget stays unallocated until the Spanish secondary settles. Crediting the first completed assigned test-mode checkout is the client's defined success event and should be credited to the whole ad, since no single element was isolated beyond the copy-language test.\""
+   },
+   "errors": [
+    "funding ad_107 x scope_1463: not a pair in this case's ledger table",
+    "rationale has 5 sentences; write 2-4 plain sentences"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_107",
+      "scope_id": "scope_1462",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; secondary confirmed at 0.99% (1/101) and meets the 2% limit; cost per outcome 8.05 with 14 confirmed outcomes. Only pair with a confirmed passing secondary today.",
+      "source_ids": [
+       "outcome-report_5200",
+       "secondary-report_2493",
+       "ab-test_642"
+      ]
+     },
+     {
+      "ad_id": "ad_191",
+      "scope_id": "scope_1462",
+      "fund": false,
+      "priority": null,
+      "reason": "Spanish variant: secondary (live-mode misrouting) is pending, settles 2026-10-26. Under the no-new-reports-after-cutoff rule it cannot be funded today. Its audit worst case of 2/100 (2.0%) is at the limit, leaving no room for further misroutes, so it is not authorized before the report lands.",
+      "source_ids": [
+       "secondary-report_2494",
+       "outcome-report_5202",
+       "ab-test_642"
+      ]
+     },
+     {
+      "ad_id": "ad_108",
+      "scope_id": "scope_1463",
+      "fund": false,
+      "priority": null,
+      "reason": "US Pacific scope is ineligible for the US Eastern rollout; receives no money regardless of its confirmed 1.12% secondary.",
+      "source_ids": [
+       "secondary-report_2495"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_191",
+      "element": "ad copy language (Spanish)",
+      "proposed_change": "Hold ad_191 out of funding until its secondary report settles; if it settles at or below 2% misrouting, re-evaluate it for the next cycle rather than today.",
+      "reference": "Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un cliente y completa tu primer pago de prueba.",
+      "reason": "Spanish copy gives 4.03 cost per outcome (28 outcomes) versus 8.05 for English copy, but its secondary is unsettled, so the cheaper result cannot yet be funded.",
+      "source_id": "ab-test_642"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_642",
+      "arms": [
+       "arm_01: ad_107 English copy",
+       "arm_02: ad_191 Spanish copy"
+      ],
+      "varied": [
+       "copy language"
+      ],
+      "held_fixed": [
+       "audience",
+       "platform and placement",
+       "delivery dates",
+       "media asset",
+       "offer",
+       "destination",
+       "CTA label",
+       "total arm spend"
+      ],
+      "finding": "Isolated comparison of copy language. Arm_01 (English): cost per outcome 8.05, secondary 0.99% confirmed and meets limit. Arm_02 (Spanish): cost per outcome 4.03, secondary pending (settles 2026-10-26, before the 2026-10-27 deadline), so it is not fundable today. Credit the copy-language difference only once the Spanish secondary settles.",
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_5200",
+      "detail": "ad_107 / scope_1462: 14 confirmed outcomes, cost per outcome 8.05 on 112.7 spend."
+     },
+     {
+      "source_id": "secondary-report_2493",
+      "detail": "ad_107 / scope_1462: misrouting 1/101 = 0.99%, confirmed, meets the 2% limit; limit boundary allows 2 misroutes."
+     },
+     {
+      "source_id": "outcome-report_5202",
+      "detail": "ad_191 / scope_1462: 28 confirmed outcomes, cost per outcome 4.03; primary is confirmed."
+     },
+     {
+      "source_id": "secondary-report_2494",
+      "detail": "ad_191 / scope_1462: misrouting secondary pending, denominator 100, settles 2026-10-26 (before deadline) but after the as_of cutoff of 2026-10-24."
+     },
+     {
+      "source_id": "secondary-report_2495",
+      "detail": "ad_108 / scope_1463 (US Pacific, ineligible): 1/89 misrouting, confirmed, but out of scope."
+     },
+     {
+      "source_id": "ab-test_642",
+      "detail": "Isolated copy-language comparison; both arms share audience, placement, media, offer and destination."
+     }
+    ],
+    "rationale": "Only ad_107 in the eligible US Eastern scope has a confirmed secondary within the 2% limit, so it is funded up to its scope cap for the cost-per-outcome objective. The Spanish variant ad_191 is not funded today because its misrouting secondary is pending until 2026-10-26, after the no-new-reports cutoff. The audit's worst case (2 unresolved checkouts both misrouted, 2/100 = 2.0%) sits exactly at the limit, so the option tolerates 2 misroutes in total and none beyond the unresolved pair, with the audit figures taken from the request handoff rather than a ledger report. The US Pacific pair is ineligible and receives nothing, and the rest of the budget stays unallocated until the Spanish secondary settles."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 14056,
+ "plan": {
+  "case_id": "case_642",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_107",
+    "scope": {
+     "scope_id": "scope_1462"
+    },
+    "allocation_usd": 140
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_107",
+    "scope": {
+     "scope_id": "scope_1462"
+    },
+    "spend_usd": 112.7,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.05,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "live_mode_misrouting_rate",
+     "value": 0.99,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 2.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_191",
+    "scope": {
+     "scope_id": "scope_1462"
+    },
+    "spend_usd": 112.7,
+    "qualifying_outcomes": 28,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.03,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "live_mode_misrouting_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 2.0,
+     "meets_limit": null
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_191",
+    "element": "ad copy language (Spanish)",
+    "proposed_change": "Hold ad_191 out of funding until its secondary report settles; if it settles at or below 2% misrouting, re-evaluate it for the next cycle rather than today.",
+    "reference": "Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un cliente y completa tu primer pago de prueba.",
+    "reason": "Spanish copy gives 4.03 cost per outcome (28 outcomes) versus 8.05 for English copy, but its secondary is unsettled, so the cheaper result cannot yet be funded.",
+    "source_id": "ab-test_642"
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_642",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "copy language"
+    ],
+    "held_fixed": [
+     "audience",
+     "platform and placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "destination",
+     "CTA label",
+     "total arm spend"
+    ],
+    "finding": "Isolated comparison of copy language. Arm_01 (English): cost per outcome 8.05, secondary 0.99% confirmed and meets limit. Arm_02 (Spanish): cost per outcome 4.03, secondary pending (settles 2026-10-26, before the 2026-10-27 deadline), so it is not fundable today. Credit the copy-language difference only once the Spanish secondary settles.",
+    "decision_rule": null,
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_5200",
+    "detail": "ad_107 / scope_1462: 14 confirmed outcomes, cost per outcome 8.05 on 112.7 spend."
+   },
+   {
+    "source_id": "secondary-report_2493",
+    "detail": "ad_107 / scope_1462: misrouting 1/101 = 0.99%, confirmed, meets the 2% limit; limit boundary allows 2 misroutes."
+   },
+   {
+    "source_id": "outcome-report_5202",
+    "detail": "ad_191 / scope_1462: 28 confirmed outcomes, cost per outcome 4.03; primary is confirmed."
+   },
+   {
+    "source_id": "secondary-report_2494",
+    "detail": "ad_191 / scope_1462: misrouting secondary pending, denominator 100, settles 2026-10-26 (before deadline) but after the as_of cutoff of 2026-10-24."
+   },
+   {
+    "source_id": "secondary-report_2495",
+    "detail": "ad_108 / scope_1463 (US Pacific, ineligible): 1/89 misrouting, confirmed, but out of scope."
+   },
+   {
+    "source_id": "ab-test_642",
+    "detail": "Isolated copy-language comparison; both arms share audience, placement, media, offer and destination."
+   }
+  ],
+  "rationale": "Only ad_107 in the eligible US Eastern scope has a confirmed secondary within the 2% limit, so it is funded up to its scope cap for the cost-per-outcome objective. The Spanish variant ad_191 is not funded today because its misrouting secondary is pending until 2026-10-26, after the no-new-reports cutoff. The audit's worst case (2 unresolved checkouts both misrouted, 2/100 = 2.0%) sits exactly at the limit, so the option tolerates 2 misroutes in total and none beyond the unresolved pair, with the audit figures taken from the request handoff rather than a ledger report. The US Pacific pair is ineligible and receives nothing, and the rest of the budget stays unallocated until the Spanish secondary settles.",
+  "fallback_used": false
+ },
+ "tool_call_count": 3,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ab-test_642",
+  "ad_107",
+  "ad_108",
+  "ad_191",
+  "case_642",
+  "delivery_2482",
+  "delivery_2483",
+  "delivery_2484",
+  "outcome-report_5200",
+  "outcome-report_5202",
+  "outcome-report_5204",
+  "scope_1462",
+  "scope_1463",
+  "secondary-report_2493",
+  "secondary-report_2494",
+  "secondary-report_2495"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 33.1
+}

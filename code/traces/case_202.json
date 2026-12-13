@@ -1,0 +1,684 @@
+{
+ "case_id": "case_202",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "funnel_vs_outcome",
+    "detail": "Explain why checkout starts and gross orders disagree with the final counted result",
+    "quote": {
+     "source_id": "question",
+     "text": "why checkout starts and gross orders and the final result disagree"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Recommend where the next $125 should go",
+    "quote": {
+     "source_id": "question",
+     "text": "Where should the next $125 go?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_202",
+   "campaign_id": "campaign_02",
+   "question": "The client asks why checkout starts and gross orders and the final result disagree. Where should the next $125 go? Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+   "as_of": "2026-12-18",
+   "decision_deadline": "2026-12-21",
+   "budget_usd": 125.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "net_fulfilled_featured_apple_unit",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_fulfillment_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 6.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_202",
+  "question": "The client asks why checkout starts and gross orders and the final result disagree. Where should the next $125 go? Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+  "request": {
+   "campaign_id": "campaign_02",
+   "as_of": "2026-12-18",
+   "decision_deadline": "2026-12-21",
+   "budget_usd": 125.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "net_fulfilled_featured_apple_unit",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_fulfillment_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 6.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "funnel_vs_outcome",
+     "detail": "Explain why checkout starts and gross orders disagree with the final counted result"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Recommend where the next $125 should go"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_421",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Twin Cities",
+     "audience": "Gift shoppers checking stock for same-day Apple pickup",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "tablet",
+     "os": "iPadOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_955"
+    ],
+    "spend_usd": 590.05,
+    "qualifying_outcomes": 105,
+    "primary": {
+     "value": 105.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1952"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.85,
+     "numerator": 20,
+     "denominator": 520,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1024"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 31,
+      "current_numerator": 20,
+      "steps": "floor(6% x 520) = floor(31.20) = 31"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_11",
+    "scope_id": "scope_421",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Twin Cities",
+     "audience": "Gift shoppers checking stock for same-day Apple pickup",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "tablet",
+     "os": "iPadOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_956"
+    ],
+    "spend_usd": 590.05,
+    "qualifying_outcomes": 75,
+    "primary": {
+     "value": 75.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1954"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.17,
+     "numerator": 15,
+     "denominator": 360,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1025"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 21,
+      "current_numerator": 15,
+      "steps": "floor(6% x 360) = floor(21.60) = 21"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_422",
+    "eligible": false,
+    "scope": {
+     "country": "MX",
+     "region": "Monterrey",
+     "audience": "Gift shoppers checking stock for same-day Apple pickup",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_957"
+    ],
+    "spend_usd": 590.05,
+    "qualifying_outcomes": 130,
+    "primary": {
+     "value": 130.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1957"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.79,
+     "numerator": 25,
+     "denominator": 660,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1026"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 39,
+      "current_numerator": 25,
+      "steps": "floor(6% x 660) = floor(39.60) = 39"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8123,
+   "output_tokens": 1821,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_09",
+        "scope_id": "scope_421",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible; primary confirmed at 105 net fulfilled units on $590.05 (highest confirmed outcomes per dollar of the eligible pairs); secondary late-gift rate 3.85% is confirmed and within the 6% limit. Headroom $125 covers the full budget.",
+        "source_ids": [
+         "outcome-report_1952",
+         "secondary-report_1024",
+         "delivery_955"
+        ]
+       },
+       {
+        "ad_id": "ad_11",
+        "scope_id": "scope_421",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible; primary confirmed at 75 units on $590.05 (lower outcomes per dollar than ad_09); secondary 4.17% confirmed and within limit. Ranked second, so it receives money only if budget remains after ad_09, which the $125 request does not leave.",
+        "source_ids": [
+         "outcome-report_1954",
+         "secondary-report_1025",
+         "delivery_956"
+        ]
+       },
+       {
+        "ad_id": "ad_09",
+        "scope_id": "scope_422",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (MX, Monterrey); it gets no money regardless of its 130 confirmed outcomes and passing secondary.",
+        "source_ids": [
+         "outcome-report_1957",
+         "secondary-report_1026",
+         "delivery_957"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1952",
+        "detail": "ad_09 scope_421: 105 confirmed net fulfilled featured Apple units on $590.05"
+       },
+       {
+        "source_id": "secondary-report_1024",
+        "detail": "ad_09 scope_421 late gift fulfillment 20/520 = 3.85%, confirmed, within 6% limit"
+       },
+       {
+        "source_id": "outcome-report_1954",
+        "detail": "ad_11 scope_421: 75 confirmed units on $590.05"
+       },
+       {
+        "source_id": "secondary-report_1025",
+        "detail": "ad_11 scope_421 late gift fulfillment 15/360 = 4.17%, confirmed, within limit"
+       },
+       {
+        "source_id": "outcome-report_1957",
+        "detail": "ad_09 scope_422 (MX, ineligible) 130 outcomes; excluded"
+       }
+      ],
+      "rationale": "The full $125 goes to ad_09 in scope_421 (Twin Cities), the eligible pair with the most confirmed net fulfilled featured Apple units per dollar (105 on $590.05) and a confirmed late-gift rate of 3.85%, inside the 6% limit. ad_11 in the same scope is also eligible and within limit but yields fewer units per dollar (75 on $590.05), so it is ranked second and receives nothing unless budget remains. ad_09 in scope_422 is excluded because the MX market is ineligible, even though its raw count is higher. On the funnel question, this ledger holds only confirmed net fulfilled outcomes, not checkout starts or gross orders, so I cannot reconcile those figures from the records I have; the gap is likely cancellations, returns and unfulfilled units, but that needs the client's checkout and order data to confirm."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10094,
+   "output_tokens": 1166,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_09",
+        "scope_id": "scope_421",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible; primary confirmed at 105 net fulfilled units on $590.05 (highest confirmed outcomes per dollar of the eligible pairs); secondary late-gift rate 3.85% is confirmed and within the 6% limit. Receives the full $125.",
+        "source_ids": [
+         "outcome-report_1952",
+         "secondary-report_1024",
+         "delivery_955"
+        ]
+       },
+       {
+        "ad_id": "ad_11",
+        "scope_id": "scope_421",
+        "fund": false,
+        "priority": 2,
+        "reason": "Eligible and passes the secondary (4.17% confirmed), but ranks below ad_09 on confirmed units per dollar (75 on $590.05), and the $125 budget is used up by ad_09, so it receives $0.",
+        "source_ids": [
+         "outcome-report_1954",
+         "secondary-report_1025",
+         "delivery_956"
+        ]
+       },
+       {
+        "ad_id": "ad_09",
+        "scope_id": "scope_422",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (MX, Monterrey); it gets no money regardless of its 130 confirmed outcomes and passing secondary.",
+        "source_ids": [
+         "outcome-report_1957",
+         "secondary-report_1026",
+         "delivery_957"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1952",
+        "detail": "ad_09 scope_421: 105 confirmed net fulfilled featured Apple units on $590.05"
+       },
+       {
+        "source_id": "secondary-report_1024",
+        "detail": "ad_09 scope_421 late gift fulfillment 20/520 = 3.85%, confirmed, within 6% limit"
+       },
+       {
+        "source_id": "outcome-report_1954",
+        "detail": "ad_11 scope_421: 75 confirmed units on $590.05"
+       },
+       {
+        "source_id": "secondary-report_1025",
+        "detail": "ad_11 scope_421 late gift fulfillment 15/360 = 4.17%, confirmed, within limit"
+       },
+       {
+        "source_id": "outcome-report_1957",
+        "detail": "ad_09 scope_422 (MX, ineligible) 130 outcomes; excluded"
+       }
+      ],
+      "rationale": "The full $125 goes to ad_09 in scope_421 (Twin Cities), the eligible pair with the most confirmed net fulfilled featured Apple units per dollar (105 on $590.05) and a confirmed late-gift rate of 3.85%, inside the 6% limit. ad_11 in the same scope passes the secondary but yields fewer units per dollar (75 on $590.05) and gets $0 because the budget is exhausted. ad_09 in scope_422 is excluded because the MX market is ineligible, even though its raw count is higher. On the funnel question, this ledger holds only confirmed net fulfilled outcomes, not checkout starts or gross orders, so I cannot reconcile those figures from the records I have; the gap is likely cancellations, returns and unfulfilled units, but the client's checkout and order data are needed to confirm."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_09",
+      "scope_id": "scope_421",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible; primary confirmed at 105 net fulfilled units on $590.05 (highest confirmed outcomes per dollar of the eligible pairs); secondary late-gift rate 3.85% is confirmed and within the 6% limit. Headroom $125 covers the full budget.",
+      "source_ids": [
+       "outcome-report_1952",
+       "secondary-report_1024",
+       "delivery_955"
+      ]
+     },
+     {
+      "ad_id": "ad_11",
+      "scope_id": "scope_421",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible; primary confirmed at 75 units on $590.05 (lower outcomes per dollar than ad_09); secondary 4.17% confirmed and within limit. Ranked second, so it receives money only if budget remains after ad_09, which the $125 request does not leave.",
+      "source_ids": [
+       "outcome-report_1954",
+       "secondary-report_1025",
+       "delivery_956"
+      ]
+     },
+     {
+      "ad_id": "ad_09",
+      "scope_id": "scope_422",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (MX, Monterrey); it gets no money regardless of its 130 confirmed outcomes and passing secondary.",
+      "source_ids": [
+       "outcome-report_1957",
+       "secondary-report_1026",
+       "delivery_957"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1952",
+      "detail": "ad_09 scope_421: 105 confirmed net fulfilled featured Apple units on $590.05"
+     },
+     {
+      "source_id": "secondary-report_1024",
+      "detail": "ad_09 scope_421 late gift fulfillment 20/520 = 3.85%, confirmed, within 6% limit"
+     },
+     {
+      "source_id": "outcome-report_1954",
+      "detail": "ad_11 scope_421: 75 confirmed units on $590.05"
+     },
+     {
+      "source_id": "secondary-report_1025",
+      "detail": "ad_11 scope_421 late gift fulfillment 15/360 = 4.17%, confirmed, within limit"
+     },
+     {
+      "source_id": "outcome-report_1957",
+      "detail": "ad_09 scope_422 (MX, ineligible) 130 outcomes; excluded"
+     }
+    ],
+    "rationale": "The full $125 goes to ad_09 in scope_421 (Twin Cities), the eligible pair with the most confirmed net fulfilled featured Apple units per dollar (105 on $590.05) and a confirmed late-gift rate of 3.85%, inside the 6% limit. ad_11 in the same scope is also eligible and within limit but yields fewer units per dollar (75 on $590.05), so it is ranked second and receives nothing unless budget remains. ad_09 in scope_422 is excluded because the MX market is ineligible, even though its raw count is higher. On the funnel question, this ledger holds only confirmed net fulfilled outcomes, not checkout starts or gross orders, so I cannot reconcile those figures from the records I have; the gap is likely cancellations, returns and unfulfilled units, but that needs the client's checkout and order data to confirm."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_11@scope_421 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_09@scope_421=$125; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_09",
+      "scope_id": "scope_421",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible; primary confirmed at 105 net fulfilled units on $590.05 (highest confirmed outcomes per dollar of the eligible pairs); secondary late-gift rate 3.85% is confirmed and within the 6% limit. Receives the full $125.",
+      "source_ids": [
+       "outcome-report_1952",
+       "secondary-report_1024",
+       "delivery_955"
+      ]
+     },
+     {
+      "ad_id": "ad_11",
+      "scope_id": "scope_421",
+      "fund": false,
+      "priority": 2,
+      "reason": "Eligible and passes the secondary (4.17% confirmed), but ranks below ad_09 on confirmed units per dollar (75 on $590.05), and the $125 budget is used up by ad_09, so it receives $0.",
+      "source_ids": [
+       "outcome-report_1954",
+       "secondary-report_1025",
+       "delivery_956"
+      ]
+     },
+     {
+      "ad_id": "ad_09",
+      "scope_id": "scope_422",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (MX, Monterrey); it gets no money regardless of its 130 confirmed outcomes and passing secondary.",
+      "source_ids": [
+       "outcome-report_1957",
+       "secondary-report_1026",
+       "delivery_957"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1952",
+      "detail": "ad_09 scope_421: 105 confirmed net fulfilled featured Apple units on $590.05"
+     },
+     {
+      "source_id": "secondary-report_1024",
+      "detail": "ad_09 scope_421 late gift fulfillment 20/520 = 3.85%, confirmed, within 6% limit"
+     },
+     {
+      "source_id": "outcome-report_1954",
+      "detail": "ad_11 scope_421: 75 confirmed units on $590.05"
+     },
+     {
+      "source_id": "secondary-report_1025",
+      "detail": "ad_11 scope_421 late gift fulfillment 15/360 = 4.17%, confirmed, within limit"
+     },
+     {
+      "source_id": "outcome-report_1957",
+      "detail": "ad_09 scope_422 (MX, ineligible) 130 outcomes; excluded"
+     }
+    ],
+    "rationale": "The full $125 goes to ad_09 in scope_421 (Twin Cities), the eligible pair with the most confirmed net fulfilled featured Apple units per dollar (105 on $590.05) and a confirmed late-gift rate of 3.85%, inside the 6% limit. ad_11 in the same scope passes the secondary but yields fewer units per dollar (75 on $590.05) and gets $0 because the budget is exhausted. ad_09 in scope_422 is excluded because the MX market is ineligible, even though its raw count is higher. On the funnel question, this ledger holds only confirmed net fulfilled outcomes, not checkout starts or gross orders, so I cannot reconcile those figures from the records I have; the gap is likely cancellations, returns and unfulfilled units, but the client's checkout and order data are needed to confirm."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10094,
+ "plan": {
+  "case_id": "case_202",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_421"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_421"
+    },
+    "spend_usd": 590.05,
+    "qualifying_outcomes": 105,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 105.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 3.85,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_11",
+    "scope": {
+     "scope_id": "scope_421"
+    },
+    "spend_usd": 590.05,
+    "qualifying_outcomes": 75,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 75.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 4.17,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_1952",
+    "detail": "ad_09 scope_421: 105 confirmed net fulfilled featured Apple units on $590.05"
+   },
+   {
+    "source_id": "secondary-report_1024",
+    "detail": "ad_09 scope_421 late gift fulfillment 20/520 = 3.85%, confirmed, within 6% limit"
+   },
+   {
+    "source_id": "outcome-report_1954",
+    "detail": "ad_11 scope_421: 75 confirmed units on $590.05"
+   },
+   {
+    "source_id": "secondary-report_1025",
+    "detail": "ad_11 scope_421 late gift fulfillment 15/360 = 4.17%, confirmed, within limit"
+   },
+   {
+    "source_id": "outcome-report_1957",
+    "detail": "ad_09 scope_422 (MX, ineligible) 130 outcomes; excluded"
+   }
+  ],
+  "rationale": "The full $125 goes to ad_09 in scope_421 (Twin Cities), the eligible pair with the most confirmed net fulfilled featured Apple units per dollar (105 on $590.05) and a confirmed late-gift rate of 3.85%, inside the 6% limit. ad_11 in the same scope passes the secondary but yields fewer units per dollar (75 on $590.05) and gets $0 because the budget is exhausted. ad_09 in scope_422 is excluded because the MX market is ineligible, even though its raw count is higher. On the funnel question, this ledger holds only confirmed net fulfilled outcomes, not checkout starts or gross orders, so I cannot reconcile those figures from the records I have; the gap is likely cancellations, returns and unfulfilled units, but the client's checkout and order data are needed to confirm.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_09",
+  "ad_11",
+  "case_202",
+  "delivery_955",
+  "delivery_956",
+  "delivery_957",
+  "outcome-report_1952",
+  "outcome-report_1954",
+  "outcome-report_1957",
+  "scope_421",
+  "scope_422",
+  "secondary-report_1024",
+  "secondary-report_1025",
+  "secondary-report_1026"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 17.0
+}

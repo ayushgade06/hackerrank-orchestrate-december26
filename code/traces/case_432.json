@@ -1,0 +1,804 @@
+{
+ "case_id": "case_432",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Recommend a follow-up creative test for ad_21 only if the current cohort has a settled count of zero."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "creative_brief",
+    "detail": "Decide whether to revise the next creative after the disappointing launch for confirmed free-gift claims",
+    "quote": {
+     "source_id": "question",
+     "text": "whether to revise the next creative after a disappointing launch for confirmed free-gift claims"
+    }
+   },
+   {
+    "kind": "propose_test",
+    "detail": "Recommend a follow-up creative test for ad_21 only if the current cohort has a settled count of zero",
+    "quote": {
+     "source_id": "question",
+     "text": "Recommend a follow-up creative test for ad_21 only if the current cohort has a settled count of zero"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "State what can be committed now",
+    "quote": {
+     "source_id": "question",
+     "text": "What can we commit now"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "A gift claim counts once an eligible participant receives confirmation that their bar will be sent.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_432",
+   "campaign_id": "campaign_04",
+   "question": "The client asks whether to revise the next creative after a disappointing launch for confirmed free-gift claims. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_21 only if the current cohort has a settled count of zero. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.",
+   "as_of": "2026-12-09",
+   "decision_deadline": "2026-12-11",
+   "budget_usd": 135.0,
+   "objective": "cost_per_outcome",
+   "success_event": "confirmed_eligible_gift_claim",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "rejected_eligible_area_claim_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_432",
+  "question": "The client asks whether to revise the next creative after a disappointing launch for confirmed free-gift claims. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_21 only if the current cohort has a settled count of zero. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.",
+  "request": {
+   "campaign_id": "campaign_04",
+   "as_of": "2026-12-09",
+   "decision_deadline": "2026-12-11",
+   "budget_usd": 135.0,
+   "objective": "cost_per_outcome",
+   "success_event": "confirmed_eligible_gift_claim",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "rejected_eligible_area_claim_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "creative_brief",
+     "detail": "Decide whether to revise the next creative after the disappointing launch for confirmed free-gift claims"
+    },
+    {
+     "kind": "propose_test",
+     "detail": "Recommend a follow-up creative test for ad_21 only if the current cohort has a settled count of zero"
+    },
+    {
+     "kind": "allocate",
+     "detail": "State what can be committed now"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Recommend a follow-up creative test for ad_21 only if the current cohort has a settled count of zero."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_21",
+    "scope_id": "scope_552",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "Gift shoppers who opened the Secret Santa poster map",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1154"
+    ],
+    "spend_usd": 342.35,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "pending",
+     "source_ids": [
+      "outcome-report_2411"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.97,
+     "numerator": 40,
+     "denominator": 670,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1223"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 53,
+      "current_numerator": 40,
+      "steps": "floor(8% x 670) = floor(53.60) = 53"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 135.0,
+     "binding": "budget",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "primary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_23",
+    "scope_id": "scope_552",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "Gift shoppers who opened the Secret Santa poster map",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1155"
+    ],
+    "spend_usd": 406.6,
+    "qualifying_outcomes": 50,
+    "primary": {
+     "value": 8.13,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2410"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.06,
+     "numerator": 30,
+     "denominator": 495,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1224"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 39,
+      "current_numerator": 30,
+      "steps": "floor(8% x 495) = floor(39.60) = 39"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 67.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": null,
+     "ad_limit_usd": 67.0,
+     "ad_limit_id": "ad-limit_112",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_21",
+    "scope_id": "scope_553",
+    "eligible": false,
+    "scope": {
+     "country": "GB",
+     "region": "West Midlands",
+     "audience": "Gift shoppers who opened the Secret Santa poster map",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-GB",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1156"
+    ],
+    "spend_usd": 171.2,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "value": 17.12,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2414"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.92,
+     "numerator": 15,
+     "denominator": 305,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1225"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 24,
+      "current_numerator": 15,
+      "steps": "floor(8% x 305) = floor(24.40) = 24"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8256,
+   "output_tokens": 1828,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_23",
+        "scope_id": "scope_552",
+        "fund": true,
+        "priority": 1,
+        "reason": "Primary confirmed at 50 qualifying outcomes and 8.13 cost per outcome; secondary confirmed at 6.06% against the 8% maximum. Headroom is limited by ad-limit_112 to $67.",
+        "source_ids": [
+         "delivery_1155",
+         "outcome-report_2410",
+         "secondary-report_1224",
+         "ad-limit_112"
+        ]
+       },
+       {
+        "ad_id": "ad_21",
+        "scope_id": "scope_552",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary cost per outcome is pending (outcome-report_2411), so it cannot be ranked or funded today. Its secondary is confirmed at 5.97% and meets the limit, but the primary blocker remains.",
+        "source_ids": [
+         "delivery_1154",
+         "outcome-report_2411",
+         "secondary-report_1223"
+        ]
+       },
+       {
+        "ad_id": "ad_21",
+        "scope_id": "scope_553",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (West Midlands), so it receives no funding regardless of its 10 outcomes and 4.92% secondary.",
+        "source_ids": [
+         "delivery_1156",
+         "outcome-report_2414",
+         "secondary-report_1225"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2410",
+        "detail": "ad_23 in scope_552: 50 confirmed qualifying outcomes, primary 8.13 cost per outcome."
+       },
+       {
+        "source_id": "secondary-report_1224",
+        "detail": "ad_23 in scope_552: rejected eligible area claim rate 6.06% (30/495), meets the 8% limit."
+       },
+       {
+        "source_id": "ad-limit_112",
+        "detail": "Ad limit of $67 on ad_23 is the binding cap for scope_552."
+       },
+       {
+        "source_id": "outcome-report_2411",
+        "detail": "ad_21 in scope_552: primary still pending, so the settled count is not zero and not yet known."
+       },
+       {
+        "source_id": "secondary-report_1223",
+        "detail": "ad_21 in scope_552: 5.97% (40/670), confirmed and meets the limit."
+       },
+       {
+        "source_id": "delivery_1156",
+        "detail": "ad_21 in scope_553 is ineligible; its outcomes are not fundable."
+       }
+      ],
+      "rationale": "Commit only the $67 that ad_23 in scope_552 can absorb under ad-limit_112; it has confirmed primary and secondary results within the 8% limit. Do not fund ad_21 in scope_552 yet because its primary is pending, and do not fund ad_21 in ineligible scope_553. The remaining budget stays unallocated rather than being forced into unsupported pairs. No follow-up creative test for ad_21 is recommended, because the current cohort's settled count is not zero: its primary has not settled, so the account condition is not met. Revisit once outcome-report_2411 settles."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10201,
+   "output_tokens": 1630,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_23",
+        "scope_id": "scope_552",
+        "fund": true,
+        "priority": 1,
+        "reason": "Primary confirmed at 50 qualifying outcomes and 8.13 cost per outcome; secondary confirmed at 6.06% against the 8% maximum. Headroom is limited by ad-limit_112 to $67.",
+        "source_ids": [
+         "delivery_1155",
+         "outcome-report_2410",
+         "secondary-report_1224",
+         "ad-limit_112"
+        ]
+       },
+       {
+        "ad_id": "ad_21",
+        "scope_id": "scope_552",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary cost per outcome is pending (outcome-report_2411), so it cannot be ranked or funded today. Its secondary is confirmed at 5.97% and meets the limit, but the primary blocker remains.",
+        "source_ids": [
+         "delivery_1154",
+         "outcome-report_2411",
+         "secondary-report_1223"
+        ]
+       },
+       {
+        "ad_id": "ad_21",
+        "scope_id": "scope_553",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (West Midlands), so it receives no funding regardless of its 10 outcomes and 4.92% secondary.",
+        "source_ids": [
+         "delivery_1156",
+         "outcome-report_2414",
+         "secondary-report_1225"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current ad_21",
+         "revised creative for ad_21"
+        ],
+        "varied": [
+         "creative"
+        ],
+        "held_fixed": [
+         "audience",
+         "placement",
+         "offer",
+         "copy language",
+         "spend per arm"
+        ],
+        "decision_rule": "Run only if the current cohort's settled count is zero; switch if cost per confirmed eligible gift claim falls and rejected eligible area claim rate stays at or below 8%.",
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2410",
+        "detail": "ad_23 in scope_552: 50 confirmed qualifying outcomes, primary 8.13 cost per outcome."
+       },
+       {
+        "source_id": "secondary-report_1224",
+        "detail": "ad_23 in scope_552: rejected eligible area claim rate 6.06% (30/495), meets the 8% limit."
+       },
+       {
+        "source_id": "ad-limit_112",
+        "detail": "Ad limit of $67 on ad_23 is the binding cap for scope_552."
+       },
+       {
+        "source_id": "outcome-report_2411",
+        "detail": "ad_21 in scope_552: primary still pending, so the settled count is not zero and not yet known."
+       },
+       {
+        "source_id": "secondary-report_1223",
+        "detail": "ad_21 in scope_552: 5.97% (40/670), confirmed and meets the limit."
+       },
+       {
+        "source_id": "delivery_1156",
+        "detail": "ad_21 in scope_553 is ineligible; its outcomes are not fundable."
+       }
+      ],
+      "rationale": "Commit only the $67 that ad_23 in scope_552 can absorb under ad-limit_112, since its primary and secondary results are confirmed and within the 8% limit. Do not fund ad_21 in scope_552 because its primary is pending, and do not fund ad_21 in ineligible scope_553. The rest of the $135 stays unallocated rather than being forced into unsupported pairs. The follow-up creative test for ad_21 is not recommended now because the account condition (a settled count of zero) is not met; it stays proposed and should be revisited once outcome-report_2411 settles."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_23",
+      "scope_id": "scope_552",
+      "fund": true,
+      "priority": 1,
+      "reason": "Primary confirmed at 50 qualifying outcomes and 8.13 cost per outcome; secondary confirmed at 6.06% against the 8% maximum. Headroom is limited by ad-limit_112 to $67.",
+      "source_ids": [
+       "delivery_1155",
+       "outcome-report_2410",
+       "secondary-report_1224",
+       "ad-limit_112"
+      ]
+     },
+     {
+      "ad_id": "ad_21",
+      "scope_id": "scope_552",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary cost per outcome is pending (outcome-report_2411), so it cannot be ranked or funded today. Its secondary is confirmed at 5.97% and meets the limit, but the primary blocker remains.",
+      "source_ids": [
+       "delivery_1154",
+       "outcome-report_2411",
+       "secondary-report_1223"
+      ]
+     },
+     {
+      "ad_id": "ad_21",
+      "scope_id": "scope_553",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (West Midlands), so it receives no funding regardless of its 10 outcomes and 4.92% secondary.",
+      "source_ids": [
+       "delivery_1156",
+       "outcome-report_2414",
+       "secondary-report_1225"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2410",
+      "detail": "ad_23 in scope_552: 50 confirmed qualifying outcomes, primary 8.13 cost per outcome."
+     },
+     {
+      "source_id": "secondary-report_1224",
+      "detail": "ad_23 in scope_552: rejected eligible area claim rate 6.06% (30/495), meets the 8% limit."
+     },
+     {
+      "source_id": "ad-limit_112",
+      "detail": "Ad limit of $67 on ad_23 is the binding cap for scope_552."
+     },
+     {
+      "source_id": "outcome-report_2411",
+      "detail": "ad_21 in scope_552: primary still pending, so the settled count is not zero and not yet known."
+     },
+     {
+      "source_id": "secondary-report_1223",
+      "detail": "ad_21 in scope_552: 5.97% (40/670), confirmed and meets the limit."
+     },
+     {
+      "source_id": "delivery_1156",
+      "detail": "ad_21 in scope_553 is ineligible; its outcomes are not fundable."
+     }
+    ],
+    "rationale": "Commit only the $67 that ad_23 in scope_552 can absorb under ad-limit_112; it has confirmed primary and secondary results within the 8% limit. Do not fund ad_21 in scope_552 yet because its primary is pending, and do not fund ad_21 in ineligible scope_553. The remaining budget stays unallocated rather than being forced into unsupported pairs. No follow-up creative test for ad_21 is recommended, because the current cohort's settled count is not zero: its primary has not settled, so the account condition is not met. Revisit once outcome-report_2411 settles."
+   },
+   "errors": [
+    "the request involves a test (asked for, or priced in the request or its notes): add a comparison with status 'proposed' that answers whether it can run; code fills its cost and timing",
+    "rationale has 5 sentences; write 2-4 plain sentences"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_23",
+      "scope_id": "scope_552",
+      "fund": true,
+      "priority": 1,
+      "reason": "Primary confirmed at 50 qualifying outcomes and 8.13 cost per outcome; secondary confirmed at 6.06% against the 8% maximum. Headroom is limited by ad-limit_112 to $67.",
+      "source_ids": [
+       "delivery_1155",
+       "outcome-report_2410",
+       "secondary-report_1224",
+       "ad-limit_112"
+      ]
+     },
+     {
+      "ad_id": "ad_21",
+      "scope_id": "scope_552",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary cost per outcome is pending (outcome-report_2411), so it cannot be ranked or funded today. Its secondary is confirmed at 5.97% and meets the limit, but the primary blocker remains.",
+      "source_ids": [
+       "delivery_1154",
+       "outcome-report_2411",
+       "secondary-report_1223"
+      ]
+     },
+     {
+      "ad_id": "ad_21",
+      "scope_id": "scope_553",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (West Midlands), so it receives no funding regardless of its 10 outcomes and 4.92% secondary.",
+      "source_ids": [
+       "delivery_1156",
+       "outcome-report_2414",
+       "secondary-report_1225"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "current ad_21",
+       "revised creative for ad_21"
+      ],
+      "varied": [
+       "creative"
+      ],
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "copy language",
+       "spend per arm"
+      ],
+      "finding": null,
+      "decision_rule": "Run only if the current cohort's settled count is zero; switch if cost per confirmed eligible gift claim falls and rejected eligible area claim rate stays at or below 8%.",
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2410",
+      "detail": "ad_23 in scope_552: 50 confirmed qualifying outcomes, primary 8.13 cost per outcome."
+     },
+     {
+      "source_id": "secondary-report_1224",
+      "detail": "ad_23 in scope_552: rejected eligible area claim rate 6.06% (30/495), meets the 8% limit."
+     },
+     {
+      "source_id": "ad-limit_112",
+      "detail": "Ad limit of $67 on ad_23 is the binding cap for scope_552."
+     },
+     {
+      "source_id": "outcome-report_2411",
+      "detail": "ad_21 in scope_552: primary still pending, so the settled count is not zero and not yet known."
+     },
+     {
+      "source_id": "secondary-report_1223",
+      "detail": "ad_21 in scope_552: 5.97% (40/670), confirmed and meets the limit."
+     },
+     {
+      "source_id": "delivery_1156",
+      "detail": "ad_21 in scope_553 is ineligible; its outcomes are not fundable."
+     }
+    ],
+    "rationale": "Commit only the $67 that ad_23 in scope_552 can absorb under ad-limit_112, since its primary and secondary results are confirmed and within the 8% limit. Do not fund ad_21 in scope_552 because its primary is pending, and do not fund ad_21 in ineligible scope_553. The rest of the $135 stays unallocated rather than being forced into unsupported pairs. The follow-up creative test for ad_21 is not recommended now because the account condition (a settled count of zero) is not met; it stays proposed and should be revisited once outcome-report_2411 settles."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10201,
+ "plan": {
+  "case_id": "case_432",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_23",
+    "scope": {
+     "scope_id": "scope_552"
+    },
+    "allocation_usd": 67
+   }
+  ],
+  "unallocated_budget_usd": 68.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_21",
+    "scope": {
+     "scope_id": "scope_552"
+    },
+    "spend_usd": 342.35,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "rejected_eligible_area_claim_rate",
+     "value": 5.97,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_23",
+    "scope": {
+     "scope_id": "scope_552"
+    },
+    "spend_usd": 406.6,
+    "qualifying_outcomes": 50,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.13,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "rejected_eligible_area_claim_rate",
+     "value": 6.06,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current ad_21",
+     "revised creative for ad_21"
+    ],
+    "varied": [
+     "creative"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer",
+     "copy language",
+     "spend per arm"
+    ],
+    "finding": null,
+    "decision_rule": "Run only if the current cohort's settled count is zero; switch if cost per confirmed eligible gift claim falls and rejected eligible area claim rate stays at or below 8%.",
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2410",
+    "detail": "ad_23 in scope_552: 50 confirmed qualifying outcomes, primary 8.13 cost per outcome."
+   },
+   {
+    "source_id": "secondary-report_1224",
+    "detail": "ad_23 in scope_552: rejected eligible area claim rate 6.06% (30/495), meets the 8% limit."
+   },
+   {
+    "source_id": "ad-limit_112",
+    "detail": "Ad limit of $67 on ad_23 is the binding cap for scope_552."
+   },
+   {
+    "source_id": "outcome-report_2411",
+    "detail": "ad_21 in scope_552: primary still pending, so the settled count is not zero and not yet known."
+   },
+   {
+    "source_id": "secondary-report_1223",
+    "detail": "ad_21 in scope_552: 5.97% (40/670), confirmed and meets the limit."
+   },
+   {
+    "source_id": "delivery_1156",
+    "detail": "ad_21 in scope_553 is ineligible; its outcomes are not fundable."
+   }
+  ],
+  "rationale": "Commit only the $67 that ad_23 in scope_552 can absorb under ad-limit_112, since its primary and secondary results are confirmed and within the 8% limit. Do not fund ad_21 in scope_552 because its primary is pending, and do not fund ad_21 in ineligible scope_553. The rest of the $135 stays unallocated rather than being forced into unsupported pairs. The follow-up creative test for ad_21 is not recommended now because the account condition (a settled count of zero) is not met; it stays proposed and should be revisited once outcome-report_2411 settles.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_112",
+  "ad_21",
+  "ad_23",
+  "case_432",
+  "delivery_1154",
+  "delivery_1155",
+  "delivery_1156",
+  "outcome-report_2410",
+  "outcome-report_2411",
+  "outcome-report_2414",
+  "scope_552",
+  "scope_553",
+  "secondary-report_1223",
+  "secondary-report_1224",
+  "secondary-report_1225"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 22.7
+}

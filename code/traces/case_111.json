@@ -1,0 +1,497 @@
+{
+ "case_id": "case_111",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Pick which creative earns the next $130 for first verified assigned workflows after install",
+    "quote": {
+     "source_id": "question",
+     "text": "Which creative earns the next $130"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count the first assigned workflow after an attributed new install if its output matches the expected result.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_111",
+   "campaign_id": "campaign_30",
+   "question": "Which creative earns the next $130 when the client is optimizing for first verified assigned workflows after install and caps the workflow verification failure rate at 12%? Count the first assigned workflow after an attributed new install if its output matches the expected result.",
+   "as_of": "2026-11-15",
+   "decision_deadline": "2026-11-18",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_verified_assigned_workflow_after_install",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "workflow_verification_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_111",
+  "question": "Which creative earns the next $130 when the client is optimizing for first verified assigned workflows after install and caps the workflow verification failure rate at 12%? Count the first assigned workflow after an attributed new install if its output matches the expected result.",
+  "request": {
+   "campaign_id": "campaign_30",
+   "as_of": "2026-11-15",
+   "decision_deadline": "2026-11-18",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_verified_assigned_workflow_after_install",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "workflow_verification_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Pick which creative earns the next $130 for first verified assigned workflows after install"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_139",
+    "scope_id": "scope_370",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "New Copilot app users who viewed the sample workflow",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_877"
+    ],
+    "spend_usd": 440.05,
+    "qualifying_outcomes": 105,
+    "primary": {
+     "value": 4.19,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1774"
+     ]
+    },
+    "secondary": {
+     "value_pct": 13.0,
+     "numerator": 39,
+     "denominator": 300,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_946"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 36,
+      "current_numerator": 39,
+      "steps": "floor(12% x 300) = floor(36.00) = 36"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 130.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_140",
+    "scope_id": "scope_370",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "New Copilot app users who viewed the sample workflow",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_878"
+    ],
+    "spend_usd": 440.05,
+    "qualifying_outcomes": 80,
+    "primary": {
+     "value": 5.5,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1776"
+     ]
+    },
+    "secondary": {
+     "value_pct": 10.0,
+     "numerator": 42,
+     "denominator": 420,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_947"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 50,
+      "current_numerator": 42,
+      "steps": "floor(12% x 420) = floor(50.40) = 50"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 130.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_139",
+    "scope_id": "scope_371",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "West Coast",
+     "audience": "New Copilot app users who viewed the sample workflow",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_879"
+    ],
+    "spend_usd": 550.05,
+    "qualifying_outcomes": 135,
+    "primary": {
+     "value": 4.07,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1778"
+     ]
+    },
+    "secondary": {
+     "value_pct": 11.0,
+     "numerator": 33,
+     "denominator": 300,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_948"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 36,
+      "current_numerator": 33,
+      "steps": "floor(12% x 300) = floor(36.00) = 36"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8083,
+   "output_tokens": 1460,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_140",
+        "scope_id": "scope_370",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only pair that clears the 12% workflow-verification-failure limit with a confirmed secondary (10%, 42 of 420, limit allows 50) and has a confirmed primary of 5.50 per verified workflow, so it takes the full $130 headroom.",
+        "source_ids": [
+         "delivery_878",
+         "outcome-report_1776",
+         "secondary-report_947"
+        ]
+       },
+       {
+        "ad_id": "ad_139",
+        "scope_id": "scope_370",
+        "fund": false,
+        "priority": null,
+        "reason": "Lower primary cost (4.19) but its confirmed secondary fails the limit at 13% (39 of 300; at most 36 allowed), so it cannot be funded.",
+        "source_ids": [
+         "delivery_877",
+         "outcome-report_1774",
+         "secondary-report_946"
+        ]
+       },
+       {
+        "ad_id": "ad_139",
+        "scope_id": "scope_371",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (West Coast, Android), so it gets no money regardless of its results.",
+        "source_ids": [
+         "delivery_879"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_947",
+        "detail": "ad_140 in scope_370: workflow verification failure 10% (42/420), meets the 12% limit, confirmed."
+       },
+       {
+        "source_id": "outcome-report_1776",
+        "detail": "ad_140 in scope_370: 80 qualifying outcomes, cost per outcome 5.50, confirmed."
+       },
+       {
+        "source_id": "secondary-report_946",
+        "detail": "ad_139 in scope_370: failure rate 13% (39/300), above the 12% limit, so it is blocked."
+       }
+      ],
+      "rationale": "The objective is lowest cost per first verified assigned workflow, with workflow verification failure capped at 12%. ad_140 in scope_370 is the only eligible pair that meets the limit on confirmed evidence, so it receives the full $130 scope headroom. ad_139 in scope_370 has the lower cost per outcome (4.19) but fails the limit at 13%, and ad_139 in scope_371 is ineligible, so both are left unfunded. No budget is spent on blocked pairs."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_140",
+      "scope_id": "scope_370",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only pair that clears the 12% workflow-verification-failure limit with a confirmed secondary (10%, 42 of 420, limit allows 50) and has a confirmed primary of 5.50 per verified workflow, so it takes the full $130 headroom.",
+      "source_ids": [
+       "delivery_878",
+       "outcome-report_1776",
+       "secondary-report_947"
+      ]
+     },
+     {
+      "ad_id": "ad_139",
+      "scope_id": "scope_370",
+      "fund": false,
+      "priority": null,
+      "reason": "Lower primary cost (4.19) but its confirmed secondary fails the limit at 13% (39 of 300; at most 36 allowed), so it cannot be funded.",
+      "source_ids": [
+       "delivery_877",
+       "outcome-report_1774",
+       "secondary-report_946"
+      ]
+     },
+     {
+      "ad_id": "ad_139",
+      "scope_id": "scope_371",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (West Coast, Android), so it gets no money regardless of its results.",
+      "source_ids": [
+       "delivery_879"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_947",
+      "detail": "ad_140 in scope_370: workflow verification failure 10% (42/420), meets the 12% limit, confirmed."
+     },
+     {
+      "source_id": "outcome-report_1776",
+      "detail": "ad_140 in scope_370: 80 qualifying outcomes, cost per outcome 5.50, confirmed."
+     },
+     {
+      "source_id": "secondary-report_946",
+      "detail": "ad_139 in scope_370: failure rate 13% (39/300), above the 12% limit, so it is blocked."
+     }
+    ],
+    "rationale": "The objective is lowest cost per first verified assigned workflow, with workflow verification failure capped at 12%. ad_140 in scope_370 is the only eligible pair that meets the limit on confirmed evidence, so it receives the full $130 scope headroom. ad_139 in scope_370 has the lower cost per outcome (4.19) but fails the limit at 13%, and ad_139 in scope_371 is ineligible, so both are left unfunded. No budget is spent on blocked pairs."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 8083,
+ "plan": {
+  "case_id": "case_111",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_140",
+    "scope": {
+     "scope_id": "scope_370"
+    },
+    "allocation_usd": 130
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_139",
+    "scope": {
+     "scope_id": "scope_370"
+    },
+    "spend_usd": 440.05,
+    "qualifying_outcomes": 105,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.19,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "workflow_verification_failure_rate",
+     "value": 13.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_140",
+    "scope": {
+     "scope_id": "scope_370"
+    },
+    "spend_usd": 440.05,
+    "qualifying_outcomes": 80,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.5,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "workflow_verification_failure_rate",
+     "value": 10.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "secondary-report_947",
+    "detail": "ad_140 in scope_370: workflow verification failure 10% (42/420), meets the 12% limit, confirmed."
+   },
+   {
+    "source_id": "outcome-report_1776",
+    "detail": "ad_140 in scope_370: 80 qualifying outcomes, cost per outcome 5.50, confirmed."
+   },
+   {
+    "source_id": "secondary-report_946",
+    "detail": "ad_139 in scope_370: failure rate 13% (39/300), above the 12% limit, so it is blocked."
+   }
+  ],
+  "rationale": "The objective is lowest cost per first verified assigned workflow, with workflow verification failure capped at 12%. ad_140 in scope_370 is the only eligible pair that meets the limit on confirmed evidence, so it receives the full $130 scope headroom. ad_139 in scope_370 has the lower cost per outcome (4.19) but fails the limit at 13%, and ad_139 in scope_371 is ineligible, so both are left unfunded. No budget is spent on blocked pairs.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_139",
+  "ad_140",
+  "case_111",
+  "delivery_877",
+  "delivery_878",
+  "delivery_879",
+  "outcome-report_1774",
+  "outcome-report_1776",
+  "outcome-report_1778",
+  "scope_370",
+  "scope_371",
+  "secondary-report_946",
+  "secondary-report_947",
+  "secondary-report_948"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 13.6
+}

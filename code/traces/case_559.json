@@ -1,0 +1,462 @@
+{
+ "case_id": "case_559",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Require at least 11 confirmed outcomes before funding an unproven option."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide whether to commit the last $125 today and plan the spend for net contribution from retained eligible playsets",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $125 today?"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Plan the spend to deliver net contribution from retained eligible playsets before the booking deadline",
+    "quote": {
+     "source_id": "question",
+     "text": "The client needs net contribution from retained eligible playsets and wants a plan before the booking deadline."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+  "min_confirmed_outcomes_unproven": 11,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_559",
+   "campaign_id": "campaign_11",
+   "question": "Can we commit the last $125 today? The client needs net contribution from retained eligible playsets and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+   "as_of": "2026-12-16",
+   "decision_deadline": "2026-12-19",
+   "budget_usd": 125.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_playset_order",
+   "outcome_value_usd": 26.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_delivery_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_559",
+  "question": "Can we commit the last $125 today? The client needs net contribution from retained eligible playsets and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+  "request": {
+   "campaign_id": "campaign_11",
+   "as_of": "2026-12-16",
+   "decision_deadline": "2026-12-19",
+   "budget_usd": 125.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_playset_order",
+   "outcome_value_usd": 26.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_delivery_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide whether to commit the last $125 today and plan the spend for net contribution from retained eligible playsets"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Plan the spend to deliver net contribution from retained eligible playsets before the booking deadline"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 11,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Require at least 11 confirmed outcomes before funding an unproven option."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_622",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Adults comparing Cozy Cottage and Country Home as gifts",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "tablet",
+     "os": "iPadOS",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_1262"
+    ],
+    "spend_usd": 115.06,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "pending",
+     "source_ids": [
+      "outcome-report_2651"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.06,
+     "numerator": 6,
+     "denominator": 99,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1331"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 7,
+      "current_numerator": 6,
+      "steps": "floor(8% x 99) = floor(7.92) = 7"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "primary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_51",
+    "scope_id": "scope_622",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Adults comparing Cozy Cottage and Country Home as gifts",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "tablet",
+     "os": "iPadOS",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_1263"
+    ],
+    "spend_usd": 115.06,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "value": 222.94,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2650"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.68,
+     "numerator": 5,
+     "denominator": 88,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1332"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 7,
+      "current_numerator": 5,
+      "steps": "floor(8% x 88) = floor(7.04) = 7"
+     }
+    },
+    "value_per_dollar": 1.94,
+    "caps": {
+     "headroom_usd": 62.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": 62.0,
+     "ad_limit_id": "ad-limit_121",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7738,
+   "output_tokens": 1371,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_51",
+        "scope_id": "scope_622",
+        "fund": true,
+        "priority": 1,
+        "reason": "Primary confirmed with 13 qualifying outcomes (clears the 11 minimum), net value per dollar 1.94, secondary late-gift rate 5.68% confirmed and within the 8% limit. Funded up to its ad-limit headroom.",
+        "source_ids": [
+         "delivery_1263",
+         "outcome-report_2650",
+         "secondary-report_1332",
+         "ad-limit_121"
+        ]
+       },
+       {
+        "ad_id": "ad_50",
+        "scope_id": "scope_622",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary outcome is pending with no confirmed qualifying outcomes, so it cannot meet the 11-outcome minimum for an unproven option. Its secondary passes (6.06%), but that does not make the primary fundable.",
+        "source_ids": [
+         "delivery_1262",
+         "outcome-report_2651",
+         "secondary-report_1331"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2650",
+        "detail": "ad_51 primary confirmed: 13 qualifying outcomes, value 222.94"
+       },
+       {
+        "source_id": "secondary-report_1332",
+        "detail": "ad_51 late-gift delivery 5 of 88 (5.68%), confirmed, meets the <=8% limit"
+       },
+       {
+        "source_id": "ad-limit_121",
+        "detail": "ad_51 ad limit of 62 USD is the binding constraint on its headroom"
+       },
+       {
+        "source_id": "outcome-report_2651",
+        "detail": "ad_50 primary still pending, no confirmed outcomes"
+       },
+       {
+        "source_id": "secondary-report_1331",
+        "detail": "ad_50 late-gift delivery 6 of 99 (6.06%), confirmed, meets limit but primary unproven"
+       }
+      ],
+      "rationale": "Only ad_51 in scope_622 is fundable today: its primary is confirmed with 13 outcomes, above the 11 minimum, and its late-gift rate of 5.68% meets the 8% limit, with net value of 1.94 per dollar. It is funded to its 62 USD ad-limit headroom. ad_50 is not funded because its primary is pending with zero confirmed outcomes, so it fails the unproven-option minimum despite passing the secondary. The remaining balance of the 125 USD is left unallocated because no other pair is supported by evidence today."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_51",
+      "scope_id": "scope_622",
+      "fund": true,
+      "priority": 1,
+      "reason": "Primary confirmed with 13 qualifying outcomes (clears the 11 minimum), net value per dollar 1.94, secondary late-gift rate 5.68% confirmed and within the 8% limit. Funded up to its ad-limit headroom.",
+      "source_ids": [
+       "delivery_1263",
+       "outcome-report_2650",
+       "secondary-report_1332",
+       "ad-limit_121"
+      ]
+     },
+     {
+      "ad_id": "ad_50",
+      "scope_id": "scope_622",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary outcome is pending with no confirmed qualifying outcomes, so it cannot meet the 11-outcome minimum for an unproven option. Its secondary passes (6.06%), but that does not make the primary fundable.",
+      "source_ids": [
+       "delivery_1262",
+       "outcome-report_2651",
+       "secondary-report_1331"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2650",
+      "detail": "ad_51 primary confirmed: 13 qualifying outcomes, value 222.94"
+     },
+     {
+      "source_id": "secondary-report_1332",
+      "detail": "ad_51 late-gift delivery 5 of 88 (5.68%), confirmed, meets the <=8% limit"
+     },
+     {
+      "source_id": "ad-limit_121",
+      "detail": "ad_51 ad limit of 62 USD is the binding constraint on its headroom"
+     },
+     {
+      "source_id": "outcome-report_2651",
+      "detail": "ad_50 primary still pending, no confirmed outcomes"
+     },
+     {
+      "source_id": "secondary-report_1331",
+      "detail": "ad_50 late-gift delivery 6 of 99 (6.06%), confirmed, meets limit but primary unproven"
+     }
+    ],
+    "rationale": "Only ad_51 in scope_622 is fundable today: its primary is confirmed with 13 outcomes, above the 11 minimum, and its late-gift rate of 5.68% meets the 8% limit, with net value of 1.94 per dollar. It is funded to its 62 USD ad-limit headroom. ad_50 is not funded because its primary is pending with zero confirmed outcomes, so it fails the unproven-option minimum despite passing the secondary. The remaining balance of the 125 USD is left unallocated because no other pair is supported by evidence today."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 7738,
+ "plan": {
+  "case_id": "case_559",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_51",
+    "scope": {
+     "scope_id": "scope_622"
+    },
+    "allocation_usd": 62
+   }
+  ],
+  "unallocated_budget_usd": 63.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope": {
+     "scope_id": "scope_622"
+    },
+    "spend_usd": 115.06,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "net_value",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 6.06,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_51",
+    "scope": {
+     "scope_id": "scope_622"
+    },
+    "spend_usd": 115.06,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "net_value",
+     "value": 222.94,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 5.68,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2650",
+    "detail": "ad_51 primary confirmed: 13 qualifying outcomes, value 222.94"
+   },
+   {
+    "source_id": "secondary-report_1332",
+    "detail": "ad_51 late-gift delivery 5 of 88 (5.68%), confirmed, meets the <=8% limit"
+   },
+   {
+    "source_id": "ad-limit_121",
+    "detail": "ad_51 ad limit of 62 USD is the binding constraint on its headroom"
+   },
+   {
+    "source_id": "outcome-report_2651",
+    "detail": "ad_50 primary still pending, no confirmed outcomes"
+   },
+   {
+    "source_id": "secondary-report_1331",
+    "detail": "ad_50 late-gift delivery 6 of 99 (6.06%), confirmed, meets limit but primary unproven"
+   }
+  ],
+  "rationale": "Only ad_51 in scope_622 is fundable today: its primary is confirmed with 13 outcomes, above the 11 minimum, and its late-gift rate of 5.68% meets the 8% limit, with net value of 1.94 per dollar. It is funded to its 62 USD ad-limit headroom. ad_50 is not funded because its primary is pending with zero confirmed outcomes, so it fails the unproven-option minimum despite passing the secondary. The remaining balance of the 125 USD is left unallocated because no other pair is supported by evidence today.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_121",
+  "ad_50",
+  "ad_51",
+  "case_559",
+  "delivery_1262",
+  "delivery_1263",
+  "outcome-report_2650",
+  "outcome-report_2651",
+  "scope_622",
+  "secondary-report_1331",
+  "secondary-report_1332"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 6.5
+}

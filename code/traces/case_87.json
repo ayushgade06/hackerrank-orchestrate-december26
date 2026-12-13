@@ -1,0 +1,462 @@
+{
+ "case_id": "case_87",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Require at least 11 confirmed outcomes before funding an unproven option."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide whether to commit the last $130 today to fund first fulfilled orders",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $130 today?"
+    }
+   },
+   {
+    "kind": "booking_order",
+    "detail": "Provide a plan for the booking before the booking deadline",
+    "quote": {
+     "source_id": "question",
+     "text": "wants a plan before the booking deadline"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+  "min_confirmed_outcomes_unproven": 11,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_87",
+   "campaign_id": "campaign_03",
+   "question": "Can we commit the last $130 today? The client needs first fulfilled orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+   "as_of": "2026-06-02",
+   "decision_deadline": "2026-06-04",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_fulfilled_attributed_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_87",
+  "question": "Can we commit the last $130 today? The client needs first fulfilled orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+  "request": {
+   "campaign_id": "campaign_03",
+   "as_of": "2026-06-02",
+   "decision_deadline": "2026-06-04",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_fulfilled_attributed_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide whether to commit the last $130 today to fund first fulfilled orders"
+    },
+    {
+     "kind": "booking_order",
+     "detail": "Provide a plan for the booking before the booking deadline"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 11,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Require at least 11 confirmed outcomes before funding an unproven option."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_12",
+    "scope_id": "scope_360",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Seattle",
+     "audience": "iPhone users who viewed the pickup menu near work",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_862"
+    ],
+    "spend_usd": 77.87,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "value": 5.99,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1737"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.84,
+     "numerator": 8,
+     "denominator": 102,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_931"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 10,
+      "current_numerator": 8,
+      "steps": "floor(10% x 102) = floor(10.20) = 10"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 65.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": 65.0,
+     "ad_limit_id": "ad-limit_77",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_13",
+    "scope_id": "scope_360",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Seattle",
+     "audience": "iPhone users who viewed the pickup menu near work",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_861"
+    ],
+    "spend_usd": 77.87,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "pending",
+     "source_ids": [
+      "outcome-report_1738"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.38,
+     "numerator": 9,
+     "denominator": 122,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_930"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 12,
+      "current_numerator": 9,
+      "steps": "floor(10% x 122) = floor(12.20) = 12"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 130.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "primary_unavailable"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7696,
+   "output_tokens": 1341,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_12",
+        "scope_id": "scope_360",
+        "fund": true,
+        "priority": 1,
+        "reason": "Primary is confirmed at $5.99 per outcome with 13 confirmed outcomes (above the 11 minimum), and the secondary uninstall rate is confirmed at 7.84%, within the 10% limit. Funded up to its $65 ad limit.",
+        "source_ids": [
+         "outcome-report_1737",
+         "secondary-report_931",
+         "ad-limit_77",
+         "delivery_862"
+        ]
+       },
+       {
+        "ad_id": "ad_13",
+        "scope_id": "scope_360",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary success metric is still pending with no settlement date, so it cannot be funded today. Its secondary passes (7.38%), but that does not qualify it without the primary.",
+        "source_ids": [
+         "outcome-report_1738",
+         "secondary-report_930",
+         "delivery_861"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1737",
+        "detail": "ad_12 scope_360 primary confirmed at 5.99 with 13 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_931",
+        "detail": "ad_12 scope_360 uninstall rate confirmed at 7.84% (8 of 102), meets the 10% limit."
+       },
+       {
+        "source_id": "ad-limit_77",
+        "detail": "Ad-level cap of $65 on ad_12, which is the binding constraint."
+       },
+       {
+        "source_id": "outcome-report_1738",
+        "detail": "ad_13 scope_360 primary still pending, blocking funding."
+       },
+       {
+        "source_id": "secondary-report_930",
+        "detail": "ad_13 scope_360 uninstall rate confirmed at 7.38%, but the primary is unavailable."
+       }
+      ],
+      "rationale": "Fund ad_12 in scope_360 up to its $65 ad limit, since it has a confirmed primary with 13 outcomes (above the 11 minimum) and a confirmed secondary within the 10% limit. Do not fund ad_13 in scope_360: its primary is pending with no settlement date, so it is unproven and cannot be committed today. Only $65 of the $130 is supported by the evidence, so the remaining $65 stays unallocated rather than being pushed into an unproven option. The booking plan is therefore a single $65 allocation to ad_12 before the June 4 deadline."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_12",
+      "scope_id": "scope_360",
+      "fund": true,
+      "priority": 1,
+      "reason": "Primary is confirmed at $5.99 per outcome with 13 confirmed outcomes (above the 11 minimum), and the secondary uninstall rate is confirmed at 7.84%, within the 10% limit. Funded up to its $65 ad limit.",
+      "source_ids": [
+       "outcome-report_1737",
+       "secondary-report_931",
+       "ad-limit_77",
+       "delivery_862"
+      ]
+     },
+     {
+      "ad_id": "ad_13",
+      "scope_id": "scope_360",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary success metric is still pending with no settlement date, so it cannot be funded today. Its secondary passes (7.38%), but that does not qualify it without the primary.",
+      "source_ids": [
+       "outcome-report_1738",
+       "secondary-report_930",
+       "delivery_861"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1737",
+      "detail": "ad_12 scope_360 primary confirmed at 5.99 with 13 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_931",
+      "detail": "ad_12 scope_360 uninstall rate confirmed at 7.84% (8 of 102), meets the 10% limit."
+     },
+     {
+      "source_id": "ad-limit_77",
+      "detail": "Ad-level cap of $65 on ad_12, which is the binding constraint."
+     },
+     {
+      "source_id": "outcome-report_1738",
+      "detail": "ad_13 scope_360 primary still pending, blocking funding."
+     },
+     {
+      "source_id": "secondary-report_930",
+      "detail": "ad_13 scope_360 uninstall rate confirmed at 7.38%, but the primary is unavailable."
+     }
+    ],
+    "rationale": "Fund ad_12 in scope_360 up to its $65 ad limit, since it has a confirmed primary with 13 outcomes (above the 11 minimum) and a confirmed secondary within the 10% limit. Do not fund ad_13 in scope_360: its primary is pending with no settlement date, so it is unproven and cannot be committed today. Only $65 of the $130 is supported by the evidence, so the remaining $65 stays unallocated rather than being pushed into an unproven option. The booking plan is therefore a single $65 allocation to ad_12 before the June 4 deadline."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 7696,
+ "plan": {
+  "case_id": "case_87",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_360"
+    },
+    "allocation_usd": 65
+   }
+  ],
+  "unallocated_budget_usd": 65.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_360"
+    },
+    "spend_usd": 77.87,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.99,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.84,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_360"
+    },
+    "spend_usd": 77.87,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.38,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_1737",
+    "detail": "ad_12 scope_360 primary confirmed at 5.99 with 13 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_931",
+    "detail": "ad_12 scope_360 uninstall rate confirmed at 7.84% (8 of 102), meets the 10% limit."
+   },
+   {
+    "source_id": "ad-limit_77",
+    "detail": "Ad-level cap of $65 on ad_12, which is the binding constraint."
+   },
+   {
+    "source_id": "outcome-report_1738",
+    "detail": "ad_13 scope_360 primary still pending, blocking funding."
+   },
+   {
+    "source_id": "secondary-report_930",
+    "detail": "ad_13 scope_360 uninstall rate confirmed at 7.38%, but the primary is unavailable."
+   }
+  ],
+  "rationale": "Fund ad_12 in scope_360 up to its $65 ad limit, since it has a confirmed primary with 13 outcomes (above the 11 minimum) and a confirmed secondary within the 10% limit. Do not fund ad_13 in scope_360: its primary is pending with no settlement date, so it is unproven and cannot be committed today. Only $65 of the $130 is supported by the evidence, so the remaining $65 stays unallocated rather than being pushed into an unproven option. The booking plan is therefore a single $65 allocation to ad_12 before the June 4 deadline.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_77",
+  "ad_12",
+  "ad_13",
+  "case_87",
+  "delivery_861",
+  "delivery_862",
+  "outcome-report_1737",
+  "outcome-report_1738",
+  "scope_360",
+  "secondary-report_930",
+  "secondary-report_931"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 10.8
+}

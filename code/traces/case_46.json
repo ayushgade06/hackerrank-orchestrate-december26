@@ -1,0 +1,808 @@
+{
+ "case_id": "case_46",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "benchmark_check",
+    "detail": "Say whether the past campaign report is a usable benchmark for this client",
+    "quote": {
+     "source_id": "question",
+     "text": "Does it give us a usable benchmark for this client"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Allocate spend for first verified two-channel cross-posts",
+    "quote": {
+     "source_id": "question",
+     "text": "where should we spend for first verified two-channel cross-posts?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [
+   "delivery_1963"
+  ],
+  "qualifying_outcome_text": "A workspace counts once its first announcement is confirmed live on both assigned channels.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_46",
+   "campaign_id": "campaign_13",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first verified two-channel cross-posts? Use delivery_1963 as the reference extract for this review. A workspace counts once its first announcement is confirmed live on both assigned channels.",
+   "as_of": "2026-04-11",
+   "decision_deadline": "2026-04-14",
+   "budget_usd": 135.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_confirmed_two_channel_cross_post",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "two_channel_publication_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_46",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first verified two-channel cross-posts? Use delivery_1963 as the reference extract for this review. A workspace counts once its first announcement is confirmed live on both assigned channels.",
+  "request": {
+   "campaign_id": "campaign_13",
+   "as_of": "2026-04-11",
+   "decision_deadline": "2026-04-14",
+   "budget_usd": 135.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_confirmed_two_channel_cross_post",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "two_channel_publication_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "benchmark_check",
+     "detail": "Say whether the past campaign report is a usable benchmark for this client"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Allocate spend for first verified two-channel cross-posts"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [
+    "delivery_1963"
+   ],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [
+   {
+    "delivery_id": "delivery_1963",
+    "ad_id": "ad_58",
+    "scope_id": "scope_1081",
+    "usable": false,
+    "reasons": [
+     "counts no outcome event, not the client's first_confirmed_two_channel_cross_post",
+     "window unknown days vs the client's [3]"
+    ],
+    "outcome_report_ids": [
+     "outcome-report_4126"
+    ]
+   }
+  ],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_58",
+    "scope_id": "scope_1081",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "US Eastern",
+     "audience": "New workspaces preparing a first announcement for two channels",
+     "platform": "Fanout",
+     "channel": "workspace_prompt",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1963"
+    ],
+    "spend_usd": 292.9,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": []
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": null,
+     "status": "unavailable",
+     "meets_limit": null,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "primary_unavailable",
+     "secondary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_58",
+    "scope_id": "scope_1082",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "US Eastern",
+     "audience": "New workspaces preparing a first announcement for two channels",
+     "platform": "Fanout",
+     "channel": "workspace_prompt",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1960"
+    ],
+    "spend_usd": 310.15,
+    "qualifying_outcomes": 75,
+    "primary": {
+     "value": 4.14,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4120"
+     ]
+    },
+    "secondary": {
+     "value_pct": 10.42,
+     "numerator": 25,
+     "denominator": 240,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2029"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 28,
+      "current_numerator": 25,
+      "steps": "floor(12% x 240) = floor(28.80) = 28"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 135.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 135.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_61",
+    "scope_id": "scope_1082",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "US Eastern",
+     "audience": "New workspaces preparing a first announcement for two channels",
+     "platform": "Fanout",
+     "channel": "workspace_prompt",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1961"
+    ],
+    "spend_usd": 310.15,
+    "qualifying_outcomes": 55,
+    "primary": {
+     "value": 5.64,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4122"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.8,
+     "numerator": 25,
+     "denominator": 255,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2030"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 30,
+      "current_numerator": 25,
+      "steps": "floor(12% x 255) = floor(30.60) = 30"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 135.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 135.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_61",
+    "scope_id": "scope_1083",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "US Pacific",
+     "audience": "New workspaces preparing a first announcement for two channels",
+     "platform": "Fanout",
+     "channel": "workspace_prompt",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1962"
+    ],
+    "spend_usd": 365.25,
+    "qualifying_outcomes": 125,
+    "primary": {
+     "value": 2.92,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4124"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.45,
+     "numerator": 24,
+     "denominator": 254,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2031"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 30,
+      "current_numerator": 24,
+      "steps": "floor(12% x 254) = floor(30.48) = 30"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8665,
+   "output_tokens": 1851,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_58",
+        "scope_id": "scope_1082",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; primary confirmed at 4.14 cost per outcome, the lowest of the fundable pairs; secondary confirmed at 10.42% against the 12% maximum.",
+        "source_ids": [
+         "outcome-report_4120",
+         "secondary-report_2029"
+        ]
+       },
+       {
+        "ad_id": "ad_61",
+        "scope_id": "scope_1082",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible scope; primary confirmed at 5.64 cost per outcome, higher than ad_58; secondary confirmed at 9.8% within the 12% limit. Funded second, only from budget left after ad_58 on the shared scope cap.",
+        "source_ids": [
+         "outcome-report_4122",
+         "secondary-report_2030"
+        ]
+       },
+       {
+        "ad_id": "ad_58",
+        "scope_id": "scope_1081",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; receives no money. This is the scope of the past reference delivery_1963.",
+        "source_ids": [
+         "delivery_1963",
+         "outcome-report_4126"
+        ]
+       },
+       {
+        "ad_id": "ad_61",
+        "scope_id": "scope_1083",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (US Pacific); receives no money whatever its results.",
+        "source_ids": [
+         "delivery_1962",
+         "secondary-report_2031"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_1963",
+        "detail": "Past reference extract (ad_58, scope_1081): ineligible scope, counts no outcome event and its window is unknown, so it is not a usable benchmark."
+       },
+       {
+        "source_id": "outcome-report_4126",
+        "detail": "Outcome report for the reference extract; does not count the client's first_confirmed_two_channel_cross_post event."
+       },
+       {
+        "source_id": "outcome-report_4120",
+        "detail": "ad_58 on scope_1082: primary cost per outcome 4.14 confirmed, 75 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_2029",
+        "detail": "ad_58 on scope_1082: failure rate 10.42% (25/240), confirmed and within the 12% limit."
+       },
+       {
+        "source_id": "outcome-report_4122",
+        "detail": "ad_61 on scope_1082: primary cost per outcome 5.64 confirmed, 55 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_2030",
+        "detail": "ad_61 on scope_1082: failure rate 9.8% (25/255), confirmed and within the 12% limit."
+       }
+      ],
+      "rationale": "The past report delivery_1963 is not a usable benchmark: it sits on an ineligible scope, counts no first-confirmed two-channel cross-post event, and has an unknown window against the client's 3-day window. Only the two scope_1082 pairs qualify, with both primary and secondary metrics confirmed and within the 12% failure limit. ad_58 has the lower cost per outcome (4.14 vs 5.64), so it is filled first, and ad_61 takes whatever budget remains on the shared scope cap. The US Pacific and US Eastern ineligible scopes receive nothing."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10666,
+   "output_tokens": 1225,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_58",
+        "scope_id": "scope_1082",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; primary confirmed at 4.14 cost per outcome, the lowest of the fundable pairs; secondary confirmed at 10.42% against the 12% maximum. Takes the full scope cap.",
+        "source_ids": [
+         "outcome-report_4120",
+         "secondary-report_2029"
+        ]
+       },
+       {
+        "ad_id": "ad_61",
+        "scope_id": "scope_1082",
+        "fund": false,
+        "priority": 2,
+        "reason": "Eligible and meets the secondary limit (9.8% confirmed), but primary cost per outcome 5.64 is higher than ad_58, and the shared scope cap is used up by ad_58, so it receives no money.",
+        "source_ids": [
+         "outcome-report_4122",
+         "secondary-report_2030"
+        ]
+       },
+       {
+        "ad_id": "ad_58",
+        "scope_id": "scope_1081",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; receives no money. This is the scope of the past reference delivery_1963.",
+        "source_ids": [
+         "delivery_1963",
+         "outcome-report_4126"
+        ]
+       },
+       {
+        "ad_id": "ad_61",
+        "scope_id": "scope_1083",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (US Pacific); receives no money whatever its results.",
+        "source_ids": [
+         "delivery_1962",
+         "secondary-report_2031"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_1963",
+        "detail": "Past reference extract (ad_58, scope_1081): ineligible scope, counts no outcome event and its window is unknown, so it is not a usable benchmark."
+       },
+       {
+        "source_id": "outcome-report_4126",
+        "detail": "Outcome report for the reference extract; does not count the client's first_confirmed_two_channel_cross_post event."
+       },
+       {
+        "source_id": "outcome-report_4120",
+        "detail": "ad_58 on scope_1082: primary cost per outcome 4.14 confirmed, 75 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_2029",
+        "detail": "ad_58 on scope_1082: failure rate 10.42% (25/240), confirmed and within the 12% limit."
+       },
+       {
+        "source_id": "outcome-report_4122",
+        "detail": "ad_61 on scope_1082: primary cost per outcome 5.64 confirmed, 55 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_2030",
+        "detail": "ad_61 on scope_1082: failure rate 9.8% (25/255), confirmed and within the 12% limit."
+       }
+      ],
+      "rationale": "The past report delivery_1963 is not a usable benchmark: it sits on an ineligible scope, counts no first-confirmed two-channel cross-post event, and has an unknown window against the client's 3-day window. Of the eligible pairs, only ad_58 on scope_1082 is funded: it has the lowest confirmed cost per outcome (4.14) and meets the 12% failure limit at 10.42%. It takes the full $135 scope cap, so ad_61 on the same scope (5.64, 9.8%) is not funded. The US Pacific and US Eastern ineligible scopes receive nothing."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_58",
+      "scope_id": "scope_1082",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; primary confirmed at 4.14 cost per outcome, the lowest of the fundable pairs; secondary confirmed at 10.42% against the 12% maximum.",
+      "source_ids": [
+       "outcome-report_4120",
+       "secondary-report_2029"
+      ]
+     },
+     {
+      "ad_id": "ad_61",
+      "scope_id": "scope_1082",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible scope; primary confirmed at 5.64 cost per outcome, higher than ad_58; secondary confirmed at 9.8% within the 12% limit. Funded second, only from budget left after ad_58 on the shared scope cap.",
+      "source_ids": [
+       "outcome-report_4122",
+       "secondary-report_2030"
+      ]
+     },
+     {
+      "ad_id": "ad_58",
+      "scope_id": "scope_1081",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; receives no money. This is the scope of the past reference delivery_1963.",
+      "source_ids": [
+       "delivery_1963",
+       "outcome-report_4126"
+      ]
+     },
+     {
+      "ad_id": "ad_61",
+      "scope_id": "scope_1083",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (US Pacific); receives no money whatever its results.",
+      "source_ids": [
+       "delivery_1962",
+       "secondary-report_2031"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_1963",
+      "detail": "Past reference extract (ad_58, scope_1081): ineligible scope, counts no outcome event and its window is unknown, so it is not a usable benchmark."
+     },
+     {
+      "source_id": "outcome-report_4126",
+      "detail": "Outcome report for the reference extract; does not count the client's first_confirmed_two_channel_cross_post event."
+     },
+     {
+      "source_id": "outcome-report_4120",
+      "detail": "ad_58 on scope_1082: primary cost per outcome 4.14 confirmed, 75 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_2029",
+      "detail": "ad_58 on scope_1082: failure rate 10.42% (25/240), confirmed and within the 12% limit."
+     },
+     {
+      "source_id": "outcome-report_4122",
+      "detail": "ad_61 on scope_1082: primary cost per outcome 5.64 confirmed, 55 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_2030",
+      "detail": "ad_61 on scope_1082: failure rate 9.8% (25/255), confirmed and within the 12% limit."
+     }
+    ],
+    "rationale": "The past report delivery_1963 is not a usable benchmark: it sits on an ineligible scope, counts no first-confirmed two-channel cross-post event, and has an unknown window against the client's 3-day window. Only the two scope_1082 pairs qualify, with both primary and secondary metrics confirmed and within the 12% failure limit. ad_58 has the lower cost per outcome (4.14 vs 5.64), so it is filled first, and ad_61 takes whatever budget remains on the shared scope cap. The US Pacific and US Eastern ineligible scopes receive nothing."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_61@scope_1082 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_58@scope_1082=$135; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_58",
+      "scope_id": "scope_1082",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; primary confirmed at 4.14 cost per outcome, the lowest of the fundable pairs; secondary confirmed at 10.42% against the 12% maximum. Takes the full scope cap.",
+      "source_ids": [
+       "outcome-report_4120",
+       "secondary-report_2029"
+      ]
+     },
+     {
+      "ad_id": "ad_61",
+      "scope_id": "scope_1082",
+      "fund": false,
+      "priority": 2,
+      "reason": "Eligible and meets the secondary limit (9.8% confirmed), but primary cost per outcome 5.64 is higher than ad_58, and the shared scope cap is used up by ad_58, so it receives no money.",
+      "source_ids": [
+       "outcome-report_4122",
+       "secondary-report_2030"
+      ]
+     },
+     {
+      "ad_id": "ad_58",
+      "scope_id": "scope_1081",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; receives no money. This is the scope of the past reference delivery_1963.",
+      "source_ids": [
+       "delivery_1963",
+       "outcome-report_4126"
+      ]
+     },
+     {
+      "ad_id": "ad_61",
+      "scope_id": "scope_1083",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (US Pacific); receives no money whatever its results.",
+      "source_ids": [
+       "delivery_1962",
+       "secondary-report_2031"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_1963",
+      "detail": "Past reference extract (ad_58, scope_1081): ineligible scope, counts no outcome event and its window is unknown, so it is not a usable benchmark."
+     },
+     {
+      "source_id": "outcome-report_4126",
+      "detail": "Outcome report for the reference extract; does not count the client's first_confirmed_two_channel_cross_post event."
+     },
+     {
+      "source_id": "outcome-report_4120",
+      "detail": "ad_58 on scope_1082: primary cost per outcome 4.14 confirmed, 75 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_2029",
+      "detail": "ad_58 on scope_1082: failure rate 10.42% (25/240), confirmed and within the 12% limit."
+     },
+     {
+      "source_id": "outcome-report_4122",
+      "detail": "ad_61 on scope_1082: primary cost per outcome 5.64 confirmed, 55 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_2030",
+      "detail": "ad_61 on scope_1082: failure rate 9.8% (25/255), confirmed and within the 12% limit."
+     }
+    ],
+    "rationale": "The past report delivery_1963 is not a usable benchmark: it sits on an ineligible scope, counts no first-confirmed two-channel cross-post event, and has an unknown window against the client's 3-day window. Of the eligible pairs, only ad_58 on scope_1082 is funded: it has the lowest confirmed cost per outcome (4.14) and meets the 12% failure limit at 10.42%. It takes the full $135 scope cap, so ad_61 on the same scope (5.64, 9.8%) is not funded. The US Pacific and US Eastern ineligible scopes receive nothing."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10666,
+ "plan": {
+  "case_id": "case_46",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_58",
+    "scope": {
+     "scope_id": "scope_1082"
+    },
+    "allocation_usd": 135
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_58",
+    "scope": {
+     "scope_id": "scope_1082"
+    },
+    "spend_usd": 310.15,
+    "qualifying_outcomes": 75,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.14,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publication_failure_rate",
+     "value": 10.42,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_61",
+    "scope": {
+     "scope_id": "scope_1082"
+    },
+    "spend_usd": 310.15,
+    "qualifying_outcomes": 55,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.64,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publication_failure_rate",
+     "value": 9.8,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_1963",
+    "detail": "Past reference extract (ad_58, scope_1081): ineligible scope, counts no outcome event and its window is unknown, so it is not a usable benchmark."
+   },
+   {
+    "source_id": "outcome-report_4126",
+    "detail": "Outcome report for the reference extract; does not count the client's first_confirmed_two_channel_cross_post event."
+   },
+   {
+    "source_id": "outcome-report_4120",
+    "detail": "ad_58 on scope_1082: primary cost per outcome 4.14 confirmed, 75 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2029",
+    "detail": "ad_58 on scope_1082: failure rate 10.42% (25/240), confirmed and within the 12% limit."
+   },
+   {
+    "source_id": "outcome-report_4122",
+    "detail": "ad_61 on scope_1082: primary cost per outcome 5.64 confirmed, 55 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2030",
+    "detail": "ad_61 on scope_1082: failure rate 9.8% (25/255), confirmed and within the 12% limit."
+   }
+  ],
+  "rationale": "The past report delivery_1963 is not a usable benchmark: it sits on an ineligible scope, counts no first-confirmed two-channel cross-post event, and has an unknown window against the client's 3-day window. Of the eligible pairs, only ad_58 on scope_1082 is funded: it has the lowest confirmed cost per outcome (4.14) and meets the 12% failure limit at 10.42%. It takes the full $135 scope cap, so ad_61 on the same scope (5.64, 9.8%) is not funded. The US Pacific and US Eastern ineligible scopes receive nothing.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_58",
+  "ad_61",
+  "case_46",
+  "delivery_1960",
+  "delivery_1961",
+  "delivery_1962",
+  "delivery_1963",
+  "outcome-report_4120",
+  "outcome-report_4122",
+  "outcome-report_4124",
+  "outcome-report_4126",
+  "scope_1081",
+  "scope_1082",
+  "scope_1083",
+  "secondary-report_2029",
+  "secondary-report_2030",
+  "secondary-report_2031"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 17.8
+}

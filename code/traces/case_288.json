@@ -1,0 +1,846 @@
+{
+ "case_id": "case_288",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "benchmark_check",
+    "detail": "Say whether the past campaign report gives a usable benchmark for this client",
+    "quote": {
+     "source_id": "question",
+     "text": "Does it give us a usable benchmark for this client"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Allocate spend for households with four active lines and completed ports",
+    "quote": {
+     "source_id": "question",
+     "text": "where should we spend for households with four active lines and completed ports?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [
+   "delivery_2155"
+  ],
+  "qualifying_outcome_text": "Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_288",
+   "campaign_id": "campaign_06",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for households with four active lines and completed ports? Use delivery_2155 as the reference extract for this review. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+   "as_of": "2026-03-15",
+   "decision_deadline": "2026-03-19",
+   "budget_usd": 145.0,
+   "objective": "cost_per_outcome",
+   "success_event": "four_distinct_lines_active_and_ports_complete",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "number_transfer_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_288",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for households with four active lines and completed ports? Use delivery_2155 as the reference extract for this review. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+  "request": {
+   "campaign_id": "campaign_06",
+   "as_of": "2026-03-15",
+   "decision_deadline": "2026-03-19",
+   "budget_usd": 145.0,
+   "objective": "cost_per_outcome",
+   "success_event": "four_distinct_lines_active_and_ports_complete",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "number_transfer_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "benchmark_check",
+     "detail": "Say whether the past campaign report gives a usable benchmark for this client"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Allocate spend for households with four active lines and completed ports"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [
+    "delivery_2155"
+   ],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [
+   {
+    "delivery_id": "delivery_2155",
+    "ad_id": "ad_28",
+    "scope_id": "scope_1219",
+    "usable": false,
+    "reasons": [
+     "counts no outcome event, not the client's four_distinct_lines_active_and_ports_complete",
+     "window unknown days vs the client's [3]"
+    ],
+    "outcome_report_ids": [
+     "outcome-report_4526",
+     "outcome-report_4527"
+    ]
+   }
+  ],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_28",
+    "scope_id": "scope_1219",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Dallas–Fort Worth",
+     "audience": "Family plan shoppers comparing four-line costs",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2155"
+    ],
+    "spend_usd": 535.0,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": []
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": null,
+     "status": "unavailable",
+     "meets_limit": null,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "primary_unavailable",
+     "secondary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_28",
+    "scope_id": "scope_1220",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Dallas–Fort Worth",
+     "audience": "Family plan shoppers comparing four-line costs",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2152"
+    ],
+    "spend_usd": 566.5,
+    "qualifying_outcomes": 105,
+    "primary": {
+     "value": 5.4,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4520"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.67,
+     "numerator": 15,
+     "denominator": 225,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2194"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 22,
+      "current_numerator": 15,
+      "steps": "floor(10% x 225) = floor(22.50) = 22"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 145.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 145.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_29",
+    "scope_id": "scope_1220",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Dallas–Fort Worth",
+     "audience": "Family plan shoppers comparing four-line costs",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2153"
+    ],
+    "spend_usd": 566.5,
+    "qualifying_outcomes": 85,
+    "primary": {
+     "value": 6.66,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4522"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.67,
+     "numerator": 20,
+     "denominator": 300,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2195"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 30,
+      "current_numerator": 20,
+      "steps": "floor(10% x 300) = floor(30.00) = 30"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 145.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 145.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_29",
+    "scope_id": "scope_1221",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Houston",
+     "audience": "Family plan shoppers comparing four-line costs",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2154"
+    ],
+    "spend_usd": 667.2,
+    "qualifying_outcomes": 155,
+    "primary": {
+     "value": 4.3,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4524"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.04,
+     "numerator": 18,
+     "denominator": 224,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2196"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 22,
+      "current_numerator": 18,
+      "steps": "floor(10% x 224) = floor(22.40) = 22"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8701,
+   "output_tokens": 2161,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_1220",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; lowest cost per outcome among fundable pairs (primary 5.4, confirmed); secondary transfer failure 6.67% is confirmed and within the 10% limit.",
+        "source_ids": [
+         "outcome-report_4520",
+         "secondary-report_2194",
+         "delivery_2152"
+        ]
+       },
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_1220",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible scope; primary 6.66 is confirmed but higher than ad_28, and it shares the scope_1220 cap of 145 with ad_28, so it only receives money if headroom remains after ad_28. Secondary 6.67% is confirmed and within the 10% limit.",
+        "source_ids": [
+         "outcome-report_4522",
+         "secondary-report_2195",
+         "delivery_2153"
+        ]
+       },
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_1219",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (closed to delivery); the reference delivery_2155 sits here and cannot receive money.",
+        "source_ids": [
+         "delivery_2155",
+         "outcome-report_4526",
+         "outcome-report_4527"
+        ]
+       },
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_1221",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Houston, Android); it cannot receive money whatever its results.",
+        "source_ids": [
+         "delivery_2154",
+         "outcome-report_4524",
+         "secondary-report_2196"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2155",
+        "detail": "Reference extract for the past campaign; ad_28 in scope_1219 (ineligible). Not usable as a benchmark: counts no outcome event matching four_distinct_lines_active_and_ports_complete and its window is unknown versus the client's 7-day window."
+       },
+       {
+        "source_id": "outcome-report_4526",
+        "detail": "Outcome report for delivery_2155; does not count the client's success event."
+       },
+       {
+        "source_id": "outcome-report_4527",
+        "detail": "Outcome report for delivery_2155; does not count the client's success event."
+       },
+       {
+        "source_id": "outcome-report_4520",
+        "detail": "ad_28 scope_1220 primary cost per outcome 5.4, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2194",
+        "detail": "ad_28 scope_1220 transfer failure 15/225 = 6.67%, confirmed, meets the <=10% limit; max within limit 22."
+       },
+       {
+        "source_id": "outcome-report_4522",
+        "detail": "ad_29 scope_1220 primary cost per outcome 6.66, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2195",
+        "detail": "ad_29 scope_1220 transfer failure 20/300 = 6.67%, confirmed, meets the <=10% limit; max within limit 30."
+       }
+      ],
+      "rationale": "The past campaign report (delivery_2155) is not a usable benchmark for this client: it is in an ineligible scope, counts no outcome event matching the four-line-plus-ports success event, and has an unknown window, so none of its numbers should set targets. The only fundable scope is US Dallas–Fort Worth scope_1220, where ad_28 has the lower cost per outcome (5.4 vs 6.66) and both ads meet the 10% transfer-failure limit on confirmed data. Both pairs share that scope's 145 cap, so ad_28 is funded first and ad_29 only receives whatever headroom remains; the Houston scope and the reference scope stay unfunded because they are ineligible."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 11014,
+   "output_tokens": 1396,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_1220",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; lowest cost per outcome among fundable pairs (primary 5.4, confirmed); secondary transfer failure 6.67% is confirmed and within the 10% limit.",
+        "source_ids": [
+         "outcome-report_4520",
+         "secondary-report_2194",
+         "delivery_2152"
+        ]
+       },
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_1220",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and passes the secondary limit (6.67%, confirmed), but its primary 6.66 is higher than ad_28's 5.4 and it shares the scope_1220 cap of 145 with ad_28, which uses the full cap, so it receives $0.",
+        "source_ids": [
+         "outcome-report_4522",
+         "secondary-report_2195",
+         "delivery_2153"
+        ]
+       },
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_1219",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (closed to delivery); the reference delivery_2155 sits here and cannot receive money.",
+        "source_ids": [
+         "delivery_2155",
+         "outcome-report_4526",
+         "outcome-report_4527"
+        ]
+       },
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_1221",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Houston, Android); it cannot receive money whatever its results.",
+        "source_ids": [
+         "delivery_2154",
+         "outcome-report_4524",
+         "secondary-report_2196"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2155",
+        "detail": "Reference extract for the past campaign; ad_28 in scope_1219 (ineligible). Not usable as a benchmark: counts no outcome event matching four_distinct_lines_active_and_ports_complete and its window is unknown versus the client's 7-day window."
+       },
+       {
+        "source_id": "outcome-report_4526",
+        "detail": "Outcome report for delivery_2155; does not count the client's success event."
+       },
+       {
+        "source_id": "outcome-report_4527",
+        "detail": "Outcome report for delivery_2155; does not count the client's success event."
+       },
+       {
+        "source_id": "outcome-report_4520",
+        "detail": "ad_28 scope_1220 primary cost per outcome 5.4, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2194",
+        "detail": "ad_28 scope_1220 transfer failure 15/225 = 6.67%, confirmed, meets the <=10% limit; max within limit 22."
+       },
+       {
+        "source_id": "outcome-report_4522",
+        "detail": "ad_29 scope_1220 primary cost per outcome 6.66, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2195",
+        "detail": "ad_29 scope_1220 transfer failure 20/300 = 6.67%, confirmed, meets the <=10% limit; max within limit 30."
+       }
+      ],
+      "rationale": "The past campaign report (delivery_2155) is not a usable benchmark for this client: it sits in an ineligible scope, counts no outcome event matching the four-line-plus-ports success event, and has an unknown window, so its numbers should not set targets. The only fundable pair is ad_28 in US Dallas–Fort Worth scope_1220, which has the lowest cost per outcome (5.4) and a confirmed 6.67% transfer-failure rate within the 10% limit; it takes the full 145 of that scope's cap, so the entire $145 goes to ad_28. ad_29 in the same scope passes the limit but costs more per outcome (6.66) and gets nothing because the shared cap is used up, and the reference scope and Houston scope stay unfunded because they are ineligible."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_1220",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; lowest cost per outcome among fundable pairs (primary 5.4, confirmed); secondary transfer failure 6.67% is confirmed and within the 10% limit.",
+      "source_ids": [
+       "outcome-report_4520",
+       "secondary-report_2194",
+       "delivery_2152"
+      ]
+     },
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_1220",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible scope; primary 6.66 is confirmed but higher than ad_28, and it shares the scope_1220 cap of 145 with ad_28, so it only receives money if headroom remains after ad_28. Secondary 6.67% is confirmed and within the 10% limit.",
+      "source_ids": [
+       "outcome-report_4522",
+       "secondary-report_2195",
+       "delivery_2153"
+      ]
+     },
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_1219",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (closed to delivery); the reference delivery_2155 sits here and cannot receive money.",
+      "source_ids": [
+       "delivery_2155",
+       "outcome-report_4526",
+       "outcome-report_4527"
+      ]
+     },
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_1221",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Houston, Android); it cannot receive money whatever its results.",
+      "source_ids": [
+       "delivery_2154",
+       "outcome-report_4524",
+       "secondary-report_2196"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2155",
+      "detail": "Reference extract for the past campaign; ad_28 in scope_1219 (ineligible). Not usable as a benchmark: counts no outcome event matching four_distinct_lines_active_and_ports_complete and its window is unknown versus the client's 7-day window."
+     },
+     {
+      "source_id": "outcome-report_4526",
+      "detail": "Outcome report for delivery_2155; does not count the client's success event."
+     },
+     {
+      "source_id": "outcome-report_4527",
+      "detail": "Outcome report for delivery_2155; does not count the client's success event."
+     },
+     {
+      "source_id": "outcome-report_4520",
+      "detail": "ad_28 scope_1220 primary cost per outcome 5.4, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2194",
+      "detail": "ad_28 scope_1220 transfer failure 15/225 = 6.67%, confirmed, meets the <=10% limit; max within limit 22."
+     },
+     {
+      "source_id": "outcome-report_4522",
+      "detail": "ad_29 scope_1220 primary cost per outcome 6.66, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2195",
+      "detail": "ad_29 scope_1220 transfer failure 20/300 = 6.67%, confirmed, meets the <=10% limit; max within limit 30."
+     }
+    ],
+    "rationale": "The past campaign report (delivery_2155) is not a usable benchmark for this client: it is in an ineligible scope, counts no outcome event matching the four-line-plus-ports success event, and has an unknown window, so none of its numbers should set targets. The only fundable scope is US Dallas–Fort Worth scope_1220, where ad_28 has the lower cost per outcome (5.4 vs 6.66) and both ads meet the 10% transfer-failure limit on confirmed data. Both pairs share that scope's 145 cap, so ad_28 is funded first and ad_29 only receives whatever headroom remains; the Houston scope and the reference scope stay unfunded because they are ineligible."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_29@scope_1220 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_28@scope_1220=$145; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_1220",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; lowest cost per outcome among fundable pairs (primary 5.4, confirmed); secondary transfer failure 6.67% is confirmed and within the 10% limit.",
+      "source_ids": [
+       "outcome-report_4520",
+       "secondary-report_2194",
+       "delivery_2152"
+      ]
+     },
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_1220",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and passes the secondary limit (6.67%, confirmed), but its primary 6.66 is higher than ad_28's 5.4 and it shares the scope_1220 cap of 145 with ad_28, which uses the full cap, so it receives $0.",
+      "source_ids": [
+       "outcome-report_4522",
+       "secondary-report_2195",
+       "delivery_2153"
+      ]
+     },
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_1219",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (closed to delivery); the reference delivery_2155 sits here and cannot receive money.",
+      "source_ids": [
+       "delivery_2155",
+       "outcome-report_4526",
+       "outcome-report_4527"
+      ]
+     },
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_1221",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Houston, Android); it cannot receive money whatever its results.",
+      "source_ids": [
+       "delivery_2154",
+       "outcome-report_4524",
+       "secondary-report_2196"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2155",
+      "detail": "Reference extract for the past campaign; ad_28 in scope_1219 (ineligible). Not usable as a benchmark: counts no outcome event matching four_distinct_lines_active_and_ports_complete and its window is unknown versus the client's 7-day window."
+     },
+     {
+      "source_id": "outcome-report_4526",
+      "detail": "Outcome report for delivery_2155; does not count the client's success event."
+     },
+     {
+      "source_id": "outcome-report_4527",
+      "detail": "Outcome report for delivery_2155; does not count the client's success event."
+     },
+     {
+      "source_id": "outcome-report_4520",
+      "detail": "ad_28 scope_1220 primary cost per outcome 5.4, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2194",
+      "detail": "ad_28 scope_1220 transfer failure 15/225 = 6.67%, confirmed, meets the <=10% limit; max within limit 22."
+     },
+     {
+      "source_id": "outcome-report_4522",
+      "detail": "ad_29 scope_1220 primary cost per outcome 6.66, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2195",
+      "detail": "ad_29 scope_1220 transfer failure 20/300 = 6.67%, confirmed, meets the <=10% limit; max within limit 30."
+     }
+    ],
+    "rationale": "The past campaign report (delivery_2155) is not a usable benchmark for this client: it sits in an ineligible scope, counts no outcome event matching the four-line-plus-ports success event, and has an unknown window, so its numbers should not set targets. The only fundable pair is ad_28 in US Dallas–Fort Worth scope_1220, which has the lowest cost per outcome (5.4) and a confirmed 6.67% transfer-failure rate within the 10% limit; it takes the full 145 of that scope's cap, so the entire $145 goes to ad_28. ad_29 in the same scope passes the limit but costs more per outcome (6.66) and gets nothing because the shared cap is used up, and the reference scope and Houston scope stay unfunded because they are ineligible."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 11014,
+ "plan": {
+  "case_id": "case_288",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_1220"
+    },
+    "allocation_usd": 145
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_1220"
+    },
+    "spend_usd": 566.5,
+    "qualifying_outcomes": 105,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.4,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_1220"
+    },
+    "spend_usd": 566.5,
+    "qualifying_outcomes": 85,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.66,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_2155",
+    "detail": "Reference extract for the past campaign; ad_28 in scope_1219 (ineligible). Not usable as a benchmark: counts no outcome event matching four_distinct_lines_active_and_ports_complete and its window is unknown versus the client's 7-day window."
+   },
+   {
+    "source_id": "outcome-report_4526",
+    "detail": "Outcome report for delivery_2155; does not count the client's success event."
+   },
+   {
+    "source_id": "outcome-report_4527",
+    "detail": "Outcome report for delivery_2155; does not count the client's success event."
+   },
+   {
+    "source_id": "outcome-report_4520",
+    "detail": "ad_28 scope_1220 primary cost per outcome 5.4, confirmed."
+   },
+   {
+    "source_id": "secondary-report_2194",
+    "detail": "ad_28 scope_1220 transfer failure 15/225 = 6.67%, confirmed, meets the <=10% limit; max within limit 22."
+   },
+   {
+    "source_id": "outcome-report_4522",
+    "detail": "ad_29 scope_1220 primary cost per outcome 6.66, confirmed."
+   },
+   {
+    "source_id": "secondary-report_2195",
+    "detail": "ad_29 scope_1220 transfer failure 20/300 = 6.67%, confirmed, meets the <=10% limit; max within limit 30."
+   }
+  ],
+  "rationale": "The past campaign report (delivery_2155) is not a usable benchmark for this client: it sits in an ineligible scope, counts no outcome event matching the four-line-plus-ports success event, and has an unknown window, so its numbers should not set targets. The only fundable pair is ad_28 in US Dallas–Fort Worth scope_1220, which has the lowest cost per outcome (5.4) and a confirmed 6.67% transfer-failure rate within the 10% limit; it takes the full 145 of that scope's cap, so the entire $145 goes to ad_28. ad_29 in the same scope passes the limit but costs more per outcome (6.66) and gets nothing because the shared cap is used up, and the reference scope and Houston scope stay unfunded because they are ineligible.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_28",
+  "ad_29",
+  "case_288",
+  "delivery_2152",
+  "delivery_2153",
+  "delivery_2154",
+  "delivery_2155",
+  "outcome-report_4520",
+  "outcome-report_4522",
+  "outcome-report_4524",
+  "outcome-report_4526",
+  "outcome-report_4527",
+  "scope_1219",
+  "scope_1220",
+  "scope_1221",
+  "secondary-report_2194",
+  "secondary-report_2195",
+  "secondary-report_2196"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 19.1
+}

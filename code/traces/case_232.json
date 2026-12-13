@@ -1,0 +1,848 @@
+{
+ "case_id": "case_232",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Recommend a follow-up creative test for ad_102 only if the current cohort has a settled count of zero."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "creative_brief",
+    "detail": "Decide whether to revise the next creative after a disappointing launch",
+    "quote": {
+     "source_id": "question",
+     "text": "whether to revise the next creative after a disappointing launch"
+    }
+   },
+   {
+    "kind": "propose_test",
+    "detail": "Decide what should happen to the test, including a conditional follow-up creative test for ad_102",
+    "quote": {
+     "source_id": "question",
+     "text": "what should happen to the test"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_232",
+   "campaign_id": "campaign_22",
+   "question": "The client asks whether to revise the next creative after a disappointing launch for fulfilled paid featured-drink orders. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_102 only if the current cohort has a settled count of zero. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+   "as_of": "2026-07-22",
+   "decision_deadline": "2026-07-24",
+   "budget_usd": 135.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "paid_pickup_cancellation_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_232",
+  "question": "The client asks whether to revise the next creative after a disappointing launch for fulfilled paid featured-drink orders. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_102 only if the current cohort has a settled count of zero. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+  "request": {
+   "campaign_id": "campaign_22",
+   "as_of": "2026-07-22",
+   "decision_deadline": "2026-07-24",
+   "budget_usd": 135.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "paid_pickup_cancellation_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "creative_brief",
+     "detail": "Decide whether to revise the next creative after a disappointing launch"
+    },
+    {
+     "kind": "propose_test",
+     "detail": "Decide what should happen to the test, including a conditional follow-up creative test for ad_102"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Recommend a follow-up creative test for ad_102 only if the current cohort has a settled count of zero."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_101",
+    "scope_id": "scope_440",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Los Angeles",
+     "audience": "Nearby tea shoppers who checked the pickup menu",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_984"
+    ],
+    "spend_usd": 480.52,
+    "qualifying_outcomes": 48,
+    "primary": {
+     "value": 10.01,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2017"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.94,
+     "numerator": 12,
+     "denominator": 202,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1053"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 16,
+      "current_numerator": 12,
+      "steps": "floor(8% x 202) = floor(16.16) = 16"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 67.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 135.0,
+     "ad_limit_usd": 67.0,
+     "ad_limit_id": "ad-limit_93",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_440",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Los Angeles",
+     "audience": "Nearby tea shoppers who checked the pickup menu",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_983"
+    ],
+    "spend_usd": 404.64,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "pending",
+     "source_ids": [
+      "outcome-report_2018"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.56,
+     "numerator": 11,
+     "denominator": 198,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1052"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 15,
+      "current_numerator": 11,
+      "steps": "floor(8% x 198) = floor(15.84) = 15"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 135.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 135.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "primary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_441",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Orange County",
+     "audience": "Nearby tea shoppers who checked the pickup menu",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "tablet",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_985"
+    ],
+    "spend_usd": 202.32,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "value": 25.29,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2021"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.35,
+     "numerator": 10,
+     "denominator": 230,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1054"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 18,
+      "current_numerator": 10,
+      "steps": "floor(8% x 230) = floor(18.40) = 18"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8224,
+   "output_tokens": 2204,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_101",
+        "scope_id": "scope_440",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only pair with a confirmed primary (cost per outcome 10.01, 48 outcomes) and a confirmed secondary within limit (5.94% vs max 8%); funded up to its ad-limit headroom.",
+        "source_ids": [
+         "delivery_984",
+         "outcome-report_2017",
+         "secondary-report_1053",
+         "ad-limit_93"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_440",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary metric is pending, so no settled fulfilled-order count exists; it cannot be funded today and the account condition for a follow-up test (settled count of zero) is not met.",
+        "source_ids": [
+         "delivery_983",
+         "outcome-report_2018",
+         "secondary-report_1052"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_441",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible, so it receives no money regardless of its 8 confirmed outcomes.",
+        "source_ids": [
+         "delivery_985",
+         "outcome-report_2021"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_984",
+        "detail": "ad_101 in scope_440: 480.52 spend, 48 qualifying outcomes."
+       },
+       {
+        "source_id": "outcome-report_2017",
+        "detail": "ad_101 primary confirmed at 10.01 cost per outcome."
+       },
+       {
+        "source_id": "secondary-report_1053",
+        "detail": "ad_101 cancellation rate 5.94% (12/202), confirmed, within 8% limit."
+       },
+       {
+        "source_id": "ad-limit_93",
+        "detail": "Ad limit of 67 USD binds ad_101 headroom."
+       },
+       {
+        "source_id": "delivery_983",
+        "detail": "ad_102 in scope_440: 404.64 spend; primary outcome not yet settled."
+       },
+       {
+        "source_id": "outcome-report_2018",
+        "detail": "ad_102 scope_440 primary pending; no settled count."
+       },
+       {
+        "source_id": "secondary-report_1052",
+        "detail": "ad_102 scope_440 cancellation 5.56% (11/198), confirmed, within limit, but not sufficient to fund without primary."
+       },
+       {
+        "source_id": "delivery_985",
+        "detail": "ad_102 in scope_441 (Orange County) is ineligible."
+       },
+       {
+        "source_id": "outcome-report_2021",
+        "detail": "ad_102 scope_441 has 8 confirmed outcomes but is ineligible, so it cannot count toward funding or the test condition."
+       }
+      ],
+      "rationale": "Commit only the ad_101 in scope_440 pair, the one with a confirmed primary (10.01 cost per outcome) and a confirmed cancellation rate within the 8% limit, funded up to its 67 USD ad limit. Do not fund ad_102 in scope_440 because its primary outcome is still pending, and do not fund ad_102 in scope_441 because that scope is ineligible. Recommend no follow-up creative test for ad_102: the account condition requires a settled count of zero, but the in-scope primary is unsettled and the only settled outcomes sit in an ineligible scope. The remaining budget stays unallocated until ad_102's primary settles, and the creative revision decision should wait for that result."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10521,
+   "output_tokens": 1671,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_101",
+        "scope_id": "scope_440",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only pair with a confirmed primary (cost per outcome 10.01, 48 outcomes) and a confirmed secondary within limit (5.94% vs max 8%); funded up to its ad-limit headroom.",
+        "source_ids": [
+         "delivery_984",
+         "outcome-report_2017",
+         "secondary-report_1053",
+         "ad-limit_93"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_440",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary metric is pending, so no settled fulfilled-order count exists; it cannot be funded today and the account condition for a follow-up test (settled count of zero) is not met.",
+        "source_ids": [
+         "delivery_983",
+         "outcome-report_2018",
+         "secondary-report_1052"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_441",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible, so it receives no money regardless of its 8 confirmed outcomes.",
+        "source_ids": [
+         "delivery_985",
+         "outcome-report_2021"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current ad_102 creative",
+         "revised creative"
+        ],
+        "varied": [
+         "creative"
+        ],
+        "held_fixed": [
+         "audience (Nearby tea shoppers who checked the pickup menu)",
+         "placement (Google Ads google_display, US Los Angeles, mobile iOS)",
+         "offer",
+         "copy",
+         "spend per arm"
+        ],
+        "decision_rule": "Switch to the revised creative if cost per fulfilled paid featured tiramisu drink order falls and paid pickup cancellation rate stays at or below 8%. Run only if the current ad_102 cohort settles at a count of zero.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_984",
+        "detail": "ad_101 in scope_440: 480.52 spend, 48 qualifying outcomes."
+       },
+       {
+        "source_id": "outcome-report_2017",
+        "detail": "ad_101 primary confirmed at 10.01 cost per outcome."
+       },
+       {
+        "source_id": "secondary-report_1053",
+        "detail": "ad_101 cancellation rate 5.94% (12/202), confirmed, within 8% limit."
+       },
+       {
+        "source_id": "ad-limit_93",
+        "detail": "Ad limit of 67 USD binds ad_101 headroom."
+       },
+       {
+        "source_id": "delivery_983",
+        "detail": "ad_102 in scope_440: 404.64 spend; primary outcome not yet settled."
+       },
+       {
+        "source_id": "outcome-report_2018",
+        "detail": "ad_102 scope_440 primary pending; no settled count."
+       },
+       {
+        "source_id": "secondary-report_1052",
+        "detail": "ad_102 scope_440 cancellation 5.56% (11/198), confirmed, within limit, but not sufficient to fund without primary."
+       },
+       {
+        "source_id": "delivery_985",
+        "detail": "ad_102 in scope_441 (Orange County) is ineligible."
+       },
+       {
+        "source_id": "outcome-report_2021",
+        "detail": "ad_102 scope_441 has 8 confirmed outcomes but is ineligible, so it cannot count toward funding or the test condition."
+       }
+      ],
+      "rationale": "Fund only the ad_101 pair in scope_440, which has a confirmed primary (10.01 cost per outcome) and a confirmed cancellation rate within the 8% limit, up to its 67 USD ad limit. Do not fund ad_102 in scope_440 because its primary is still pending, and do not fund ad_102 in scope_441 because it is ineligible. The proposed creative test for ad_102 is conditional: it should run only if the current cohort settles at zero, which it has not, so it is not recommended now. The remaining budget stays unallocated until ad_102's primary settles."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_101",
+      "scope_id": "scope_440",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only pair with a confirmed primary (cost per outcome 10.01, 48 outcomes) and a confirmed secondary within limit (5.94% vs max 8%); funded up to its ad-limit headroom.",
+      "source_ids": [
+       "delivery_984",
+       "outcome-report_2017",
+       "secondary-report_1053",
+       "ad-limit_93"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_440",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary metric is pending, so no settled fulfilled-order count exists; it cannot be funded today and the account condition for a follow-up test (settled count of zero) is not met.",
+      "source_ids": [
+       "delivery_983",
+       "outcome-report_2018",
+       "secondary-report_1052"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_441",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible, so it receives no money regardless of its 8 confirmed outcomes.",
+      "source_ids": [
+       "delivery_985",
+       "outcome-report_2021"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_984",
+      "detail": "ad_101 in scope_440: 480.52 spend, 48 qualifying outcomes."
+     },
+     {
+      "source_id": "outcome-report_2017",
+      "detail": "ad_101 primary confirmed at 10.01 cost per outcome."
+     },
+     {
+      "source_id": "secondary-report_1053",
+      "detail": "ad_101 cancellation rate 5.94% (12/202), confirmed, within 8% limit."
+     },
+     {
+      "source_id": "ad-limit_93",
+      "detail": "Ad limit of 67 USD binds ad_101 headroom."
+     },
+     {
+      "source_id": "delivery_983",
+      "detail": "ad_102 in scope_440: 404.64 spend; primary outcome not yet settled."
+     },
+     {
+      "source_id": "outcome-report_2018",
+      "detail": "ad_102 scope_440 primary pending; no settled count."
+     },
+     {
+      "source_id": "secondary-report_1052",
+      "detail": "ad_102 scope_440 cancellation 5.56% (11/198), confirmed, within limit, but not sufficient to fund without primary."
+     },
+     {
+      "source_id": "delivery_985",
+      "detail": "ad_102 in scope_441 (Orange County) is ineligible."
+     },
+     {
+      "source_id": "outcome-report_2021",
+      "detail": "ad_102 scope_441 has 8 confirmed outcomes but is ineligible, so it cannot count toward funding or the test condition."
+     }
+    ],
+    "rationale": "Commit only the ad_101 in scope_440 pair, the one with a confirmed primary (10.01 cost per outcome) and a confirmed cancellation rate within the 8% limit, funded up to its 67 USD ad limit. Do not fund ad_102 in scope_440 because its primary outcome is still pending, and do not fund ad_102 in scope_441 because that scope is ineligible. Recommend no follow-up creative test for ad_102: the account condition requires a settled count of zero, but the in-scope primary is unsettled and the only settled outcomes sit in an ineligible scope. The remaining budget stays unallocated until ad_102's primary settles, and the creative revision decision should wait for that result."
+   },
+   "errors": [
+    "the request involves a test (asked for, or priced in the request or its notes): add a comparison with status 'proposed' that answers whether it can run; code fills its cost and timing"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_101",
+      "scope_id": "scope_440",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only pair with a confirmed primary (cost per outcome 10.01, 48 outcomes) and a confirmed secondary within limit (5.94% vs max 8%); funded up to its ad-limit headroom.",
+      "source_ids": [
+       "delivery_984",
+       "outcome-report_2017",
+       "secondary-report_1053",
+       "ad-limit_93"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_440",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary metric is pending, so no settled fulfilled-order count exists; it cannot be funded today and the account condition for a follow-up test (settled count of zero) is not met.",
+      "source_ids": [
+       "delivery_983",
+       "outcome-report_2018",
+       "secondary-report_1052"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_441",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible, so it receives no money regardless of its 8 confirmed outcomes.",
+      "source_ids": [
+       "delivery_985",
+       "outcome-report_2021"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "current ad_102 creative",
+       "revised creative"
+      ],
+      "varied": [
+       "creative"
+      ],
+      "held_fixed": [
+       "audience (Nearby tea shoppers who checked the pickup menu)",
+       "placement (Google Ads google_display, US Los Angeles, mobile iOS)",
+       "offer",
+       "copy",
+       "spend per arm"
+      ],
+      "finding": null,
+      "decision_rule": "Switch to the revised creative if cost per fulfilled paid featured tiramisu drink order falls and paid pickup cancellation rate stays at or below 8%. Run only if the current ad_102 cohort settles at a count of zero.",
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_984",
+      "detail": "ad_101 in scope_440: 480.52 spend, 48 qualifying outcomes."
+     },
+     {
+      "source_id": "outcome-report_2017",
+      "detail": "ad_101 primary confirmed at 10.01 cost per outcome."
+     },
+     {
+      "source_id": "secondary-report_1053",
+      "detail": "ad_101 cancellation rate 5.94% (12/202), confirmed, within 8% limit."
+     },
+     {
+      "source_id": "ad-limit_93",
+      "detail": "Ad limit of 67 USD binds ad_101 headroom."
+     },
+     {
+      "source_id": "delivery_983",
+      "detail": "ad_102 in scope_440: 404.64 spend; primary outcome not yet settled."
+     },
+     {
+      "source_id": "outcome-report_2018",
+      "detail": "ad_102 scope_440 primary pending; no settled count."
+     },
+     {
+      "source_id": "secondary-report_1052",
+      "detail": "ad_102 scope_440 cancellation 5.56% (11/198), confirmed, within limit, but not sufficient to fund without primary."
+     },
+     {
+      "source_id": "delivery_985",
+      "detail": "ad_102 in scope_441 (Orange County) is ineligible."
+     },
+     {
+      "source_id": "outcome-report_2021",
+      "detail": "ad_102 scope_441 has 8 confirmed outcomes but is ineligible, so it cannot count toward funding or the test condition."
+     }
+    ],
+    "rationale": "Fund only the ad_101 pair in scope_440, which has a confirmed primary (10.01 cost per outcome) and a confirmed cancellation rate within the 8% limit, up to its 67 USD ad limit. Do not fund ad_102 in scope_440 because its primary is still pending, and do not fund ad_102 in scope_441 because it is ineligible. The proposed creative test for ad_102 is conditional: it should run only if the current cohort settles at zero, which it has not, so it is not recommended now. The remaining budget stays unallocated until ad_102's primary settles."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10521,
+ "plan": {
+  "case_id": "case_232",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_440"
+    },
+    "allocation_usd": 67
+   }
+  ],
+  "unallocated_budget_usd": 68.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_440"
+    },
+    "spend_usd": 480.52,
+    "qualifying_outcomes": 48,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 10.01,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.94,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_440"
+    },
+    "spend_usd": 404.64,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.56,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current ad_102 creative",
+     "revised creative"
+    ],
+    "varied": [
+     "creative"
+    ],
+    "held_fixed": [
+     "audience (Nearby tea shoppers who checked the pickup menu)",
+     "placement (Google Ads google_display, US Los Angeles, mobile iOS)",
+     "offer",
+     "copy",
+     "spend per arm"
+    ],
+    "finding": null,
+    "decision_rule": "Switch to the revised creative if cost per fulfilled paid featured tiramisu drink order falls and paid pickup cancellation rate stays at or below 8%. Run only if the current ad_102 cohort settles at a count of zero.",
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_984",
+    "detail": "ad_101 in scope_440: 480.52 spend, 48 qualifying outcomes."
+   },
+   {
+    "source_id": "outcome-report_2017",
+    "detail": "ad_101 primary confirmed at 10.01 cost per outcome."
+   },
+   {
+    "source_id": "secondary-report_1053",
+    "detail": "ad_101 cancellation rate 5.94% (12/202), confirmed, within 8% limit."
+   },
+   {
+    "source_id": "ad-limit_93",
+    "detail": "Ad limit of 67 USD binds ad_101 headroom."
+   },
+   {
+    "source_id": "delivery_983",
+    "detail": "ad_102 in scope_440: 404.64 spend; primary outcome not yet settled."
+   },
+   {
+    "source_id": "outcome-report_2018",
+    "detail": "ad_102 scope_440 primary pending; no settled count."
+   },
+   {
+    "source_id": "secondary-report_1052",
+    "detail": "ad_102 scope_440 cancellation 5.56% (11/198), confirmed, within limit, but not sufficient to fund without primary."
+   },
+   {
+    "source_id": "delivery_985",
+    "detail": "ad_102 in scope_441 (Orange County) is ineligible."
+   },
+   {
+    "source_id": "outcome-report_2021",
+    "detail": "ad_102 scope_441 has 8 confirmed outcomes but is ineligible, so it cannot count toward funding or the test condition."
+   }
+  ],
+  "rationale": "Fund only the ad_101 pair in scope_440, which has a confirmed primary (10.01 cost per outcome) and a confirmed cancellation rate within the 8% limit, up to its 67 USD ad limit. Do not fund ad_102 in scope_440 because its primary is still pending, and do not fund ad_102 in scope_441 because it is ineligible. The proposed creative test for ad_102 is conditional: it should run only if the current cohort settles at zero, which it has not, so it is not recommended now. The remaining budget stays unallocated until ad_102's primary settles.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_93",
+  "ad_101",
+  "ad_102",
+  "case_232",
+  "delivery_983",
+  "delivery_984",
+  "delivery_985",
+  "outcome-report_2017",
+  "outcome-report_2018",
+  "outcome-report_2021",
+  "scope_440",
+  "scope_441",
+  "secondary-report_1052",
+  "secondary-report_1053",
+  "secondary-report_1054"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 21.8
+}

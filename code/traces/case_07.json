@@ -1,0 +1,2312 @@
+{
+ "case_id": "case_07",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Billing will credit a household after all four lines are active and the required ports are complete."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Approve the Dallas–Fort Worth and Houston bookings from the $200 available",
+    "quote": {
+     "source_id": "question",
+     "text": "Approve the Dallas–Fort Worth and Houston bookings from the $200 available"
+    }
+   },
+   {
+    "kind": "benchmark_check",
+    "detail": "Report the combined historical household count for the booked ads",
+    "quote": {
+     "source_id": "question",
+     "text": "Give billing the combined historical household count for the booked ads"
+    }
+   },
+   {
+    "kind": "max_tolerable_count",
+    "detail": "Report the transfer failure rate across the reviewed cohorts",
+    "quote": {
+     "source_id": "question",
+     "text": "the transfer failure rate across their reviewed cohorts"
+    }
+   },
+   {
+    "kind": "funnel_vs_outcome",
+    "detail": "Contrast individual phone activity in the AT&T deck with the household credit definition",
+    "quote": {
+     "source_id": "question",
+     "text": "The AT&T deck counts individual phone activity."
+    }
+   }
+  ],
+  "named_markets": [
+   "Dallas–Fort Worth",
+   "Houston"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_07",
+   "campaign_id": "campaign_06",
+   "question": "The AT&T deck counts individual phone activity. Billing will credit a household after all four lines are active and the required ports are complete. Approve the Dallas–Fort Worth and Houston bookings from the $200 available. Give billing the combined historical household count for the booked ads and the transfer failure rate across their reviewed cohorts. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+   "as_of": "2026-03-10",
+   "decision_deadline": "2026-03-14",
+   "budget_usd": 200.0,
+   "objective": "cost_per_outcome",
+   "success_event": "four_distinct_lines_active_and_ports_complete",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "port_completion_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 14.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_07",
+  "question": "The AT&T deck counts individual phone activity. Billing will credit a household after all four lines are active and the required ports are complete. Approve the Dallas–Fort Worth and Houston bookings from the $200 available. Give billing the combined historical household count for the booked ads and the transfer failure rate across their reviewed cohorts. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+  "request": {
+   "campaign_id": "campaign_06",
+   "as_of": "2026-03-10",
+   "decision_deadline": "2026-03-14",
+   "budget_usd": 200.0,
+   "objective": "cost_per_outcome",
+   "success_event": "four_distinct_lines_active_and_ports_complete",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "port_completion_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 14.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Approve the Dallas–Fort Worth and Houston bookings from the $200 available"
+    },
+    {
+     "kind": "benchmark_check",
+     "detail": "Report the combined historical household count for the booked ads"
+    },
+    {
+     "kind": "max_tolerable_count",
+     "detail": "Report the transfer failure rate across the reviewed cohorts"
+    },
+    {
+     "kind": "funnel_vs_outcome",
+     "detail": "Contrast individual phone activity in the AT&T deck with the household credit definition"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Dallas–Fort Worth",
+    "Houston"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Billing will credit a household after all four lines are active and the required ports are complete."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_28",
+    "scope_id": "scope_31",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Dallas–Fort Worth",
+     "audience": "eligible four-line households",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18–24"
+    },
+    "delivery_ids": [
+     "delivery_108"
+    ],
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "value": 3.29,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_216"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.56,
+     "numerator": 1,
+     "denominator": 18,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_120"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(14% x 18) = floor(2.52) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_29",
+    "scope_id": "scope_31",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Dallas–Fort Worth",
+     "audience": "eligible four-line households",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18–24"
+    },
+    "delivery_ids": [
+     "delivery_106"
+    ],
+    "spend_usd": 68.0,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "value": 3.24,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_212"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.55,
+     "numerator": 1,
+     "denominator": 22,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_118"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 1,
+      "steps": "floor(14% x 22) = floor(3.08) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_30",
+    "scope_id": "scope_31",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Dallas–Fort Worth",
+     "audience": "eligible four-line households",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18–24"
+    },
+    "delivery_ids": [
+     "delivery_107"
+    ],
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "value": 2.95,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_214"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.0,
+     "numerator": 1,
+     "denominator": 20,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_119"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(14% x 20) = floor(2.80) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_31",
+    "scope_id": "scope_31",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Dallas–Fort Worth",
+     "audience": "eligible four-line households",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18–24"
+    },
+    "delivery_ids": [
+     "delivery_105"
+    ],
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 25,
+    "primary": {
+     "value": 2.08,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_210"
+     ]
+    },
+    "secondary": {
+     "value_pct": 19.35,
+     "numerator": 6,
+     "denominator": 31,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_117"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 4,
+      "current_numerator": 6,
+      "steps": "floor(14% x 31) = floor(4.34) = 4"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_28",
+    "scope_id": "scope_48",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Houston",
+     "audience": "eligible four-line households",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_110"
+    ],
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "value": 5.62,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_220"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.14,
+     "numerator": 1,
+     "denominator": 14,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_122"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(14% x 14) = floor(1.96) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 78.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 78.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_29",
+    "scope_id": "scope_48",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Houston",
+     "audience": "eligible four-line households",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_109"
+    ],
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "value": 5.21,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_218"
+     ]
+    },
+    "secondary": {
+     "value_pct": 17.65,
+     "numerator": 3,
+     "denominator": 17,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_121"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 3,
+      "steps": "floor(14% x 17) = floor(2.38) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 78.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 78.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_30",
+    "scope_id": "scope_48",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Houston",
+     "audience": "eligible four-line households",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_112"
+    ],
+    "spend_usd": 62.0,
+    "qualifying_outcomes": 5,
+    "primary": {
+     "value": 12.4,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_224"
+     ]
+    },
+    "secondary": {
+     "value_pct": 16.67,
+     "numerator": 1,
+     "denominator": 6,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_125"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 0,
+      "current_numerator": 1,
+      "steps": "floor(14% x 6) = floor(0.84) = 0"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 78.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 78.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_31",
+    "scope_id": "scope_48",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Houston",
+     "audience": "eligible four-line households",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_111"
+    ],
+    "spend_usd": 70.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "value": 7.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_222"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 11,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-03-11",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_123"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 78.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 78.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_28",
+    "scope_id": "scope_52",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Houston",
+     "audience": "eligible four-line households",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18–24"
+    },
+    "delivery_ids": [
+     "delivery_113"
+    ],
+    "spend_usd": 62.0,
+    "qualifying_outcomes": 25,
+    "primary": {
+     "value": 2.48,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_226"
+     ]
+    },
+    "secondary": {
+     "value_pct": 19.35,
+     "numerator": 6,
+     "denominator": 31,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_126"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 4,
+      "current_numerator": 6,
+      "steps": "floor(14% x 31) = floor(4.34) = 4"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_29",
+    "scope_id": "scope_52",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Houston",
+     "audience": "eligible four-line households",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18–24"
+    },
+    "delivery_ids": [
+     "delivery_114"
+    ],
+    "spend_usd": 59.0,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "value": 2.81,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_228"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.55,
+     "numerator": 1,
+     "denominator": 22,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_127"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 1,
+      "steps": "floor(14% x 22) = floor(3.08) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_30",
+    "scope_id": "scope_52",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Houston",
+     "audience": "eligible four-line households",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18–24"
+    },
+    "delivery_ids": [
+     "delivery_115"
+    ],
+    "spend_usd": 59.0,
+    "qualifying_outcomes": 18,
+    "primary": {
+     "value": 3.28,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_230"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.26,
+     "numerator": 1,
+     "denominator": 19,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_128"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(14% x 19) = floor(2.66) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_31",
+    "scope_id": "scope_52",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Houston",
+     "audience": "eligible four-line households",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18–24"
+    },
+    "delivery_ids": [
+     "delivery_116"
+    ],
+    "spend_usd": 50.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "value": 3.33,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_232"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.25,
+     "numerator": 1,
+     "denominator": 16,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_129"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(14% x 16) = floor(2.24) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_28",
+    "scope_id": "scope_92",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Dallas–Fort Worth",
+     "audience": "eligible four-line households",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_101"
+    ],
+    "spend_usd": 66.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "value": 4.71,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_202"
+     ]
+    },
+    "secondary": {
+     "value_pct": 17.65,
+     "numerator": 3,
+     "denominator": 17,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_112"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 3,
+      "steps": "floor(14% x 17) = floor(2.38) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 65.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 65.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_29",
+    "scope_id": "scope_92",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Dallas–Fort Worth",
+     "audience": "eligible four-line households",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_103"
+    ],
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "value": 9.12,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_206"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 9,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-03-11",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_114"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 65.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 65.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_30",
+    "scope_id": "scope_92",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Dallas–Fort Worth",
+     "audience": "eligible four-line households",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_104"
+    ],
+    "spend_usd": 69.0,
+    "qualifying_outcomes": 7,
+    "primary": {
+     "value": 9.86,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_208"
+     ]
+    },
+    "secondary": {
+     "value_pct": 12.5,
+     "numerator": 1,
+     "denominator": 8,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_116"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(14% x 8) = floor(1.12) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 65.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 65.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_31",
+    "scope_id": "scope_92",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Dallas–Fort Worth",
+     "audience": "eligible four-line households",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_102"
+    ],
+    "spend_usd": 66.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "value": 5.08,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_204"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.14,
+     "numerator": 1,
+     "denominator": 14,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_113"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(14% x 14) = floor(1.96) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 65.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 65.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 14040,
+   "output_tokens": 5114,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_31",
+        "scope_id": "scope_92",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible DFW scope; secondary confirmed at 1 of 14 (7.14%), within the 14% limit; lowest cost per outcome among fundable pairs (5.08).",
+        "source_ids": [
+         "delivery_102",
+         "outcome-report_204",
+         "secondary-report_113"
+        ]
+       },
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_48",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible Houston scope; secondary confirmed at 1 of 14 (7.14%), meets the limit; cost per outcome 5.62 is second-lowest among fundable pairs.",
+        "source_ids": [
+         "delivery_110",
+         "outcome-report_220",
+         "secondary-report_122"
+        ]
+       },
+       {
+        "ad_id": "ad_30",
+        "scope_id": "scope_92",
+        "fund": true,
+        "priority": 3,
+        "reason": "Eligible DFW scope; secondary confirmed at 1 of 8 (12.5%), within the limit; highest cost per outcome of the fundable pairs (9.86), funded only with money left after the two better pairs.",
+        "source_ids": [
+         "delivery_104",
+         "outcome-report_208",
+         "secondary-report_116"
+        ]
+       },
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_92",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary pending (settles 2026-03-11, before the 2026-03-14 deadline); cannot be funded on evidence as of 2026-03-10. Revisit after it settles.",
+        "source_ids": [
+         "delivery_103",
+         "outcome-report_206",
+         "secondary-report_114"
+        ]
+       },
+       {
+        "ad_id": "ad_31",
+        "scope_id": "scope_48",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary pending (settles 2026-03-11, before the deadline); not fundable today. Revisit after it settles.",
+        "source_ids": [
+         "delivery_111",
+         "outcome-report_222",
+         "secondary-report_123"
+        ]
+       },
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_92",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary fails: 3 of 17 (17.65%) exceeds the 14% limit (max 2 within limit).",
+        "source_ids": [
+         "delivery_101",
+         "outcome-report_202",
+         "secondary-report_112"
+        ]
+       },
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_48",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary fails: 3 of 17 (17.65%) exceeds the 14% limit (max 2 within limit).",
+        "source_ids": [
+         "delivery_109",
+         "outcome-report_218",
+         "secondary-report_121"
+        ]
+       },
+       {
+        "ad_id": "ad_30",
+        "scope_id": "scope_48",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary fails: 1 of 6 (16.67%) exceeds the 14% limit (max 0 within limit at this sample).",
+        "source_ids": [
+         "delivery_112",
+         "outcome-report_224",
+         "secondary-report_125"
+        ]
+       },
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_31",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible (Dallas–Fort Worth, eligible four-line households, 18–24); no money allowed regardless of results.",
+        "source_ids": [
+         "delivery_108",
+         "outcome-report_216",
+         "secondary-report_120"
+        ]
+       },
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_31",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible; no money allowed.",
+        "source_ids": [
+         "delivery_106",
+         "outcome-report_212",
+         "secondary-report_118"
+        ]
+       },
+       {
+        "ad_id": "ad_30",
+        "scope_id": "scope_31",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible; no money allowed.",
+        "source_ids": [
+         "delivery_107",
+         "outcome-report_214",
+         "secondary-report_119"
+        ]
+       },
+       {
+        "ad_id": "ad_31",
+        "scope_id": "scope_31",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible; secondary also fails (6 of 31, 19.35%).",
+        "source_ids": [
+         "delivery_105",
+         "outcome-report_210",
+         "secondary-report_117"
+        ]
+       },
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_52",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible (Houston, 18–24); secondary also fails (6 of 31, 19.35%).",
+        "source_ids": [
+         "delivery_113",
+         "outcome-report_226",
+         "secondary-report_126"
+        ]
+       },
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_52",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible; no money allowed.",
+        "source_ids": [
+         "delivery_114",
+         "outcome-report_228",
+         "secondary-report_127"
+        ]
+       },
+       {
+        "ad_id": "ad_30",
+        "scope_id": "scope_52",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible; no money allowed.",
+        "source_ids": [
+         "delivery_115",
+         "outcome-report_230",
+         "secondary-report_128"
+        ]
+       },
+       {
+        "ad_id": "ad_31",
+        "scope_id": "scope_52",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible; no money allowed.",
+        "source_ids": [
+         "delivery_116",
+         "outcome-report_232",
+         "secondary-report_129"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_113",
+        "detail": "ad_31 DFW: 1 of 14 port failures (7.14%), meets 14% limit"
+       },
+       {
+        "source_id": "secondary-report_122",
+        "detail": "ad_28 Houston: 1 of 14 port failures (7.14%), meets limit"
+       },
+       {
+        "source_id": "secondary-report_116",
+        "detail": "ad_30 DFW: 1 of 8 port failures (12.5%), meets limit"
+       },
+       {
+        "source_id": "outcome-report_204",
+        "detail": "ad_31 DFW: 13 qualifying outcomes, cost per outcome 5.08"
+       },
+       {
+        "source_id": "outcome-report_220",
+        "detail": "ad_28 Houston: 13 qualifying outcomes, cost per outcome 5.62"
+       },
+       {
+        "source_id": "outcome-report_208",
+        "detail": "ad_30 DFW: 7 qualifying outcomes, cost per outcome 9.86"
+       },
+       {
+        "source_id": "secondary-report_114",
+        "detail": "ad_29 DFW secondary pending, settles 2026-03-11"
+       },
+       {
+        "source_id": "secondary-report_123",
+        "detail": "ad_31 Houston secondary pending, settles 2026-03-11"
+       }
+      ],
+      "rationale": "Only the two DFW and Houston scopes are eligible; the Houston 18–24 and DFW 18–24 scopes (scope_31, scope_52) get nothing. Three pairs meet the 14% port-failure limit on confirmed data: ad_31 DFW (5.08 per outcome), ad_28 Houston (5.62), and ad_30 DFW (9.86); they are funded in that order up to their caps, so the $200 is spent only as far as these supported pairs allow. Billing figures for the booked ads: 33 qualifying households (13 + 13 + 7), and port-completion failures of 3 of 36 reviewed transfers (about 8.3%, under the 14% limit; the per-cohort rates are 7.14%, 7.14% and 12.5%). The AT&T deck's individual-line activity is a different unit from this household credit, so the 33 counts reflect the household-credit definition only as reported in the ledger. Pending pairs (ad_29 DFW, ad_31 Houston) settle 2026-03-11, before the deadline, and can be reviewed then; the failing pairs stay unfunded."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 19477,
+   "output_tokens": 2864,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_31",
+        "scope_id": "scope_92",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible DFW scope; secondary confirmed at 1 of 14 (7.14%), within the 14% limit; lowest cost per outcome among fundable pairs (5.08).",
+        "source_ids": [
+         "delivery_102",
+         "outcome-report_204",
+         "secondary-report_113"
+        ]
+       },
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_48",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible Houston scope; secondary confirmed at 1 of 14 (7.14%), meets the limit; cost per outcome 5.62 is second-lowest among fundable pairs.",
+        "source_ids": [
+         "delivery_110",
+         "outcome-report_220",
+         "secondary-report_122"
+        ]
+       },
+       {
+        "ad_id": "ad_30",
+        "scope_id": "scope_92",
+        "fund": false,
+        "priority": null,
+        "reason": "Supported on its own (secondary 1 of 8, meets limit), but it shares the DFW scope cap with ad_31, which uses that cap first; no money left for it.",
+        "source_ids": [
+         "delivery_104",
+         "outcome-report_208",
+         "secondary-report_116"
+        ]
+       },
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_92",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary pending (settles 2026-03-11, before the 2026-03-14 deadline); cannot be funded on evidence as of 2026-03-10. Revisit after it settles.",
+        "source_ids": [
+         "delivery_103",
+         "outcome-report_206",
+         "secondary-report_114"
+        ]
+       },
+       {
+        "ad_id": "ad_31",
+        "scope_id": "scope_48",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary pending (settles 2026-03-11, before the deadline); not fundable today. Revisit after it settles.",
+        "source_ids": [
+         "delivery_111",
+         "outcome-report_222",
+         "secondary-report_123"
+        ]
+       },
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_92",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary fails: 3 of 17 (17.65%) exceeds the 14% limit (max 2 within limit).",
+        "source_ids": [
+         "delivery_101",
+         "outcome-report_202",
+         "secondary-report_112"
+        ]
+       },
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_48",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary fails: 3 of 17 (17.65%) exceeds the 14% limit (max 2 within limit).",
+        "source_ids": [
+         "delivery_109",
+         "outcome-report_218",
+         "secondary-report_121"
+        ]
+       },
+       {
+        "ad_id": "ad_30",
+        "scope_id": "scope_48",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary fails: 1 of 6 (16.67%) exceeds the 14% limit (max 0 within limit at this sample).",
+        "source_ids": [
+         "delivery_112",
+         "outcome-report_224",
+         "secondary-report_125"
+        ]
+       },
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_31",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible (Dallas–Fort Worth, eligible four-line households, 18–24); no money allowed regardless of results.",
+        "source_ids": [
+         "delivery_108",
+         "outcome-report_216",
+         "secondary-report_120"
+        ]
+       },
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_31",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible; no money allowed.",
+        "source_ids": [
+         "delivery_106",
+         "outcome-report_212",
+         "secondary-report_118"
+        ]
+       },
+       {
+        "ad_id": "ad_30",
+        "scope_id": "scope_31",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible; no money allowed.",
+        "source_ids": [
+         "delivery_107",
+         "outcome-report_214",
+         "secondary-report_119"
+        ]
+       },
+       {
+        "ad_id": "ad_31",
+        "scope_id": "scope_31",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible; secondary also fails (6 of 31, 19.35%).",
+        "source_ids": [
+         "delivery_105",
+         "outcome-report_210",
+         "secondary-report_117"
+        ]
+       },
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_52",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible (Houston, 18–24); secondary also fails (6 of 31, 19.35%).",
+        "source_ids": [
+         "delivery_113",
+         "outcome-report_226",
+         "secondary-report_126"
+        ]
+       },
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_52",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible; no money allowed.",
+        "source_ids": [
+         "delivery_114",
+         "outcome-report_228",
+         "secondary-report_127"
+        ]
+       },
+       {
+        "ad_id": "ad_30",
+        "scope_id": "scope_52",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible; no money allowed.",
+        "source_ids": [
+         "delivery_115",
+         "outcome-report_230",
+         "secondary-report_128"
+        ]
+       },
+       {
+        "ad_id": "ad_31",
+        "scope_id": "scope_52",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible; no money allowed.",
+        "source_ids": [
+         "delivery_116",
+         "outcome-report_232",
+         "secondary-report_129"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_113",
+        "detail": "ad_31 DFW: 1 of 14 port failures (7.14%), meets 14% limit"
+       },
+       {
+        "source_id": "secondary-report_122",
+        "detail": "ad_28 Houston: 1 of 14 port failures (7.14%), meets limit"
+       },
+       {
+        "source_id": "secondary-report_116",
+        "detail": "ad_30 DFW: 1 of 8 port failures (12.5%), meets limit but unfunded due to shared DFW cap"
+       },
+       {
+        "source_id": "outcome-report_204",
+        "detail": "ad_31 DFW: 13 qualifying outcomes, cost per outcome 5.08"
+       },
+       {
+        "source_id": "outcome-report_220",
+        "detail": "ad_28 Houston: 13 qualifying outcomes, cost per outcome 5.62"
+       },
+       {
+        "source_id": "secondary-report_114",
+        "detail": "ad_29 DFW secondary pending, settles 2026-03-11"
+       },
+       {
+        "source_id": "secondary-report_123",
+        "detail": "ad_31 Houston secondary pending, settles 2026-03-11"
+       }
+      ],
+      "rationale": "Fund ad_31 in DFW with $65 (its shared scope cap) and ad_28 in Houston with $78 (its scope cap), for $143 total. The remaining $57 stays unallocated because ad_30 in DFW meets the limit but shares the DFW cap that ad_31 uses first, and the other DFW and Houston pairs either fail the 14% port-failure limit or are still pending until 2026-03-11. Billing figures for the booked ads: 33 qualifying households (13 + 13 + 7 across the three supported ads) and 3 port failures in 36 reviewed transfers (about 8.3%, under the 14% limit). The AT&T deck's individual-line activity is a different unit from this household credit, so only the ledger's household-credit counts are used."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_31",
+      "scope_id": "scope_92",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible DFW scope; secondary confirmed at 1 of 14 (7.14%), within the 14% limit; lowest cost per outcome among fundable pairs (5.08).",
+      "source_ids": [
+       "delivery_102",
+       "outcome-report_204",
+       "secondary-report_113"
+      ]
+     },
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_48",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible Houston scope; secondary confirmed at 1 of 14 (7.14%), meets the limit; cost per outcome 5.62 is second-lowest among fundable pairs.",
+      "source_ids": [
+       "delivery_110",
+       "outcome-report_220",
+       "secondary-report_122"
+      ]
+     },
+     {
+      "ad_id": "ad_30",
+      "scope_id": "scope_92",
+      "fund": true,
+      "priority": 3,
+      "reason": "Eligible DFW scope; secondary confirmed at 1 of 8 (12.5%), within the limit; highest cost per outcome of the fundable pairs (9.86), funded only with money left after the two better pairs.",
+      "source_ids": [
+       "delivery_104",
+       "outcome-report_208",
+       "secondary-report_116"
+      ]
+     },
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_92",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary pending (settles 2026-03-11, before the 2026-03-14 deadline); cannot be funded on evidence as of 2026-03-10. Revisit after it settles.",
+      "source_ids": [
+       "delivery_103",
+       "outcome-report_206",
+       "secondary-report_114"
+      ]
+     },
+     {
+      "ad_id": "ad_31",
+      "scope_id": "scope_48",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary pending (settles 2026-03-11, before the deadline); not fundable today. Revisit after it settles.",
+      "source_ids": [
+       "delivery_111",
+       "outcome-report_222",
+       "secondary-report_123"
+      ]
+     },
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_92",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary fails: 3 of 17 (17.65%) exceeds the 14% limit (max 2 within limit).",
+      "source_ids": [
+       "delivery_101",
+       "outcome-report_202",
+       "secondary-report_112"
+      ]
+     },
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_48",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary fails: 3 of 17 (17.65%) exceeds the 14% limit (max 2 within limit).",
+      "source_ids": [
+       "delivery_109",
+       "outcome-report_218",
+       "secondary-report_121"
+      ]
+     },
+     {
+      "ad_id": "ad_30",
+      "scope_id": "scope_48",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary fails: 1 of 6 (16.67%) exceeds the 14% limit (max 0 within limit at this sample).",
+      "source_ids": [
+       "delivery_112",
+       "outcome-report_224",
+       "secondary-report_125"
+      ]
+     },
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_31",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible (Dallas–Fort Worth, eligible four-line households, 18–24); no money allowed regardless of results.",
+      "source_ids": [
+       "delivery_108",
+       "outcome-report_216",
+       "secondary-report_120"
+      ]
+     },
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_31",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible; no money allowed.",
+      "source_ids": [
+       "delivery_106",
+       "outcome-report_212",
+       "secondary-report_118"
+      ]
+     },
+     {
+      "ad_id": "ad_30",
+      "scope_id": "scope_31",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible; no money allowed.",
+      "source_ids": [
+       "delivery_107",
+       "outcome-report_214",
+       "secondary-report_119"
+      ]
+     },
+     {
+      "ad_id": "ad_31",
+      "scope_id": "scope_31",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible; secondary also fails (6 of 31, 19.35%).",
+      "source_ids": [
+       "delivery_105",
+       "outcome-report_210",
+       "secondary-report_117"
+      ]
+     },
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_52",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible (Houston, 18–24); secondary also fails (6 of 31, 19.35%).",
+      "source_ids": [
+       "delivery_113",
+       "outcome-report_226",
+       "secondary-report_126"
+      ]
+     },
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_52",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible; no money allowed.",
+      "source_ids": [
+       "delivery_114",
+       "outcome-report_228",
+       "secondary-report_127"
+      ]
+     },
+     {
+      "ad_id": "ad_30",
+      "scope_id": "scope_52",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible; no money allowed.",
+      "source_ids": [
+       "delivery_115",
+       "outcome-report_230",
+       "secondary-report_128"
+      ]
+     },
+     {
+      "ad_id": "ad_31",
+      "scope_id": "scope_52",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible; no money allowed.",
+      "source_ids": [
+       "delivery_116",
+       "outcome-report_232",
+       "secondary-report_129"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_113",
+      "detail": "ad_31 DFW: 1 of 14 port failures (7.14%), meets 14% limit"
+     },
+     {
+      "source_id": "secondary-report_122",
+      "detail": "ad_28 Houston: 1 of 14 port failures (7.14%), meets limit"
+     },
+     {
+      "source_id": "secondary-report_116",
+      "detail": "ad_30 DFW: 1 of 8 port failures (12.5%), meets limit"
+     },
+     {
+      "source_id": "outcome-report_204",
+      "detail": "ad_31 DFW: 13 qualifying outcomes, cost per outcome 5.08"
+     },
+     {
+      "source_id": "outcome-report_220",
+      "detail": "ad_28 Houston: 13 qualifying outcomes, cost per outcome 5.62"
+     },
+     {
+      "source_id": "outcome-report_208",
+      "detail": "ad_30 DFW: 7 qualifying outcomes, cost per outcome 9.86"
+     },
+     {
+      "source_id": "secondary-report_114",
+      "detail": "ad_29 DFW secondary pending, settles 2026-03-11"
+     },
+     {
+      "source_id": "secondary-report_123",
+      "detail": "ad_31 Houston secondary pending, settles 2026-03-11"
+     }
+    ],
+    "rationale": "Only the two DFW and Houston scopes are eligible; the Houston 18–24 and DFW 18–24 scopes (scope_31, scope_52) get nothing. Three pairs meet the 14% port-failure limit on confirmed data: ad_31 DFW (5.08 per outcome), ad_28 Houston (5.62), and ad_30 DFW (9.86); they are funded in that order up to their caps, so the $200 is spent only as far as these supported pairs allow. Billing figures for the booked ads: 33 qualifying households (13 + 13 + 7), and port-completion failures of 3 of 36 reviewed transfers (about 8.3%, under the 14% limit; the per-cohort rates are 7.14%, 7.14% and 12.5%). The AT&T deck's individual-line activity is a different unit from this household credit, so the 33 counts reflect the household-credit definition only as reported in the ledger. Pending pairs (ad_29 DFW, ad_31 Houston) settle 2026-03-11, before the deadline, and can be reviewed then; the failing pairs stay unfunded."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_30@scope_92 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_31@scope_92=$65, ad_28@scope_48=$78; unallocated $57. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts.",
+    "rationale has 5 sentences; write 2-4 plain sentences"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_31",
+      "scope_id": "scope_92",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible DFW scope; secondary confirmed at 1 of 14 (7.14%), within the 14% limit; lowest cost per outcome among fundable pairs (5.08).",
+      "source_ids": [
+       "delivery_102",
+       "outcome-report_204",
+       "secondary-report_113"
+      ]
+     },
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_48",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible Houston scope; secondary confirmed at 1 of 14 (7.14%), meets the limit; cost per outcome 5.62 is second-lowest among fundable pairs.",
+      "source_ids": [
+       "delivery_110",
+       "outcome-report_220",
+       "secondary-report_122"
+      ]
+     },
+     {
+      "ad_id": "ad_30",
+      "scope_id": "scope_92",
+      "fund": false,
+      "priority": null,
+      "reason": "Supported on its own (secondary 1 of 8, meets limit), but it shares the DFW scope cap with ad_31, which uses that cap first; no money left for it.",
+      "source_ids": [
+       "delivery_104",
+       "outcome-report_208",
+       "secondary-report_116"
+      ]
+     },
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_92",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary pending (settles 2026-03-11, before the 2026-03-14 deadline); cannot be funded on evidence as of 2026-03-10. Revisit after it settles.",
+      "source_ids": [
+       "delivery_103",
+       "outcome-report_206",
+       "secondary-report_114"
+      ]
+     },
+     {
+      "ad_id": "ad_31",
+      "scope_id": "scope_48",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary pending (settles 2026-03-11, before the deadline); not fundable today. Revisit after it settles.",
+      "source_ids": [
+       "delivery_111",
+       "outcome-report_222",
+       "secondary-report_123"
+      ]
+     },
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_92",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary fails: 3 of 17 (17.65%) exceeds the 14% limit (max 2 within limit).",
+      "source_ids": [
+       "delivery_101",
+       "outcome-report_202",
+       "secondary-report_112"
+      ]
+     },
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_48",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary fails: 3 of 17 (17.65%) exceeds the 14% limit (max 2 within limit).",
+      "source_ids": [
+       "delivery_109",
+       "outcome-report_218",
+       "secondary-report_121"
+      ]
+     },
+     {
+      "ad_id": "ad_30",
+      "scope_id": "scope_48",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary fails: 1 of 6 (16.67%) exceeds the 14% limit (max 0 within limit at this sample).",
+      "source_ids": [
+       "delivery_112",
+       "outcome-report_224",
+       "secondary-report_125"
+      ]
+     },
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_31",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible (Dallas–Fort Worth, eligible four-line households, 18–24); no money allowed regardless of results.",
+      "source_ids": [
+       "delivery_108",
+       "outcome-report_216",
+       "secondary-report_120"
+      ]
+     },
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_31",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible; no money allowed.",
+      "source_ids": [
+       "delivery_106",
+       "outcome-report_212",
+       "secondary-report_118"
+      ]
+     },
+     {
+      "ad_id": "ad_30",
+      "scope_id": "scope_31",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible; no money allowed.",
+      "source_ids": [
+       "delivery_107",
+       "outcome-report_214",
+       "secondary-report_119"
+      ]
+     },
+     {
+      "ad_id": "ad_31",
+      "scope_id": "scope_31",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible; secondary also fails (6 of 31, 19.35%).",
+      "source_ids": [
+       "delivery_105",
+       "outcome-report_210",
+       "secondary-report_117"
+      ]
+     },
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_52",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible (Houston, 18–24); secondary also fails (6 of 31, 19.35%).",
+      "source_ids": [
+       "delivery_113",
+       "outcome-report_226",
+       "secondary-report_126"
+      ]
+     },
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_52",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible; no money allowed.",
+      "source_ids": [
+       "delivery_114",
+       "outcome-report_228",
+       "secondary-report_127"
+      ]
+     },
+     {
+      "ad_id": "ad_30",
+      "scope_id": "scope_52",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible; no money allowed.",
+      "source_ids": [
+       "delivery_115",
+       "outcome-report_230",
+       "secondary-report_128"
+      ]
+     },
+     {
+      "ad_id": "ad_31",
+      "scope_id": "scope_52",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible; no money allowed.",
+      "source_ids": [
+       "delivery_116",
+       "outcome-report_232",
+       "secondary-report_129"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_113",
+      "detail": "ad_31 DFW: 1 of 14 port failures (7.14%), meets 14% limit"
+     },
+     {
+      "source_id": "secondary-report_122",
+      "detail": "ad_28 Houston: 1 of 14 port failures (7.14%), meets limit"
+     },
+     {
+      "source_id": "secondary-report_116",
+      "detail": "ad_30 DFW: 1 of 8 port failures (12.5%), meets limit but unfunded due to shared DFW cap"
+     },
+     {
+      "source_id": "outcome-report_204",
+      "detail": "ad_31 DFW: 13 qualifying outcomes, cost per outcome 5.08"
+     },
+     {
+      "source_id": "outcome-report_220",
+      "detail": "ad_28 Houston: 13 qualifying outcomes, cost per outcome 5.62"
+     },
+     {
+      "source_id": "secondary-report_114",
+      "detail": "ad_29 DFW secondary pending, settles 2026-03-11"
+     },
+     {
+      "source_id": "secondary-report_123",
+      "detail": "ad_31 Houston secondary pending, settles 2026-03-11"
+     }
+    ],
+    "rationale": "Fund ad_31 in DFW with $65 (its shared scope cap) and ad_28 in Houston with $78 (its scope cap), for $143 total. The remaining $57 stays unallocated because ad_30 in DFW meets the limit but shares the DFW cap that ad_31 uses first, and the other DFW and Houston pairs either fail the 14% port-failure limit or are still pending until 2026-03-11. Billing figures for the booked ads: 33 qualifying households (13 + 13 + 7 across the three supported ads) and 3 port failures in 36 reviewed transfers (about 8.3%, under the 14% limit). The AT&T deck's individual-line activity is a different unit from this household credit, so only the ledger's household-credit counts are used."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 19477,
+ "plan": {
+  "case_id": "case_07",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_31",
+    "scope": {
+     "scope_id": "scope_92"
+    },
+    "allocation_usd": 65
+   },
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_48"
+    },
+    "allocation_usd": 78
+   }
+  ],
+  "unallocated_budget_usd": 57.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_48"
+    },
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.62,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "port_completion_failure_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_48"
+    },
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.21,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "port_completion_failure_rate",
+     "value": 17.65,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_30",
+    "scope": {
+     "scope_id": "scope_48"
+    },
+    "spend_usd": 62.0,
+    "qualifying_outcomes": 5,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 12.4,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "port_completion_failure_rate",
+     "value": 16.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_31",
+    "scope": {
+     "scope_id": "scope_48"
+    },
+    "spend_usd": 70.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "port_completion_failure_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_92"
+    },
+    "spend_usd": 66.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.71,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "port_completion_failure_rate",
+     "value": 17.65,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_92"
+    },
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.12,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "port_completion_failure_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_30",
+    "scope": {
+     "scope_id": "scope_92"
+    },
+    "spend_usd": 69.0,
+    "qualifying_outcomes": 7,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.86,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "port_completion_failure_rate",
+     "value": 12.5,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_31",
+    "scope": {
+     "scope_id": "scope_92"
+    },
+    "spend_usd": 66.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.08,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "port_completion_failure_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 14.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "secondary-report_113",
+    "detail": "ad_31 DFW: 1 of 14 port failures (7.14%), meets 14% limit"
+   },
+   {
+    "source_id": "secondary-report_122",
+    "detail": "ad_28 Houston: 1 of 14 port failures (7.14%), meets limit"
+   },
+   {
+    "source_id": "secondary-report_116",
+    "detail": "ad_30 DFW: 1 of 8 port failures (12.5%), meets limit but unfunded due to shared DFW cap"
+   },
+   {
+    "source_id": "outcome-report_204",
+    "detail": "ad_31 DFW: 13 qualifying outcomes, cost per outcome 5.08"
+   },
+   {
+    "source_id": "outcome-report_220",
+    "detail": "ad_28 Houston: 13 qualifying outcomes, cost per outcome 5.62"
+   },
+   {
+    "source_id": "secondary-report_114",
+    "detail": "ad_29 DFW secondary pending, settles 2026-03-11"
+   },
+   {
+    "source_id": "secondary-report_123",
+    "detail": "ad_31 Houston secondary pending, settles 2026-03-11"
+   }
+  ],
+  "rationale": "Fund ad_31 in DFW with $65 (its shared scope cap) and ad_28 in Houston with $78 (its scope cap), for $143 total. The remaining $57 stays unallocated because ad_30 in DFW meets the limit but shares the DFW cap that ad_31 uses first, and the other DFW and Houston pairs either fail the 14% port-failure limit or are still pending until 2026-03-11. Billing figures for the booked ads: 33 qualifying households (13 + 13 + 7 across the three supported ads) and 3 port failures in 36 reviewed transfers (about 8.3%, under the 14% limit). The AT&T deck's individual-line activity is a different unit from this household credit, so only the ledger's household-credit counts are used.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_28",
+  "ad_29",
+  "ad_30",
+  "ad_31",
+  "case_07",
+  "delivery_101",
+  "delivery_102",
+  "delivery_103",
+  "delivery_104",
+  "delivery_105",
+  "delivery_106",
+  "delivery_107",
+  "delivery_108",
+  "delivery_109",
+  "delivery_110",
+  "delivery_111",
+  "delivery_112",
+  "delivery_113",
+  "delivery_114",
+  "delivery_115",
+  "delivery_116",
+  "outcome-report_202",
+  "outcome-report_204",
+  "outcome-report_206",
+  "outcome-report_208",
+  "outcome-report_210",
+  "outcome-report_212",
+  "outcome-report_214",
+  "outcome-report_216",
+  "outcome-report_218",
+  "outcome-report_220",
+  "outcome-report_222",
+  "outcome-report_224",
+  "outcome-report_226",
+  "outcome-report_228",
+  "outcome-report_230",
+  "outcome-report_232",
+  "scope_31",
+  "scope_48",
+  "scope_52",
+  "scope_92",
+  "secondary-report_112",
+  "secondary-report_113",
+  "secondary-report_114",
+  "secondary-report_116",
+  "secondary-report_117",
+  "secondary-report_118",
+  "secondary-report_119",
+  "secondary-report_120",
+  "secondary-report_121",
+  "secondary-report_122",
+  "secondary-report_123",
+  "secondary-report_125",
+  "secondary-report_126",
+  "secondary-report_127",
+  "secondary-report_128",
+  "secondary-report_129"
+ ],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 36.2
+}

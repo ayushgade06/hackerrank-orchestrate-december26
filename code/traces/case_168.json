@@ -1,0 +1,798 @@
+{
+ "case_id": "case_168",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Recommend a follow-up creative test for ad_28 only if the current cohort has a settled count of zero."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "creative_brief",
+    "detail": "Decide whether to revise the next creative after the disappointing launch",
+    "quote": {
+     "source_id": "question",
+     "text": "The client asks whether to revise the next creative after a disappointing launch"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "State what can be committed now",
+    "quote": {
+     "source_id": "question",
+     "text": "What can we commit now"
+    }
+   },
+   {
+    "kind": "propose_test",
+    "detail": "Decide what should happen to the test",
+    "quote": {
+     "source_id": "question",
+     "text": "what should happen to the test?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_168",
+   "campaign_id": "campaign_06",
+   "question": "The client asks whether to revise the next creative after a disappointing launch for households with four active lines and completed ports. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_28 only if the current cohort has a settled count of zero. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+   "as_of": "2026-03-11",
+   "decision_deadline": "2026-03-15",
+   "budget_usd": 145.0,
+   "objective": "cost_per_outcome",
+   "success_event": "four_distinct_lines_active_and_ports_complete",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "number_transfer_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_168",
+  "question": "The client asks whether to revise the next creative after a disappointing launch for households with four active lines and completed ports. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_28 only if the current cohort has a settled count of zero. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+  "request": {
+   "campaign_id": "campaign_06",
+   "as_of": "2026-03-11",
+   "decision_deadline": "2026-03-15",
+   "budget_usd": 145.0,
+   "objective": "cost_per_outcome",
+   "success_event": "four_distinct_lines_active_and_ports_complete",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "number_transfer_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "creative_brief",
+     "detail": "Decide whether to revise the next creative after the disappointing launch"
+    },
+    {
+     "kind": "allocate",
+     "detail": "State what can be committed now"
+    },
+    {
+     "kind": "propose_test",
+     "detail": "Decide what should happen to the test"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Recommend a follow-up creative test for ad_28 only if the current cohort has a settled count of zero."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_28",
+    "scope_id": "scope_404",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Dallas–Fort Worth",
+     "audience": "Households that priced four lines on the plan calculator",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_929"
+    ],
+    "spend_usd": 470.7,
+    "qualifying_outcomes": 0,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": [
+      "outcome-report_1895"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.87,
+     "numerator": 20,
+     "denominator": 254,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_998"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 25,
+      "current_numerator": 20,
+      "steps": "floor(10% x 254) = floor(25.40) = 25"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 145.0,
+     "binding": "budget",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "primary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_29",
+    "scope_id": "scope_404",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Dallas–Fort Worth",
+     "audience": "Households that priced four lines on the plan calculator",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_930"
+    ],
+    "spend_usd": 558.95,
+    "qualifying_outcomes": 60,
+    "primary": {
+     "value": 9.32,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1893"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.55,
+     "numerator": 24,
+     "denominator": 318,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_999"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 31,
+      "current_numerator": 24,
+      "steps": "floor(10% x 318) = floor(31.80) = 31"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 72.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": null,
+     "ad_limit_usd": 72.0,
+     "ad_limit_id": "ad-limit_87",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_28",
+    "scope_id": "scope_405",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Houston",
+     "audience": "Households that priced four lines on the plan calculator",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_931"
+    ],
+    "spend_usd": 235.35,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "value": 23.54,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1897"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.22,
+     "numerator": 12,
+     "denominator": 146,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1000"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 14,
+      "current_numerator": 12,
+      "steps": "floor(10% x 146) = floor(14.60) = 14"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8219,
+   "output_tokens": 1015,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_brief",
+     "input": {}
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9661,
+   "output_tokens": 1341,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_404",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only eligible pair with confirmed primary (9.32 cost per qualifying household, 60 outcomes) and confirmed secondary within the 10% transfer-failure limit (24 of 318). Funded up to its ad-limit headroom.",
+        "source_ids": [
+         "delivery_930",
+         "outcome-report_1893",
+         "secondary-report_999",
+         "ad-limit_87"
+        ]
+       },
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_404",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary metric unavailable with zero qualifying outcomes, so cost per household cannot be read and the cohort is not a settled zero; the blocker is primary_unavailable. Secondary passes (20 of 254) but that does not qualify the pair alone.",
+        "source_ids": [
+         "delivery_929",
+         "outcome-report_1895",
+         "secondary-report_998"
+        ]
+       },
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_405",
+        "fund": false,
+        "priority": null,
+        "reason": "Houston scope is ineligible for funding, whatever its results (10 outcomes at 23.54 cost per household are not usable for allocation).",
+        "source_ids": [
+         "delivery_931",
+         "outcome-report_1897",
+         "secondary-report_1000"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "dataset/campaign_briefs/att.md",
+        "detail": "Primary is cost per household with all four lines active; zero qualifying households leaves the ratio blank; budget total 700, testing allowance up to 350."
+       },
+       {
+        "source_id": "outcome-report_1895",
+        "detail": "ad_28 Dallas–Fort Worth primary unavailable, no settled qualifying count."
+       },
+       {
+        "source_id": "outcome-report_1893",
+        "detail": "ad_29 Dallas–Fort Worth primary confirmed at 9.32 with 60 qualifying households."
+       },
+       {
+        "source_id": "secondary-report_999",
+        "detail": "ad_29 transfer failure 7.55% (24 of 318), meets the 10% limit."
+       },
+       {
+        "source_id": "ad-limit_87",
+        "detail": "ad_29 scope_404 headroom capped at 72 USD by ad limit."
+       }
+      ],
+      "rationale": "Only ad_29 in Dallas–Fort Worth can be committed now: its primary is confirmed at 9.32 per qualifying household and its transfer failure rate of 7.55% meets the 10% limit, so it is funded up to its 72 USD ad limit. ad_28 in Dallas–Fort Worth has no settled primary (unavailable, zero outcomes) so the account condition for a follow-up creative test, a settled count of zero, is not met; no follow-up test is recommended and no creative revision is justified yet. The Houston ad_28 scope is ineligible and gets nothing despite its 10 outcomes. The remaining budget is left unallocated rather than spent on unsupported pairs."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 11101,
+   "output_tokens": 1742,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_404",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only eligible pair with confirmed primary (9.32 cost per qualifying household, 60 outcomes) and confirmed secondary within the 10% transfer-failure limit (24 of 318). Funded up to its ad-limit headroom.",
+        "source_ids": [
+         "delivery_930",
+         "outcome-report_1893",
+         "secondary-report_999",
+         "ad-limit_87"
+        ]
+       },
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_404",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary metric unavailable with zero qualifying outcomes, so cost per household cannot be read and the cohort is not a settled zero; the blocker is primary_unavailable. Secondary passes (20 of 254) but that does not qualify the pair alone.",
+        "source_ids": [
+         "delivery_929",
+         "outcome-report_1895",
+         "secondary-report_998"
+        ]
+       },
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_405",
+        "fund": false,
+        "priority": null,
+        "reason": "Houston scope is ineligible for funding, whatever its results (10 outcomes at 23.54 cost per household are not usable for allocation).",
+        "source_ids": [
+         "delivery_931",
+         "outcome-report_1897",
+         "secondary-report_1000"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "ad_28 current creative",
+         "ad_28 revised creative"
+        ],
+        "varied": [
+         "creative"
+        ],
+        "held_fixed": [
+         "audience: Dallas–Fort Worth households that priced four lines",
+         "placement: Instagram feed, mobile, iOS",
+         "offer",
+         "copy language en-US",
+         "spend per arm"
+        ],
+        "decision_rule": "Switch to the revised creative if cost per household with four distinct lines active and ports complete falls versus the current creative, and transfer failure rate stays at or below 10%. Run only if the current ad_28 cohort's primary settles at zero; not launched now because that condition is not met.",
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "dataset/campaign_briefs/att.md",
+        "detail": "Primary is cost per household with all four lines active; zero qualifying households leaves the ratio blank; budget total 700, testing allowance up to 350."
+       },
+       {
+        "source_id": "outcome-report_1895",
+        "detail": "ad_28 Dallas–Fort Worth primary unavailable, no settled qualifying count."
+       },
+       {
+        "source_id": "outcome-report_1893",
+        "detail": "ad_29 Dallas–Fort Worth primary confirmed at 9.32 with 60 qualifying households."
+       },
+       {
+        "source_id": "secondary-report_999",
+        "detail": "ad_29 transfer failure 7.55% (24 of 318), meets the 10% limit."
+       },
+       {
+        "source_id": "ad-limit_87",
+        "detail": "ad_29 scope_404 headroom capped at 72 USD by ad limit."
+       }
+      ],
+      "rationale": "Only ad_29 in Dallas–Fort Worth can be committed now: its primary is confirmed at 9.32 per qualifying household and its transfer failure rate of 7.55% meets the 10% limit, so it is funded up to its 72 USD ad limit. ad_28 in Dallas–Fort Worth has no settled primary (unavailable, zero outcomes), so the account condition for a follow-up creative test, a settled count of zero, is not met; the follow-up test is held and no creative revision is justified yet. The Houston ad_28 scope is ineligible and gets nothing despite its 10 outcomes. The remaining budget is left unallocated rather than spent on unsupported pairs."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_brief",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_404",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only eligible pair with confirmed primary (9.32 cost per qualifying household, 60 outcomes) and confirmed secondary within the 10% transfer-failure limit (24 of 318). Funded up to its ad-limit headroom.",
+      "source_ids": [
+       "delivery_930",
+       "outcome-report_1893",
+       "secondary-report_999",
+       "ad-limit_87"
+      ]
+     },
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_404",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary metric unavailable with zero qualifying outcomes, so cost per household cannot be read and the cohort is not a settled zero; the blocker is primary_unavailable. Secondary passes (20 of 254) but that does not qualify the pair alone.",
+      "source_ids": [
+       "delivery_929",
+       "outcome-report_1895",
+       "secondary-report_998"
+      ]
+     },
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_405",
+      "fund": false,
+      "priority": null,
+      "reason": "Houston scope is ineligible for funding, whatever its results (10 outcomes at 23.54 cost per household are not usable for allocation).",
+      "source_ids": [
+       "delivery_931",
+       "outcome-report_1897",
+       "secondary-report_1000"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "dataset/campaign_briefs/att.md",
+      "detail": "Primary is cost per household with all four lines active; zero qualifying households leaves the ratio blank; budget total 700, testing allowance up to 350."
+     },
+     {
+      "source_id": "outcome-report_1895",
+      "detail": "ad_28 Dallas–Fort Worth primary unavailable, no settled qualifying count."
+     },
+     {
+      "source_id": "outcome-report_1893",
+      "detail": "ad_29 Dallas–Fort Worth primary confirmed at 9.32 with 60 qualifying households."
+     },
+     {
+      "source_id": "secondary-report_999",
+      "detail": "ad_29 transfer failure 7.55% (24 of 318), meets the 10% limit."
+     },
+     {
+      "source_id": "ad-limit_87",
+      "detail": "ad_29 scope_404 headroom capped at 72 USD by ad limit."
+     }
+    ],
+    "rationale": "Only ad_29 in Dallas–Fort Worth can be committed now: its primary is confirmed at 9.32 per qualifying household and its transfer failure rate of 7.55% meets the 10% limit, so it is funded up to its 72 USD ad limit. ad_28 in Dallas–Fort Worth has no settled primary (unavailable, zero outcomes) so the account condition for a follow-up creative test, a settled count of zero, is not met; no follow-up test is recommended and no creative revision is justified yet. The Houston ad_28 scope is ineligible and gets nothing despite its 10 outcomes. The remaining budget is left unallocated rather than spent on unsupported pairs."
+   },
+   "errors": [
+    "the request involves a test (asked for, or priced in the request or its notes): add a comparison with status 'proposed' that answers whether it can run; code fills its cost and timing"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_404",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only eligible pair with confirmed primary (9.32 cost per qualifying household, 60 outcomes) and confirmed secondary within the 10% transfer-failure limit (24 of 318). Funded up to its ad-limit headroom.",
+      "source_ids": [
+       "delivery_930",
+       "outcome-report_1893",
+       "secondary-report_999",
+       "ad-limit_87"
+      ]
+     },
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_404",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary metric unavailable with zero qualifying outcomes, so cost per household cannot be read and the cohort is not a settled zero; the blocker is primary_unavailable. Secondary passes (20 of 254) but that does not qualify the pair alone.",
+      "source_ids": [
+       "delivery_929",
+       "outcome-report_1895",
+       "secondary-report_998"
+      ]
+     },
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_405",
+      "fund": false,
+      "priority": null,
+      "reason": "Houston scope is ineligible for funding, whatever its results (10 outcomes at 23.54 cost per household are not usable for allocation).",
+      "source_ids": [
+       "delivery_931",
+       "outcome-report_1897",
+       "secondary-report_1000"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "ad_28 current creative",
+       "ad_28 revised creative"
+      ],
+      "varied": [
+       "creative"
+      ],
+      "held_fixed": [
+       "audience: Dallas–Fort Worth households that priced four lines",
+       "placement: Instagram feed, mobile, iOS",
+       "offer",
+       "copy language en-US",
+       "spend per arm"
+      ],
+      "finding": null,
+      "decision_rule": "Switch to the revised creative if cost per household with four distinct lines active and ports complete falls versus the current creative, and transfer failure rate stays at or below 10%. Run only if the current ad_28 cohort's primary settles at zero; not launched now because that condition is not met.",
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "dataset/campaign_briefs/att.md",
+      "detail": "Primary is cost per household with all four lines active; zero qualifying households leaves the ratio blank; budget total 700, testing allowance up to 350."
+     },
+     {
+      "source_id": "outcome-report_1895",
+      "detail": "ad_28 Dallas–Fort Worth primary unavailable, no settled qualifying count."
+     },
+     {
+      "source_id": "outcome-report_1893",
+      "detail": "ad_29 Dallas–Fort Worth primary confirmed at 9.32 with 60 qualifying households."
+     },
+     {
+      "source_id": "secondary-report_999",
+      "detail": "ad_29 transfer failure 7.55% (24 of 318), meets the 10% limit."
+     },
+     {
+      "source_id": "ad-limit_87",
+      "detail": "ad_29 scope_404 headroom capped at 72 USD by ad limit."
+     }
+    ],
+    "rationale": "Only ad_29 in Dallas–Fort Worth can be committed now: its primary is confirmed at 9.32 per qualifying household and its transfer failure rate of 7.55% meets the 10% limit, so it is funded up to its 72 USD ad limit. ad_28 in Dallas–Fort Worth has no settled primary (unavailable, zero outcomes), so the account condition for a follow-up creative test, a settled count of zero, is not met; the follow-up test is held and no creative revision is justified yet. The Houston ad_28 scope is ineligible and gets nothing despite its 10 outcomes. The remaining budget is left unallocated rather than spent on unsupported pairs."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 11101,
+ "plan": {
+  "case_id": "case_168",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_404"
+    },
+    "allocation_usd": 72
+   }
+  ],
+  "unallocated_budget_usd": 73.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_404"
+    },
+    "spend_usd": 470.7,
+    "qualifying_outcomes": 0,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "unavailable"
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 7.87,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_404"
+    },
+    "spend_usd": 558.95,
+    "qualifying_outcomes": 60,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.32,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 7.55,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "ad_28 current creative",
+     "ad_28 revised creative"
+    ],
+    "varied": [
+     "creative"
+    ],
+    "held_fixed": [
+     "audience: Dallas–Fort Worth households that priced four lines",
+     "placement: Instagram feed, mobile, iOS",
+     "offer",
+     "copy language en-US",
+     "spend per arm"
+    ],
+    "finding": null,
+    "decision_rule": "Switch to the revised creative if cost per household with four distinct lines active and ports complete falls versus the current creative, and transfer failure rate stays at or below 10%. Run only if the current ad_28 cohort's primary settles at zero; not launched now because that condition is not met.",
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "dataset/campaign_briefs/att.md",
+    "detail": "Primary is cost per household with all four lines active; zero qualifying households leaves the ratio blank; budget total 700, testing allowance up to 350."
+   },
+   {
+    "source_id": "outcome-report_1895",
+    "detail": "ad_28 Dallas–Fort Worth primary unavailable, no settled qualifying count."
+   },
+   {
+    "source_id": "outcome-report_1893",
+    "detail": "ad_29 Dallas–Fort Worth primary confirmed at 9.32 with 60 qualifying households."
+   },
+   {
+    "source_id": "secondary-report_999",
+    "detail": "ad_29 transfer failure 7.55% (24 of 318), meets the 10% limit."
+   },
+   {
+    "source_id": "ad-limit_87",
+    "detail": "ad_29 scope_404 headroom capped at 72 USD by ad limit."
+   }
+  ],
+  "rationale": "Only ad_29 in Dallas–Fort Worth can be committed now: its primary is confirmed at 9.32 per qualifying household and its transfer failure rate of 7.55% meets the 10% limit, so it is funded up to its 72 USD ad limit. ad_28 in Dallas–Fort Worth has no settled primary (unavailable, zero outcomes), so the account condition for a follow-up creative test, a settled count of zero, is not met; the follow-up test is held and no creative revision is justified yet. The Houston ad_28 scope is ineligible and gets nothing despite its 10 outcomes. The remaining budget is left unallocated rather than spent on unsupported pairs.",
+  "fallback_used": false
+ },
+ "tool_call_count": 1,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_87",
+  "ad_28",
+  "ad_29",
+  "case_168",
+  "dataset/campaign_briefs/att.md",
+  "delivery_929",
+  "delivery_930",
+  "delivery_931",
+  "outcome-report_1893",
+  "outcome-report_1895",
+  "outcome-report_1897",
+  "scope_404",
+  "scope_405",
+  "secondary-report_1000",
+  "secondary-report_998",
+  "secondary-report_999"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 24.5
+}

@@ -1,0 +1,746 @@
+{
+ "case_id": "case_94",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Allocate the next spend to the most efficient qualified delivery for receipt-verified eligible in-store purchases",
+    "quote": {
+     "source_id": "question",
+     "text": "Where would the next spend be backed by the most efficient qualified delivery for receipt-verified eligible in-store purchases?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_94",
+   "campaign_id": "campaign_16",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for receipt-verified eligible in-store purchases? Explain which breakdown matters. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+   "as_of": "2026-05-22",
+   "decision_deadline": "2026-05-24",
+   "budget_usd": 150.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_eligible_in_store_purchase",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "invalid_campaign_code_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_94",
+  "question": "Where would the next spend be backed by the most efficient qualified delivery for receipt-verified eligible in-store purchases? Explain which breakdown matters. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+  "request": {
+   "campaign_id": "campaign_16",
+   "as_of": "2026-05-22",
+   "decision_deadline": "2026-05-24",
+   "budget_usd": 150.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_eligible_in_store_purchase",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "invalid_campaign_code_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Allocate the next spend to the most efficient qualified delivery for receipt-verified eligible in-store purchases"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_72",
+    "scope_id": "scope_689",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "Parbhani",
+     "audience": "Nearby customers who opened the Amul parlour menu",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1370"
+    ],
+    "spend_usd": 492.75,
+    "qualifying_outcomes": 80,
+    "primary": {
+     "value": 6.16,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2885"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.59,
+     "numerator": 30,
+     "denominator": 395,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1439"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 39,
+      "current_numerator": 30,
+      "steps": "floor(10% x 395) = floor(39.50) = 39"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_72",
+    "scope_id": "scope_690",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Parbhani",
+     "audience": "Nearby customers who opened the Amul parlour menu",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-IN",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1371"
+    ],
+    "spend_usd": 492.75,
+    "qualifying_outcomes": 40,
+    "primary": {
+     "value": 12.32,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2887"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.14,
+     "numerator": 35,
+     "denominator": 430,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1440"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 43,
+      "current_numerator": 35,
+      "steps": "floor(10% x 430) = floor(43.00) = 43"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 150.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 150.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_71",
+    "scope_id": "scope_691",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "Nashik",
+     "audience": "Nearby customers who opened the Amul parlour menu",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-IN",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1372"
+    ],
+    "spend_usd": 492.75,
+    "qualifying_outcomes": 55,
+    "primary": {
+     "value": 8.96,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2889"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.76,
+     "numerator": 25,
+     "denominator": 370,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1441"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 37,
+      "current_numerator": 25,
+      "steps": "floor(10% x 370) = floor(37.00) = 37"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_71",
+    "scope_id": "scope_692",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Nashik",
+     "audience": "Nearby customers who opened the Amul parlour menu",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-IN",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1373"
+    ],
+    "spend_usd": 492.75,
+    "qualifying_outcomes": 70,
+    "primary": {
+     "value": 7.04,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2891"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.84,
+     "numerator": 60,
+     "denominator": 765,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1442"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 76,
+      "current_numerator": 60,
+      "steps": "floor(10% x 765) = floor(76.50) = 76"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 150.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 150.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8565,
+   "output_tokens": 1761,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_71",
+        "scope_id": "scope_692",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible desktop/web scope with the lowest cost per verified outcome in the ledger (7.04 on 70 outcomes); secondary invalid_campaign_code_rate 7.84% is confirmed and within the 10% limit.",
+        "source_ids": [
+         "outcome-report_2891",
+         "secondary-report_1442",
+         "delivery_1373"
+        ]
+       },
+       {
+        "ad_id": "ad_72",
+        "scope_id": "scope_690",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible desktop/web scope, confirmed secondary 8.14% within the 10% limit, but cost per outcome is higher (12.32 on 40 outcomes), so it ranks second and only receives money after scope_692 fills its headroom.",
+        "source_ids": [
+         "outcome-report_2887",
+         "secondary-report_1440",
+         "delivery_1371"
+        ]
+       },
+       {
+        "ad_id": "ad_72",
+        "scope_id": "scope_689",
+        "fund": false,
+        "priority": null,
+        "reason": "Mobile scope is ineligible for this campaign; it receives no spend regardless of its results.",
+        "source_ids": [
+         "delivery_1370"
+        ]
+       },
+       {
+        "ad_id": "ad_71",
+        "scope_id": "scope_691",
+        "fund": false,
+        "priority": null,
+        "reason": "Mobile Android scope in Nashik is ineligible; it receives no spend regardless of its confirmed results.",
+        "source_ids": [
+         "delivery_1372"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2891",
+        "detail": "ad_71 desktop Nashik: 70 verified outcomes on 492.75 spend, cost per outcome 7.04"
+       },
+       {
+        "source_id": "secondary-report_1442",
+        "detail": "ad_71 desktop Nashik: invalid campaign code rate 7.84% (60/765), confirmed, within 10% limit"
+       },
+       {
+        "source_id": "outcome-report_2887",
+        "detail": "ad_72 desktop Parbhani: 40 verified outcomes on 492.75 spend, cost per outcome 12.32"
+       },
+       {
+        "source_id": "secondary-report_1440",
+        "detail": "ad_72 desktop Parbhani: invalid campaign code rate 8.14% (35/430), confirmed, within 10% limit"
+       }
+      ],
+      "rationale": "The objective is lowest cost per verified eligible in-store purchase, and only the two desktop/web scopes are eligible and pass the confirmed invalid-code limit of 10%. The Nashik desktop scope (ad_71, scope_692) is the most efficient at 7.04 per outcome, so it is ranked first and can absorb the full 150 USD headroom. The Parbhani desktop scope (ad_72, scope_690) is funded second, at 12.32 per outcome, and only receives money if the first scope's headroom is exhausted. The mobile scopes are ineligible and receive nothing, so the breakdown that matters is device (desktop/web versus mobile), which determines eligibility, with region as the secondary split."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10474,
+   "output_tokens": 1146,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_71",
+        "scope_id": "scope_692",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible desktop/web scope with the lowest cost per verified outcome in the ledger (7.04 on 70 outcomes); secondary invalid_campaign_code_rate 7.84% is confirmed and within the 10% limit. Receives the full 150 USD.",
+        "source_ids": [
+         "outcome-report_2891",
+         "secondary-report_1442",
+         "delivery_1373"
+        ]
+       },
+       {
+        "ad_id": "ad_72",
+        "scope_id": "scope_690",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible desktop/web scope and passes the confirmed 10% secondary limit (8.14%), but ranks second on cost per outcome (12.32 vs 7.04) and the 150 USD budget is fully used by scope_692, so it receives $0 this round.",
+        "source_ids": [
+         "outcome-report_2887",
+         "secondary-report_1440",
+         "delivery_1371"
+        ]
+       },
+       {
+        "ad_id": "ad_72",
+        "scope_id": "scope_689",
+        "fund": false,
+        "priority": null,
+        "reason": "Mobile scope is ineligible for this campaign; it receives no spend regardless of its results.",
+        "source_ids": [
+         "delivery_1370"
+        ]
+       },
+       {
+        "ad_id": "ad_71",
+        "scope_id": "scope_691",
+        "fund": false,
+        "priority": null,
+        "reason": "Mobile Android scope in Nashik is ineligible; it receives no spend regardless of its confirmed results.",
+        "source_ids": [
+         "delivery_1372"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2891",
+        "detail": "ad_71 desktop Nashik: 70 verified outcomes on 492.75 spend, cost per outcome 7.04"
+       },
+       {
+        "source_id": "secondary-report_1442",
+        "detail": "ad_71 desktop Nashik: invalid campaign code rate 7.84% (60/765), confirmed, within 10% limit"
+       },
+       {
+        "source_id": "outcome-report_2887",
+        "detail": "ad_72 desktop Parbhani: 40 verified outcomes on 492.75 spend, cost per outcome 12.32"
+       },
+       {
+        "source_id": "secondary-report_1440",
+        "detail": "ad_72 desktop Parbhani: invalid campaign code rate 8.14% (35/430), confirmed, within 10% limit"
+       }
+      ],
+      "rationale": "The objective is lowest cost per verified eligible in-store purchase, and only the two desktop/web scopes are eligible and pass the confirmed invalid-code limit of 10%. The Nashik desktop scope (ad_71, scope_692) is the most efficient at 7.04 per outcome and takes the full 150 USD, leaving nothing for the Parbhani desktop scope (ad_72, scope_690) at 12.32 per outcome. The mobile scopes are ineligible and receive nothing. The breakdown that matters is device (desktop/web versus mobile), which decides eligibility, with region as the secondary split."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_71",
+      "scope_id": "scope_692",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible desktop/web scope with the lowest cost per verified outcome in the ledger (7.04 on 70 outcomes); secondary invalid_campaign_code_rate 7.84% is confirmed and within the 10% limit.",
+      "source_ids": [
+       "outcome-report_2891",
+       "secondary-report_1442",
+       "delivery_1373"
+      ]
+     },
+     {
+      "ad_id": "ad_72",
+      "scope_id": "scope_690",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible desktop/web scope, confirmed secondary 8.14% within the 10% limit, but cost per outcome is higher (12.32 on 40 outcomes), so it ranks second and only receives money after scope_692 fills its headroom.",
+      "source_ids": [
+       "outcome-report_2887",
+       "secondary-report_1440",
+       "delivery_1371"
+      ]
+     },
+     {
+      "ad_id": "ad_72",
+      "scope_id": "scope_689",
+      "fund": false,
+      "priority": null,
+      "reason": "Mobile scope is ineligible for this campaign; it receives no spend regardless of its results.",
+      "source_ids": [
+       "delivery_1370"
+      ]
+     },
+     {
+      "ad_id": "ad_71",
+      "scope_id": "scope_691",
+      "fund": false,
+      "priority": null,
+      "reason": "Mobile Android scope in Nashik is ineligible; it receives no spend regardless of its confirmed results.",
+      "source_ids": [
+       "delivery_1372"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2891",
+      "detail": "ad_71 desktop Nashik: 70 verified outcomes on 492.75 spend, cost per outcome 7.04"
+     },
+     {
+      "source_id": "secondary-report_1442",
+      "detail": "ad_71 desktop Nashik: invalid campaign code rate 7.84% (60/765), confirmed, within 10% limit"
+     },
+     {
+      "source_id": "outcome-report_2887",
+      "detail": "ad_72 desktop Parbhani: 40 verified outcomes on 492.75 spend, cost per outcome 12.32"
+     },
+     {
+      "source_id": "secondary-report_1440",
+      "detail": "ad_72 desktop Parbhani: invalid campaign code rate 8.14% (35/430), confirmed, within 10% limit"
+     }
+    ],
+    "rationale": "The objective is lowest cost per verified eligible in-store purchase, and only the two desktop/web scopes are eligible and pass the confirmed invalid-code limit of 10%. The Nashik desktop scope (ad_71, scope_692) is the most efficient at 7.04 per outcome, so it is ranked first and can absorb the full 150 USD headroom. The Parbhani desktop scope (ad_72, scope_690) is funded second, at 12.32 per outcome, and only receives money if the first scope's headroom is exhausted. The mobile scopes are ineligible and receive nothing, so the breakdown that matters is device (desktop/web versus mobile), which determines eligibility, with region as the secondary split."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_72@scope_690 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_71@scope_692=$150; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_71",
+      "scope_id": "scope_692",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible desktop/web scope with the lowest cost per verified outcome in the ledger (7.04 on 70 outcomes); secondary invalid_campaign_code_rate 7.84% is confirmed and within the 10% limit. Receives the full 150 USD.",
+      "source_ids": [
+       "outcome-report_2891",
+       "secondary-report_1442",
+       "delivery_1373"
+      ]
+     },
+     {
+      "ad_id": "ad_72",
+      "scope_id": "scope_690",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible desktop/web scope and passes the confirmed 10% secondary limit (8.14%), but ranks second on cost per outcome (12.32 vs 7.04) and the 150 USD budget is fully used by scope_692, so it receives $0 this round.",
+      "source_ids": [
+       "outcome-report_2887",
+       "secondary-report_1440",
+       "delivery_1371"
+      ]
+     },
+     {
+      "ad_id": "ad_72",
+      "scope_id": "scope_689",
+      "fund": false,
+      "priority": null,
+      "reason": "Mobile scope is ineligible for this campaign; it receives no spend regardless of its results.",
+      "source_ids": [
+       "delivery_1370"
+      ]
+     },
+     {
+      "ad_id": "ad_71",
+      "scope_id": "scope_691",
+      "fund": false,
+      "priority": null,
+      "reason": "Mobile Android scope in Nashik is ineligible; it receives no spend regardless of its confirmed results.",
+      "source_ids": [
+       "delivery_1372"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2891",
+      "detail": "ad_71 desktop Nashik: 70 verified outcomes on 492.75 spend, cost per outcome 7.04"
+     },
+     {
+      "source_id": "secondary-report_1442",
+      "detail": "ad_71 desktop Nashik: invalid campaign code rate 7.84% (60/765), confirmed, within 10% limit"
+     },
+     {
+      "source_id": "outcome-report_2887",
+      "detail": "ad_72 desktop Parbhani: 40 verified outcomes on 492.75 spend, cost per outcome 12.32"
+     },
+     {
+      "source_id": "secondary-report_1440",
+      "detail": "ad_72 desktop Parbhani: invalid campaign code rate 8.14% (35/430), confirmed, within 10% limit"
+     }
+    ],
+    "rationale": "The objective is lowest cost per verified eligible in-store purchase, and only the two desktop/web scopes are eligible and pass the confirmed invalid-code limit of 10%. The Nashik desktop scope (ad_71, scope_692) is the most efficient at 7.04 per outcome and takes the full 150 USD, leaving nothing for the Parbhani desktop scope (ad_72, scope_690) at 12.32 per outcome. The mobile scopes are ineligible and receive nothing. The breakdown that matters is device (desktop/web versus mobile), which decides eligibility, with region as the secondary split."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10474,
+ "plan": {
+  "case_id": "case_94",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_71",
+    "scope": {
+     "scope_id": "scope_692"
+    },
+    "allocation_usd": 150
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_72",
+    "scope": {
+     "scope_id": "scope_690"
+    },
+    "spend_usd": 492.75,
+    "qualifying_outcomes": 40,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 12.32,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "value": 8.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_71",
+    "scope": {
+     "scope_id": "scope_692"
+    },
+    "spend_usd": 492.75,
+    "qualifying_outcomes": 70,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.04,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "value": 7.84,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2891",
+    "detail": "ad_71 desktop Nashik: 70 verified outcomes on 492.75 spend, cost per outcome 7.04"
+   },
+   {
+    "source_id": "secondary-report_1442",
+    "detail": "ad_71 desktop Nashik: invalid campaign code rate 7.84% (60/765), confirmed, within 10% limit"
+   },
+   {
+    "source_id": "outcome-report_2887",
+    "detail": "ad_72 desktop Parbhani: 40 verified outcomes on 492.75 spend, cost per outcome 12.32"
+   },
+   {
+    "source_id": "secondary-report_1440",
+    "detail": "ad_72 desktop Parbhani: invalid campaign code rate 8.14% (35/430), confirmed, within 10% limit"
+   }
+  ],
+  "rationale": "The objective is lowest cost per verified eligible in-store purchase, and only the two desktop/web scopes are eligible and pass the confirmed invalid-code limit of 10%. The Nashik desktop scope (ad_71, scope_692) is the most efficient at 7.04 per outcome and takes the full 150 USD, leaving nothing for the Parbhani desktop scope (ad_72, scope_690) at 12.32 per outcome. The mobile scopes are ineligible and receive nothing. The breakdown that matters is device (desktop/web versus mobile), which decides eligibility, with region as the secondary split.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_71",
+  "ad_72",
+  "case_94",
+  "delivery_1370",
+  "delivery_1371",
+  "delivery_1372",
+  "delivery_1373",
+  "outcome-report_2885",
+  "outcome-report_2887",
+  "outcome-report_2889",
+  "outcome-report_2891",
+  "scope_689",
+  "scope_690",
+  "scope_691",
+  "scope_692",
+  "secondary-report_1439",
+  "secondary-report_1440",
+  "secondary-report_1441",
+  "secondary-report_1442"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 12.1
+}

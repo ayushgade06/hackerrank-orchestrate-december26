@@ -1,0 +1,874 @@
+{
+ "case_id": "case_314",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "benchmark_check",
+    "detail": "Say whether the past campaign report is a usable benchmark for this client",
+    "quote": {
+     "source_id": "question",
+     "text": "Does it give us a usable benchmark for this client"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Allocate spend for first verified assigned workflows after install",
+    "quote": {
+     "source_id": "question",
+     "text": "where should we spend for first verified assigned workflows after install"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [
+   "delivery_2176"
+  ],
+  "qualifying_outcome_text": "Count the first assigned workflow after an attributed new install if its output matches the expected result.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_314",
+   "campaign_id": "campaign_30",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first verified assigned workflows after install? Use delivery_2176 as the reference extract for this review. Count the first assigned workflow after an attributed new install if its output matches the expected result.",
+   "as_of": "2026-11-15",
+   "decision_deadline": "2026-11-18",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_verified_assigned_workflow_after_install",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "workflow_verification_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_314",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first verified assigned workflows after install? Use delivery_2176 as the reference extract for this review. Count the first assigned workflow after an attributed new install if its output matches the expected result.",
+  "request": {
+   "campaign_id": "campaign_30",
+   "as_of": "2026-11-15",
+   "decision_deadline": "2026-11-18",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_verified_assigned_workflow_after_install",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "workflow_verification_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "benchmark_check",
+     "detail": "Say whether the past campaign report is a usable benchmark for this client"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Allocate spend for first verified assigned workflows after install"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [
+    "delivery_2176"
+   ],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [
+   {
+    "delivery_id": "delivery_2176",
+    "ad_id": "ad_139",
+    "scope_id": "scope_1234",
+    "usable": false,
+    "reasons": [
+     "counts no outcome event, not the client's first_verified_assigned_workflow_after_install",
+     "window unknown days vs the client's [3]"
+    ],
+    "outcome_report_ids": [
+     "outcome-report_4570",
+     "outcome-report_4571"
+    ]
+   }
+  ],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_139",
+    "scope_id": "scope_1234",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Maintainers trying the assigned workflow in a practice organization",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2176"
+    ],
+    "spend_usd": 273.92,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": []
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": null,
+     "status": "unavailable",
+     "meets_limit": null,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "primary_unavailable",
+     "secondary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_139",
+    "scope_id": "scope_1235",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Maintainers trying the assigned workflow in a practice organization",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2173"
+    ],
+    "spend_usd": 290.04,
+    "qualifying_outcomes": 64,
+    "primary": {
+     "value": 4.53,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4564"
+     ]
+    },
+    "secondary": {
+     "value_pct": 10.53,
+     "numerator": 16,
+     "denominator": 152,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2212"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 18,
+      "current_numerator": 16,
+      "steps": "floor(12% x 152) = floor(18.24) = 18"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 130.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_140",
+    "scope_id": "scope_1235",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Maintainers trying the assigned workflow in a practice organization",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2174"
+    ],
+    "spend_usd": 290.04,
+    "qualifying_outcomes": 48,
+    "primary": {
+     "value": 6.04,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4566"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.38,
+     "numerator": 21,
+     "denominator": 224,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2213"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 26,
+      "current_numerator": 21,
+      "steps": "floor(12% x 224) = floor(26.88) = 26"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 130.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_140",
+    "scope_id": "scope_1236",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "West Coast",
+     "audience": "Maintainers trying the assigned workflow in a practice organization",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2175"
+    ],
+    "spend_usd": 341.64,
+    "qualifying_outcomes": 104,
+    "primary": {
+     "value": 3.28,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4568"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.17,
+     "numerator": 40,
+     "denominator": 436,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2214"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 52,
+      "current_numerator": 40,
+      "steps": "floor(12% x 436) = floor(52.32) = 52"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8684,
+   "output_tokens": 2240,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_139",
+        "scope_id": "scope_1235",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible US Northeast iOS pair. Primary cost per outcome is confirmed at 4.53, the lowest of the eligible pairs. Secondary failure rate is confirmed at 10.53%, within the 12% limit (16 of 152; limit allows up to 18).",
+        "source_ids": [
+         "outcome-report_4564",
+         "secondary-report_2212"
+        ]
+       },
+       {
+        "ad_id": "ad_140",
+        "scope_id": "scope_1235",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible pair in the same scope. Primary is confirmed at 6.04, higher than ad_139's 4.53, so it ranks second. Secondary is confirmed at 9.38%, within the 12% limit (21 of 224; limit allows up to 26). Funded only with money left after ad_139 fills its headroom, since both share the scope_1235 cap.",
+        "source_ids": [
+         "outcome-report_4566",
+         "secondary-report_2213"
+        ]
+       },
+       {
+        "ad_id": "ad_139",
+        "scope_id": "scope_1234",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible, so it receives no money. Reference delivery_2176 also shows no outcome events under the client's success definition.",
+        "source_ids": [
+         "delivery_2176",
+         "outcome-report_4570",
+         "outcome-report_4571"
+        ]
+       },
+       {
+        "ad_id": "ad_140",
+        "scope_id": "scope_1236",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (West Coast, Android), so it receives no money despite a confirmed 3.28 primary and 9.17% secondary.",
+        "source_ids": [
+         "outcome-report_4568",
+         "secondary-report_2214"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2176",
+        "detail": "Reference extract for the past campaign. It counts no outcome event matching first_verified_assigned_workflow_after_install and has an unknown window (client needs 3 days). Not usable as a benchmark."
+       },
+       {
+        "source_id": "outcome-report_4570",
+        "detail": "Outcome report for delivery_2176 (reference), which does not count the client's success event."
+       },
+       {
+        "source_id": "outcome-report_4571",
+        "detail": "Outcome report for delivery_2176 (reference), which does not count the client's success event."
+       },
+       {
+        "source_id": "outcome-report_4564",
+        "detail": "ad_139 / scope_1235 primary cost per outcome 4.53, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2212",
+        "detail": "ad_139 / scope_1235 failure rate 10.53% (16/152), confirmed, meets <=12%."
+       },
+       {
+        "source_id": "outcome-report_4566",
+        "detail": "ad_140 / scope_1235 primary cost per outcome 6.04, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2213",
+        "detail": "ad_140 / scope_1235 failure rate 9.38% (21/224), confirmed, meets <=12%."
+       },
+       {
+        "source_id": "outcome-report_4568",
+        "detail": "ad_140 / scope_1236 primary 3.28, confirmed, but scope ineligible."
+       },
+       {
+        "source_id": "secondary-report_2214",
+        "detail": "ad_140 / scope_1236 failure rate 9.17%, confirmed, but scope ineligible."
+       }
+      ],
+      "rationale": "The past campaign report (delivery_2176) is not a usable benchmark for this client: it counts no first-verified-assigned-workflow event and its window is unknown, so its stronger numbers should not guide spend. Only the two eligible pairs in scope_1235 qualify under the cost-per-outcome objective and the 12% failure limit, and both have confirmed results within the limit. ad_139 ranks first at a lower cost per outcome (4.53 vs 6.04), and ad_140 ranks second and takes any money left after ad_139's headroom. Pairs in the ineligible scopes (scope_1234, scope_1236) receive nothing, and any budget not supported by these two pairs stays unallocated."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 11117,
+   "output_tokens": 1639,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_139",
+        "scope_id": "scope_1235",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible US Northeast iOS pair. Primary cost per outcome is confirmed at 4.53, the lowest of the eligible pairs. Secondary failure rate is confirmed at 10.53%, within the 12% limit (16 of 152; limit allows up to 18). It takes the full shared scope_1235 cap.",
+        "source_ids": [
+         "outcome-report_4564",
+         "secondary-report_2212"
+        ]
+       },
+       {
+        "ad_id": "ad_140",
+        "scope_id": "scope_1235",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and within the 12% limit (secondary 9.38%, confirmed), but its primary is 6.04, higher than ad_139's 4.53. It shares the scope_1235 cap, which ad_139 uses in full, so no money is left for it.",
+        "source_ids": [
+         "outcome-report_4566",
+         "secondary-report_2213"
+        ]
+       },
+       {
+        "ad_id": "ad_139",
+        "scope_id": "scope_1234",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible, so it receives no money. Reference delivery_2176 also shows no outcome events under the client's success definition.",
+        "source_ids": [
+         "delivery_2176",
+         "outcome-report_4570",
+         "outcome-report_4571"
+        ]
+       },
+       {
+        "ad_id": "ad_140",
+        "scope_id": "scope_1236",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (West Coast, Android), so it receives no money despite a confirmed 3.28 primary and 9.17% secondary.",
+        "source_ids": [
+         "outcome-report_4568",
+         "secondary-report_2214"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2176",
+        "detail": "Reference extract for the past campaign. It counts no outcome event matching first_verified_assigned_workflow_after_install and has an unknown window (client needs 3 days). Not usable as a benchmark."
+       },
+       {
+        "source_id": "outcome-report_4570",
+        "detail": "Outcome report for delivery_2176 (reference), which does not count the client's success event."
+       },
+       {
+        "source_id": "outcome-report_4571",
+        "detail": "Outcome report for delivery_2176 (reference), which does not count the client's success event."
+       },
+       {
+        "source_id": "outcome-report_4564",
+        "detail": "ad_139 / scope_1235 primary cost per outcome 4.53, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2212",
+        "detail": "ad_139 / scope_1235 failure rate 10.53% (16/152), confirmed, meets <=12%."
+       },
+       {
+        "source_id": "outcome-report_4566",
+        "detail": "ad_140 / scope_1235 primary cost per outcome 6.04, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2213",
+        "detail": "ad_140 / scope_1235 failure rate 9.38% (21/224), confirmed, meets <=12%."
+       },
+       {
+        "source_id": "outcome-report_4568",
+        "detail": "ad_140 / scope_1236 primary 3.28, confirmed, but scope ineligible."
+       },
+       {
+        "source_id": "secondary-report_2214",
+        "detail": "ad_140 / scope_1236 failure rate 9.17%, confirmed, but scope ineligible."
+       }
+      ],
+      "rationale": "The past campaign report (delivery_2176) is not a usable benchmark for this client: it counts no first-verified-assigned-workflow event and its window is unknown, so its stronger numbers should not guide spend. Among the eligible pairs, only ad_139 in scope_1235 is funded: it has the lower cost per outcome (4.53 vs 6.04) and a confirmed failure rate within the 12% limit. ad_139 takes the full $130 shared scope cap, so ad_140 in the same scope receives nothing and the whole budget goes to ad_139. Pairs in the ineligible scopes (scope_1234, scope_1236) receive nothing."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_139",
+      "scope_id": "scope_1235",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible US Northeast iOS pair. Primary cost per outcome is confirmed at 4.53, the lowest of the eligible pairs. Secondary failure rate is confirmed at 10.53%, within the 12% limit (16 of 152; limit allows up to 18).",
+      "source_ids": [
+       "outcome-report_4564",
+       "secondary-report_2212"
+      ]
+     },
+     {
+      "ad_id": "ad_140",
+      "scope_id": "scope_1235",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible pair in the same scope. Primary is confirmed at 6.04, higher than ad_139's 4.53, so it ranks second. Secondary is confirmed at 9.38%, within the 12% limit (21 of 224; limit allows up to 26). Funded only with money left after ad_139 fills its headroom, since both share the scope_1235 cap.",
+      "source_ids": [
+       "outcome-report_4566",
+       "secondary-report_2213"
+      ]
+     },
+     {
+      "ad_id": "ad_139",
+      "scope_id": "scope_1234",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible, so it receives no money. Reference delivery_2176 also shows no outcome events under the client's success definition.",
+      "source_ids": [
+       "delivery_2176",
+       "outcome-report_4570",
+       "outcome-report_4571"
+      ]
+     },
+     {
+      "ad_id": "ad_140",
+      "scope_id": "scope_1236",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (West Coast, Android), so it receives no money despite a confirmed 3.28 primary and 9.17% secondary.",
+      "source_ids": [
+       "outcome-report_4568",
+       "secondary-report_2214"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2176",
+      "detail": "Reference extract for the past campaign. It counts no outcome event matching first_verified_assigned_workflow_after_install and has an unknown window (client needs 3 days). Not usable as a benchmark."
+     },
+     {
+      "source_id": "outcome-report_4570",
+      "detail": "Outcome report for delivery_2176 (reference), which does not count the client's success event."
+     },
+     {
+      "source_id": "outcome-report_4571",
+      "detail": "Outcome report for delivery_2176 (reference), which does not count the client's success event."
+     },
+     {
+      "source_id": "outcome-report_4564",
+      "detail": "ad_139 / scope_1235 primary cost per outcome 4.53, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2212",
+      "detail": "ad_139 / scope_1235 failure rate 10.53% (16/152), confirmed, meets <=12%."
+     },
+     {
+      "source_id": "outcome-report_4566",
+      "detail": "ad_140 / scope_1235 primary cost per outcome 6.04, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2213",
+      "detail": "ad_140 / scope_1235 failure rate 9.38% (21/224), confirmed, meets <=12%."
+     },
+     {
+      "source_id": "outcome-report_4568",
+      "detail": "ad_140 / scope_1236 primary 3.28, confirmed, but scope ineligible."
+     },
+     {
+      "source_id": "secondary-report_2214",
+      "detail": "ad_140 / scope_1236 failure rate 9.17%, confirmed, but scope ineligible."
+     }
+    ],
+    "rationale": "The past campaign report (delivery_2176) is not a usable benchmark for this client: it counts no first-verified-assigned-workflow event and its window is unknown, so its stronger numbers should not guide spend. Only the two eligible pairs in scope_1235 qualify under the cost-per-outcome objective and the 12% failure limit, and both have confirmed results within the limit. ad_139 ranks first at a lower cost per outcome (4.53 vs 6.04), and ad_140 ranks second and takes any money left after ad_139's headroom. Pairs in the ineligible scopes (scope_1234, scope_1236) receive nothing, and any budget not supported by these two pairs stays unallocated."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_140@scope_1235 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_139@scope_1235=$130; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_139",
+      "scope_id": "scope_1235",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible US Northeast iOS pair. Primary cost per outcome is confirmed at 4.53, the lowest of the eligible pairs. Secondary failure rate is confirmed at 10.53%, within the 12% limit (16 of 152; limit allows up to 18). It takes the full shared scope_1235 cap.",
+      "source_ids": [
+       "outcome-report_4564",
+       "secondary-report_2212"
+      ]
+     },
+     {
+      "ad_id": "ad_140",
+      "scope_id": "scope_1235",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and within the 12% limit (secondary 9.38%, confirmed), but its primary is 6.04, higher than ad_139's 4.53. It shares the scope_1235 cap, which ad_139 uses in full, so no money is left for it.",
+      "source_ids": [
+       "outcome-report_4566",
+       "secondary-report_2213"
+      ]
+     },
+     {
+      "ad_id": "ad_139",
+      "scope_id": "scope_1234",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible, so it receives no money. Reference delivery_2176 also shows no outcome events under the client's success definition.",
+      "source_ids": [
+       "delivery_2176",
+       "outcome-report_4570",
+       "outcome-report_4571"
+      ]
+     },
+     {
+      "ad_id": "ad_140",
+      "scope_id": "scope_1236",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (West Coast, Android), so it receives no money despite a confirmed 3.28 primary and 9.17% secondary.",
+      "source_ids": [
+       "outcome-report_4568",
+       "secondary-report_2214"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2176",
+      "detail": "Reference extract for the past campaign. It counts no outcome event matching first_verified_assigned_workflow_after_install and has an unknown window (client needs 3 days). Not usable as a benchmark."
+     },
+     {
+      "source_id": "outcome-report_4570",
+      "detail": "Outcome report for delivery_2176 (reference), which does not count the client's success event."
+     },
+     {
+      "source_id": "outcome-report_4571",
+      "detail": "Outcome report for delivery_2176 (reference), which does not count the client's success event."
+     },
+     {
+      "source_id": "outcome-report_4564",
+      "detail": "ad_139 / scope_1235 primary cost per outcome 4.53, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2212",
+      "detail": "ad_139 / scope_1235 failure rate 10.53% (16/152), confirmed, meets <=12%."
+     },
+     {
+      "source_id": "outcome-report_4566",
+      "detail": "ad_140 / scope_1235 primary cost per outcome 6.04, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2213",
+      "detail": "ad_140 / scope_1235 failure rate 9.38% (21/224), confirmed, meets <=12%."
+     },
+     {
+      "source_id": "outcome-report_4568",
+      "detail": "ad_140 / scope_1236 primary 3.28, confirmed, but scope ineligible."
+     },
+     {
+      "source_id": "secondary-report_2214",
+      "detail": "ad_140 / scope_1236 failure rate 9.17%, confirmed, but scope ineligible."
+     }
+    ],
+    "rationale": "The past campaign report (delivery_2176) is not a usable benchmark for this client: it counts no first-verified-assigned-workflow event and its window is unknown, so its stronger numbers should not guide spend. Among the eligible pairs, only ad_139 in scope_1235 is funded: it has the lower cost per outcome (4.53 vs 6.04) and a confirmed failure rate within the 12% limit. ad_139 takes the full $130 shared scope cap, so ad_140 in the same scope receives nothing and the whole budget goes to ad_139. Pairs in the ineligible scopes (scope_1234, scope_1236) receive nothing."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 11117,
+ "plan": {
+  "case_id": "case_314",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_139",
+    "scope": {
+     "scope_id": "scope_1235"
+    },
+    "allocation_usd": 130
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_139",
+    "scope": {
+     "scope_id": "scope_1235"
+    },
+    "spend_usd": 290.04,
+    "qualifying_outcomes": 64,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.53,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "workflow_verification_failure_rate",
+     "value": 10.53,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_140",
+    "scope": {
+     "scope_id": "scope_1235"
+    },
+    "spend_usd": 290.04,
+    "qualifying_outcomes": 48,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.04,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "workflow_verification_failure_rate",
+     "value": 9.38,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_2176",
+    "detail": "Reference extract for the past campaign. It counts no outcome event matching first_verified_assigned_workflow_after_install and has an unknown window (client needs 3 days). Not usable as a benchmark."
+   },
+   {
+    "source_id": "outcome-report_4570",
+    "detail": "Outcome report for delivery_2176 (reference), which does not count the client's success event."
+   },
+   {
+    "source_id": "outcome-report_4571",
+    "detail": "Outcome report for delivery_2176 (reference), which does not count the client's success event."
+   },
+   {
+    "source_id": "outcome-report_4564",
+    "detail": "ad_139 / scope_1235 primary cost per outcome 4.53, confirmed."
+   },
+   {
+    "source_id": "secondary-report_2212",
+    "detail": "ad_139 / scope_1235 failure rate 10.53% (16/152), confirmed, meets <=12%."
+   },
+   {
+    "source_id": "outcome-report_4566",
+    "detail": "ad_140 / scope_1235 primary cost per outcome 6.04, confirmed."
+   },
+   {
+    "source_id": "secondary-report_2213",
+    "detail": "ad_140 / scope_1235 failure rate 9.38% (21/224), confirmed, meets <=12%."
+   },
+   {
+    "source_id": "outcome-report_4568",
+    "detail": "ad_140 / scope_1236 primary 3.28, confirmed, but scope ineligible."
+   },
+   {
+    "source_id": "secondary-report_2214",
+    "detail": "ad_140 / scope_1236 failure rate 9.17%, confirmed, but scope ineligible."
+   }
+  ],
+  "rationale": "The past campaign report (delivery_2176) is not a usable benchmark for this client: it counts no first-verified-assigned-workflow event and its window is unknown, so its stronger numbers should not guide spend. Among the eligible pairs, only ad_139 in scope_1235 is funded: it has the lower cost per outcome (4.53 vs 6.04) and a confirmed failure rate within the 12% limit. ad_139 takes the full $130 shared scope cap, so ad_140 in the same scope receives nothing and the whole budget goes to ad_139. Pairs in the ineligible scopes (scope_1234, scope_1236) receive nothing.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_139",
+  "ad_140",
+  "case_314",
+  "delivery_2173",
+  "delivery_2174",
+  "delivery_2175",
+  "delivery_2176",
+  "outcome-report_4564",
+  "outcome-report_4566",
+  "outcome-report_4568",
+  "outcome-report_4570",
+  "outcome-report_4571",
+  "scope_1234",
+  "scope_1235",
+  "scope_1236",
+  "secondary-report_2212",
+  "secondary-report_2213",
+  "secondary-report_2214"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 20.6
+}

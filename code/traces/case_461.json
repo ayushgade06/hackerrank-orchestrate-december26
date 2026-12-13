@@ -1,0 +1,668 @@
+{
+ "case_id": "case_461",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Pick which creative earns the next $130 under the seven-day uninstall rate cap",
+    "quote": {
+     "source_id": "question",
+     "text": "Which creative earns the next $130 when the client is optimizing for fulfilled first app orders and caps the seven-day uninstall rate at 10%?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_461",
+   "campaign_id": "campaign_21",
+   "question": "Which creative earns the next $130 when the client is optimizing for fulfilled first app orders and caps the seven-day uninstall rate at 10%? Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+   "as_of": "2026-10-18",
+   "decision_deadline": "2026-10-22",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_first_app_order_from_new_install",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_461",
+  "question": "Which creative earns the next $130 when the client is optimizing for fulfilled first app orders and caps the seven-day uninstall rate at 10%? Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+  "request": {
+   "campaign_id": "campaign_21",
+   "as_of": "2026-10-18",
+   "decision_deadline": "2026-10-22",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_first_app_order_from_new_install",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Pick which creative earns the next $130 under the seven-day uninstall rate cap"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_97",
+    "scope_id": "scope_560",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Colorado",
+     "audience": "Mobile shoppers checking early access in the PUMA app",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1166"
+    ],
+    "spend_usd": 775.4,
+    "qualifying_outcomes": 210,
+    "primary": {
+     "value": 3.69,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2437"
+     ]
+    },
+    "secondary": {
+     "value_pct": 10.0,
+     "numerator": 67,
+     "denominator": 670,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1235"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 67,
+      "current_numerator": 67,
+      "steps": "floor(10% x 670) = floor(67.00) = 67"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 130.0,
+     "binding": "budget",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_98",
+    "scope_id": "scope_560",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Colorado",
+     "audience": "Mobile shoppers checking early access in the PUMA app",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1167"
+    ],
+    "spend_usd": 775.4,
+    "qualifying_outcomes": 160,
+    "primary": {
+     "value": 4.85,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2439"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.0,
+     "numerator": 40,
+     "denominator": 500,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1236"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 50,
+      "current_numerator": 40,
+      "steps": "floor(10% x 500) = floor(50.00) = 50"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 130.0,
+     "binding": "budget",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_97",
+    "scope_id": "scope_561",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "Mobile shoppers checking early access in the PUMA app",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1168"
+    ],
+    "spend_usd": 969.2,
+    "qualifying_outcomes": 270,
+    "primary": {
+     "value": 3.59,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2441"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.0,
+     "numerator": 72,
+     "denominator": 800,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1237"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 80,
+      "current_numerator": 72,
+      "steps": "floor(10% x 800) = floor(80.00) = 80"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8065,
+   "output_tokens": 1747,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_97",
+        "scope_id": "scope_560",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per fulfilled first app order among fundable pairs (primary confirmed); seven-day uninstall rate confirmed at 10.0%, meeting the <=10% limit with no headroom (67 of max 67).",
+        "source_ids": [
+         "outcome-report_2437",
+         "secondary-report_1235",
+         "delivery_1166"
+        ]
+       },
+       {
+        "ad_id": "ad_98",
+        "scope_id": "scope_560",
+        "fund": true,
+        "priority": 2,
+        "reason": "Fundable (primary confirmed, uninstall rate 8.0% within the 10% limit) but higher cost per outcome than ad_97, so it ranks second and only receives budget if ad_97 cannot absorb the $130.",
+        "source_ids": [
+         "outcome-report_2439",
+         "secondary-report_1236",
+         "delivery_1167"
+        ]
+       },
+       {
+        "ad_id": "ad_97",
+        "scope_id": "scope_561",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Texas, Android); it receives no money regardless of results.",
+        "source_ids": [
+         "delivery_1168",
+         "secondary-report_1237"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2437",
+        "detail": "ad_97 in scope_560: 210 qualifying outcomes on $775.4 spend, cost per outcome 3.69, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1235",
+        "detail": "ad_97 in scope_560: seven-day uninstall 67 of 670 = 10.0%, confirmed, meets the <=10% limit; limit boundary is exactly 67."
+       },
+       {
+        "source_id": "outcome-report_2439",
+        "detail": "ad_98 in scope_560: 160 qualifying outcomes on $775.4 spend, cost per outcome 4.85, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1236",
+        "detail": "ad_98 in scope_560: seven-day uninstall 40 of 500 = 8.0%, confirmed, meets the limit with room (max 50)."
+       },
+       {
+        "source_id": "delivery_1168",
+        "detail": "ad_97 in scope_561 (Texas, Android) is ineligible and is not funded."
+       }
+      ],
+      "rationale": "The objective is lowest cost per fulfilled first app order, and both eligible pairs in scope_560 pass the seven-day uninstall limit on confirmed data. ad_97 in scope_560 has the lower cost per outcome (3.69 against 4.85), so it takes the full $130 as priority 1. However, its uninstall rate sits exactly at the 10% cap, so any further uninstalls would breach it; ad_98 (8.0%) is the safer fallback and is ranked second. The ineligible Texas scope gets nothing."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9962,
+   "output_tokens": 1099,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_97",
+        "scope_id": "scope_560",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per fulfilled first app order among fundable pairs (primary confirmed); seven-day uninstall rate confirmed at 10.0%, meeting the <=10% limit with no headroom (67 of max 67).",
+        "source_ids": [
+         "outcome-report_2437",
+         "secondary-report_1235",
+         "delivery_1166"
+        ]
+       },
+       {
+        "ad_id": "ad_98",
+        "scope_id": "scope_560",
+        "fund": false,
+        "priority": 2,
+        "reason": "Fundable on evidence (primary confirmed, uninstall rate 8.0% within the 10% limit) but ranks behind ad_97 on cost per outcome and the $130 is fully used by ad_97, so it receives $0 this round.",
+        "source_ids": [
+         "outcome-report_2439",
+         "secondary-report_1236",
+         "delivery_1167"
+        ]
+       },
+       {
+        "ad_id": "ad_97",
+        "scope_id": "scope_561",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Texas, Android); it receives no money regardless of results.",
+        "source_ids": [
+         "delivery_1168",
+         "secondary-report_1237"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2437",
+        "detail": "ad_97 in scope_560: 210 qualifying outcomes on $775.4 spend, cost per outcome 3.69, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1235",
+        "detail": "ad_97 in scope_560: seven-day uninstall 67 of 670 = 10.0%, confirmed, meets the <=10% limit; limit boundary is exactly 67."
+       },
+       {
+        "source_id": "outcome-report_2439",
+        "detail": "ad_98 in scope_560: 160 qualifying outcomes on $775.4 spend, cost per outcome 4.85, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1236",
+        "detail": "ad_98 in scope_560: seven-day uninstall 40 of 500 = 8.0%, confirmed, meets the limit with room (max 50)."
+       },
+       {
+        "source_id": "delivery_1168",
+        "detail": "ad_97 in scope_561 (Texas, Android) is ineligible and is not funded."
+       }
+      ],
+      "rationale": "The objective is lowest cost per fulfilled first app order, and both eligible pairs in scope_560 pass the seven-day uninstall limit on confirmed data. ad_97 in scope_560 has the lower cost per outcome (3.69 against 4.85), so it takes the full $130 as the only funded pair. Its uninstall rate sits exactly at the 10% cap, so any further uninstalls would breach it; ad_98 (8.0%) is the safer fallback and is not funded this round because the budget is consumed. The ineligible Texas scope gets nothing."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_97",
+      "scope_id": "scope_560",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per fulfilled first app order among fundable pairs (primary confirmed); seven-day uninstall rate confirmed at 10.0%, meeting the <=10% limit with no headroom (67 of max 67).",
+      "source_ids": [
+       "outcome-report_2437",
+       "secondary-report_1235",
+       "delivery_1166"
+      ]
+     },
+     {
+      "ad_id": "ad_98",
+      "scope_id": "scope_560",
+      "fund": true,
+      "priority": 2,
+      "reason": "Fundable (primary confirmed, uninstall rate 8.0% within the 10% limit) but higher cost per outcome than ad_97, so it ranks second and only receives budget if ad_97 cannot absorb the $130.",
+      "source_ids": [
+       "outcome-report_2439",
+       "secondary-report_1236",
+       "delivery_1167"
+      ]
+     },
+     {
+      "ad_id": "ad_97",
+      "scope_id": "scope_561",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Texas, Android); it receives no money regardless of results.",
+      "source_ids": [
+       "delivery_1168",
+       "secondary-report_1237"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2437",
+      "detail": "ad_97 in scope_560: 210 qualifying outcomes on $775.4 spend, cost per outcome 3.69, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1235",
+      "detail": "ad_97 in scope_560: seven-day uninstall 67 of 670 = 10.0%, confirmed, meets the <=10% limit; limit boundary is exactly 67."
+     },
+     {
+      "source_id": "outcome-report_2439",
+      "detail": "ad_98 in scope_560: 160 qualifying outcomes on $775.4 spend, cost per outcome 4.85, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1236",
+      "detail": "ad_98 in scope_560: seven-day uninstall 40 of 500 = 8.0%, confirmed, meets the limit with room (max 50)."
+     },
+     {
+      "source_id": "delivery_1168",
+      "detail": "ad_97 in scope_561 (Texas, Android) is ineligible and is not funded."
+     }
+    ],
+    "rationale": "The objective is lowest cost per fulfilled first app order, and both eligible pairs in scope_560 pass the seven-day uninstall limit on confirmed data. ad_97 in scope_560 has the lower cost per outcome (3.69 against 4.85), so it takes the full $130 as priority 1. However, its uninstall rate sits exactly at the 10% cap, so any further uninstalls would breach it; ad_98 (8.0%) is the safer fallback and is ranked second. The ineligible Texas scope gets nothing."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_98@scope_560 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_97@scope_560=$130; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_97",
+      "scope_id": "scope_560",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per fulfilled first app order among fundable pairs (primary confirmed); seven-day uninstall rate confirmed at 10.0%, meeting the <=10% limit with no headroom (67 of max 67).",
+      "source_ids": [
+       "outcome-report_2437",
+       "secondary-report_1235",
+       "delivery_1166"
+      ]
+     },
+     {
+      "ad_id": "ad_98",
+      "scope_id": "scope_560",
+      "fund": false,
+      "priority": 2,
+      "reason": "Fundable on evidence (primary confirmed, uninstall rate 8.0% within the 10% limit) but ranks behind ad_97 on cost per outcome and the $130 is fully used by ad_97, so it receives $0 this round.",
+      "source_ids": [
+       "outcome-report_2439",
+       "secondary-report_1236",
+       "delivery_1167"
+      ]
+     },
+     {
+      "ad_id": "ad_97",
+      "scope_id": "scope_561",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Texas, Android); it receives no money regardless of results.",
+      "source_ids": [
+       "delivery_1168",
+       "secondary-report_1237"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2437",
+      "detail": "ad_97 in scope_560: 210 qualifying outcomes on $775.4 spend, cost per outcome 3.69, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1235",
+      "detail": "ad_97 in scope_560: seven-day uninstall 67 of 670 = 10.0%, confirmed, meets the <=10% limit; limit boundary is exactly 67."
+     },
+     {
+      "source_id": "outcome-report_2439",
+      "detail": "ad_98 in scope_560: 160 qualifying outcomes on $775.4 spend, cost per outcome 4.85, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1236",
+      "detail": "ad_98 in scope_560: seven-day uninstall 40 of 500 = 8.0%, confirmed, meets the limit with room (max 50)."
+     },
+     {
+      "source_id": "delivery_1168",
+      "detail": "ad_97 in scope_561 (Texas, Android) is ineligible and is not funded."
+     }
+    ],
+    "rationale": "The objective is lowest cost per fulfilled first app order, and both eligible pairs in scope_560 pass the seven-day uninstall limit on confirmed data. ad_97 in scope_560 has the lower cost per outcome (3.69 against 4.85), so it takes the full $130 as the only funded pair. Its uninstall rate sits exactly at the 10% cap, so any further uninstalls would breach it; ad_98 (8.0%) is the safer fallback and is not funded this round because the budget is consumed. The ineligible Texas scope gets nothing."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9962,
+ "plan": {
+  "case_id": "case_461",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_97",
+    "scope": {
+     "scope_id": "scope_560"
+    },
+    "allocation_usd": 130
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_97",
+    "scope": {
+     "scope_id": "scope_560"
+    },
+    "spend_usd": 775.4,
+    "qualifying_outcomes": 210,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.69,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 10.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_560"
+    },
+    "spend_usd": 775.4,
+    "qualifying_outcomes": 160,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.85,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 8.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2437",
+    "detail": "ad_97 in scope_560: 210 qualifying outcomes on $775.4 spend, cost per outcome 3.69, confirmed."
+   },
+   {
+    "source_id": "secondary-report_1235",
+    "detail": "ad_97 in scope_560: seven-day uninstall 67 of 670 = 10.0%, confirmed, meets the <=10% limit; limit boundary is exactly 67."
+   },
+   {
+    "source_id": "outcome-report_2439",
+    "detail": "ad_98 in scope_560: 160 qualifying outcomes on $775.4 spend, cost per outcome 4.85, confirmed."
+   },
+   {
+    "source_id": "secondary-report_1236",
+    "detail": "ad_98 in scope_560: seven-day uninstall 40 of 500 = 8.0%, confirmed, meets the limit with room (max 50)."
+   },
+   {
+    "source_id": "delivery_1168",
+    "detail": "ad_97 in scope_561 (Texas, Android) is ineligible and is not funded."
+   }
+  ],
+  "rationale": "The objective is lowest cost per fulfilled first app order, and both eligible pairs in scope_560 pass the seven-day uninstall limit on confirmed data. ad_97 in scope_560 has the lower cost per outcome (3.69 against 4.85), so it takes the full $130 as the only funded pair. Its uninstall rate sits exactly at the 10% cap, so any further uninstalls would breach it; ad_98 (8.0%) is the safer fallback and is not funded this round because the budget is consumed. The ineligible Texas scope gets nothing.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_97",
+  "ad_98",
+  "case_461",
+  "delivery_1166",
+  "delivery_1167",
+  "delivery_1168",
+  "outcome-report_2437",
+  "outcome-report_2439",
+  "outcome-report_2441",
+  "scope_560",
+  "scope_561",
+  "secondary-report_1235",
+  "secondary-report_1236",
+  "secondary-report_1237"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 12.7
+}

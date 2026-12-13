@@ -1,0 +1,790 @@
+{
+ "case_id": "case_534",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "benchmark_check",
+    "detail": "Say whether the past campaign report is a usable benchmark for this client",
+    "quote": {
+     "source_id": "question",
+     "text": "Does it give us a usable benchmark for this client"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Allocate spend for verified first sandbox campaigns published",
+    "quote": {
+     "source_id": "question",
+     "text": "where should we spend for verified first sandbox campaigns published?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [
+   "delivery_2308"
+  ],
+  "qualifying_outcome_text": "Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_534",
+   "campaign_id": "campaign_28",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for verified first sandbox campaigns published? Use delivery_2308 as the reference extract for this review. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+   "as_of": "2026-08-29",
+   "decision_deadline": "2026-09-01",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_sandbox_publish_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_534",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for verified first sandbox campaigns published? Use delivery_2308 as the reference extract for this review. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+  "request": {
+   "campaign_id": "campaign_28",
+   "as_of": "2026-08-29",
+   "decision_deadline": "2026-09-01",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_sandbox_publish_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "benchmark_check",
+     "detail": "Say whether the past campaign report is a usable benchmark for this client"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Allocate spend for verified first sandbox campaigns published"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [
+    "delivery_2308"
+   ],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [
+   {
+    "delivery_id": "delivery_2308",
+    "ad_id": "ad_131",
+    "scope_id": "scope_1330",
+    "usable": false,
+    "reasons": [
+     "counts no outcome event, not the client's verified_first_sandbox_campaign_published",
+     "window unknown days vs the client's [3]"
+    ],
+    "outcome_report_ids": [
+     "outcome-report_4848",
+     "outcome-report_4849"
+    ]
+   }
+  ],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_1330",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "New advertiser teams preparing a first sandbox campaign",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2308"
+    ],
+    "spend_usd": 641.2,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": []
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": null,
+     "status": "unavailable",
+     "meets_limit": null,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "primary_unavailable",
+     "secondary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_1331",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "New advertiser teams preparing a first sandbox campaign",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2305"
+    ],
+    "spend_usd": 678.9,
+    "qualifying_outcomes": 90,
+    "primary": {
+     "value": 7.54,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4842"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.33,
+     "numerator": 20,
+     "denominator": 240,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2323"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 24,
+      "current_numerator": 20,
+      "steps": "floor(10% x 240) = floor(24.00) = 24"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_132",
+    "scope_id": "scope_1331",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "New advertiser teams preparing a first sandbox campaign",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2306"
+    ],
+    "spend_usd": 678.9,
+    "qualifying_outcomes": 70,
+    "primary": {
+     "value": 9.7,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4844"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.69,
+     "numerator": 20,
+     "denominator": 260,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2324"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 26,
+      "current_numerator": 20,
+      "steps": "floor(10% x 260) = floor(26.00) = 26"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_132",
+    "scope_id": "scope_1332",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "New advertiser teams preparing a first sandbox campaign",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2307"
+    ],
+    "spend_usd": 799.6,
+    "qualifying_outcomes": 140,
+    "primary": {
+     "value": 5.71,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4846"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.0,
+     "numerator": 38,
+     "denominator": 475,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2325"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 47,
+      "current_numerator": 38,
+      "steps": "floor(10% x 475) = floor(47.50) = 47"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8671,
+   "output_tokens": 1837,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_1331",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; lowest confirmed cost per verified first sandbox campaign published (7.54) and secondary publish-failure rate 8.33% meets the <=10% limit (confirmed).",
+        "source_ids": [
+         "outcome-report_4842",
+         "secondary-report_2323",
+         "delivery_2305"
+        ]
+       },
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_1331",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible scope; confirmed cost per outcome 9.7 is higher than ad_131 and secondary 7.69% meets the limit. Funded only after ad_131 up to the shared 120 USD budget, so it likely receives no spend.",
+        "source_ids": [
+         "outcome-report_4844",
+         "secondary-report_2324",
+         "delivery_2306"
+        ]
+       },
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_1330",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible; no funding regardless of results.",
+        "source_ids": [
+         "delivery_2308"
+        ]
+       },
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_1332",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (New York); no funding regardless of its confirmed results.",
+        "source_ids": [
+         "delivery_2307"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2308",
+        "detail": "Reference extract for the past campaign report (ad_131, scope_1330). It is not a usable benchmark: it counts no outcome event matching verified_first_sandbox_campaign_published and its window is unknown versus the client's 3 days."
+       },
+       {
+        "source_id": "outcome-report_4842",
+        "detail": "ad_131 scope_1331 primary cost per outcome 7.54, confirmed, 90 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_2323",
+        "detail": "ad_131 scope_1331 publish-failure rate 8.33% (20/240), confirmed, meets <=10%; limit boundary 24 failures."
+       },
+       {
+        "source_id": "outcome-report_4844",
+        "detail": "ad_132 scope_1331 primary cost per outcome 9.7, confirmed, 70 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_2324",
+        "detail": "ad_132 scope_1331 publish-failure rate 7.69% (20/260), confirmed, meets <=10%; limit boundary 26 failures."
+       }
+      ],
+      "rationale": "The past campaign report (delivery_2308) is not a usable benchmark for this client: it counts no verified_first_sandbox_campaign_published event and its window is unknown against the client's 3-day window, so it is excluded. Only the two eligible Texas pairs (scope_1331) qualify; both have confirmed cost per outcome and publish-failure rates within the 10% limit. ad_131 has the lower cost per outcome (7.54 vs 9.7), so it is ranked first and takes up to the full 120 USD budget through its scope cap; ad_132 is ranked second and would receive spend only if budget remains, which the shared budget likely prevents. The New York and the ineligible Texas scope pair receive nothing."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10658,
+   "output_tokens": 1201,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_1331",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; lowest confirmed cost per verified first sandbox campaign published (7.54) and secondary publish-failure rate 8.33% meets the <=10% limit (confirmed).",
+        "source_ids": [
+         "outcome-report_4842",
+         "secondary-report_2323",
+         "delivery_2305"
+        ]
+       },
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_1331",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and meets the secondary limit (7.69%, confirmed), but its confirmed cost per outcome (9.7) is higher than ad_131 and the shared 120 USD budget is used up by ad_131, so it receives no spend.",
+        "source_ids": [
+         "outcome-report_4844",
+         "secondary-report_2324",
+         "delivery_2306"
+        ]
+       },
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_1330",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible; no funding regardless of results.",
+        "source_ids": [
+         "delivery_2308"
+        ]
+       },
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_1332",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (New York); no funding regardless of its confirmed results.",
+        "source_ids": [
+         "delivery_2307"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2308",
+        "detail": "Reference extract for the past campaign report (ad_131, scope_1330). It is not a usable benchmark: it counts no verified_first_sandbox_campaign_published event and its window is unknown versus the client's 3-day window."
+       },
+       {
+        "source_id": "outcome-report_4842",
+        "detail": "ad_131 scope_1331 primary cost per outcome 7.54, confirmed, 90 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_2323",
+        "detail": "ad_131 scope_1331 publish-failure rate 8.33% (20/240), confirmed, meets <=10%; limit boundary 24 failures."
+       },
+       {
+        "source_id": "outcome-report_4844",
+        "detail": "ad_132 scope_1331 primary cost per outcome 9.7, confirmed, 70 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_2324",
+        "detail": "ad_132 scope_1331 publish-failure rate 7.69% (20/260), confirmed, meets <=10%; limit boundary 26 failures."
+       }
+      ],
+      "rationale": "The past campaign report (delivery_2308) is not a usable benchmark for this client: it counts no verified_first_sandbox_campaign_published event and its window is unknown against the client's 3-day window, so it is excluded. Only the two eligible Texas pairs (scope_1331) qualify, and both have confirmed publish-failure rates within the 10% limit. ad_131 has the lower cost per outcome (7.54 vs 9.7), so it receives the full 120 USD budget, capped by its scope limit. ad_132 receives nothing because the budget is used up, and the New York and ineligible Texas pairs are excluded."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_1331",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; lowest confirmed cost per verified first sandbox campaign published (7.54) and secondary publish-failure rate 8.33% meets the <=10% limit (confirmed).",
+      "source_ids": [
+       "outcome-report_4842",
+       "secondary-report_2323",
+       "delivery_2305"
+      ]
+     },
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_1331",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible scope; confirmed cost per outcome 9.7 is higher than ad_131 and secondary 7.69% meets the limit. Funded only after ad_131 up to the shared 120 USD budget, so it likely receives no spend.",
+      "source_ids": [
+       "outcome-report_4844",
+       "secondary-report_2324",
+       "delivery_2306"
+      ]
+     },
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_1330",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible; no funding regardless of results.",
+      "source_ids": [
+       "delivery_2308"
+      ]
+     },
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_1332",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (New York); no funding regardless of its confirmed results.",
+      "source_ids": [
+       "delivery_2307"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2308",
+      "detail": "Reference extract for the past campaign report (ad_131, scope_1330). It is not a usable benchmark: it counts no outcome event matching verified_first_sandbox_campaign_published and its window is unknown versus the client's 3 days."
+     },
+     {
+      "source_id": "outcome-report_4842",
+      "detail": "ad_131 scope_1331 primary cost per outcome 7.54, confirmed, 90 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_2323",
+      "detail": "ad_131 scope_1331 publish-failure rate 8.33% (20/240), confirmed, meets <=10%; limit boundary 24 failures."
+     },
+     {
+      "source_id": "outcome-report_4844",
+      "detail": "ad_132 scope_1331 primary cost per outcome 9.7, confirmed, 70 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_2324",
+      "detail": "ad_132 scope_1331 publish-failure rate 7.69% (20/260), confirmed, meets <=10%; limit boundary 26 failures."
+     }
+    ],
+    "rationale": "The past campaign report (delivery_2308) is not a usable benchmark for this client: it counts no verified_first_sandbox_campaign_published event and its window is unknown against the client's 3-day window, so it is excluded. Only the two eligible Texas pairs (scope_1331) qualify; both have confirmed cost per outcome and publish-failure rates within the 10% limit. ad_131 has the lower cost per outcome (7.54 vs 9.7), so it is ranked first and takes up to the full 120 USD budget through its scope cap; ad_132 is ranked second and would receive spend only if budget remains, which the shared budget likely prevents. The New York and the ineligible Texas scope pair receive nothing."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_132@scope_1331 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_131@scope_1331=$120; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_1331",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; lowest confirmed cost per verified first sandbox campaign published (7.54) and secondary publish-failure rate 8.33% meets the <=10% limit (confirmed).",
+      "source_ids": [
+       "outcome-report_4842",
+       "secondary-report_2323",
+       "delivery_2305"
+      ]
+     },
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_1331",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and meets the secondary limit (7.69%, confirmed), but its confirmed cost per outcome (9.7) is higher than ad_131 and the shared 120 USD budget is used up by ad_131, so it receives no spend.",
+      "source_ids": [
+       "outcome-report_4844",
+       "secondary-report_2324",
+       "delivery_2306"
+      ]
+     },
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_1330",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible; no funding regardless of results.",
+      "source_ids": [
+       "delivery_2308"
+      ]
+     },
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_1332",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (New York); no funding regardless of its confirmed results.",
+      "source_ids": [
+       "delivery_2307"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2308",
+      "detail": "Reference extract for the past campaign report (ad_131, scope_1330). It is not a usable benchmark: it counts no verified_first_sandbox_campaign_published event and its window is unknown versus the client's 3-day window."
+     },
+     {
+      "source_id": "outcome-report_4842",
+      "detail": "ad_131 scope_1331 primary cost per outcome 7.54, confirmed, 90 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_2323",
+      "detail": "ad_131 scope_1331 publish-failure rate 8.33% (20/240), confirmed, meets <=10%; limit boundary 24 failures."
+     },
+     {
+      "source_id": "outcome-report_4844",
+      "detail": "ad_132 scope_1331 primary cost per outcome 9.7, confirmed, 70 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_2324",
+      "detail": "ad_132 scope_1331 publish-failure rate 7.69% (20/260), confirmed, meets <=10%; limit boundary 26 failures."
+     }
+    ],
+    "rationale": "The past campaign report (delivery_2308) is not a usable benchmark for this client: it counts no verified_first_sandbox_campaign_published event and its window is unknown against the client's 3-day window, so it is excluded. Only the two eligible Texas pairs (scope_1331) qualify, and both have confirmed publish-failure rates within the 10% limit. ad_131 has the lower cost per outcome (7.54 vs 9.7), so it receives the full 120 USD budget, capped by its scope limit. ad_132 receives nothing because the budget is used up, and the New York and ineligible Texas pairs are excluded."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10658,
+ "plan": {
+  "case_id": "case_534",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_1331"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_1331"
+    },
+    "spend_usd": 678.9,
+    "qualifying_outcomes": 90,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.54,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 8.33,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_132",
+    "scope": {
+     "scope_id": "scope_1331"
+    },
+    "spend_usd": 678.9,
+    "qualifying_outcomes": 70,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.7,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 7.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_2308",
+    "detail": "Reference extract for the past campaign report (ad_131, scope_1330). It is not a usable benchmark: it counts no verified_first_sandbox_campaign_published event and its window is unknown versus the client's 3-day window."
+   },
+   {
+    "source_id": "outcome-report_4842",
+    "detail": "ad_131 scope_1331 primary cost per outcome 7.54, confirmed, 90 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2323",
+    "detail": "ad_131 scope_1331 publish-failure rate 8.33% (20/240), confirmed, meets <=10%; limit boundary 24 failures."
+   },
+   {
+    "source_id": "outcome-report_4844",
+    "detail": "ad_132 scope_1331 primary cost per outcome 9.7, confirmed, 70 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2324",
+    "detail": "ad_132 scope_1331 publish-failure rate 7.69% (20/260), confirmed, meets <=10%; limit boundary 26 failures."
+   }
+  ],
+  "rationale": "The past campaign report (delivery_2308) is not a usable benchmark for this client: it counts no verified_first_sandbox_campaign_published event and its window is unknown against the client's 3-day window, so it is excluded. Only the two eligible Texas pairs (scope_1331) qualify, and both have confirmed publish-failure rates within the 10% limit. ad_131 has the lower cost per outcome (7.54 vs 9.7), so it receives the full 120 USD budget, capped by its scope limit. ad_132 receives nothing because the budget is used up, and the New York and ineligible Texas pairs are excluded.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_131",
+  "ad_132",
+  "case_534",
+  "delivery_2305",
+  "delivery_2306",
+  "delivery_2307",
+  "delivery_2308",
+  "outcome-report_4842",
+  "outcome-report_4844",
+  "outcome-report_4846",
+  "outcome-report_4848",
+  "outcome-report_4849",
+  "scope_1330",
+  "scope_1331",
+  "scope_1332",
+  "secondary-report_2323",
+  "secondary-report_2324",
+  "secondary-report_2325"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 17.4
+}

@@ -1,0 +1,668 @@
+{
+ "case_id": "case_562",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Pick which creative earns the next $130 for attended qualified demos",
+    "quote": {
+     "source_id": "question",
+     "text": "Which creative earns the next $130"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one attended Token Spend Management demo per qualifying company.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_562",
+   "campaign_id": "campaign_12",
+   "question": "Which creative earns the next $130 when the client is optimizing for attended qualified demos and caps the qualified demo no-show rate at 20%? Count one attended Token Spend Management demo per qualifying company.",
+   "as_of": "2026-01-17",
+   "decision_deadline": "2026-01-21",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "attended_qualified_token_spend_demo",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "qualified_demo_no_show_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 20.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_562",
+  "question": "Which creative earns the next $130 when the client is optimizing for attended qualified demos and caps the qualified demo no-show rate at 20%? Count one attended Token Spend Management demo per qualifying company.",
+  "request": {
+   "campaign_id": "campaign_12",
+   "as_of": "2026-01-17",
+   "decision_deadline": "2026-01-21",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "attended_qualified_token_spend_demo",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "qualified_demo_no_show_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 20.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Pick which creative earns the next $130 for attended qualified demos"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_54",
+    "scope_id": "scope_623",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Finance leads trying to trace AI charges to teams",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_1264"
+    ],
+    "spend_usd": 324.76,
+    "qualifying_outcomes": 76,
+    "primary": {
+     "value": 4.27,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2654"
+     ]
+    },
+    "secondary": {
+     "value_pct": 20.0,
+     "numerator": 78,
+     "denominator": 390,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1333"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 78,
+      "current_numerator": 78,
+      "steps": "floor(20% x 390) = floor(78.00) = 78"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 130.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_55",
+    "scope_id": "scope_623",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Finance leads trying to trace AI charges to teams",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_1265"
+    ],
+    "spend_usd": 324.76,
+    "qualifying_outcomes": 56,
+    "primary": {
+     "value": 5.8,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2656"
+     ]
+    },
+    "secondary": {
+     "value_pct": 18.0,
+     "numerator": 18,
+     "denominator": 100,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1334"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 20,
+      "current_numerator": 18,
+      "steps": "floor(20% x 100) = floor(20.00) = 20"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 130.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_54",
+    "scope_id": "scope_624",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "West Coast",
+     "audience": "Finance leads trying to trace AI charges to teams",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_1266"
+    ],
+    "spend_usd": 405.96,
+    "qualifying_outcomes": 100,
+    "primary": {
+     "value": 4.06,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2658"
+     ]
+    },
+    "secondary": {
+     "value_pct": 19.0,
+     "numerator": 19,
+     "denominator": 100,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1335"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 20,
+      "current_numerator": 19,
+      "steps": "floor(20% x 100) = floor(20.00) = 20"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8064,
+   "output_tokens": 1548,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_54",
+        "scope_id": "scope_623",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per attended qualified demo in the eligible scope (4.27 vs 5.80) and the secondary no-show rate is confirmed at 20% (78 of 390), which meets the <=20% limit. It sits exactly at the limit, so any further no-shows would breach it.",
+        "source_ids": [
+         "outcome-report_2654",
+         "secondary-report_1333",
+         "delivery_1264"
+        ]
+       },
+       {
+        "ad_id": "ad_55",
+        "scope_id": "scope_623",
+        "fund": true,
+        "priority": 2,
+        "reason": "Fundable (confirmed no-show rate 18%, within the 20% limit) but its cost per outcome is higher at 5.80, so it ranks behind ad_54. Its priority-2 slot receives no money once ad_54 uses the full $130 headroom.",
+        "source_ids": [
+         "outcome-report_2656",
+         "secondary-report_1334",
+         "delivery_1265"
+        ]
+       },
+       {
+        "ad_id": "ad_54",
+        "scope_id": "scope_624",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible, so it cannot receive any money whatever its results.",
+        "source_ids": [
+         "delivery_1266",
+         "secondary-report_1335"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2654",
+        "detail": "ad_54 in scope_623: 76 qualifying outcomes, cost per outcome 4.27, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1333",
+        "detail": "ad_54 in scope_623: no-show 78 of 390 (20.00%), confirmed, meets <=20% limit."
+       },
+       {
+        "source_id": "outcome-report_2656",
+        "detail": "ad_55 in scope_623: 56 qualifying outcomes, cost per outcome 5.80, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1334",
+        "detail": "ad_55 in scope_623: no-show 18 of 100 (18%), confirmed, meets limit."
+       },
+       {
+        "source_id": "delivery_1266",
+        "detail": "ad_54 in scope_624 is ineligible; no funding."
+       }
+      ],
+      "rationale": "The $130 goes to ad_54 in scope_623, which has the lowest confirmed cost per attended qualified demo (4.27) and a confirmed no-show rate of exactly 20%, within the limit. Its headroom covers the full $130, so ad_55 in the same scope (5.80 per outcome, 18% no-show, also within limit) is ranked second but receives nothing. ad_54 in scope_624 is ineligible and gets no money. The margin on ad_54's no-show rate is zero, so the next read should be watched closely."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9760,
+   "output_tokens": 1042,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_54",
+        "scope_id": "scope_623",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per attended qualified demo in the eligible scope (4.27 vs 5.80) and the secondary no-show rate is confirmed at 20% (78 of 390), which meets the <=20% limit. It sits exactly at the limit, so any further no-shows would breach it.",
+        "source_ids": [
+         "outcome-report_2654",
+         "secondary-report_1333",
+         "delivery_1264"
+        ]
+       },
+       {
+        "ad_id": "ad_55",
+        "scope_id": "scope_623",
+        "fund": false,
+        "priority": null,
+        "reason": "Fundable on the secondary limit (confirmed 18% no-show) but ranks behind ad_54 on cost per outcome (5.80 vs 4.27), and ad_54 uses the full $130 headroom, so nothing is left for it.",
+        "source_ids": [
+         "outcome-report_2656",
+         "secondary-report_1334",
+         "delivery_1265"
+        ]
+       },
+       {
+        "ad_id": "ad_54",
+        "scope_id": "scope_624",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible, so it cannot receive any money whatever its results.",
+        "source_ids": [
+         "delivery_1266",
+         "secondary-report_1335"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2654",
+        "detail": "ad_54 in scope_623: 76 qualifying outcomes, cost per outcome 4.27, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1333",
+        "detail": "ad_54 in scope_623: no-show 78 of 390 (20.00%), confirmed, meets <=20% limit."
+       },
+       {
+        "source_id": "outcome-report_2656",
+        "detail": "ad_55 in scope_623: 56 qualifying outcomes, cost per outcome 5.80, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1334",
+        "detail": "ad_55 in scope_623: no-show 18 of 100 (18%), confirmed, meets limit."
+       },
+       {
+        "source_id": "delivery_1266",
+        "detail": "ad_54 in scope_624 is ineligible; no funding."
+       }
+      ],
+      "rationale": "The full $130 goes to ad_54 in scope_623, which has the lowest confirmed cost per attended qualified demo (4.27) and a confirmed no-show rate of exactly 20%, within the limit. ad_55 in the same scope (5.80 per outcome, 18% no-show, also within limit) is not funded because the budget is used up by ad_54. ad_54 in scope_624 is ineligible and gets nothing. Because ad_54's no-show rate sits at the limit with no margin, the next read should be watched closely."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_54",
+      "scope_id": "scope_623",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per attended qualified demo in the eligible scope (4.27 vs 5.80) and the secondary no-show rate is confirmed at 20% (78 of 390), which meets the <=20% limit. It sits exactly at the limit, so any further no-shows would breach it.",
+      "source_ids": [
+       "outcome-report_2654",
+       "secondary-report_1333",
+       "delivery_1264"
+      ]
+     },
+     {
+      "ad_id": "ad_55",
+      "scope_id": "scope_623",
+      "fund": true,
+      "priority": 2,
+      "reason": "Fundable (confirmed no-show rate 18%, within the 20% limit) but its cost per outcome is higher at 5.80, so it ranks behind ad_54. Its priority-2 slot receives no money once ad_54 uses the full $130 headroom.",
+      "source_ids": [
+       "outcome-report_2656",
+       "secondary-report_1334",
+       "delivery_1265"
+      ]
+     },
+     {
+      "ad_id": "ad_54",
+      "scope_id": "scope_624",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible, so it cannot receive any money whatever its results.",
+      "source_ids": [
+       "delivery_1266",
+       "secondary-report_1335"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2654",
+      "detail": "ad_54 in scope_623: 76 qualifying outcomes, cost per outcome 4.27, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1333",
+      "detail": "ad_54 in scope_623: no-show 78 of 390 (20.00%), confirmed, meets <=20% limit."
+     },
+     {
+      "source_id": "outcome-report_2656",
+      "detail": "ad_55 in scope_623: 56 qualifying outcomes, cost per outcome 5.80, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1334",
+      "detail": "ad_55 in scope_623: no-show 18 of 100 (18%), confirmed, meets limit."
+     },
+     {
+      "source_id": "delivery_1266",
+      "detail": "ad_54 in scope_624 is ineligible; no funding."
+     }
+    ],
+    "rationale": "The $130 goes to ad_54 in scope_623, which has the lowest confirmed cost per attended qualified demo (4.27) and a confirmed no-show rate of exactly 20%, within the limit. Its headroom covers the full $130, so ad_55 in the same scope (5.80 per outcome, 18% no-show, also within limit) is ranked second but receives nothing. ad_54 in scope_624 is ineligible and gets no money. The margin on ad_54's no-show rate is zero, so the next read should be watched closely."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_55@scope_623 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_54@scope_623=$130; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_54",
+      "scope_id": "scope_623",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per attended qualified demo in the eligible scope (4.27 vs 5.80) and the secondary no-show rate is confirmed at 20% (78 of 390), which meets the <=20% limit. It sits exactly at the limit, so any further no-shows would breach it.",
+      "source_ids": [
+       "outcome-report_2654",
+       "secondary-report_1333",
+       "delivery_1264"
+      ]
+     },
+     {
+      "ad_id": "ad_55",
+      "scope_id": "scope_623",
+      "fund": false,
+      "priority": null,
+      "reason": "Fundable on the secondary limit (confirmed 18% no-show) but ranks behind ad_54 on cost per outcome (5.80 vs 4.27), and ad_54 uses the full $130 headroom, so nothing is left for it.",
+      "source_ids": [
+       "outcome-report_2656",
+       "secondary-report_1334",
+       "delivery_1265"
+      ]
+     },
+     {
+      "ad_id": "ad_54",
+      "scope_id": "scope_624",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible, so it cannot receive any money whatever its results.",
+      "source_ids": [
+       "delivery_1266",
+       "secondary-report_1335"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2654",
+      "detail": "ad_54 in scope_623: 76 qualifying outcomes, cost per outcome 4.27, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1333",
+      "detail": "ad_54 in scope_623: no-show 78 of 390 (20.00%), confirmed, meets <=20% limit."
+     },
+     {
+      "source_id": "outcome-report_2656",
+      "detail": "ad_55 in scope_623: 56 qualifying outcomes, cost per outcome 5.80, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1334",
+      "detail": "ad_55 in scope_623: no-show 18 of 100 (18%), confirmed, meets limit."
+     },
+     {
+      "source_id": "delivery_1266",
+      "detail": "ad_54 in scope_624 is ineligible; no funding."
+     }
+    ],
+    "rationale": "The full $130 goes to ad_54 in scope_623, which has the lowest confirmed cost per attended qualified demo (4.27) and a confirmed no-show rate of exactly 20%, within the limit. ad_55 in the same scope (5.80 per outcome, 18% no-show, also within limit) is not funded because the budget is used up by ad_54. ad_54 in scope_624 is ineligible and gets nothing. Because ad_54's no-show rate sits at the limit with no margin, the next read should be watched closely."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9760,
+ "plan": {
+  "case_id": "case_562",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_54",
+    "scope": {
+     "scope_id": "scope_623"
+    },
+    "allocation_usd": 130
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_54",
+    "scope": {
+     "scope_id": "scope_623"
+    },
+    "spend_usd": 324.76,
+    "qualifying_outcomes": 76,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.27,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "qualified_demo_no_show_rate",
+     "value": 20.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 20.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_55",
+    "scope": {
+     "scope_id": "scope_623"
+    },
+    "spend_usd": 324.76,
+    "qualifying_outcomes": 56,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.8,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "qualified_demo_no_show_rate",
+     "value": 18.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 20.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2654",
+    "detail": "ad_54 in scope_623: 76 qualifying outcomes, cost per outcome 4.27, confirmed."
+   },
+   {
+    "source_id": "secondary-report_1333",
+    "detail": "ad_54 in scope_623: no-show 78 of 390 (20.00%), confirmed, meets <=20% limit."
+   },
+   {
+    "source_id": "outcome-report_2656",
+    "detail": "ad_55 in scope_623: 56 qualifying outcomes, cost per outcome 5.80, confirmed."
+   },
+   {
+    "source_id": "secondary-report_1334",
+    "detail": "ad_55 in scope_623: no-show 18 of 100 (18%), confirmed, meets limit."
+   },
+   {
+    "source_id": "delivery_1266",
+    "detail": "ad_54 in scope_624 is ineligible; no funding."
+   }
+  ],
+  "rationale": "The full $130 goes to ad_54 in scope_623, which has the lowest confirmed cost per attended qualified demo (4.27) and a confirmed no-show rate of exactly 20%, within the limit. ad_55 in the same scope (5.80 per outcome, 18% no-show, also within limit) is not funded because the budget is used up by ad_54. ad_54 in scope_624 is ineligible and gets nothing. Because ad_54's no-show rate sits at the limit with no margin, the next read should be watched closely.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_54",
+  "ad_55",
+  "case_562",
+  "delivery_1264",
+  "delivery_1265",
+  "delivery_1266",
+  "outcome-report_2654",
+  "outcome-report_2656",
+  "outcome-report_2658",
+  "scope_623",
+  "scope_624",
+  "secondary-report_1333",
+  "secondary-report_1334",
+  "secondary-report_1335"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 12.0
+}

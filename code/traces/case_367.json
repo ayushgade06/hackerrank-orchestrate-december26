@@ -1,0 +1,435 @@
+{
+ "case_id": "case_367",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Identify which additional spend can be used for first fulfilled orders before the next operating cutoff",
+    "quote": {
+     "source_id": "question",
+     "text": "Which additional spend can we actually use for first fulfilled orders before the next operating cutoff?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_367",
+   "campaign_id": "campaign_03",
+   "question": "Which additional spend can we actually use for first fulfilled orders before the next operating cutoff? Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+   "as_of": "2026-06-03",
+   "decision_deadline": "2026-06-05",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_fulfilled_attributed_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_367",
+  "question": "Which additional spend can we actually use for first fulfilled orders before the next operating cutoff? Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+  "request": {
+   "campaign_id": "campaign_03",
+   "as_of": "2026-06-03",
+   "decision_deadline": "2026-06-05",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_fulfilled_attributed_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Identify which additional spend can be used for first fulfilled orders before the next operating cutoff"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_13",
+    "scope_id": "scope_879",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Seattle",
+     "audience": "Nearby iPhone users who checked store hours before their commute",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1664"
+    ],
+    "spend_usd": 742.91,
+    "qualifying_outcomes": 133,
+    "primary": {
+     "value": 5.59,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3499"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.41,
+     "numerator": 42,
+     "denominator": 567,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1733"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 56,
+      "current_numerator": 42,
+      "steps": "floor(10% x 567) = floor(56.70) = 56"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": 0.0,
+     "ad_limit_id": "ad-limit_301",
+     "block_usd": null
+    },
+    "blockers": [
+     "ad_limit_zero"
+    ]
+   },
+   {
+    "ad_id": "ad_12",
+    "scope_id": "scope_880",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Boston",
+     "audience": "Nearby iPhone users who checked store hours before their commute",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1665"
+    ],
+    "spend_usd": 742.91,
+    "qualifying_outcomes": 91,
+    "primary": {
+     "value": 8.16,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3501"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.45,
+     "numerator": 14,
+     "denominator": 217,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1734"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 21,
+      "current_numerator": 14,
+      "steps": "floor(10% x 217) = floor(21.70) = 21"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 65.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": 65.0,
+     "ad_limit_id": "ad-limit_303",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7630,
+   "output_tokens": 1307,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_12",
+        "scope_id": "scope_880",
+        "fund": true,
+        "priority": 1,
+        "reason": "Primary cost per first fulfilled order is confirmed at 8.16, secondary 7-day uninstall rate is confirmed at 6.45% against the 10% maximum, and the ad limit leaves 65 USD of headroom. This is the only pair with usable headroom.",
+        "source_ids": [
+         "delivery_1665",
+         "outcome-report_3501",
+         "secondary-report_1734",
+         "ad-limit_303"
+        ]
+       },
+       {
+        "ad_id": "ad_13",
+        "scope_id": "scope_879",
+        "fund": false,
+        "priority": null,
+        "reason": "Not funded: the ad limit is zero, so headroom is 0 USD even though the secondary (7.41%, confirmed, within the 10% limit) and the primary (5.59) are confirmed. Its 130 USD scope cap cannot be used under the ad limit.",
+        "source_ids": [
+         "delivery_1664",
+         "outcome-report_3499",
+         "secondary-report_1733",
+         "ad-limit_301"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "ad-limit_303",
+        "detail": "ad_12 ad limit of 65 USD is the binding constraint on its scope."
+       },
+       {
+        "source_id": "secondary-report_1734",
+        "detail": "ad_12 seven-day uninstall rate 6.45% (14 of 217), confirmed, meets the 10% maximum."
+       },
+       {
+        "source_id": "outcome-report_3501",
+        "detail": "ad_12 confirmed primary cost per first fulfilled attributed app order of 8.16 on 91 outcomes."
+       },
+       {
+        "source_id": "ad-limit_301",
+        "detail": "ad_13 ad limit is zero, so its scope cannot receive spend before the deadline."
+       }
+      ],
+      "rationale": "Only ad_12 in Boston (scope_880) is fundable before the 2026-06-05 deadline: its primary result is confirmed and its uninstall rate is confirmed at 6.45%, within the 10% limit, with 65 USD of ad-limit headroom. ad_13 in Seattle has confirmed results that meet the limit, but its ad limit is zero, so it cannot take money. Of the 130 USD requested, at most 65 USD is usable; the remaining budget stays unallocated rather than being pushed into the blocked pair."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_12",
+      "scope_id": "scope_880",
+      "fund": true,
+      "priority": 1,
+      "reason": "Primary cost per first fulfilled order is confirmed at 8.16, secondary 7-day uninstall rate is confirmed at 6.45% against the 10% maximum, and the ad limit leaves 65 USD of headroom. This is the only pair with usable headroom.",
+      "source_ids": [
+       "delivery_1665",
+       "outcome-report_3501",
+       "secondary-report_1734",
+       "ad-limit_303"
+      ]
+     },
+     {
+      "ad_id": "ad_13",
+      "scope_id": "scope_879",
+      "fund": false,
+      "priority": null,
+      "reason": "Not funded: the ad limit is zero, so headroom is 0 USD even though the secondary (7.41%, confirmed, within the 10% limit) and the primary (5.59) are confirmed. Its 130 USD scope cap cannot be used under the ad limit.",
+      "source_ids": [
+       "delivery_1664",
+       "outcome-report_3499",
+       "secondary-report_1733",
+       "ad-limit_301"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "ad-limit_303",
+      "detail": "ad_12 ad limit of 65 USD is the binding constraint on its scope."
+     },
+     {
+      "source_id": "secondary-report_1734",
+      "detail": "ad_12 seven-day uninstall rate 6.45% (14 of 217), confirmed, meets the 10% maximum."
+     },
+     {
+      "source_id": "outcome-report_3501",
+      "detail": "ad_12 confirmed primary cost per first fulfilled attributed app order of 8.16 on 91 outcomes."
+     },
+     {
+      "source_id": "ad-limit_301",
+      "detail": "ad_13 ad limit is zero, so its scope cannot receive spend before the deadline."
+     }
+    ],
+    "rationale": "Only ad_12 in Boston (scope_880) is fundable before the 2026-06-05 deadline: its primary result is confirmed and its uninstall rate is confirmed at 6.45%, within the 10% limit, with 65 USD of ad-limit headroom. ad_13 in Seattle has confirmed results that meet the limit, but its ad limit is zero, so it cannot take money. Of the 130 USD requested, at most 65 USD is usable; the remaining budget stays unallocated rather than being pushed into the blocked pair."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 7630,
+ "plan": {
+  "case_id": "case_367",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_880"
+    },
+    "allocation_usd": 65
+   }
+  ],
+  "unallocated_budget_usd": 65.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_879"
+    },
+    "spend_usd": 742.91,
+    "qualifying_outcomes": 133,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.59,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.41,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_880"
+    },
+    "spend_usd": 742.91,
+    "qualifying_outcomes": 91,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.16,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 6.45,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "ad-limit_303",
+    "detail": "ad_12 ad limit of 65 USD is the binding constraint on its scope."
+   },
+   {
+    "source_id": "secondary-report_1734",
+    "detail": "ad_12 seven-day uninstall rate 6.45% (14 of 217), confirmed, meets the 10% maximum."
+   },
+   {
+    "source_id": "outcome-report_3501",
+    "detail": "ad_12 confirmed primary cost per first fulfilled attributed app order of 8.16 on 91 outcomes."
+   },
+   {
+    "source_id": "ad-limit_301",
+    "detail": "ad_13 ad limit is zero, so its scope cannot receive spend before the deadline."
+   }
+  ],
+  "rationale": "Only ad_12 in Boston (scope_880) is fundable before the 2026-06-05 deadline: its primary result is confirmed and its uninstall rate is confirmed at 6.45%, within the 10% limit, with 65 USD of ad-limit headroom. ad_13 in Seattle has confirmed results that meet the limit, but its ad limit is zero, so it cannot take money. Of the 130 USD requested, at most 65 USD is usable; the remaining budget stays unallocated rather than being pushed into the blocked pair.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_301",
+  "ad-limit_303",
+  "ad_12",
+  "ad_13",
+  "case_367",
+  "delivery_1664",
+  "delivery_1665",
+  "outcome-report_3499",
+  "outcome-report_3501",
+  "scope_879",
+  "scope_880",
+  "secondary-report_1733",
+  "secondary-report_1734"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 9.9
+}

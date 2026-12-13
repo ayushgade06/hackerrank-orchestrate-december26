@@ -1,0 +1,540 @@
+{
+ "case_id": "case_580",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Pick which creative earns the next $160 for fulfilled first grocery orders",
+    "quote": {
+     "source_id": "question",
+     "text": "Which creative earns the next $160"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one paid and fulfilled first grocery order per eligible customer.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_580",
+   "campaign_id": "campaign_18",
+   "question": "Which creative earns the next $160 when the client is optimizing for fulfilled first grocery orders and caps the substitution rate at 10%? Count one paid and fulfilled first grocery order per eligible customer.",
+   "as_of": "2026-07-05",
+   "decision_deadline": "2026-07-09",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_eligible_first_grocery_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_580",
+  "question": "Which creative earns the next $160 when the client is optimizing for fulfilled first grocery orders and caps the substitution rate at 10%? Count one paid and fulfilled first grocery order per eligible customer.",
+  "request": {
+   "campaign_id": "campaign_18",
+   "as_of": "2026-07-05",
+   "decision_deadline": "2026-07-09",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_eligible_first_grocery_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Pick which creative earns the next $160 for fulfilled first grocery orders"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_634",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Atlanta",
+     "audience": "First-order shoppers comparing evening delivery slots",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_1281"
+    ],
+    "spend_usd": 1198.68,
+    "qualifying_outcomes": 204,
+    "primary": {
+     "value": 5.88,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2693"
+     ]
+    },
+    "secondary": {
+     "value_pct": 11.0,
+     "numerator": 121,
+     "denominator": 1100,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1350"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 110,
+      "current_numerator": 121,
+      "steps": "floor(10% x 1100) = floor(110.00) = 110"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_82",
+    "scope_id": "scope_634",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Atlanta",
+     "audience": "First-order shoppers comparing evening delivery slots",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_1282"
+    ],
+    "spend_usd": 1198.68,
+    "qualifying_outcomes": 144,
+    "primary": {
+     "value": 8.32,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2695"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.0,
+     "numerator": 96,
+     "denominator": 1200,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1351"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 120,
+      "current_numerator": 96,
+      "steps": "floor(10% x 1200) = floor(120.00) = 120"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_635",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "First-order shoppers comparing evening delivery slots",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_1283"
+    ],
+    "spend_usd": 1498.32,
+    "qualifying_outcomes": 276,
+    "primary": {
+     "value": 5.43,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2697"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.0,
+     "numerator": 108,
+     "denominator": 1200,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1352"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 120,
+      "current_numerator": 108,
+      "steps": "floor(10% x 1200) = floor(120.00) = 120"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8081,
+   "output_tokens": 1608,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_82",
+        "scope_id": "scope_634",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only eligible pair that meets the 10% substitution limit on confirmed data (8.0%, 96 of 1,200, limit allows 120). Confirmed primary cost per fulfilled first order is 8.32, and the $160 headroom is the scope cap.",
+        "source_ids": [
+         "delivery_1282",
+         "outcome-report_2695",
+         "secondary-report_1351"
+        ]
+       },
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_634",
+        "fund": false,
+        "priority": null,
+        "reason": "Substitution rate is 11.0% (121 of 1,100), confirmed and above the 10% maximum, so it is blocked despite 5.88 cost per order. It fails the secondary limit.",
+        "source_ids": [
+         "delivery_1281",
+         "outcome-report_2693",
+         "secondary-report_1350"
+        ]
+       },
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_635",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Chicago, Android), so it receives no money whatever its results. Its substitution rate of 9.0% would have met the limit, but that does not matter.",
+        "source_ids": [
+         "delivery_1283",
+         "outcome-report_2697",
+         "secondary-report_1352"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_81",
+        "element": "substitution rate on Atlanta Instagram Reels",
+        "proposed_change": "Do not scale ad_81 in scope_634 until its substitution rate is brought to 10% or below; review the product-availability and replacement wording in the creative.",
+        "reference": null,
+        "reason": "Its substitution rate of 11.0% is confirmed and above the 10% cap, even though its primary cost per order (5.88) is lower than ad_82's.",
+        "source_id": "secondary-report_1350"
+       }
+      ],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_1351",
+        "detail": "ad_82 in scope_634: substitution 8.0% (96 of 1,200), confirmed, meets the 10% limit."
+       },
+       {
+        "source_id": "outcome-report_2695",
+        "detail": "ad_82 in scope_634: confirmed primary cost per fulfilled first order 8.32 on 144 outcomes."
+       },
+       {
+        "source_id": "secondary-report_1350",
+        "detail": "ad_81 in scope_634: substitution 11.0% (121 of 1,100), confirmed, fails the 10% limit."
+       },
+       {
+        "source_id": "delivery_1283",
+        "detail": "ad_81 in scope_635 is ineligible (Chicago, Android), so it is excluded."
+       }
+      ],
+      "rationale": "The only fundable pair is ad_82 in scope_634: its confirmed substitution rate of 8.0% meets the 10% cap, and it has the best confirmed cost per fulfilled first order among eligible pairs. The next $160 goes to ad_82 in that scope, up to its $160 headroom. ad_81 in scope_634 is cheaper per order but fails the substitution cap at 11.0%, and ad_81 in scope_635 is ineligible, so neither receives money."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_82",
+      "scope_id": "scope_634",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only eligible pair that meets the 10% substitution limit on confirmed data (8.0%, 96 of 1,200, limit allows 120). Confirmed primary cost per fulfilled first order is 8.32, and the $160 headroom is the scope cap.",
+      "source_ids": [
+       "delivery_1282",
+       "outcome-report_2695",
+       "secondary-report_1351"
+      ]
+     },
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_634",
+      "fund": false,
+      "priority": null,
+      "reason": "Substitution rate is 11.0% (121 of 1,100), confirmed and above the 10% maximum, so it is blocked despite 5.88 cost per order. It fails the secondary limit.",
+      "source_ids": [
+       "delivery_1281",
+       "outcome-report_2693",
+       "secondary-report_1350"
+      ]
+     },
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_635",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Chicago, Android), so it receives no money whatever its results. Its substitution rate of 9.0% would have met the limit, but that does not matter.",
+      "source_ids": [
+       "delivery_1283",
+       "outcome-report_2697",
+       "secondary-report_1352"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_81",
+      "element": "substitution rate on Atlanta Instagram Reels",
+      "proposed_change": "Do not scale ad_81 in scope_634 until its substitution rate is brought to 10% or below; review the product-availability and replacement wording in the creative.",
+      "reference": null,
+      "reason": "Its substitution rate of 11.0% is confirmed and above the 10% cap, even though its primary cost per order (5.88) is lower than ad_82's.",
+      "source_id": "secondary-report_1350"
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_1351",
+      "detail": "ad_82 in scope_634: substitution 8.0% (96 of 1,200), confirmed, meets the 10% limit."
+     },
+     {
+      "source_id": "outcome-report_2695",
+      "detail": "ad_82 in scope_634: confirmed primary cost per fulfilled first order 8.32 on 144 outcomes."
+     },
+     {
+      "source_id": "secondary-report_1350",
+      "detail": "ad_81 in scope_634: substitution 11.0% (121 of 1,100), confirmed, fails the 10% limit."
+     },
+     {
+      "source_id": "delivery_1283",
+      "detail": "ad_81 in scope_635 is ineligible (Chicago, Android), so it is excluded."
+     }
+    ],
+    "rationale": "The only fundable pair is ad_82 in scope_634: its confirmed substitution rate of 8.0% meets the 10% cap, and it has the best confirmed cost per fulfilled first order among eligible pairs. The next $160 goes to ad_82 in that scope, up to its $160 headroom. ad_81 in scope_634 is cheaper per order but fails the substitution cap at 11.0%, and ad_81 in scope_635 is ineligible, so neither receives money."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 8081,
+ "plan": {
+  "case_id": "case_580",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_82",
+    "scope": {
+     "scope_id": "scope_634"
+    },
+    "allocation_usd": 160
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_634"
+    },
+    "spend_usd": 1198.68,
+    "qualifying_outcomes": 204,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.88,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 11.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_82",
+    "scope": {
+     "scope_id": "scope_634"
+    },
+    "spend_usd": 1198.68,
+    "qualifying_outcomes": 144,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.32,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 8.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_81",
+    "element": "substitution rate on Atlanta Instagram Reels",
+    "proposed_change": "Do not scale ad_81 in scope_634 until its substitution rate is brought to 10% or below; review the product-availability and replacement wording in the creative.",
+    "reference": null,
+    "reason": "Its substitution rate of 11.0% is confirmed and above the 10% cap, even though its primary cost per order (5.88) is lower than ad_82's.",
+    "source_id": "secondary-report_1350"
+   }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "secondary-report_1351",
+    "detail": "ad_82 in scope_634: substitution 8.0% (96 of 1,200), confirmed, meets the 10% limit."
+   },
+   {
+    "source_id": "outcome-report_2695",
+    "detail": "ad_82 in scope_634: confirmed primary cost per fulfilled first order 8.32 on 144 outcomes."
+   },
+   {
+    "source_id": "secondary-report_1350",
+    "detail": "ad_81 in scope_634: substitution 11.0% (121 of 1,100), confirmed, fails the 10% limit."
+   },
+   {
+    "source_id": "delivery_1283",
+    "detail": "ad_81 in scope_635 is ineligible (Chicago, Android), so it is excluded."
+   }
+  ],
+  "rationale": "The only fundable pair is ad_82 in scope_634: its confirmed substitution rate of 8.0% meets the 10% cap, and it has the best confirmed cost per fulfilled first order among eligible pairs. The next $160 goes to ad_82 in that scope, up to its $160 headroom. ad_81 in scope_634 is cheaper per order but fails the substitution cap at 11.0%, and ad_81 in scope_635 is ineligible, so neither receives money.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_81",
+  "ad_82",
+  "case_580",
+  "delivery_1281",
+  "delivery_1282",
+  "delivery_1283",
+  "outcome-report_2693",
+  "outcome-report_2695",
+  "outcome-report_2697",
+  "scope_634",
+  "scope_635",
+  "secondary-report_1350",
+  "secondary-report_1351",
+  "secondary-report_1352"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 7.3
+}

@@ -1,0 +1,957 @@
+{
+ "case_id": "case_61",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Placement approval requires the shipped creative to use football-season first-app-session explainer."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Pick which existing ad can be funded under the placement review",
+    "quote": {
+     "source_id": "question",
+     "text": "Which existing ad can we fund under the placement review"
+    }
+   },
+   {
+    "kind": "creative_brief",
+    "detail": "Specify what the funded ad should keep visible",
+    "quote": {
+     "source_id": "question",
+     "text": "what exactly should we keep visible?"
+    }
+   },
+   {
+    "kind": "placement_check",
+    "detail": "Check the placement approval requirement that the shipped creative use the football-season first-app-session explainer",
+    "quote": {
+     "source_id": "question",
+     "text": "Placement approval requires the shipped creative to use football-season first-app-session explainer."
+    }
+   },
+   {
+    "kind": "propose_test",
+    "detail": "Assess whether explaining the first session more plainly would improve verified opens",
+    "quote": {
+     "source_id": "question",
+     "text": "Would explaining the first session more plainly improve verified opens?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one eligible first app open following a new install attributed to the ad.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_61",
+   "campaign_id": "campaign_14",
+   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would explaining the first session more plainly improve verified opens? Placement approval requires the shipped creative to use football-season first-app-session explainer. Count one eligible first app open following a new install attributed to the ad.",
+   "as_of": "2026-09-17",
+   "decision_deadline": "2026-09-19",
+   "budget_usd": 140.0,
+   "objective": "cost_per_outcome",
+   "success_event": "eligible_attributed_first_app_open",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "install_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 5.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_61",
+  "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would explaining the first session more plainly improve verified opens? Placement approval requires the shipped creative to use football-season first-app-session explainer. Count one eligible first app open following a new install attributed to the ad.",
+  "request": {
+   "campaign_id": "campaign_14",
+   "as_of": "2026-09-17",
+   "decision_deadline": "2026-09-19",
+   "budget_usd": 140.0,
+   "objective": "cost_per_outcome",
+   "success_event": "eligible_attributed_first_app_open",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "install_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 5.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Pick which existing ad can be funded under the placement review"
+    },
+    {
+     "kind": "creative_brief",
+     "detail": "Specify what the funded ad should keep visible"
+    },
+    {
+     "kind": "placement_check",
+     "detail": "Check the placement approval requirement that the shipped creative use the football-season first-app-session explainer"
+    },
+    {
+     "kind": "propose_test",
+     "detail": "Assess whether explaining the first session more plainly would improve verified opens"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Placement approval requires the shipped creative to use football-season first-app-session explainer."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_63",
+    "scope_id": "scope_1087",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "designated area A",
+     "audience": "Eligible first-time app users following football",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1968"
+    ],
+    "spend_usd": 635.16,
+    "qualifying_outcomes": 78,
+    "primary": {
+     "value": 8.14,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4136"
+     ]
+    },
+    "secondary": {
+     "value_pct": 1.67,
+     "numerator": 6,
+     "denominator": 360,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2035"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 18,
+      "current_numerator": 6,
+      "steps": "floor(5% x 360) = floor(18.00) = 18"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 140.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 140.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_64",
+    "scope_id": "scope_1087",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "designated area A",
+     "audience": "Eligible first-time app users following football",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1969"
+    ],
+    "spend_usd": 635.16,
+    "qualifying_outcomes": 78,
+    "primary": {
+     "value": 8.14,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4138"
+     ]
+    },
+    "secondary": {
+     "value_pct": 2.27,
+     "numerator": 6,
+     "denominator": 264,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2036"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 13,
+      "current_numerator": 6,
+      "steps": "floor(5% x 264) = floor(13.20) = 13"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 140.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 140.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_164",
+    "scope_id": "scope_1088",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "designated area B",
+     "audience": "Eligible first-time app users following football",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1970"
+    ],
+    "spend_usd": 773.58,
+    "qualifying_outcomes": 114,
+    "primary": {
+     "value": 6.79,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4140"
+     ]
+    },
+    "secondary": {
+     "value_pct": 2.24,
+     "numerator": 18,
+     "denominator": 804,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2037"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 40,
+      "current_numerator": 18,
+      "steps": "floor(5% x 804) = floor(40.20) = 40"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8217,
+   "output_tokens": 326,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "inspect_creative",
+     "input": {
+      "ad_id": "ad_63"
+     }
+    },
+    {
+     "name": "inspect_creative",
+     "input": {
+      "ad_id": "ad_64"
+     }
+    },
+    {
+     "name": "get_brief",
+     "input": {}
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10467,
+   "output_tokens": 2458,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_64",
+        "scope_id": "scope_1087",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only eligible pair that meets the placement requirement (football-season app creative). Primary cost per outcome 8.14 confirmed; secondary rejection 2.27% (6/264) confirmed and within the 5% limit. Funded up to the scope cap of 140.",
+        "source_ids": [
+         "delivery_1969",
+         "outcome-report_4138",
+         "secondary-report_2036",
+         "dataset/campaign_briefs/draftkings.md"
+        ]
+       },
+       {
+        "ad_id": "ad_63",
+        "scope_id": "scope_1087",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and passes the secondary limit (1.67%, confirmed) with the same 8.14 cost per outcome, but the shipped creative is a 'Battle Royale' introduction, not the football-season first-app-session explainer that placement approval requires.",
+        "source_ids": [
+         "delivery_1968",
+         "outcome-report_4136",
+         "secondary-report_2035"
+        ]
+       },
+       {
+        "ad_id": "ad_164",
+        "scope_id": "scope_1088",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Android, designated area B); it gets no money whatever its results.",
+        "source_ids": [
+         "delivery_1970",
+         "outcome-report_4140",
+         "secondary-report_2037"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_64",
+        "element": "Football-season first-session explainer frame and headline",
+        "proposed_change": "Keep visible the football-season framing: the 'Winning lineup for NFL Play-Action contest!' line and the 'NFL $750K Play-Action Contest' headline, with the 'Could your lineup be next?' call-in-line, so the shipped creative still reads as a football-season first-app-session explainer.",
+        "reference": "Image observation: on-screen text 'Winning lineup for NFL Play-Action contest!' and 'NFL $750K Play-Action Contest'",
+        "reason": "Placement approval requires the shipped creative to use the football-season first-app-session explainer; ad_64 is the only candidate whose creative carries that framing.",
+        "source_id": "media/draftkings/football-season-app-1321092556798997.jpg"
+       },
+       {
+        "ad_variant_id": "ad_64",
+        "element": "Required responsible-gambling and eligibility disclaimers",
+        "proposed_change": "Keep the problem-gambling helpline text, the 18+ eligibility line and the 'Eligibility restrictions apply' text visible and unaltered.",
+        "reference": "Image observation: 'GAMBLING PROBLEM? CALL 1-800-GAMBLER...' and '18+ in most eligible states...'",
+        "reason": "These lines are required for placement and support the eligibility the secondary metric measures; removing them risks placement rejection.",
+        "source_id": "media/draftkings/football-season-app-1321092556798997.jpg"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current football-season explainer",
+         "plainer first-session explainer"
+        ],
+        "varied": [
+         "first-session explainer wording"
+        ],
+        "held_fixed": [
+         "audience",
+         "placement",
+         "offer",
+         "image and layout",
+         "spend per arm"
+        ],
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_4138",
+        "detail": "ad_64 scope_1087 primary: 8.14 cost per eligible first app open, confirmed"
+       },
+       {
+        "source_id": "secondary-report_2036",
+        "detail": "ad_64 scope_1087 rejection 6/264 = 2.27%, confirmed, meets <=5%"
+       },
+       {
+        "source_id": "media/draftkings/football-season-app-1321092556798997.jpg",
+        "detail": "football-season explainer creative text for ad_64"
+       },
+       {
+        "source_id": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+        "detail": "ad_63 creative is a Battle Royale introduction, not football-season explainer"
+       },
+       {
+        "source_id": "dataset/campaign_briefs/draftkings.md",
+        "detail": "primary metric is cost per eligible first app open; decision deadline before game window"
+       }
+      ],
+      "rationale": "Fund only ad_64 in scope_1087: it is the only eligible pair whose shipped creative uses the football-season first-session explainer that placement approval requires, and both its primary (8.14 cost per open, confirmed) and secondary (2.27% rejection, confirmed, under 5%) qualify. ad_63 matches the same numbers but its Battle Royale creative fails the placement requirement, and ad_164 is ineligible, so neither is funded. No test budget is left in the 140 request, so the plainer-explainer test is only proposed for a later window and nothing is spent on it now."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 13151,
+   "output_tokens": 1861,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_64",
+        "scope_id": "scope_1087",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only eligible pair that meets the placement requirement (football-season app creative). Primary cost per outcome 8.14 confirmed; secondary rejection 2.27% (6/264) confirmed and within the 5% limit. Funded up to the scope cap of 140.",
+        "source_ids": [
+         "delivery_1969",
+         "outcome-report_4138",
+         "secondary-report_2036",
+         "dataset/campaign_briefs/draftkings.md"
+        ]
+       },
+       {
+        "ad_id": "ad_63",
+        "scope_id": "scope_1087",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and passes the secondary limit (1.67%, confirmed) with the same 8.14 cost per outcome, but the shipped creative is a 'Battle Royale' introduction, not the football-season first-app-session explainer that placement approval requires.",
+        "source_ids": [
+         "delivery_1968",
+         "outcome-report_4136",
+         "secondary-report_2035",
+         "ad_63"
+        ]
+       },
+       {
+        "ad_id": "ad_164",
+        "scope_id": "scope_1088",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Android, designated area B); it gets no money whatever its results.",
+        "source_ids": [
+         "delivery_1970",
+         "outcome-report_4140",
+         "secondary-report_2037"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_64",
+        "element": "Football-season first-session explainer frame and headline",
+        "proposed_change": "Keep visible the football-season framing: the 'Winning lineup for NFL Play-Action contest!' line and the 'NFL $750K Play-Action Contest' headline, with the 'Could your lineup be next?' line, so the shipped creative still reads as a football-season first-app-session explainer.",
+        "reference": "Image observation: on-screen text 'Winning lineup for NFL Play-Action contest!' and 'NFL $750K Play-Action Contest'",
+        "reason": "Placement approval requires the shipped creative to use the football-season first-app-session explainer; ad_64 is the only candidate whose creative carries that framing.",
+        "source_id": "ad_64"
+       },
+       {
+        "ad_variant_id": "ad_64",
+        "element": "Required responsible-gambling and eligibility disclaimers",
+        "proposed_change": "Keep the problem-gambling helpline text, the 18+ eligibility line and the 'Eligibility restrictions apply' text visible and unaltered.",
+        "reference": "Image observation: 'GAMBLING PROBLEM? CALL 1-800-GAMBLER...' and '18+ in most eligible states...'",
+        "reason": "These lines are required for placement and support the eligibility the secondary metric measures; removing them risks placement rejection.",
+        "source_id": "ad_64"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current football-season explainer",
+         "plainer first-session explainer"
+        ],
+        "varied": [
+         "first-session explainer wording"
+        ],
+        "held_fixed": [
+         "audience",
+         "placement",
+         "offer",
+         "image and layout",
+         "spend per arm"
+        ],
+        "decision_rule": "Switch if cost per eligible first app open falls and install eligibility rejection rate stays at or below 5%; otherwise keep the current explainer.",
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_4138",
+        "detail": "ad_64 scope_1087 primary: 8.14 cost per eligible first app open, confirmed"
+       },
+       {
+        "source_id": "secondary-report_2036",
+        "detail": "ad_64 scope_1087 rejection 6/264 = 2.27%, confirmed, meets <=5%"
+       },
+       {
+        "source_id": "ad_64",
+        "detail": "football-season explainer creative text for ad_64"
+       },
+       {
+        "source_id": "ad_63",
+        "detail": "ad_63 creative is a Battle Royale introduction, not football-season explainer"
+       },
+       {
+        "source_id": "dataset/campaign_briefs/draftkings.md",
+        "detail": "primary metric is cost per eligible first app open; decision deadline before game window"
+       }
+      ],
+      "rationale": "Fund only ad_64 in scope_1087: it is the only eligible pair whose shipped creative uses the football-season first-session explainer that placement approval requires, and both its primary (8.14 cost per open, confirmed) and secondary (2.27% rejection, confirmed, under 5%) qualify. ad_63 matches the same numbers but its Battle Royale creative fails the placement requirement, and ad_164 is ineligible, so neither is funded. The plainer-explainer test is only proposed for a later window and nothing is spent on it now."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "inspect_creative",
+  "inspect_creative",
+  "get_brief",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_64",
+      "scope_id": "scope_1087",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only eligible pair that meets the placement requirement (football-season app creative). Primary cost per outcome 8.14 confirmed; secondary rejection 2.27% (6/264) confirmed and within the 5% limit. Funded up to the scope cap of 140.",
+      "source_ids": [
+       "delivery_1969",
+       "outcome-report_4138",
+       "secondary-report_2036",
+       "dataset/campaign_briefs/draftkings.md"
+      ]
+     },
+     {
+      "ad_id": "ad_63",
+      "scope_id": "scope_1087",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and passes the secondary limit (1.67%, confirmed) with the same 8.14 cost per outcome, but the shipped creative is a 'Battle Royale' introduction, not the football-season first-app-session explainer that placement approval requires.",
+      "source_ids": [
+       "delivery_1968",
+       "outcome-report_4136",
+       "secondary-report_2035"
+      ]
+     },
+     {
+      "ad_id": "ad_164",
+      "scope_id": "scope_1088",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Android, designated area B); it gets no money whatever its results.",
+      "source_ids": [
+       "delivery_1970",
+       "outcome-report_4140",
+       "secondary-report_2037"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_64",
+      "element": "Football-season first-session explainer frame and headline",
+      "proposed_change": "Keep visible the football-season framing: the 'Winning lineup for NFL Play-Action contest!' line and the 'NFL $750K Play-Action Contest' headline, with the 'Could your lineup be next?' call-in-line, so the shipped creative still reads as a football-season first-app-session explainer.",
+      "reference": "Image observation: on-screen text 'Winning lineup for NFL Play-Action contest!' and 'NFL $750K Play-Action Contest'",
+      "reason": "Placement approval requires the shipped creative to use the football-season first-app-session explainer; ad_64 is the only candidate whose creative carries that framing.",
+      "source_id": "media/draftkings/football-season-app-1321092556798997.jpg"
+     },
+     {
+      "ad_variant_id": "ad_64",
+      "element": "Required responsible-gambling and eligibility disclaimers",
+      "proposed_change": "Keep the problem-gambling helpline text, the 18+ eligibility line and the 'Eligibility restrictions apply' text visible and unaltered.",
+      "reference": "Image observation: 'GAMBLING PROBLEM? CALL 1-800-GAMBLER...' and '18+ in most eligible states...'",
+      "reason": "These lines are required for placement and support the eligibility the secondary metric measures; removing them risks placement rejection.",
+      "source_id": "media/draftkings/football-season-app-1321092556798997.jpg"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "current football-season explainer",
+       "plainer first-session explainer"
+      ],
+      "varied": [
+       "first-session explainer wording"
+      ],
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "image and layout",
+       "spend per arm"
+      ],
+      "finding": null,
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_4138",
+      "detail": "ad_64 scope_1087 primary: 8.14 cost per eligible first app open, confirmed"
+     },
+     {
+      "source_id": "secondary-report_2036",
+      "detail": "ad_64 scope_1087 rejection 6/264 = 2.27%, confirmed, meets <=5%"
+     },
+     {
+      "source_id": "media/draftkings/football-season-app-1321092556798997.jpg",
+      "detail": "football-season explainer creative text for ad_64"
+     },
+     {
+      "source_id": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "detail": "ad_63 creative is a Battle Royale introduction, not football-season explainer"
+     },
+     {
+      "source_id": "dataset/campaign_briefs/draftkings.md",
+      "detail": "primary metric is cost per eligible first app open; decision deadline before game window"
+     }
+    ],
+    "rationale": "Fund only ad_64 in scope_1087: it is the only eligible pair whose shipped creative uses the football-season first-session explainer that placement approval requires, and both its primary (8.14 cost per open, confirmed) and secondary (2.27% rejection, confirmed, under 5%) qualify. ad_63 matches the same numbers but its Battle Royale creative fails the placement requirement, and ad_164 is ineligible, so neither is funded. No test budget is left in the 140 request, so the plainer-explainer test is only proposed for a later window and nothing is spent on it now."
+   },
+   "errors": [
+    "cited IDs that no tool or the case summary returned: ['media/draftkings/battle-royale-app-1697032385453118.jpg', 'media/draftkings/football-season-app-1321092556798997.jpg']",
+    "proposed test: decision_rule must name the primary condition and the secondary limit (<= 5%), e.g. 'Switch if <primary> improves and <secondary> stays at or below 5%'"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_64",
+      "scope_id": "scope_1087",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only eligible pair that meets the placement requirement (football-season app creative). Primary cost per outcome 8.14 confirmed; secondary rejection 2.27% (6/264) confirmed and within the 5% limit. Funded up to the scope cap of 140.",
+      "source_ids": [
+       "delivery_1969",
+       "outcome-report_4138",
+       "secondary-report_2036",
+       "dataset/campaign_briefs/draftkings.md"
+      ]
+     },
+     {
+      "ad_id": "ad_63",
+      "scope_id": "scope_1087",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and passes the secondary limit (1.67%, confirmed) with the same 8.14 cost per outcome, but the shipped creative is a 'Battle Royale' introduction, not the football-season first-app-session explainer that placement approval requires.",
+      "source_ids": [
+       "delivery_1968",
+       "outcome-report_4136",
+       "secondary-report_2035",
+       "ad_63"
+      ]
+     },
+     {
+      "ad_id": "ad_164",
+      "scope_id": "scope_1088",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Android, designated area B); it gets no money whatever its results.",
+      "source_ids": [
+       "delivery_1970",
+       "outcome-report_4140",
+       "secondary-report_2037"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_64",
+      "element": "Football-season first-session explainer frame and headline",
+      "proposed_change": "Keep visible the football-season framing: the 'Winning lineup for NFL Play-Action contest!' line and the 'NFL $750K Play-Action Contest' headline, with the 'Could your lineup be next?' line, so the shipped creative still reads as a football-season first-app-session explainer.",
+      "reference": "Image observation: on-screen text 'Winning lineup for NFL Play-Action contest!' and 'NFL $750K Play-Action Contest'",
+      "reason": "Placement approval requires the shipped creative to use the football-season first-app-session explainer; ad_64 is the only candidate whose creative carries that framing.",
+      "source_id": "ad_64"
+     },
+     {
+      "ad_variant_id": "ad_64",
+      "element": "Required responsible-gambling and eligibility disclaimers",
+      "proposed_change": "Keep the problem-gambling helpline text, the 18+ eligibility line and the 'Eligibility restrictions apply' text visible and unaltered.",
+      "reference": "Image observation: 'GAMBLING PROBLEM? CALL 1-800-GAMBLER...' and '18+ in most eligible states...'",
+      "reason": "These lines are required for placement and support the eligibility the secondary metric measures; removing them risks placement rejection.",
+      "source_id": "ad_64"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "current football-season explainer",
+       "plainer first-session explainer"
+      ],
+      "varied": [
+       "first-session explainer wording"
+      ],
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "image and layout",
+       "spend per arm"
+      ],
+      "finding": null,
+      "decision_rule": "Switch if cost per eligible first app open falls and install eligibility rejection rate stays at or below 5%; otherwise keep the current explainer.",
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_4138",
+      "detail": "ad_64 scope_1087 primary: 8.14 cost per eligible first app open, confirmed"
+     },
+     {
+      "source_id": "secondary-report_2036",
+      "detail": "ad_64 scope_1087 rejection 6/264 = 2.27%, confirmed, meets <=5%"
+     },
+     {
+      "source_id": "ad_64",
+      "detail": "football-season explainer creative text for ad_64"
+     },
+     {
+      "source_id": "ad_63",
+      "detail": "ad_63 creative is a Battle Royale introduction, not football-season explainer"
+     },
+     {
+      "source_id": "dataset/campaign_briefs/draftkings.md",
+      "detail": "primary metric is cost per eligible first app open; decision deadline before game window"
+     }
+    ],
+    "rationale": "Fund only ad_64 in scope_1087: it is the only eligible pair whose shipped creative uses the football-season first-session explainer that placement approval requires, and both its primary (8.14 cost per open, confirmed) and secondary (2.27% rejection, confirmed, under 5%) qualify. ad_63 matches the same numbers but its Battle Royale creative fails the placement requirement, and ad_164 is ineligible, so neither is funded. The plainer-explainer test is only proposed for a later window and nothing is spent on it now."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 13151,
+ "plan": {
+  "case_id": "case_61",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_64",
+    "scope": {
+     "scope_id": "scope_1087"
+    },
+    "allocation_usd": 140
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_63",
+    "scope": {
+     "scope_id": "scope_1087"
+    },
+    "spend_usd": 635.16,
+    "qualifying_outcomes": 78,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.14,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "install_eligibility_rejection_rate",
+     "value": 1.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_64",
+    "scope": {
+     "scope_id": "scope_1087"
+    },
+    "spend_usd": 635.16,
+    "qualifying_outcomes": 78,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.14,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "install_eligibility_rejection_rate",
+     "value": 2.27,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_64",
+    "element": "Football-season first-session explainer frame and headline",
+    "proposed_change": "Keep visible the football-season framing: the 'Winning lineup for NFL Play-Action contest!' line and the 'NFL $750K Play-Action Contest' headline, with the 'Could your lineup be next?' line, so the shipped creative still reads as a football-season first-app-session explainer.",
+    "reference": "Image observation: on-screen text 'Winning lineup for NFL Play-Action contest!' and 'NFL $750K Play-Action Contest'",
+    "reason": "Placement approval requires the shipped creative to use the football-season first-app-session explainer; ad_64 is the only candidate whose creative carries that framing.",
+    "source_id": "ad_64"
+   },
+   {
+    "ad_variant_id": "ad_64",
+    "element": "Required responsible-gambling and eligibility disclaimers",
+    "proposed_change": "Keep the problem-gambling helpline text, the 18+ eligibility line and the 'Eligibility restrictions apply' text visible and unaltered.",
+    "reference": "Image observation: 'GAMBLING PROBLEM? CALL 1-800-GAMBLER...' and '18+ in most eligible states...'",
+    "reason": "These lines are required for placement and support the eligibility the secondary metric measures; removing them risks placement rejection.",
+    "source_id": "ad_64"
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current football-season explainer",
+     "plainer first-session explainer"
+    ],
+    "varied": [
+     "first-session explainer wording"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer",
+     "image and layout",
+     "spend per arm"
+    ],
+    "finding": null,
+    "decision_rule": "Switch if cost per eligible first app open falls and install eligibility rejection rate stays at or below 5%; otherwise keep the current explainer.",
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_4138",
+    "detail": "ad_64 scope_1087 primary: 8.14 cost per eligible first app open, confirmed"
+   },
+   {
+    "source_id": "secondary-report_2036",
+    "detail": "ad_64 scope_1087 rejection 6/264 = 2.27%, confirmed, meets <=5%"
+   },
+   {
+    "source_id": "ad_64",
+    "detail": "football-season explainer creative text for ad_64"
+   },
+   {
+    "source_id": "ad_63",
+    "detail": "ad_63 creative is a Battle Royale introduction, not football-season explainer"
+   },
+   {
+    "source_id": "dataset/campaign_briefs/draftkings.md",
+    "detail": "primary metric is cost per eligible first app open; decision deadline before game window"
+   }
+  ],
+  "rationale": "Fund only ad_64 in scope_1087: it is the only eligible pair whose shipped creative uses the football-season first-session explainer that placement approval requires, and both its primary (8.14 cost per open, confirmed) and secondary (2.27% rejection, confirmed, under 5%) qualify. ad_63 matches the same numbers but its Battle Royale creative fails the placement requirement, and ad_164 is ineligible, so neither is funded. The plainer-explainer test is only proposed for a later window and nothing is spent on it now.",
+  "fallback_used": false
+ },
+ "tool_call_count": 3,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_164",
+  "ad_63",
+  "ad_64",
+  "case_61",
+  "dataset/campaign_briefs/draftkings.md",
+  "delivery_1968",
+  "delivery_1969",
+  "delivery_1970",
+  "outcome-report_4136",
+  "outcome-report_4138",
+  "outcome-report_4140",
+  "scope_1087",
+  "scope_1088",
+  "secondary-report_2035",
+  "secondary-report_2036",
+  "secondary-report_2037"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 24.2
+}

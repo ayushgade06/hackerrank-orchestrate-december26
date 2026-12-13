@@ -1,0 +1,580 @@
+{
+ "case_id": "case_421",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide whether to commit the last $140 today and plan the spend for unique intended PDF downloads",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $140 today?"
+    }
+   },
+   {
+    "kind": "booking_order",
+    "detail": "Produce a plan before the booking deadline",
+    "quote": {
+     "source_id": "question",
+     "text": "wants a plan before the booking deadline"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+  "min_confirmed_outcomes_unproven": 9,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_421",
+   "campaign_id": "campaign_05",
+   "question": "Can we commit the last $140 today? The client needs unique intended PDF downloads and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+   "as_of": "2026-02-18",
+   "decision_deadline": "2026-02-21",
+   "budget_usd": 140.0,
+   "objective": "cost_per_outcome",
+   "success_event": "unique_confirmed_intended_guide_download",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "failed_guide_delivery_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_421",
+  "question": "Can we commit the last $140 today? The client needs unique intended PDF downloads and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+  "request": {
+   "campaign_id": "campaign_05",
+   "as_of": "2026-02-18",
+   "decision_deadline": "2026-02-21",
+   "budget_usd": 140.0,
+   "objective": "cost_per_outcome",
+   "success_event": "unique_confirmed_intended_guide_download",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "failed_guide_delivery_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide whether to commit the last $140 today and plan the spend for unique intended PDF downloads"
+    },
+    {
+     "kind": "booking_order",
+     "detail": "Produce a plan before the booking deadline"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 9,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_24",
+    "scope_id": "scope_546",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "United States",
+     "audience": "Platform leads building a shortlist for their API catalog",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1144"
+    ],
+    "spend_usd": 107.67,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "value": 5.38,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2388"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.83,
+     "numerator": 7,
+     "denominator": 120,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1213"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 9,
+      "current_numerator": 7,
+      "steps": "floor(8% x 120) = floor(9.60) = 9"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 140.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 140.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_25",
+    "scope_id": "scope_546",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "United States",
+     "audience": "Platform leads building a shortlist for their API catalog",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1145"
+    ],
+    "spend_usd": 107.67,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "value": 9.79,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2386"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.83,
+     "numerator": 6,
+     "denominator": 103,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1214"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 8,
+      "current_numerator": 6,
+      "steps": "floor(8% x 103) = floor(8.24) = 8"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 70.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 140.0,
+     "ad_limit_usd": 70.0,
+     "ad_limit_id": "ad-limit_110",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7665,
+   "output_tokens": 1703,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_24",
+        "scope_id": "scope_546",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per confirmed guide download (5.38) among eligible pairs; 20 confirmed outcomes clears the 9-outcome minimum; secondary failed-delivery rate 5.83% (7 of 120) is confirmed and within the 8% limit. Headroom is the full $140 scope cap, so it absorbs the remaining budget.",
+        "source_ids": [
+         "delivery_1144",
+         "outcome-report_2388",
+         "secondary-report_1213"
+        ]
+       },
+       {
+        "ad_id": "ad_25",
+        "scope_id": "scope_546",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible and qualifies: 11 confirmed outcomes (meets the 9 minimum), cost per download 9.79, failed-delivery rate 5.83% (6 of 103) confirmed within 8%. Ranks behind ad_24 on cost per outcome, and the $140 budget is fully used by ad_24, so it receives no money in this plan.",
+        "source_ids": [
+         "delivery_1145",
+         "outcome-report_2386",
+         "secondary-report_1214",
+         "ad-limit_110"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2388",
+        "detail": "ad_24 in scope_546: 20 qualifying outcomes, cost per outcome 5.38, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1213",
+        "detail": "ad_24 failed guide delivery 7/120 = 5.83%, confirmed, meets <=8%; max within limit 9."
+       },
+       {
+        "source_id": "outcome-report_2386",
+        "detail": "ad_25 in scope_546: 11 qualifying outcomes, cost per outcome 9.79, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1214",
+        "detail": "ad_25 failed guide delivery 6/103 = 5.83%, confirmed, meets <=8%; max within limit 8."
+       },
+       {
+        "source_id": "ad-limit_110",
+        "detail": "ad_25 ad limit $70, which caps its headroom below the scope cap."
+       }
+      ],
+      "rationale": "Both eligible pairs are in scope_546 (US, Instagram feed), both have confirmed secondary results within the 8% failed-delivery limit, and both clear the 9-confirmed-outcome minimum. Under cost_per_outcome, ad_24 (5.38 per download) ranks first and its $140 headroom uses the whole remaining budget, so the $140 can be committed today to ad_24. ad_25 (9.79 per download) is ranked second and receives nothing because the budget is exhausted; no money is pushed to it to use up budget. The plan can be submitted before the 2026-02-21 deadline since no secondary is pending."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9516,
+   "output_tokens": 982,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_24",
+        "scope_id": "scope_546",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per confirmed guide download (5.38) among eligible pairs; 20 confirmed outcomes clears the 9-outcome minimum; secondary failed-delivery rate 5.83% (7 of 120) is confirmed and within the 8% limit. Headroom is the full $140 scope cap, so it absorbs the remaining budget.",
+        "source_ids": [
+         "delivery_1144",
+         "outcome-report_2388",
+         "secondary-report_1213"
+        ]
+       },
+       {
+        "ad_id": "ad_25",
+        "scope_id": "scope_546",
+        "fund": false,
+        "priority": 2,
+        "reason": "Qualifies (11 confirmed outcomes, cost per download 9.79, failed-delivery 5.83% confirmed within 8%) but ranks behind ad_24 on cost per outcome and the $140 budget is used up by ad_24, so it receives $0.",
+        "source_ids": [
+         "delivery_1145",
+         "outcome-report_2386",
+         "secondary-report_1214",
+         "ad-limit_110"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2388",
+        "detail": "ad_24 in scope_546: 20 qualifying outcomes, cost per outcome 5.38, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1213",
+        "detail": "ad_24 failed guide delivery 7/120 = 5.83%, confirmed, meets <=8%."
+       },
+       {
+        "source_id": "outcome-report_2386",
+        "detail": "ad_25 in scope_546: 11 qualifying outcomes, cost per outcome 9.79, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1214",
+        "detail": "ad_25 failed guide delivery 6/103 = 5.83%, confirmed, meets <=8%."
+       },
+       {
+        "source_id": "ad-limit_110",
+        "detail": "ad_25 ad limit $70."
+       }
+      ],
+      "rationale": "Both eligible pairs sit in scope_546 and both have confirmed secondary results within the 8% failed-delivery limit and clear the 9-outcome minimum. Ranked by cost per outcome, ad_24 (5.38) comes first and takes the full $140, so the last $140 can be committed today to ad_24 only. ad_25 (9.79) is not funded because the budget is exhausted by ad_24, and the $0 unallocated balance is zero. The plan is ready before the 2026-02-21 deadline since no secondary result is pending."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_24",
+      "scope_id": "scope_546",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per confirmed guide download (5.38) among eligible pairs; 20 confirmed outcomes clears the 9-outcome minimum; secondary failed-delivery rate 5.83% (7 of 120) is confirmed and within the 8% limit. Headroom is the full $140 scope cap, so it absorbs the remaining budget.",
+      "source_ids": [
+       "delivery_1144",
+       "outcome-report_2388",
+       "secondary-report_1213"
+      ]
+     },
+     {
+      "ad_id": "ad_25",
+      "scope_id": "scope_546",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible and qualifies: 11 confirmed outcomes (meets the 9 minimum), cost per download 9.79, failed-delivery rate 5.83% (6 of 103) confirmed within 8%. Ranks behind ad_24 on cost per outcome, and the $140 budget is fully used by ad_24, so it receives no money in this plan.",
+      "source_ids": [
+       "delivery_1145",
+       "outcome-report_2386",
+       "secondary-report_1214",
+       "ad-limit_110"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2388",
+      "detail": "ad_24 in scope_546: 20 qualifying outcomes, cost per outcome 5.38, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1213",
+      "detail": "ad_24 failed guide delivery 7/120 = 5.83%, confirmed, meets <=8%; max within limit 9."
+     },
+     {
+      "source_id": "outcome-report_2386",
+      "detail": "ad_25 in scope_546: 11 qualifying outcomes, cost per outcome 9.79, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1214",
+      "detail": "ad_25 failed guide delivery 6/103 = 5.83%, confirmed, meets <=8%; max within limit 8."
+     },
+     {
+      "source_id": "ad-limit_110",
+      "detail": "ad_25 ad limit $70, which caps its headroom below the scope cap."
+     }
+    ],
+    "rationale": "Both eligible pairs are in scope_546 (US, Instagram feed), both have confirmed secondary results within the 8% failed-delivery limit, and both clear the 9-confirmed-outcome minimum. Under cost_per_outcome, ad_24 (5.38 per download) ranks first and its $140 headroom uses the whole remaining budget, so the $140 can be committed today to ad_24. ad_25 (9.79 per download) is ranked second and receives nothing because the budget is exhausted; no money is pushed to it to use up budget. The plan can be submitted before the 2026-02-21 deadline since no secondary is pending."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_25@scope_546 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_24@scope_546=$140; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_24",
+      "scope_id": "scope_546",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per confirmed guide download (5.38) among eligible pairs; 20 confirmed outcomes clears the 9-outcome minimum; secondary failed-delivery rate 5.83% (7 of 120) is confirmed and within the 8% limit. Headroom is the full $140 scope cap, so it absorbs the remaining budget.",
+      "source_ids": [
+       "delivery_1144",
+       "outcome-report_2388",
+       "secondary-report_1213"
+      ]
+     },
+     {
+      "ad_id": "ad_25",
+      "scope_id": "scope_546",
+      "fund": false,
+      "priority": 2,
+      "reason": "Qualifies (11 confirmed outcomes, cost per download 9.79, failed-delivery 5.83% confirmed within 8%) but ranks behind ad_24 on cost per outcome and the $140 budget is used up by ad_24, so it receives $0.",
+      "source_ids": [
+       "delivery_1145",
+       "outcome-report_2386",
+       "secondary-report_1214",
+       "ad-limit_110"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2388",
+      "detail": "ad_24 in scope_546: 20 qualifying outcomes, cost per outcome 5.38, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1213",
+      "detail": "ad_24 failed guide delivery 7/120 = 5.83%, confirmed, meets <=8%."
+     },
+     {
+      "source_id": "outcome-report_2386",
+      "detail": "ad_25 in scope_546: 11 qualifying outcomes, cost per outcome 9.79, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1214",
+      "detail": "ad_25 failed guide delivery 6/103 = 5.83%, confirmed, meets <=8%."
+     },
+     {
+      "source_id": "ad-limit_110",
+      "detail": "ad_25 ad limit $70."
+     }
+    ],
+    "rationale": "Both eligible pairs sit in scope_546 and both have confirmed secondary results within the 8% failed-delivery limit and clear the 9-outcome minimum. Ranked by cost per outcome, ad_24 (5.38) comes first and takes the full $140, so the last $140 can be committed today to ad_24 only. ad_25 (9.79) is not funded because the budget is exhausted by ad_24, and the $0 unallocated balance is zero. The plan is ready before the 2026-02-21 deadline since no secondary result is pending."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9516,
+ "plan": {
+  "case_id": "case_421",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_24",
+    "scope": {
+     "scope_id": "scope_546"
+    },
+    "allocation_usd": 140
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_24",
+    "scope": {
+     "scope_id": "scope_546"
+    },
+    "spend_usd": 107.67,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.38,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 5.83,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_25",
+    "scope": {
+     "scope_id": "scope_546"
+    },
+    "spend_usd": 107.67,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.79,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 5.83,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2388",
+    "detail": "ad_24 in scope_546: 20 qualifying outcomes, cost per outcome 5.38, confirmed."
+   },
+   {
+    "source_id": "secondary-report_1213",
+    "detail": "ad_24 failed guide delivery 7/120 = 5.83%, confirmed, meets <=8%."
+   },
+   {
+    "source_id": "outcome-report_2386",
+    "detail": "ad_25 in scope_546: 11 qualifying outcomes, cost per outcome 9.79, confirmed."
+   },
+   {
+    "source_id": "secondary-report_1214",
+    "detail": "ad_25 failed guide delivery 6/103 = 5.83%, confirmed, meets <=8%."
+   },
+   {
+    "source_id": "ad-limit_110",
+    "detail": "ad_25 ad limit $70."
+   }
+  ],
+  "rationale": "Both eligible pairs sit in scope_546 and both have confirmed secondary results within the 8% failed-delivery limit and clear the 9-outcome minimum. Ranked by cost per outcome, ad_24 (5.38) comes first and takes the full $140, so the last $140 can be committed today to ad_24 only. ad_25 (9.79) is not funded because the budget is exhausted by ad_24, and the $0 unallocated balance is zero. The plan is ready before the 2026-02-21 deadline since no secondary result is pending.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_110",
+  "ad_24",
+  "ad_25",
+  "case_421",
+  "delivery_1144",
+  "delivery_1145",
+  "outcome-report_2386",
+  "outcome-report_2388",
+  "scope_546",
+  "secondary-report_1213",
+  "secondary-report_1214"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 15.3
+}

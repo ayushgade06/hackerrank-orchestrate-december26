@@ -1,0 +1,435 @@
+{
+ "case_id": "case_385",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Identify which additional spend can be used for fulfilled first app orders before the next operating cutoff",
+    "quote": {
+     "source_id": "question",
+     "text": "Which additional spend can we actually use for fulfilled first app orders before the next operating cutoff?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_385",
+   "campaign_id": "campaign_21",
+   "question": "Which additional spend can we actually use for fulfilled first app orders before the next operating cutoff? Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+   "as_of": "2026-10-15",
+   "decision_deadline": "2026-10-19",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_first_app_order_from_new_install",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_385",
+  "question": "Which additional spend can we actually use for fulfilled first app orders before the next operating cutoff? Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+  "request": {
+   "campaign_id": "campaign_21",
+   "as_of": "2026-10-15",
+   "decision_deadline": "2026-10-19",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_first_app_order_from_new_install",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Identify which additional spend can be used for fulfilled first app orders before the next operating cutoff"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_97",
+    "scope_id": "scope_890",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Colorado",
+     "audience": "New PUMA app users who saved an item from the drop",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1679"
+    ],
+    "spend_usd": 1435.56,
+    "qualifying_outcomes": 252,
+    "primary": {
+     "value": 5.7,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3530"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.12,
+     "numerator": 36,
+     "denominator": 588,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1748"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 58,
+      "current_numerator": 36,
+      "steps": "floor(10% x 588) = floor(58.80) = 58"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": null,
+     "ad_limit_usd": 0.0,
+     "ad_limit_id": "ad-limit_315",
+     "block_usd": null
+    },
+    "blockers": [
+     "ad_limit_zero"
+    ]
+   },
+   {
+    "ad_id": "ad_98",
+    "scope_id": "scope_891",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "New PUMA app users who saved an item from the drop",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1680"
+    ],
+    "spend_usd": 1435.56,
+    "qualifying_outcomes": 180,
+    "primary": {
+     "value": 7.98,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3532"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.45,
+     "numerator": 48,
+     "denominator": 744,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1749"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 74,
+      "current_numerator": 48,
+      "steps": "floor(10% x 744) = floor(74.40) = 74"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 65.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 115.0,
+     "ad_limit_usd": 65.0,
+     "ad_limit_id": "ad-limit_317",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7618,
+   "output_tokens": 1219,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_98",
+        "scope_id": "scope_891",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only fundable pair: secondary seven_day_uninstall_rate is confirmed at 6.45% (48/744), within the 10% maximum, and the ad limit leaves 65 USD headroom under the 115 USD scope cap. Primary cost per fulfilled first app order is confirmed at 7.98.",
+        "source_ids": [
+         "outcome-report_3532",
+         "secondary-report_1749",
+         "ad-limit_317",
+         "delivery_1680"
+        ]
+       },
+       {
+        "ad_id": "ad_97",
+        "scope_id": "scope_890",
+        "fund": false,
+        "priority": null,
+        "reason": "Ad limit is 0 USD (ad-limit_315), so no headroom despite a confirmed secondary of 6.12% that meets the limit and a confirmed primary of 5.7. Nothing can be funded here before the cutoff.",
+        "source_ids": [
+         "ad-limit_315",
+         "secondary-report_1748",
+         "outcome-report_3530",
+         "delivery_1679"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "ad-limit_317",
+        "detail": "ad_98 in scope_891 has 65 USD headroom, the binding constraint, under a 115 USD scope cap."
+       },
+       {
+        "source_id": "secondary-report_1749",
+        "detail": "ad_98 seven-day uninstall rate confirmed at 6.45% (48/744), meets the 10% maximum; limit boundary 74 uninstalls."
+       },
+       {
+        "source_id": "outcome-report_3532",
+        "detail": "ad_98 primary cost per fulfilled first app order confirmed at 7.98 over 180 qualifying outcomes."
+       },
+       {
+        "source_id": "ad-limit_315",
+        "detail": "ad_97 in scope_890 has a 0 USD ad limit, which blocks funding."
+       }
+      ],
+      "rationale": "Only ad_98 in scope_891 can take additional spend before the cutoff: its secondary uninstall rate is confirmed within the 10% limit and its ad limit leaves 65 USD headroom. ad_97 in scope_890 is blocked by a zero ad limit even though its results meet the limit. The remaining budget beyond the 65 USD headroom is not supported by any eligible pair and stays unallocated rather than being pushed into weaker options."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_98",
+      "scope_id": "scope_891",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only fundable pair: secondary seven_day_uninstall_rate is confirmed at 6.45% (48/744), within the 10% maximum, and the ad limit leaves 65 USD headroom under the 115 USD scope cap. Primary cost per fulfilled first app order is confirmed at 7.98.",
+      "source_ids": [
+       "outcome-report_3532",
+       "secondary-report_1749",
+       "ad-limit_317",
+       "delivery_1680"
+      ]
+     },
+     {
+      "ad_id": "ad_97",
+      "scope_id": "scope_890",
+      "fund": false,
+      "priority": null,
+      "reason": "Ad limit is 0 USD (ad-limit_315), so no headroom despite a confirmed secondary of 6.12% that meets the limit and a confirmed primary of 5.7. Nothing can be funded here before the cutoff.",
+      "source_ids": [
+       "ad-limit_315",
+       "secondary-report_1748",
+       "outcome-report_3530",
+       "delivery_1679"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "ad-limit_317",
+      "detail": "ad_98 in scope_891 has 65 USD headroom, the binding constraint, under a 115 USD scope cap."
+     },
+     {
+      "source_id": "secondary-report_1749",
+      "detail": "ad_98 seven-day uninstall rate confirmed at 6.45% (48/744), meets the 10% maximum; limit boundary 74 uninstalls."
+     },
+     {
+      "source_id": "outcome-report_3532",
+      "detail": "ad_98 primary cost per fulfilled first app order confirmed at 7.98 over 180 qualifying outcomes."
+     },
+     {
+      "source_id": "ad-limit_315",
+      "detail": "ad_97 in scope_890 has a 0 USD ad limit, which blocks funding."
+     }
+    ],
+    "rationale": "Only ad_98 in scope_891 can take additional spend before the cutoff: its secondary uninstall rate is confirmed within the 10% limit and its ad limit leaves 65 USD headroom. ad_97 in scope_890 is blocked by a zero ad limit even though its results meet the limit. The remaining budget beyond the 65 USD headroom is not supported by any eligible pair and stays unallocated rather than being pushed into weaker options."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 7618,
+ "plan": {
+  "case_id": "case_385",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_891"
+    },
+    "allocation_usd": 65
+   }
+  ],
+  "unallocated_budget_usd": 65.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_97",
+    "scope": {
+     "scope_id": "scope_890"
+    },
+    "spend_usd": 1435.56,
+    "qualifying_outcomes": 252,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.7,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 6.12,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_891"
+    },
+    "spend_usd": 1435.56,
+    "qualifying_outcomes": 180,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.98,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 6.45,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "ad-limit_317",
+    "detail": "ad_98 in scope_891 has 65 USD headroom, the binding constraint, under a 115 USD scope cap."
+   },
+   {
+    "source_id": "secondary-report_1749",
+    "detail": "ad_98 seven-day uninstall rate confirmed at 6.45% (48/744), meets the 10% maximum; limit boundary 74 uninstalls."
+   },
+   {
+    "source_id": "outcome-report_3532",
+    "detail": "ad_98 primary cost per fulfilled first app order confirmed at 7.98 over 180 qualifying outcomes."
+   },
+   {
+    "source_id": "ad-limit_315",
+    "detail": "ad_97 in scope_890 has a 0 USD ad limit, which blocks funding."
+   }
+  ],
+  "rationale": "Only ad_98 in scope_891 can take additional spend before the cutoff: its secondary uninstall rate is confirmed within the 10% limit and its ad limit leaves 65 USD headroom. ad_97 in scope_890 is blocked by a zero ad limit even though its results meet the limit. The remaining budget beyond the 65 USD headroom is not supported by any eligible pair and stays unallocated rather than being pushed into weaker options.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_315",
+  "ad-limit_317",
+  "ad_97",
+  "ad_98",
+  "case_385",
+  "delivery_1679",
+  "delivery_1680",
+  "outcome-report_3530",
+  "outcome-report_3532",
+  "scope_890",
+  "scope_891",
+  "secondary-report_1748",
+  "secondary-report_1749"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 9.8
+}

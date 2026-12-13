@@ -1,0 +1,687 @@
+{
+ "case_id": "case_155",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "explain_blocker",
+    "detail": "Explain why featured Coastal Collection orders placed and the final result disagree",
+    "quote": {
+     "source_id": "question",
+     "text": "why featured Coastal Collection orders placed and the final result disagree"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Decide where the next $155 should go",
+    "quote": {
+     "source_id": "question",
+     "text": "Where should the next $155 go?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_155",
+   "campaign_id": "campaign_26",
+   "question": "The client asks why featured Coastal Collection orders placed and the final result disagree. Where should the next $155 go? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+   "as_of": "2026-06-19",
+   "decision_deadline": "2026-06-22",
+   "budget_usd": 155.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "outcome_value_usd": 42.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_155",
+  "question": "The client asks why featured Coastal Collection orders placed and the final result disagree. Where should the next $155 go? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "request": {
+   "campaign_id": "campaign_26",
+   "as_of": "2026-06-19",
+   "decision_deadline": "2026-06-22",
+   "budget_usd": 155.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "outcome_value_usd": 42.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "explain_blocker",
+     "detail": "Explain why featured Coastal Collection orders placed and the final result disagree"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Decide where the next $155 should go"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_398",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Audio shoppers comparing available Coastal Collection colors",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "55+"
+    },
+    "delivery_ids": [
+     "delivery_920"
+    ],
+    "spend_usd": 856.88,
+    "qualifying_outcomes": 160,
+    "primary": {
+     "value": 5863.12,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1872"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.74,
+     "numerator": 28,
+     "denominator": 488,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_989"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 39,
+      "current_numerator": 28,
+      "steps": "floor(8% x 488) = floor(39.04) = 39"
+     }
+    },
+    "value_per_dollar": 6.84,
+    "caps": {
+     "headroom_usd": 155.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 155.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_124",
+    "scope_id": "scope_398",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Audio shoppers comparing available Coastal Collection colors",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "55+"
+    },
+    "delivery_ids": [
+     "delivery_921"
+    ],
+    "spend_usd": 856.88,
+    "qualifying_outcomes": 112,
+    "primary": {
+     "value": 3847.12,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1874"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.32,
+     "numerator": 12,
+     "denominator": 190,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_990"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 15,
+      "current_numerator": 12,
+      "steps": "floor(8% x 190) = floor(15.20) = 15"
+     }
+    },
+    "value_per_dollar": 4.49,
+    "caps": {
+     "headroom_usd": 155.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 155.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_399",
+    "eligible": false,
+    "scope": {
+     "country": "JP",
+     "region": "Osaka",
+     "audience": "Audio shoppers comparing available Coastal Collection colors",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "55+"
+    },
+    "delivery_ids": [
+     "delivery_922"
+    ],
+    "spend_usd": 856.88,
+    "qualifying_outcomes": 200,
+    "primary": {
+     "value": 7543.12,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1877"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.47,
+     "numerator": 21,
+     "denominator": 384,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_991"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 30,
+      "current_numerator": 21,
+      "steps": "floor(8% x 384) = floor(30.72) = 30"
+     }
+    },
+    "value_per_dollar": 8.8,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8135,
+   "output_tokens": 1857,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_398",
+        "fund": true,
+        "priority": 1,
+        "reason": "Confirmed secondary return rate 5.74% (28/488) meets the 8% limit, the primary is confirmed, and it has the highest net value per dollar (6.84) of the eligible pairs. Its $155 headroom is the scope cap, which is the full remaining budget.",
+        "source_ids": [
+         "delivery_920",
+         "outcome-report_1872",
+         "secondary-report_989"
+        ]
+       },
+       {
+        "ad_id": "ad_124",
+        "scope_id": "scope_398",
+        "fund": false,
+        "priority": null,
+        "reason": "Same scope_398 and the same $155 scope cap as ad_123, so funding both would spend the cap twice. It also has lower net value per dollar (4.49) and a confirmed return rate of 6.32% (12/190) that meets the limit but ranks second.",
+        "source_ids": [
+         "delivery_921",
+         "outcome-report_1874",
+         "secondary-report_990"
+        ]
+       },
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_399",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope_399 (JP, Osaka) is ineligible, so it gets no money regardless of its strong results.",
+        "source_ids": [
+         "delivery_922",
+         "outcome-report_1877"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1872",
+        "detail": "ad_123 in scope_398: confirmed primary, 160 qualifying outcomes, value 5863.12 on 856.88 spend."
+       },
+       {
+        "source_id": "secondary-report_989",
+        "detail": "ad_123 in scope_398: confirmed return rate 5.74% (28/488), meets the 8% limit; limit boundary 39 returns."
+       },
+       {
+        "source_id": "outcome-report_1874",
+        "detail": "ad_124 in scope_398: confirmed primary, 112 qualifying outcomes, value 3847.12."
+       },
+       {
+        "source_id": "secondary-report_990",
+        "detail": "ad_124 in scope_398: confirmed return rate 6.32% (12/190), meets the limit."
+       },
+       {
+        "source_id": "outcome-report_1877",
+        "detail": "ad_123 in scope_399 (JP): strong results but scope is ineligible."
+       }
+      ],
+      "rationale": "The full $155 goes to ad_123 in scope_398 (US, New York). It has the highest net value per dollar among eligible pairs, and its confirmed Coastal Collection return rate of 5.74% meets the 8% limit. ad_124 in the same scope is not funded because it shares the same $155 scope cap and ranks lower. The JP scope is ineligible, so its higher placed-order results do not justify spend. The gap between placed and final results is not explained by the ledger alone: the confirmed primary outcomes already reflect paid, fulfilled, retained orders after returns, so the placed-order figures likely include orders that were later returned or not fulfilled."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10052,
+   "output_tokens": 1090,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_398",
+        "fund": true,
+        "priority": 1,
+        "reason": "Confirmed secondary return rate 5.74% (28/488) meets the 8% limit, the primary is confirmed, and it has the highest net value per dollar (6.84) of the eligible pairs. Its $155 headroom is the scope cap, which is the full remaining budget.",
+        "source_ids": [
+         "delivery_920",
+         "outcome-report_1872",
+         "secondary-report_989"
+        ]
+       },
+       {
+        "ad_id": "ad_124",
+        "scope_id": "scope_398",
+        "fund": false,
+        "priority": null,
+        "reason": "Same scope_398 and the same $155 scope cap as ad_123, so funding both would spend the cap twice. It also has lower net value per dollar (4.49) and a confirmed return rate of 6.32% (12/190) that meets the limit but ranks second.",
+        "source_ids": [
+         "delivery_921",
+         "outcome-report_1874",
+         "secondary-report_990"
+        ]
+       },
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_399",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope_399 (JP, Osaka) is ineligible, so it gets no money regardless of its strong results.",
+        "source_ids": [
+         "delivery_922",
+         "outcome-report_1877"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1872",
+        "detail": "ad_123 in scope_398: confirmed primary, 160 qualifying outcomes, value 5863.12 on 856.88 spend."
+       },
+       {
+        "source_id": "secondary-report_989",
+        "detail": "ad_123 in scope_398: confirmed return rate 5.74% (28/488), meets the 8% limit; limit boundary 39 returns."
+       },
+       {
+        "source_id": "outcome-report_1874",
+        "detail": "ad_124 in scope_398: confirmed primary, 112 qualifying outcomes, value 3847.12."
+       },
+       {
+        "source_id": "secondary-report_990",
+        "detail": "ad_124 in scope_398: confirmed return rate 6.32% (12/190), meets the limit."
+       },
+       {
+        "source_id": "outcome-report_1877",
+        "detail": "ad_123 in scope_399 (JP): strong results but scope is ineligible."
+       }
+      ],
+      "rationale": "The full $155 goes to ad_123 in scope_398 (US, New York), which has the highest net value per dollar among eligible pairs and a confirmed Coastal Collection return rate of 5.74% that meets the 8% limit. ad_124 in the same scope is not funded because it shares the same $155 scope cap and ranks lower. The JP scope is ineligible, so its higher results do not justify spend. The ledger does not show the placed-versus-final gap directly, but the confirmed primary outcomes are already net of returns, so the placed-order figures likely include orders later returned or not fulfilled."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_398",
+      "fund": true,
+      "priority": 1,
+      "reason": "Confirmed secondary return rate 5.74% (28/488) meets the 8% limit, the primary is confirmed, and it has the highest net value per dollar (6.84) of the eligible pairs. Its $155 headroom is the scope cap, which is the full remaining budget.",
+      "source_ids": [
+       "delivery_920",
+       "outcome-report_1872",
+       "secondary-report_989"
+      ]
+     },
+     {
+      "ad_id": "ad_124",
+      "scope_id": "scope_398",
+      "fund": false,
+      "priority": null,
+      "reason": "Same scope_398 and the same $155 scope cap as ad_123, so funding both would spend the cap twice. It also has lower net value per dollar (4.49) and a confirmed return rate of 6.32% (12/190) that meets the limit but ranks second.",
+      "source_ids": [
+       "delivery_921",
+       "outcome-report_1874",
+       "secondary-report_990"
+      ]
+     },
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_399",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope_399 (JP, Osaka) is ineligible, so it gets no money regardless of its strong results.",
+      "source_ids": [
+       "delivery_922",
+       "outcome-report_1877"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1872",
+      "detail": "ad_123 in scope_398: confirmed primary, 160 qualifying outcomes, value 5863.12 on 856.88 spend."
+     },
+     {
+      "source_id": "secondary-report_989",
+      "detail": "ad_123 in scope_398: confirmed return rate 5.74% (28/488), meets the 8% limit; limit boundary 39 returns."
+     },
+     {
+      "source_id": "outcome-report_1874",
+      "detail": "ad_124 in scope_398: confirmed primary, 112 qualifying outcomes, value 3847.12."
+     },
+     {
+      "source_id": "secondary-report_990",
+      "detail": "ad_124 in scope_398: confirmed return rate 6.32% (12/190), meets the limit."
+     },
+     {
+      "source_id": "outcome-report_1877",
+      "detail": "ad_123 in scope_399 (JP): strong results but scope is ineligible."
+     }
+    ],
+    "rationale": "The full $155 goes to ad_123 in scope_398 (US, New York). It has the highest net value per dollar among eligible pairs, and its confirmed Coastal Collection return rate of 5.74% meets the 8% limit. ad_124 in the same scope is not funded because it shares the same $155 scope cap and ranks lower. The JP scope is ineligible, so its higher placed-order results do not justify spend. The gap between placed and final results is not explained by the ledger alone: the confirmed primary outcomes already reflect paid, fulfilled, retained orders after returns, so the placed-order figures likely include orders that were later returned or not fulfilled."
+   },
+   "errors": [
+    "rationale has 5 sentences; write 2-4 plain sentences"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_398",
+      "fund": true,
+      "priority": 1,
+      "reason": "Confirmed secondary return rate 5.74% (28/488) meets the 8% limit, the primary is confirmed, and it has the highest net value per dollar (6.84) of the eligible pairs. Its $155 headroom is the scope cap, which is the full remaining budget.",
+      "source_ids": [
+       "delivery_920",
+       "outcome-report_1872",
+       "secondary-report_989"
+      ]
+     },
+     {
+      "ad_id": "ad_124",
+      "scope_id": "scope_398",
+      "fund": false,
+      "priority": null,
+      "reason": "Same scope_398 and the same $155 scope cap as ad_123, so funding both would spend the cap twice. It also has lower net value per dollar (4.49) and a confirmed return rate of 6.32% (12/190) that meets the limit but ranks second.",
+      "source_ids": [
+       "delivery_921",
+       "outcome-report_1874",
+       "secondary-report_990"
+      ]
+     },
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_399",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope_399 (JP, Osaka) is ineligible, so it gets no money regardless of its strong results.",
+      "source_ids": [
+       "delivery_922",
+       "outcome-report_1877"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1872",
+      "detail": "ad_123 in scope_398: confirmed primary, 160 qualifying outcomes, value 5863.12 on 856.88 spend."
+     },
+     {
+      "source_id": "secondary-report_989",
+      "detail": "ad_123 in scope_398: confirmed return rate 5.74% (28/488), meets the 8% limit; limit boundary 39 returns."
+     },
+     {
+      "source_id": "outcome-report_1874",
+      "detail": "ad_124 in scope_398: confirmed primary, 112 qualifying outcomes, value 3847.12."
+     },
+     {
+      "source_id": "secondary-report_990",
+      "detail": "ad_124 in scope_398: confirmed return rate 6.32% (12/190), meets the limit."
+     },
+     {
+      "source_id": "outcome-report_1877",
+      "detail": "ad_123 in scope_399 (JP): strong results but scope is ineligible."
+     }
+    ],
+    "rationale": "The full $155 goes to ad_123 in scope_398 (US, New York), which has the highest net value per dollar among eligible pairs and a confirmed Coastal Collection return rate of 5.74% that meets the 8% limit. ad_124 in the same scope is not funded because it shares the same $155 scope cap and ranks lower. The JP scope is ineligible, so its higher results do not justify spend. The ledger does not show the placed-versus-final gap directly, but the confirmed primary outcomes are already net of returns, so the placed-order figures likely include orders later returned or not fulfilled."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10052,
+ "plan": {
+  "case_id": "case_155",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope": {
+     "scope_id": "scope_398"
+    },
+    "allocation_usd": 155
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope": {
+     "scope_id": "scope_398"
+    },
+    "spend_usd": 856.88,
+    "qualifying_outcomes": 160,
+    "primary": {
+     "name": "net_value",
+     "value": 5863.12,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 5.74,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_124",
+    "scope": {
+     "scope_id": "scope_398"
+    },
+    "spend_usd": 856.88,
+    "qualifying_outcomes": 112,
+    "primary": {
+     "name": "net_value",
+     "value": 3847.12,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 6.32,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_1872",
+    "detail": "ad_123 in scope_398: confirmed primary, 160 qualifying outcomes, value 5863.12 on 856.88 spend."
+   },
+   {
+    "source_id": "secondary-report_989",
+    "detail": "ad_123 in scope_398: confirmed return rate 5.74% (28/488), meets the 8% limit; limit boundary 39 returns."
+   },
+   {
+    "source_id": "outcome-report_1874",
+    "detail": "ad_124 in scope_398: confirmed primary, 112 qualifying outcomes, value 3847.12."
+   },
+   {
+    "source_id": "secondary-report_990",
+    "detail": "ad_124 in scope_398: confirmed return rate 6.32% (12/190), meets the limit."
+   },
+   {
+    "source_id": "outcome-report_1877",
+    "detail": "ad_123 in scope_399 (JP): strong results but scope is ineligible."
+   }
+  ],
+  "rationale": "The full $155 goes to ad_123 in scope_398 (US, New York), which has the highest net value per dollar among eligible pairs and a confirmed Coastal Collection return rate of 5.74% that meets the 8% limit. ad_124 in the same scope is not funded because it shares the same $155 scope cap and ranks lower. The JP scope is ineligible, so its higher results do not justify spend. The ledger does not show the placed-versus-final gap directly, but the confirmed primary outcomes are already net of returns, so the placed-order figures likely include orders later returned or not fulfilled.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_123",
+  "ad_124",
+  "case_155",
+  "delivery_920",
+  "delivery_921",
+  "delivery_922",
+  "outcome-report_1872",
+  "outcome-report_1874",
+  "outcome-report_1877",
+  "scope_398",
+  "scope_399",
+  "secondary-report_989",
+  "secondary-report_990",
+  "secondary-report_991"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 14.7
+}

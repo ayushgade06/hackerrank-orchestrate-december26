@@ -1,0 +1,442 @@
+{
+ "case_id": "case_436",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "before the next operating cutoff"
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Identify which additional spend can be used for fulfilled featured multipack orders before the next operating cutoff",
+    "quote": {
+     "source_id": "question",
+     "text": "Which additional spend can we actually use for fulfilled featured multipack orders before the next operating cutoff?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count each paid order for the featured multipack once it is fulfilled.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_436",
+   "campaign_id": "campaign_15",
+   "question": "Which additional spend can we actually use for fulfilled featured multipack orders before the next operating cutoff? Count each paid order for the featured multipack once it is fulfilled.",
+   "as_of": "2026-12-17",
+   "decision_deadline": "2026-12-20",
+   "budget_usd": 145.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_featured_multipack_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "stock_related_cancellation_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_436",
+  "question": "Which additional spend can we actually use for fulfilled featured multipack orders before the next operating cutoff? Count each paid order for the featured multipack once it is fulfilled.",
+  "request": {
+   "campaign_id": "campaign_15",
+   "as_of": "2026-12-17",
+   "decision_deadline": "2026-12-20",
+   "budget_usd": 145.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_featured_multipack_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "stock_related_cancellation_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Identify which additional spend can be used for fulfilled featured multipack orders before the next operating cutoff"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "before the next operating cutoff"
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_67",
+    "scope_id": "scope_919",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "Grocery shoppers who opened the retailer finder for a festive pack",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1720"
+    ],
+    "spend_usd": 1344.72,
+    "qualifying_outcomes": 234,
+    "primary": {
+     "value": 5.75,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3615"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.56,
+     "numerator": 41,
+     "denominator": 738,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1789"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 59,
+      "current_numerator": 41,
+      "steps": "floor(8% x 738) = floor(59.04) = 59"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 15.0,
+     "ad_limit_usd": 0.0,
+     "ad_limit_id": "ad-limit_341",
+     "block_usd": null
+    },
+    "blockers": [
+     "ad_limit_zero"
+    ]
+   },
+   {
+    "ad_id": "ad_68",
+    "scope_id": "scope_920",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "West Midlands",
+     "audience": "Grocery shoppers who opened the retailer finder for a festive pack",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1721"
+    ],
+    "spend_usd": 1344.72,
+    "qualifying_outcomes": 156,
+    "primary": {
+     "value": 8.62,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3617"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.35,
+     "numerator": 52,
+     "denominator": 819,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1790"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 65,
+      "current_numerator": 52,
+      "steps": "floor(8% x 819) = floor(65.52) = 65"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 72.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": null,
+     "ad_limit_usd": 72.0,
+     "ad_limit_id": "ad-limit_343",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7651,
+   "output_tokens": 1257,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_68",
+        "scope_id": "scope_920",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only pair with headroom: secondary confirmed at 6.35% (52/819) under the 8% limit, primary confirmed at 8.62 cost per outcome, ad limit headroom 72 USD.",
+        "source_ids": [
+         "delivery_1721",
+         "outcome-report_3617",
+         "secondary-report_1790",
+         "ad-limit_343"
+        ]
+       },
+       {
+        "ad_id": "ad_67",
+        "scope_id": "scope_919",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary meets the limit (5.56%, confirmed), and its primary of 5.75 is lower, but the ad limit is zero, so headroom is 0 USD and no spend can be used before the cutoff.",
+        "source_ids": [
+         "delivery_1720",
+         "outcome-report_3615",
+         "secondary-report_1789",
+         "ad-limit_341"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "ad-limit_341",
+        "detail": "ad_67 ad limit is 0 USD, so its scope_919 headroom is 0 USD."
+       },
+       {
+        "source_id": "ad-limit_343",
+        "detail": "ad_68 ad limit is 72 USD, which is the headroom usable in scope_920."
+       },
+       {
+        "source_id": "secondary-report_1790",
+        "detail": "ad_68 stock-related cancellation 52 of 819 = 6.35%, confirmed, meets the 8% maximum."
+       },
+       {
+        "source_id": "outcome-report_3617",
+        "detail": "ad_68 confirmed primary cost per fulfilled featured multipack order 8.62."
+       }
+      ],
+      "rationale": "Only ad_68 in scope_920 can take spend: its secondary is confirmed at 6.35% against the 8% maximum and its ad limit leaves 72 USD of headroom. ad_67 in scope_919 has a lower cost per outcome (5.75) and also meets the limit, but its ad limit is zero, so it cannot take any of the 145 USD budget before the cutoff. The remaining budget beyond the 72 USD headroom stays unallocated, since no other eligible pair has capacity."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_68",
+      "scope_id": "scope_920",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only pair with headroom: secondary confirmed at 6.35% (52/819) under the 8% limit, primary confirmed at 8.62 cost per outcome, ad limit headroom 72 USD.",
+      "source_ids": [
+       "delivery_1721",
+       "outcome-report_3617",
+       "secondary-report_1790",
+       "ad-limit_343"
+      ]
+     },
+     {
+      "ad_id": "ad_67",
+      "scope_id": "scope_919",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary meets the limit (5.56%, confirmed), and its primary of 5.75 is lower, but the ad limit is zero, so headroom is 0 USD and no spend can be used before the cutoff.",
+      "source_ids": [
+       "delivery_1720",
+       "outcome-report_3615",
+       "secondary-report_1789",
+       "ad-limit_341"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "ad-limit_341",
+      "detail": "ad_67 ad limit is 0 USD, so its scope_919 headroom is 0 USD."
+     },
+     {
+      "source_id": "ad-limit_343",
+      "detail": "ad_68 ad limit is 72 USD, which is the headroom usable in scope_920."
+     },
+     {
+      "source_id": "secondary-report_1790",
+      "detail": "ad_68 stock-related cancellation 52 of 819 = 6.35%, confirmed, meets the 8% maximum."
+     },
+     {
+      "source_id": "outcome-report_3617",
+      "detail": "ad_68 confirmed primary cost per fulfilled featured multipack order 8.62."
+     }
+    ],
+    "rationale": "Only ad_68 in scope_920 can take spend: its secondary is confirmed at 6.35% against the 8% maximum and its ad limit leaves 72 USD of headroom. ad_67 in scope_919 has a lower cost per outcome (5.75) and also meets the limit, but its ad limit is zero, so it cannot take any of the 145 USD budget before the cutoff. The remaining budget beyond the 72 USD headroom stays unallocated, since no other eligible pair has capacity."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 7651,
+ "plan": {
+  "case_id": "case_436",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_68",
+    "scope": {
+     "scope_id": "scope_920"
+    },
+    "allocation_usd": 72
+   }
+  ],
+  "unallocated_budget_usd": 73.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_67",
+    "scope": {
+     "scope_id": "scope_919"
+    },
+    "spend_usd": 1344.72,
+    "qualifying_outcomes": 234,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.75,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "stock_related_cancellation_rate",
+     "value": 5.56,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_68",
+    "scope": {
+     "scope_id": "scope_920"
+    },
+    "spend_usd": 1344.72,
+    "qualifying_outcomes": 156,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.62,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "stock_related_cancellation_rate",
+     "value": 6.35,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "ad-limit_341",
+    "detail": "ad_67 ad limit is 0 USD, so its scope_919 headroom is 0 USD."
+   },
+   {
+    "source_id": "ad-limit_343",
+    "detail": "ad_68 ad limit is 72 USD, which is the headroom usable in scope_920."
+   },
+   {
+    "source_id": "secondary-report_1790",
+    "detail": "ad_68 stock-related cancellation 52 of 819 = 6.35%, confirmed, meets the 8% maximum."
+   },
+   {
+    "source_id": "outcome-report_3617",
+    "detail": "ad_68 confirmed primary cost per fulfilled featured multipack order 8.62."
+   }
+  ],
+  "rationale": "Only ad_68 in scope_920 can take spend: its secondary is confirmed at 6.35% against the 8% maximum and its ad limit leaves 72 USD of headroom. ad_67 in scope_919 has a lower cost per outcome (5.75) and also meets the limit, but its ad limit is zero, so it cannot take any of the 145 USD budget before the cutoff. The remaining budget beyond the 72 USD headroom stays unallocated, since no other eligible pair has capacity.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_341",
+  "ad-limit_343",
+  "ad_67",
+  "ad_68",
+  "case_436",
+  "delivery_1720",
+  "delivery_1721",
+  "outcome-report_3615",
+  "outcome-report_3617",
+  "scope_919",
+  "scope_920",
+  "secondary-report_1789",
+  "secondary-report_1790"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 6.5
+}

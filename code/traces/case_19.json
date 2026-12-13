@@ -1,0 +1,2265 @@
+{
+ "case_id": "case_19",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Amazon Grocery is out of Chicago delivery slots."
+   },
+   {
+    "source_id": "question",
+    "text": "an unfinished substitution review"
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Commit the dollars that can be backed now across eligible options",
+    "quote": {
+     "source_id": "question",
+     "text": "Commit the dollars that can be backed now"
+    }
+   },
+   {
+    "kind": "explain_blocker",
+    "detail": "Chicago delivery slots are unavailable, so Chicago cannot be funded",
+    "quote": {
+     "source_id": "question",
+     "text": "Amazon Grocery is out of Chicago delivery slots"
+    }
+   },
+   {
+    "kind": "explain_blocker",
+    "detail": "Atlanta candidate has an unfinished substitution review, so it cannot be backed yet",
+    "quote": {
+     "source_id": "question",
+     "text": "Atlanta has one candidate with a cheaper fulfilled basket and an unfinished substitution review"
+    }
+   },
+   {
+    "kind": "analyze_comparison",
+    "detail": "Explain whether the pending Atlanta candidate would be worth revisiting if its rate cleared",
+    "quote": {
+     "source_id": "question",
+     "text": "explain whether that pending candidate would be worth revisiting if its rate cleared"
+    }
+   }
+  ],
+  "named_markets": [
+   "Chicago",
+   "Atlanta"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one paid and fulfilled first grocery order per eligible customer.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_19",
+   "campaign_id": "campaign_18",
+   "question": "Amazon Grocery is out of Chicago delivery slots. Atlanta has one candidate with a cheaper fulfilled basket and an unfinished substitution review. Commit the dollars that can be backed now, then explain whether that pending candidate would be worth revisiting if its rate cleared. Count one paid and fulfilled first grocery order per eligible customer.",
+   "as_of": "2026-07-07",
+   "decision_deadline": "2026-07-10",
+   "budget_usd": 182.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_eligible_first_grocery_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 7.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_19",
+  "question": "Amazon Grocery is out of Chicago delivery slots. Atlanta has one candidate with a cheaper fulfilled basket and an unfinished substitution review. Commit the dollars that can be backed now, then explain whether that pending candidate would be worth revisiting if its rate cleared. Count one paid and fulfilled first grocery order per eligible customer.",
+  "request": {
+   "campaign_id": "campaign_18",
+   "as_of": "2026-07-07",
+   "decision_deadline": "2026-07-10",
+   "budget_usd": 182.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_eligible_first_grocery_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 7.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Commit the dollars that can be backed now across eligible options"
+    },
+    {
+     "kind": "explain_blocker",
+     "detail": "Chicago delivery slots are unavailable, so Chicago cannot be funded"
+    },
+    {
+     "kind": "explain_blocker",
+     "detail": "Atlanta candidate has an unfinished substitution review, so it cannot be backed yet"
+    },
+    {
+     "kind": "analyze_comparison",
+     "detail": "Explain whether the pending Atlanta candidate would be worth revisiting if its rate cleared"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Chicago",
+    "Atlanta"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Amazon Grocery is out of Chicago delivery slots.",
+    "an unfinished substitution review"
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_28",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "eligible first-time Amazon Grocery shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_309"
+    ],
+    "spend_usd": 58.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "value": 2.64,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_618"
+     ]
+    },
+    "secondary": {
+     "value_pct": 18.52,
+     "numerator": 5,
+     "denominator": 27,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_345"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 5,
+      "steps": "floor(7% x 27) = floor(1.89) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_82",
+    "scope_id": "scope_28",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "eligible first-time Amazon Grocery shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_310"
+    ],
+    "spend_usd": 63.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "value": 3.15,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_620"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.76,
+     "numerator": 1,
+     "denominator": 21,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_346"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(7% x 21) = floor(1.47) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero"
+    ]
+   },
+   {
+    "ad_id": "ad_83",
+    "scope_id": "scope_28",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "eligible first-time Amazon Grocery shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_312"
+    ],
+    "spend_usd": 78.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "value": 5.57,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_624"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.67,
+     "numerator": 1,
+     "denominator": 15,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_349"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(7% x 15) = floor(1.05) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero"
+    ]
+   },
+   {
+    "ad_id": "ad_84",
+    "scope_id": "scope_28",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "eligible first-time Amazon Grocery shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_311"
+    ],
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "value": 3.5,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_622"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 17,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-07-08",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_347"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero",
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_43",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Atlanta",
+     "audience": "existing online grocery customers shopping for a repeat order",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_306"
+    ],
+    "spend_usd": 60.0,
+    "qualifying_outcomes": 30,
+    "primary": {
+     "value": 2.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_612"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.23,
+     "numerator": 1,
+     "denominator": 31,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_342"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(7% x 31) = floor(2.17) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_82",
+    "scope_id": "scope_43",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Atlanta",
+     "audience": "existing online grocery customers shopping for a repeat order",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_308"
+    ],
+    "spend_usd": 54.0,
+    "qualifying_outcomes": 25,
+    "primary": {
+     "value": 2.16,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_616"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.85,
+     "numerator": 1,
+     "denominator": 26,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_344"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(7% x 26) = floor(1.82) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_83",
+    "scope_id": "scope_43",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Atlanta",
+     "audience": "existing online grocery customers shopping for a repeat order",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_305"
+    ],
+    "spend_usd": 72.0,
+    "qualifying_outcomes": 34,
+    "primary": {
+     "value": 2.12,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_610"
+     ]
+    },
+    "secondary": {
+     "value_pct": 19.05,
+     "numerator": 8,
+     "denominator": 42,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_341"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 8,
+      "steps": "floor(7% x 42) = floor(2.94) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_84",
+    "scope_id": "scope_43",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Atlanta",
+     "audience": "existing online grocery customers shopping for a repeat order",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_307"
+    ],
+    "spend_usd": 62.0,
+    "qualifying_outcomes": 26,
+    "primary": {
+     "value": 2.38,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_614"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.7,
+     "numerator": 1,
+     "denominator": 27,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_343"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(7% x 27) = floor(1.89) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_72",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "existing grocery subscribers building a weekly basket",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_315"
+    ],
+    "spend_usd": 74.0,
+    "qualifying_outcomes": 28,
+    "primary": {
+     "value": 2.64,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_630"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.45,
+     "numerator": 1,
+     "denominator": 29,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_352"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(7% x 29) = floor(2.03) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_82",
+    "scope_id": "scope_72",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "existing grocery subscribers building a weekly basket",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_316"
+    ],
+    "spend_usd": 78.0,
+    "qualifying_outcomes": 24,
+    "primary": {
+     "value": 3.25,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_632"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.0,
+     "numerator": 1,
+     "denominator": 25,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_353"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(7% x 25) = floor(1.75) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_83",
+    "scope_id": "scope_72",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "existing grocery subscribers building a weekly basket",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_313"
+    ],
+    "spend_usd": 80.0,
+    "qualifying_outcomes": 34,
+    "primary": {
+     "value": 2.35,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_626"
+     ]
+    },
+    "secondary": {
+     "value_pct": 19.05,
+     "numerator": 8,
+     "denominator": 42,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_350"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 8,
+      "steps": "floor(7% x 42) = floor(2.94) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_84",
+    "scope_id": "scope_72",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "existing grocery subscribers building a weekly basket",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_314"
+    ],
+    "spend_usd": 74.0,
+    "qualifying_outcomes": 29,
+    "primary": {
+     "value": 2.55,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_628"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.33,
+     "numerator": 1,
+     "denominator": 30,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_351"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(7% x 30) = floor(2.10) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_74",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Atlanta",
+     "audience": "eligible first-time Amazon Grocery shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_301"
+    ],
+    "spend_usd": 80.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "value": 3.64,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_602"
+     ]
+    },
+    "secondary": {
+     "value_pct": 18.52,
+     "numerator": 5,
+     "denominator": 27,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_336"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 5,
+      "steps": "floor(7% x 27) = floor(1.89) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 81.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 81.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_82",
+    "scope_id": "scope_74",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Atlanta",
+     "audience": "eligible first-time Amazon Grocery shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_302"
+    ],
+    "spend_usd": 69.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "value": 3.45,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_604"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.76,
+     "numerator": 1,
+     "denominator": 21,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_337"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(7% x 21) = floor(1.47) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 81.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 81.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_83",
+    "scope_id": "scope_74",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Atlanta",
+     "audience": "eligible first-time Amazon Grocery shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_304"
+    ],
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "value": 4.87,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_608"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.25,
+     "numerator": 1,
+     "denominator": 16,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_340"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(7% x 16) = floor(1.12) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 81.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 81.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_84",
+    "scope_id": "scope_74",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Atlanta",
+     "audience": "eligible first-time Amazon Grocery shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_303"
+    ],
+    "spend_usd": 54.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "value": 3.18,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_606"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 18,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-07-08",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_338"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 81.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 81.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 14164,
+   "output_tokens": 4081,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_82",
+        "scope_id": "scope_74",
+        "fund": true,
+        "priority": 1,
+        "reason": "Atlanta eligible first-time shoppers. Secondary substitution rate 4.76% is confirmed and meets the 7% limit. Lowest confirmed cost per outcome among fundable pairs in this scope (69 spend over 20 outcomes). Funded up to the scope cap.",
+        "source_ids": [
+         "outcome-report_604",
+         "secondary-report_337",
+         "delivery_302"
+        ]
+       },
+       {
+        "ad_id": "ad_83",
+        "scope_id": "scope_74",
+        "fund": true,
+        "priority": 2,
+        "reason": "Secondary substitution rate 6.25% is confirmed and meets the 7% limit, so it is fundable. Its cost per outcome is higher than ad_82's, and it draws on the same shared Atlanta scope cap, so it takes whatever remains after ad_82.",
+        "source_ids": [
+         "outcome-report_608",
+         "secondary-report_340",
+         "delivery_304"
+        ]
+       },
+       {
+        "ad_id": "ad_84",
+        "scope_id": "scope_74",
+        "fund": false,
+        "priority": null,
+        "reason": "Substitution rate is pending and settles 2026-07-08, before the 2026-07-10 deadline, so it cannot be funded today. It is the cheapest candidate per confirmed outcome, so it is the one to revisit if its rate confirms at or under 7%.",
+        "source_ids": [
+         "secondary-report_338",
+         "outcome-report_606",
+         "delivery_303"
+        ]
+       },
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_74",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary substitution rate 18.52% is confirmed and fails the 7% limit.",
+        "source_ids": [
+         "secondary-report_336",
+         "outcome-report_602",
+         "delivery_301"
+        ]
+       },
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_28",
+        "fund": false,
+        "priority": null,
+        "reason": "Chicago scope is closed: scope cap is zero and Amazon Grocery is out of Chicago delivery slots. Secondary also fails the limit.",
+        "source_ids": [
+         "secondary-report_345",
+         "outcome-report_618",
+         "delivery_309"
+        ]
+       },
+       {
+        "ad_id": "ad_82",
+        "scope_id": "scope_28",
+        "fund": false,
+        "priority": null,
+        "reason": "Chicago scope is closed: scope cap is zero and Amazon Grocery is out of Chicago delivery slots, despite the confirmed limit pass.",
+        "source_ids": [
+         "secondary-report_346",
+         "outcome-report_620",
+         "delivery_310"
+        ]
+       },
+       {
+        "ad_id": "ad_83",
+        "scope_id": "scope_28",
+        "fund": false,
+        "priority": null,
+        "reason": "Chicago scope is closed: scope cap is zero and Amazon Grocery is out of Chicago delivery slots.",
+        "source_ids": [
+         "secondary-report_349",
+         "outcome-report_624",
+         "delivery_312"
+        ]
+       },
+       {
+        "ad_id": "ad_84",
+        "scope_id": "scope_28",
+        "fund": false,
+        "priority": null,
+        "reason": "Chicago scope is closed: scope cap is zero, Amazon Grocery is out of Chicago delivery slots, and the secondary is pending.",
+        "source_ids": [
+         "secondary-report_347",
+         "outcome-report_622",
+         "delivery_311"
+        ]
+       },
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_43",
+        "fund": false,
+        "priority": null,
+        "reason": "Atlanta existing-customer scope is ineligible for this request.",
+        "source_ids": [
+         "secondary-report_342",
+         "outcome-report_612",
+         "delivery_306"
+        ]
+       },
+       {
+        "ad_id": "ad_82",
+        "scope_id": "scope_43",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (existing online grocery customers, not the first-time eligible audience).",
+        "source_ids": [
+         "secondary-report_344",
+         "outcome-report_616",
+         "delivery_308"
+        ]
+       },
+       {
+        "ad_id": "ad_83",
+        "scope_id": "scope_43",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope, and the secondary fails the limit.",
+        "source_ids": [
+         "secondary-report_341",
+         "outcome-report_610",
+         "delivery_305"
+        ]
+       },
+       {
+        "ad_id": "ad_84",
+        "scope_id": "scope_43",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (existing online grocery customers).",
+        "source_ids": [
+         "secondary-report_343",
+         "outcome-report_614",
+         "delivery_307"
+        ]
+       },
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_72",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (existing grocery subscribers in Chicago).",
+        "source_ids": [
+         "secondary-report_352",
+         "outcome-report_630",
+         "delivery_315"
+        ]
+       },
+       {
+        "ad_id": "ad_82",
+        "scope_id": "scope_72",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (existing grocery subscribers in Chicago).",
+        "source_ids": [
+         "secondary-report_353",
+         "outcome-report_632",
+         "delivery_316"
+        ]
+       },
+       {
+        "ad_id": "ad_83",
+        "scope_id": "scope_72",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope, and the secondary fails the limit.",
+        "source_ids": [
+         "secondary-report_350",
+         "outcome-report_626",
+         "delivery_313"
+        ]
+       },
+       {
+        "ad_id": "ad_84",
+        "scope_id": "scope_72",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (existing grocery subscribers in Chicago).",
+        "source_ids": [
+         "secondary-report_351",
+         "outcome-report_628",
+         "delivery_314"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_337",
+        "detail": "ad_82 Atlanta first-time scope: substitution 4.76% confirmed, meets the 7% limit."
+       },
+       {
+        "source_id": "secondary-report_340",
+        "detail": "ad_83 Atlanta first-time scope: substitution 6.25% confirmed, meets the 7% limit."
+       },
+       {
+        "source_id": "secondary-report_338",
+        "detail": "ad_84 Atlanta first-time scope: substitution pending, settles 2026-07-08, before the 2026-07-10 deadline."
+       },
+       {
+        "source_id": "secondary-report_336",
+        "detail": "ad_81 Atlanta first-time scope: substitution 18.52% confirmed, fails the limit."
+       },
+       {
+        "source_id": "secondary-report_345",
+        "detail": "ad_81 Chicago first-time scope: fails the limit; scope closed anyway."
+       }
+      ],
+      "rationale": "Only the Atlanta first-time shoppers scope (scope_74) is eligible and open, with an 81 USD cap shared across ads. ad_82 (confirmed 4.76% substitution, 3.45 cost per outcome) is funded first, and ad_83 (confirmed 6.25%, 4.87 cost per outcome) second, both within that shared cap. Chicago is closed for lack of delivery slots and zero cap, and the other scopes are ineligible, so the remaining budget stays unallocated. ad_84 is the cheapest candidate per outcome (3.18) but its substitution rate settles on 2026-07-08, before the 2026-07-10 deadline; if it confirms at or under 7%, it is worth revisiting ahead of ad_83 inside the same 81 USD cap."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 18515,
+   "output_tokens": 2736,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_82",
+        "scope_id": "scope_74",
+        "fund": true,
+        "priority": 1,
+        "reason": "Atlanta eligible first-time shoppers. Secondary substitution rate 4.76% is confirmed and meets the 7% limit. Lowest confirmed cost per outcome among fundable pairs in this scope. Funded up to the shared scope cap.",
+        "source_ids": [
+         "outcome-report_604",
+         "secondary-report_337",
+         "delivery_302"
+        ]
+       },
+       {
+        "ad_id": "ad_83",
+        "scope_id": "scope_74",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary substitution 6.25% is confirmed and meets the limit, but it shares the Atlanta scope cap that ad_82 fills first, so no money remains for it.",
+        "source_ids": [
+         "secondary-report_340",
+         "outcome-report_608",
+         "delivery_304"
+        ]
+       },
+       {
+        "ad_id": "ad_84",
+        "scope_id": "scope_74",
+        "fund": false,
+        "priority": null,
+        "reason": "Substitution rate is pending and settles 2026-07-08, before the 2026-07-10 deadline, so it cannot be funded today. It is the cheapest candidate per confirmed outcome, so it is the one to revisit if its rate confirms at or under 7%.",
+        "source_ids": [
+         "secondary-report_338",
+         "outcome-report_606",
+         "delivery_303"
+        ]
+       },
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_74",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary substitution rate 18.52% is confirmed and fails the 7% limit.",
+        "source_ids": [
+         "secondary-report_336",
+         "outcome-report_602",
+         "delivery_301"
+        ]
+       },
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_28",
+        "fund": false,
+        "priority": null,
+        "reason": "Chicago scope is closed: scope cap is zero and Amazon Grocery is out of Chicago delivery slots. Secondary also fails the limit.",
+        "source_ids": [
+         "secondary-report_345",
+         "outcome-report_618",
+         "delivery_309"
+        ]
+       },
+       {
+        "ad_id": "ad_82",
+        "scope_id": "scope_28",
+        "fund": false,
+        "priority": null,
+        "reason": "Chicago scope is closed: scope cap is zero and Amazon Grocery is out of Chicago delivery slots, despite the confirmed limit pass.",
+        "source_ids": [
+         "secondary-report_346",
+         "outcome-report_620",
+         "delivery_310"
+        ]
+       },
+       {
+        "ad_id": "ad_83",
+        "scope_id": "scope_28",
+        "fund": false,
+        "priority": null,
+        "reason": "Chicago scope is closed: scope cap is zero and Amazon Grocery is out of Chicago delivery slots.",
+        "source_ids": [
+         "secondary-report_349",
+         "outcome-report_624",
+         "delivery_312"
+        ]
+       },
+       {
+        "ad_id": "ad_84",
+        "scope_id": "scope_28",
+        "fund": false,
+        "priority": null,
+        "reason": "Chicago scope is closed: scope cap is zero, Amazon Grocery is out of Chicago delivery slots, and the secondary is pending.",
+        "source_ids": [
+         "secondary-report_347",
+         "outcome-report_622",
+         "delivery_311"
+        ]
+       },
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_43",
+        "fund": false,
+        "priority": null,
+        "reason": "Atlanta existing-customer scope is ineligible for this request.",
+        "source_ids": [
+         "secondary-report_342",
+         "outcome-report_612",
+         "delivery_306"
+        ]
+       },
+       {
+        "ad_id": "ad_82",
+        "scope_id": "scope_43",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (existing online grocery customers, not the first-time eligible audience).",
+        "source_ids": [
+         "secondary-report_344",
+         "outcome-report_616",
+         "delivery_308"
+        ]
+       },
+       {
+        "ad_id": "ad_83",
+        "scope_id": "scope_43",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope, and the secondary fails the limit.",
+        "source_ids": [
+         "secondary-report_341",
+         "outcome-report_610",
+         "delivery_305"
+        ]
+       },
+       {
+        "ad_id": "ad_84",
+        "scope_id": "scope_43",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (existing online grocery customers).",
+        "source_ids": [
+         "secondary-report_343",
+         "outcome-report_614",
+         "delivery_307"
+        ]
+       },
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_72",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (existing grocery subscribers in Chicago).",
+        "source_ids": [
+         "secondary-report_352",
+         "outcome-report_630",
+         "delivery_315"
+        ]
+       },
+       {
+        "ad_id": "ad_82",
+        "scope_id": "scope_72",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (existing grocery subscribers in Chicago).",
+        "source_ids": [
+         "secondary-report_353",
+         "outcome-report_632",
+         "delivery_316"
+        ]
+       },
+       {
+        "ad_id": "ad_83",
+        "scope_id": "scope_72",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope, and the secondary fails the limit.",
+        "source_ids": [
+         "secondary-report_350",
+         "outcome-report_626",
+         "delivery_313"
+        ]
+       },
+       {
+        "ad_id": "ad_84",
+        "scope_id": "scope_72",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (existing grocery subscribers in Chicago).",
+        "source_ids": [
+         "secondary-report_351",
+         "outcome-report_628",
+         "delivery_314"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_337",
+        "detail": "ad_82 Atlanta first-time scope: substitution 4.76% confirmed, meets the 7% limit."
+       },
+       {
+        "source_id": "secondary-report_340",
+        "detail": "ad_83 Atlanta first-time scope: substitution 6.25% confirmed, meets the 7% limit, but cap is used by ad_82."
+       },
+       {
+        "source_id": "secondary-report_338",
+        "detail": "ad_84 Atlanta first-time scope: substitution pending, settles 2026-07-08, before the 2026-07-10 deadline."
+       },
+       {
+        "source_id": "secondary-report_336",
+        "detail": "ad_81 Atlanta first-time scope: substitution 18.52% confirmed, fails the limit."
+       },
+       {
+        "source_id": "secondary-report_345",
+        "detail": "ad_81 Chicago first-time scope: fails the limit; scope closed anyway."
+       }
+      ],
+      "rationale": "Only the Atlanta first-time shoppers scope (scope_74) is eligible and open, and its shared cap is 81 USD. ad_82 is funded for the full 81 USD because it has the lowest confirmed cost per outcome (3.45) and a confirmed substitution rate of 4.76%, under the 7% limit. ad_83 passes the limit too but gets nothing because the shared cap is used up, so 101 USD of the 182 USD budget stays unallocated; Chicago is closed for lack of delivery slots and zero cap, and the other scopes are ineligible. ad_84 is the cheapest per outcome (3.18) but its substitution rate settles on 2026-07-08, before the 2026-07-10 deadline; if it confirms at or under 7%, it would be worth revisiting ahead of ad_82 within the same 81 USD cap."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_82",
+      "scope_id": "scope_74",
+      "fund": true,
+      "priority": 1,
+      "reason": "Atlanta eligible first-time shoppers. Secondary substitution rate 4.76% is confirmed and meets the 7% limit. Lowest confirmed cost per outcome among fundable pairs in this scope (69 spend over 20 outcomes). Funded up to the scope cap.",
+      "source_ids": [
+       "outcome-report_604",
+       "secondary-report_337",
+       "delivery_302"
+      ]
+     },
+     {
+      "ad_id": "ad_83",
+      "scope_id": "scope_74",
+      "fund": true,
+      "priority": 2,
+      "reason": "Secondary substitution rate 6.25% is confirmed and meets the 7% limit, so it is fundable. Its cost per outcome is higher than ad_82's, and it draws on the same shared Atlanta scope cap, so it takes whatever remains after ad_82.",
+      "source_ids": [
+       "outcome-report_608",
+       "secondary-report_340",
+       "delivery_304"
+      ]
+     },
+     {
+      "ad_id": "ad_84",
+      "scope_id": "scope_74",
+      "fund": false,
+      "priority": null,
+      "reason": "Substitution rate is pending and settles 2026-07-08, before the 2026-07-10 deadline, so it cannot be funded today. It is the cheapest candidate per confirmed outcome, so it is the one to revisit if its rate confirms at or under 7%.",
+      "source_ids": [
+       "secondary-report_338",
+       "outcome-report_606",
+       "delivery_303"
+      ]
+     },
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_74",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary substitution rate 18.52% is confirmed and fails the 7% limit.",
+      "source_ids": [
+       "secondary-report_336",
+       "outcome-report_602",
+       "delivery_301"
+      ]
+     },
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_28",
+      "fund": false,
+      "priority": null,
+      "reason": "Chicago scope is closed: scope cap is zero and Amazon Grocery is out of Chicago delivery slots. Secondary also fails the limit.",
+      "source_ids": [
+       "secondary-report_345",
+       "outcome-report_618",
+       "delivery_309"
+      ]
+     },
+     {
+      "ad_id": "ad_82",
+      "scope_id": "scope_28",
+      "fund": false,
+      "priority": null,
+      "reason": "Chicago scope is closed: scope cap is zero and Amazon Grocery is out of Chicago delivery slots, despite the confirmed limit pass.",
+      "source_ids": [
+       "secondary-report_346",
+       "outcome-report_620",
+       "delivery_310"
+      ]
+     },
+     {
+      "ad_id": "ad_83",
+      "scope_id": "scope_28",
+      "fund": false,
+      "priority": null,
+      "reason": "Chicago scope is closed: scope cap is zero and Amazon Grocery is out of Chicago delivery slots.",
+      "source_ids": [
+       "secondary-report_349",
+       "outcome-report_624",
+       "delivery_312"
+      ]
+     },
+     {
+      "ad_id": "ad_84",
+      "scope_id": "scope_28",
+      "fund": false,
+      "priority": null,
+      "reason": "Chicago scope is closed: scope cap is zero, Amazon Grocery is out of Chicago delivery slots, and the secondary is pending.",
+      "source_ids": [
+       "secondary-report_347",
+       "outcome-report_622",
+       "delivery_311"
+      ]
+     },
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_43",
+      "fund": false,
+      "priority": null,
+      "reason": "Atlanta existing-customer scope is ineligible for this request.",
+      "source_ids": [
+       "secondary-report_342",
+       "outcome-report_612",
+       "delivery_306"
+      ]
+     },
+     {
+      "ad_id": "ad_82",
+      "scope_id": "scope_43",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (existing online grocery customers, not the first-time eligible audience).",
+      "source_ids": [
+       "secondary-report_344",
+       "outcome-report_616",
+       "delivery_308"
+      ]
+     },
+     {
+      "ad_id": "ad_83",
+      "scope_id": "scope_43",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope, and the secondary fails the limit.",
+      "source_ids": [
+       "secondary-report_341",
+       "outcome-report_610",
+       "delivery_305"
+      ]
+     },
+     {
+      "ad_id": "ad_84",
+      "scope_id": "scope_43",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (existing online grocery customers).",
+      "source_ids": [
+       "secondary-report_343",
+       "outcome-report_614",
+       "delivery_307"
+      ]
+     },
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_72",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (existing grocery subscribers in Chicago).",
+      "source_ids": [
+       "secondary-report_352",
+       "outcome-report_630",
+       "delivery_315"
+      ]
+     },
+     {
+      "ad_id": "ad_82",
+      "scope_id": "scope_72",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (existing grocery subscribers in Chicago).",
+      "source_ids": [
+       "secondary-report_353",
+       "outcome-report_632",
+       "delivery_316"
+      ]
+     },
+     {
+      "ad_id": "ad_83",
+      "scope_id": "scope_72",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope, and the secondary fails the limit.",
+      "source_ids": [
+       "secondary-report_350",
+       "outcome-report_626",
+       "delivery_313"
+      ]
+     },
+     {
+      "ad_id": "ad_84",
+      "scope_id": "scope_72",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (existing grocery subscribers in Chicago).",
+      "source_ids": [
+       "secondary-report_351",
+       "outcome-report_628",
+       "delivery_314"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_337",
+      "detail": "ad_82 Atlanta first-time scope: substitution 4.76% confirmed, meets the 7% limit."
+     },
+     {
+      "source_id": "secondary-report_340",
+      "detail": "ad_83 Atlanta first-time scope: substitution 6.25% confirmed, meets the 7% limit."
+     },
+     {
+      "source_id": "secondary-report_338",
+      "detail": "ad_84 Atlanta first-time scope: substitution pending, settles 2026-07-08, before the 2026-07-10 deadline."
+     },
+     {
+      "source_id": "secondary-report_336",
+      "detail": "ad_81 Atlanta first-time scope: substitution 18.52% confirmed, fails the limit."
+     },
+     {
+      "source_id": "secondary-report_345",
+      "detail": "ad_81 Chicago first-time scope: fails the limit; scope closed anyway."
+     }
+    ],
+    "rationale": "Only the Atlanta first-time shoppers scope (scope_74) is eligible and open, with an 81 USD cap shared across ads. ad_82 (confirmed 4.76% substitution, 3.45 cost per outcome) is funded first, and ad_83 (confirmed 6.25%, 4.87 cost per outcome) second, both within that shared cap. Chicago is closed for lack of delivery slots and zero cap, and the other scopes are ineligible, so the remaining budget stays unallocated. ad_84 is the cheapest candidate per outcome (3.18) but its substitution rate settles on 2026-07-08, before the 2026-07-10 deadline; if it confirms at or under 7%, it is worth revisiting ahead of ad_83 inside the same 81 USD cap."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_83@scope_74 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_82@scope_74=$81; unallocated $101. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_82",
+      "scope_id": "scope_74",
+      "fund": true,
+      "priority": 1,
+      "reason": "Atlanta eligible first-time shoppers. Secondary substitution rate 4.76% is confirmed and meets the 7% limit. Lowest confirmed cost per outcome among fundable pairs in this scope. Funded up to the shared scope cap.",
+      "source_ids": [
+       "outcome-report_604",
+       "secondary-report_337",
+       "delivery_302"
+      ]
+     },
+     {
+      "ad_id": "ad_83",
+      "scope_id": "scope_74",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary substitution 6.25% is confirmed and meets the limit, but it shares the Atlanta scope cap that ad_82 fills first, so no money remains for it.",
+      "source_ids": [
+       "secondary-report_340",
+       "outcome-report_608",
+       "delivery_304"
+      ]
+     },
+     {
+      "ad_id": "ad_84",
+      "scope_id": "scope_74",
+      "fund": false,
+      "priority": null,
+      "reason": "Substitution rate is pending and settles 2026-07-08, before the 2026-07-10 deadline, so it cannot be funded today. It is the cheapest candidate per confirmed outcome, so it is the one to revisit if its rate confirms at or under 7%.",
+      "source_ids": [
+       "secondary-report_338",
+       "outcome-report_606",
+       "delivery_303"
+      ]
+     },
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_74",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary substitution rate 18.52% is confirmed and fails the 7% limit.",
+      "source_ids": [
+       "secondary-report_336",
+       "outcome-report_602",
+       "delivery_301"
+      ]
+     },
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_28",
+      "fund": false,
+      "priority": null,
+      "reason": "Chicago scope is closed: scope cap is zero and Amazon Grocery is out of Chicago delivery slots. Secondary also fails the limit.",
+      "source_ids": [
+       "secondary-report_345",
+       "outcome-report_618",
+       "delivery_309"
+      ]
+     },
+     {
+      "ad_id": "ad_82",
+      "scope_id": "scope_28",
+      "fund": false,
+      "priority": null,
+      "reason": "Chicago scope is closed: scope cap is zero and Amazon Grocery is out of Chicago delivery slots, despite the confirmed limit pass.",
+      "source_ids": [
+       "secondary-report_346",
+       "outcome-report_620",
+       "delivery_310"
+      ]
+     },
+     {
+      "ad_id": "ad_83",
+      "scope_id": "scope_28",
+      "fund": false,
+      "priority": null,
+      "reason": "Chicago scope is closed: scope cap is zero and Amazon Grocery is out of Chicago delivery slots.",
+      "source_ids": [
+       "secondary-report_349",
+       "outcome-report_624",
+       "delivery_312"
+      ]
+     },
+     {
+      "ad_id": "ad_84",
+      "scope_id": "scope_28",
+      "fund": false,
+      "priority": null,
+      "reason": "Chicago scope is closed: scope cap is zero, Amazon Grocery is out of Chicago delivery slots, and the secondary is pending.",
+      "source_ids": [
+       "secondary-report_347",
+       "outcome-report_622",
+       "delivery_311"
+      ]
+     },
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_43",
+      "fund": false,
+      "priority": null,
+      "reason": "Atlanta existing-customer scope is ineligible for this request.",
+      "source_ids": [
+       "secondary-report_342",
+       "outcome-report_612",
+       "delivery_306"
+      ]
+     },
+     {
+      "ad_id": "ad_82",
+      "scope_id": "scope_43",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (existing online grocery customers, not the first-time eligible audience).",
+      "source_ids": [
+       "secondary-report_344",
+       "outcome-report_616",
+       "delivery_308"
+      ]
+     },
+     {
+      "ad_id": "ad_83",
+      "scope_id": "scope_43",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope, and the secondary fails the limit.",
+      "source_ids": [
+       "secondary-report_341",
+       "outcome-report_610",
+       "delivery_305"
+      ]
+     },
+     {
+      "ad_id": "ad_84",
+      "scope_id": "scope_43",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (existing online grocery customers).",
+      "source_ids": [
+       "secondary-report_343",
+       "outcome-report_614",
+       "delivery_307"
+      ]
+     },
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_72",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (existing grocery subscribers in Chicago).",
+      "source_ids": [
+       "secondary-report_352",
+       "outcome-report_630",
+       "delivery_315"
+      ]
+     },
+     {
+      "ad_id": "ad_82",
+      "scope_id": "scope_72",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (existing grocery subscribers in Chicago).",
+      "source_ids": [
+       "secondary-report_353",
+       "outcome-report_632",
+       "delivery_316"
+      ]
+     },
+     {
+      "ad_id": "ad_83",
+      "scope_id": "scope_72",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope, and the secondary fails the limit.",
+      "source_ids": [
+       "secondary-report_350",
+       "outcome-report_626",
+       "delivery_313"
+      ]
+     },
+     {
+      "ad_id": "ad_84",
+      "scope_id": "scope_72",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (existing grocery subscribers in Chicago).",
+      "source_ids": [
+       "secondary-report_351",
+       "outcome-report_628",
+       "delivery_314"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_337",
+      "detail": "ad_82 Atlanta first-time scope: substitution 4.76% confirmed, meets the 7% limit."
+     },
+     {
+      "source_id": "secondary-report_340",
+      "detail": "ad_83 Atlanta first-time scope: substitution 6.25% confirmed, meets the 7% limit, but cap is used by ad_82."
+     },
+     {
+      "source_id": "secondary-report_338",
+      "detail": "ad_84 Atlanta first-time scope: substitution pending, settles 2026-07-08, before the 2026-07-10 deadline."
+     },
+     {
+      "source_id": "secondary-report_336",
+      "detail": "ad_81 Atlanta first-time scope: substitution 18.52% confirmed, fails the limit."
+     },
+     {
+      "source_id": "secondary-report_345",
+      "detail": "ad_81 Chicago first-time scope: fails the limit; scope closed anyway."
+     }
+    ],
+    "rationale": "Only the Atlanta first-time shoppers scope (scope_74) is eligible and open, and its shared cap is 81 USD. ad_82 is funded for the full 81 USD because it has the lowest confirmed cost per outcome (3.45) and a confirmed substitution rate of 4.76%, under the 7% limit. ad_83 passes the limit too but gets nothing because the shared cap is used up, so 101 USD of the 182 USD budget stays unallocated; Chicago is closed for lack of delivery slots and zero cap, and the other scopes are ineligible. ad_84 is the cheapest per outcome (3.18) but its substitution rate settles on 2026-07-08, before the 2026-07-10 deadline; if it confirms at or under 7%, it would be worth revisiting ahead of ad_82 within the same 81 USD cap."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 18515,
+ "plan": {
+  "case_id": "case_19",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_82",
+    "scope": {
+     "scope_id": "scope_74"
+    },
+    "allocation_usd": 81
+   }
+  ],
+  "unallocated_budget_usd": 101.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_28"
+    },
+    "spend_usd": 58.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.64,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 18.52,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 7.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_82",
+    "scope": {
+     "scope_id": "scope_28"
+    },
+    "spend_usd": 63.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.15,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 4.76,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 7.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_83",
+    "scope": {
+     "scope_id": "scope_28"
+    },
+    "spend_usd": 78.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.57,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 7.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_84",
+    "scope": {
+     "scope_id": "scope_28"
+    },
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.5,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 7.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_74"
+    },
+    "spend_usd": 80.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.64,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 18.52,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 7.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_82",
+    "scope": {
+     "scope_id": "scope_74"
+    },
+    "spend_usd": 69.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.45,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 4.76,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 7.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_83",
+    "scope": {
+     "scope_id": "scope_74"
+    },
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.87,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 6.25,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 7.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_84",
+    "scope": {
+     "scope_id": "scope_74"
+    },
+    "spend_usd": 54.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.18,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 7.0,
+     "meets_limit": null
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "secondary-report_337",
+    "detail": "ad_82 Atlanta first-time scope: substitution 4.76% confirmed, meets the 7% limit."
+   },
+   {
+    "source_id": "secondary-report_340",
+    "detail": "ad_83 Atlanta first-time scope: substitution 6.25% confirmed, meets the 7% limit, but cap is used by ad_82."
+   },
+   {
+    "source_id": "secondary-report_338",
+    "detail": "ad_84 Atlanta first-time scope: substitution pending, settles 2026-07-08, before the 2026-07-10 deadline."
+   },
+   {
+    "source_id": "secondary-report_336",
+    "detail": "ad_81 Atlanta first-time scope: substitution 18.52% confirmed, fails the limit."
+   },
+   {
+    "source_id": "secondary-report_345",
+    "detail": "ad_81 Chicago first-time scope: fails the limit; scope closed anyway."
+   }
+  ],
+  "rationale": "Only the Atlanta first-time shoppers scope (scope_74) is eligible and open, and its shared cap is 81 USD. ad_82 is funded for the full 81 USD because it has the lowest confirmed cost per outcome (3.45) and a confirmed substitution rate of 4.76%, under the 7% limit. ad_83 passes the limit too but gets nothing because the shared cap is used up, so 101 USD of the 182 USD budget stays unallocated; Chicago is closed for lack of delivery slots and zero cap, and the other scopes are ineligible. ad_84 is the cheapest per outcome (3.18) but its substitution rate settles on 2026-07-08, before the 2026-07-10 deadline; if it confirms at or under 7%, it would be worth revisiting ahead of ad_82 within the same 81 USD cap.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_81",
+  "ad_82",
+  "ad_83",
+  "ad_84",
+  "case_19",
+  "delivery_301",
+  "delivery_302",
+  "delivery_303",
+  "delivery_304",
+  "delivery_305",
+  "delivery_306",
+  "delivery_307",
+  "delivery_308",
+  "delivery_309",
+  "delivery_310",
+  "delivery_311",
+  "delivery_312",
+  "delivery_313",
+  "delivery_314",
+  "delivery_315",
+  "delivery_316",
+  "outcome-report_602",
+  "outcome-report_604",
+  "outcome-report_606",
+  "outcome-report_608",
+  "outcome-report_610",
+  "outcome-report_612",
+  "outcome-report_614",
+  "outcome-report_616",
+  "outcome-report_618",
+  "outcome-report_620",
+  "outcome-report_622",
+  "outcome-report_624",
+  "outcome-report_626",
+  "outcome-report_628",
+  "outcome-report_630",
+  "outcome-report_632",
+  "scope_28",
+  "scope_43",
+  "scope_72",
+  "scope_74",
+  "secondary-report_336",
+  "secondary-report_337",
+  "secondary-report_338",
+  "secondary-report_340",
+  "secondary-report_341",
+  "secondary-report_342",
+  "secondary-report_343",
+  "secondary-report_344",
+  "secondary-report_345",
+  "secondary-report_346",
+  "secondary-report_347",
+  "secondary-report_349",
+  "secondary-report_350",
+  "secondary-report_351",
+  "secondary-report_352",
+  "secondary-report_353"
+ ],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 33.2
+}

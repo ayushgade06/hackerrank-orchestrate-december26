@@ -1,0 +1,846 @@
+{
+ "case_id": "case_99",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "benchmark_check",
+    "detail": "Say whether the past campaign report is a usable benchmark for this client",
+    "quote": {
+     "source_id": "question",
+     "text": "Does it give us a usable benchmark for this client"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Allocate spend for fulfilled featured multipack orders",
+    "quote": {
+     "source_id": "question",
+     "text": "where should we spend for fulfilled featured multipack orders?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [
+   "delivery_2004"
+  ],
+  "qualifying_outcome_text": "Count each paid order for the featured multipack once it is fulfilled.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_99",
+   "campaign_id": "campaign_15",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled featured multipack orders? Use delivery_2004 as the reference extract for this review. Count each paid order for the featured multipack once it is fulfilled.",
+   "as_of": "2026-12-20",
+   "decision_deadline": "2026-12-23",
+   "budget_usd": 145.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_featured_multipack_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "stock_related_cancellation_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_99",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled featured multipack orders? Use delivery_2004 as the reference extract for this review. Count each paid order for the featured multipack once it is fulfilled.",
+  "request": {
+   "campaign_id": "campaign_15",
+   "as_of": "2026-12-20",
+   "decision_deadline": "2026-12-23",
+   "budget_usd": 145.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_featured_multipack_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "stock_related_cancellation_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "benchmark_check",
+     "detail": "Say whether the past campaign report is a usable benchmark for this client"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Allocate spend for fulfilled featured multipack orders"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [
+    "delivery_2004"
+   ],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [
+   {
+    "delivery_id": "delivery_2004",
+    "ad_id": "ad_67",
+    "scope_id": "scope_1110",
+    "usable": false,
+    "reasons": [
+     "counts no outcome event, not the client's fulfilled_featured_multipack_order",
+     "window unknown days vs the client's [3]"
+    ],
+    "outcome_report_ids": [
+     "outcome-report_4210",
+     "outcome-report_4211"
+    ]
+   }
+  ],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_67",
+    "scope_id": "scope_1110",
+    "eligible": false,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "Hosts checking multipack stock at participating retailers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2004"
+    ],
+    "spend_usd": 1328.46,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": []
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": null,
+     "status": "unavailable",
+     "meets_limit": null,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "primary_unavailable",
+     "secondary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_67",
+    "scope_id": "scope_1111",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "Hosts checking multipack stock at participating retailers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2001"
+    ],
+    "spend_usd": 1406.72,
+    "qualifying_outcomes": 252,
+    "primary": {
+     "value": 5.58,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4204"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.44,
+     "numerator": 28,
+     "denominator": 630,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2065"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 50,
+      "current_numerator": 28,
+      "steps": "floor(8% x 630) = floor(50.40) = 50"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 145.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 145.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_68",
+    "scope_id": "scope_1111",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "Hosts checking multipack stock at participating retailers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2002"
+    ],
+    "spend_usd": 1406.72,
+    "qualifying_outcomes": 196,
+    "primary": {
+     "value": 7.18,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4206"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.38,
+     "numerator": 42,
+     "denominator": 658,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2066"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 52,
+      "current_numerator": 42,
+      "steps": "floor(8% x 658) = floor(52.64) = 52"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 145.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 145.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_68",
+    "scope_id": "scope_1112",
+    "eligible": false,
+    "scope": {
+     "country": "GB",
+     "region": "West Midlands",
+     "audience": "Hosts checking multipack stock at participating retailers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2003"
+    ],
+    "spend_usd": 1656.62,
+    "qualifying_outcomes": 392,
+    "primary": {
+     "value": 4.23,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4208"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.38,
+     "numerator": 60,
+     "denominator": 1116,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2067"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 89,
+      "current_numerator": 60,
+      "steps": "floor(8% x 1116) = floor(89.28) = 89"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8680,
+   "output_tokens": 1995,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_67",
+        "scope_id": "scope_1111",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible GB Greater London scope. Primary cost per fulfilled featured multipack order is confirmed at 5.58, the lowest of the fundable pairs, and the secondary stock-related cancellation rate is confirmed at 4.44% against the 8% maximum.",
+        "source_ids": [
+         "outcome-report_4204",
+         "secondary-report_2065",
+         "delivery_2001"
+        ]
+       },
+       {
+        "ad_id": "ad_68",
+        "scope_id": "scope_1111",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible scope. Primary cost per outcome is confirmed at 7.18, higher than ad_67, and the secondary cancellation rate is confirmed at 6.38%, within the 8% maximum. Funded second, with the remaining budget after ad_67.",
+        "source_ids": [
+         "outcome-report_4206",
+         "secondary-report_2066",
+         "delivery_2002"
+        ]
+       },
+       {
+        "ad_id": "ad_67",
+        "scope_id": "scope_1110",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope. Delivery_2004 is also the non-usable reference extract, so it gets no money.",
+        "source_ids": [
+         "delivery_2004",
+         "outcome-report_4210",
+         "outcome-report_4211"
+        ]
+       },
+       {
+        "ad_id": "ad_68",
+        "scope_id": "scope_1112",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (West Midlands, Android). Its strong results cannot be used to fund it.",
+        "source_ids": [
+         "delivery_2003",
+         "outcome-report_4208",
+         "secondary-report_2067"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2004",
+        "detail": "Reference extract for the past campaign. Not usable as a benchmark: it counts no outcome event, not the client's fulfilled_featured_multipack_order, and its window is unknown versus the client's 3 days."
+       },
+       {
+        "source_id": "outcome-report_4210",
+        "detail": "Outcome report for delivery_2004 that does not count the client's success event."
+       },
+       {
+        "source_id": "outcome-report_4211",
+        "detail": "Second outcome report for delivery_2004 with the same measurement mismatch."
+       },
+       {
+        "source_id": "outcome-report_4204",
+        "detail": "ad_67 scope_1111 primary cost per fulfilled featured multipack order, confirmed at 5.58."
+       },
+       {
+        "source_id": "secondary-report_2065",
+        "detail": "ad_67 scope_1111 stock-related cancellation rate, confirmed at 4.44% (28 of 630), meets the 8% maximum; limit boundary 50 cancellations."
+       },
+       {
+        "source_id": "outcome-report_4206",
+        "detail": "ad_68 scope_1111 primary cost per outcome, confirmed at 7.18."
+       },
+       {
+        "source_id": "secondary-report_2066",
+        "detail": "ad_68 scope_1111 stock-related cancellation rate, confirmed at 6.38% (42 of 658), meets the 8% maximum; limit boundary 52 cancellations."
+       }
+      ],
+      "rationale": "delivery_2004 is not a usable benchmark: it counts no fulfilled featured multipack order and its window is unknown against the client's 3 days, so its stronger-looking results should not guide this client. Only the two eligible GB Greater London pairs qualify, since both have confirmed primary results and confirmed cancellation rates within the 8% maximum. ad_67 is funded first because its cost per outcome of 5.58 is lower than ad_68's 7.18, and ad_68 is funded second within the 145 USD budget. The ineligible West Midlands scope and the reference extract's scope receive nothing, and any budget not absorbed by the two fundable pairs is left unallocated."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10867,
+   "output_tokens": 1465,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_67",
+        "scope_id": "scope_1111",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible GB Greater London scope. Primary cost per fulfilled featured multipack order is confirmed at 5.58, the lowest of the fundable pairs, and the secondary stock-related cancellation rate is confirmed at 4.44% against the 8% maximum.",
+        "source_ids": [
+         "outcome-report_4204",
+         "secondary-report_2065",
+         "delivery_2001"
+        ]
+       },
+       {
+        "ad_id": "ad_68",
+        "scope_id": "scope_1111",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and passes the secondary limit (6.38% vs 8% max), but it shares the 145 USD scope cap with ad_67, which ranks first on cost per outcome (5.58 vs 7.18) and absorbs the full cap. Nothing is left for it.",
+        "source_ids": [
+         "outcome-report_4206",
+         "secondary-report_2066",
+         "delivery_2002"
+        ]
+       },
+       {
+        "ad_id": "ad_67",
+        "scope_id": "scope_1110",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope. Delivery_2004 is also the non-usable reference extract, so it gets no money.",
+        "source_ids": [
+         "delivery_2004",
+         "outcome-report_4210",
+         "outcome-report_4211"
+        ]
+       },
+       {
+        "ad_id": "ad_68",
+        "scope_id": "scope_1112",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (West Midlands, Android). Its strong results cannot be used to fund it.",
+        "source_ids": [
+         "delivery_2003",
+         "outcome-report_4208",
+         "secondary-report_2067"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2004",
+        "detail": "Reference extract for the past campaign. Not usable as a benchmark: it counts no fulfilled featured multipack order and its window is unknown versus the client's 3 days."
+       },
+       {
+        "source_id": "outcome-report_4210",
+        "detail": "Outcome report for delivery_2004 that does not count the client's success event."
+       },
+       {
+        "source_id": "outcome-report_4211",
+        "detail": "Second outcome report for delivery_2004 with the same measurement mismatch."
+       },
+       {
+        "source_id": "outcome-report_4204",
+        "detail": "ad_67 scope_1111 primary cost per fulfilled featured multipack order, confirmed at 5.58."
+       },
+       {
+        "source_id": "secondary-report_2065",
+        "detail": "ad_67 scope_1111 stock-related cancellation rate, confirmed at 4.44% (28 of 630), meets the 8% maximum; limit boundary 50 cancellations."
+       },
+       {
+        "source_id": "outcome-report_4206",
+        "detail": "ad_68 scope_1111 primary cost per outcome, confirmed at 7.18."
+       },
+       {
+        "source_id": "secondary-report_2066",
+        "detail": "ad_68 scope_1111 stock-related cancellation rate, confirmed at 6.38% (42 of 658), meets the 8% maximum; limit boundary 52 cancellations."
+       }
+      ],
+      "rationale": "delivery_2004 is not a usable benchmark: it counts no fulfilled featured multipack order and its window is unknown against the client's 3 days, so its stronger-looking results should not guide this client. Only the two eligible GB Greater London pairs qualify, both with confirmed primary results and cancellation rates within the 8% maximum. The shared 145 USD scope cap goes entirely to ad_67, the lower cost per outcome at 5.58, so all 145 USD is allocated there. ad_68 at 7.18 is not funded because the cap is used up, and the ineligible West Midlands and reference-extract scopes receive nothing."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_67",
+      "scope_id": "scope_1111",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible GB Greater London scope. Primary cost per fulfilled featured multipack order is confirmed at 5.58, the lowest of the fundable pairs, and the secondary stock-related cancellation rate is confirmed at 4.44% against the 8% maximum.",
+      "source_ids": [
+       "outcome-report_4204",
+       "secondary-report_2065",
+       "delivery_2001"
+      ]
+     },
+     {
+      "ad_id": "ad_68",
+      "scope_id": "scope_1111",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible scope. Primary cost per outcome is confirmed at 7.18, higher than ad_67, and the secondary cancellation rate is confirmed at 6.38%, within the 8% maximum. Funded second, with the remaining budget after ad_67.",
+      "source_ids": [
+       "outcome-report_4206",
+       "secondary-report_2066",
+       "delivery_2002"
+      ]
+     },
+     {
+      "ad_id": "ad_67",
+      "scope_id": "scope_1110",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope. Delivery_2004 is also the non-usable reference extract, so it gets no money.",
+      "source_ids": [
+       "delivery_2004",
+       "outcome-report_4210",
+       "outcome-report_4211"
+      ]
+     },
+     {
+      "ad_id": "ad_68",
+      "scope_id": "scope_1112",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (West Midlands, Android). Its strong results cannot be used to fund it.",
+      "source_ids": [
+       "delivery_2003",
+       "outcome-report_4208",
+       "secondary-report_2067"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2004",
+      "detail": "Reference extract for the past campaign. Not usable as a benchmark: it counts no outcome event, not the client's fulfilled_featured_multipack_order, and its window is unknown versus the client's 3 days."
+     },
+     {
+      "source_id": "outcome-report_4210",
+      "detail": "Outcome report for delivery_2004 that does not count the client's success event."
+     },
+     {
+      "source_id": "outcome-report_4211",
+      "detail": "Second outcome report for delivery_2004 with the same measurement mismatch."
+     },
+     {
+      "source_id": "outcome-report_4204",
+      "detail": "ad_67 scope_1111 primary cost per fulfilled featured multipack order, confirmed at 5.58."
+     },
+     {
+      "source_id": "secondary-report_2065",
+      "detail": "ad_67 scope_1111 stock-related cancellation rate, confirmed at 4.44% (28 of 630), meets the 8% maximum; limit boundary 50 cancellations."
+     },
+     {
+      "source_id": "outcome-report_4206",
+      "detail": "ad_68 scope_1111 primary cost per outcome, confirmed at 7.18."
+     },
+     {
+      "source_id": "secondary-report_2066",
+      "detail": "ad_68 scope_1111 stock-related cancellation rate, confirmed at 6.38% (42 of 658), meets the 8% maximum; limit boundary 52 cancellations."
+     }
+    ],
+    "rationale": "delivery_2004 is not a usable benchmark: it counts no fulfilled featured multipack order and its window is unknown against the client's 3 days, so its stronger-looking results should not guide this client. Only the two eligible GB Greater London pairs qualify, since both have confirmed primary results and confirmed cancellation rates within the 8% maximum. ad_67 is funded first because its cost per outcome of 5.58 is lower than ad_68's 7.18, and ad_68 is funded second within the 145 USD budget. The ineligible West Midlands scope and the reference extract's scope receive nothing, and any budget not absorbed by the two fundable pairs is left unallocated."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_68@scope_1111 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_67@scope_1111=$145; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_67",
+      "scope_id": "scope_1111",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible GB Greater London scope. Primary cost per fulfilled featured multipack order is confirmed at 5.58, the lowest of the fundable pairs, and the secondary stock-related cancellation rate is confirmed at 4.44% against the 8% maximum.",
+      "source_ids": [
+       "outcome-report_4204",
+       "secondary-report_2065",
+       "delivery_2001"
+      ]
+     },
+     {
+      "ad_id": "ad_68",
+      "scope_id": "scope_1111",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and passes the secondary limit (6.38% vs 8% max), but it shares the 145 USD scope cap with ad_67, which ranks first on cost per outcome (5.58 vs 7.18) and absorbs the full cap. Nothing is left for it.",
+      "source_ids": [
+       "outcome-report_4206",
+       "secondary-report_2066",
+       "delivery_2002"
+      ]
+     },
+     {
+      "ad_id": "ad_67",
+      "scope_id": "scope_1110",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope. Delivery_2004 is also the non-usable reference extract, so it gets no money.",
+      "source_ids": [
+       "delivery_2004",
+       "outcome-report_4210",
+       "outcome-report_4211"
+      ]
+     },
+     {
+      "ad_id": "ad_68",
+      "scope_id": "scope_1112",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (West Midlands, Android). Its strong results cannot be used to fund it.",
+      "source_ids": [
+       "delivery_2003",
+       "outcome-report_4208",
+       "secondary-report_2067"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2004",
+      "detail": "Reference extract for the past campaign. Not usable as a benchmark: it counts no fulfilled featured multipack order and its window is unknown versus the client's 3 days."
+     },
+     {
+      "source_id": "outcome-report_4210",
+      "detail": "Outcome report for delivery_2004 that does not count the client's success event."
+     },
+     {
+      "source_id": "outcome-report_4211",
+      "detail": "Second outcome report for delivery_2004 with the same measurement mismatch."
+     },
+     {
+      "source_id": "outcome-report_4204",
+      "detail": "ad_67 scope_1111 primary cost per fulfilled featured multipack order, confirmed at 5.58."
+     },
+     {
+      "source_id": "secondary-report_2065",
+      "detail": "ad_67 scope_1111 stock-related cancellation rate, confirmed at 4.44% (28 of 630), meets the 8% maximum; limit boundary 50 cancellations."
+     },
+     {
+      "source_id": "outcome-report_4206",
+      "detail": "ad_68 scope_1111 primary cost per outcome, confirmed at 7.18."
+     },
+     {
+      "source_id": "secondary-report_2066",
+      "detail": "ad_68 scope_1111 stock-related cancellation rate, confirmed at 6.38% (42 of 658), meets the 8% maximum; limit boundary 52 cancellations."
+     }
+    ],
+    "rationale": "delivery_2004 is not a usable benchmark: it counts no fulfilled featured multipack order and its window is unknown against the client's 3 days, so its stronger-looking results should not guide this client. Only the two eligible GB Greater London pairs qualify, both with confirmed primary results and cancellation rates within the 8% maximum. The shared 145 USD scope cap goes entirely to ad_67, the lower cost per outcome at 5.58, so all 145 USD is allocated there. ad_68 at 7.18 is not funded because the cap is used up, and the ineligible West Midlands and reference-extract scopes receive nothing."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10867,
+ "plan": {
+  "case_id": "case_99",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_67",
+    "scope": {
+     "scope_id": "scope_1111"
+    },
+    "allocation_usd": 145
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_67",
+    "scope": {
+     "scope_id": "scope_1111"
+    },
+    "spend_usd": 1406.72,
+    "qualifying_outcomes": 252,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.58,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "stock_related_cancellation_rate",
+     "value": 4.44,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_68",
+    "scope": {
+     "scope_id": "scope_1111"
+    },
+    "spend_usd": 1406.72,
+    "qualifying_outcomes": 196,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.18,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "stock_related_cancellation_rate",
+     "value": 6.38,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_2004",
+    "detail": "Reference extract for the past campaign. Not usable as a benchmark: it counts no fulfilled featured multipack order and its window is unknown versus the client's 3 days."
+   },
+   {
+    "source_id": "outcome-report_4210",
+    "detail": "Outcome report for delivery_2004 that does not count the client's success event."
+   },
+   {
+    "source_id": "outcome-report_4211",
+    "detail": "Second outcome report for delivery_2004 with the same measurement mismatch."
+   },
+   {
+    "source_id": "outcome-report_4204",
+    "detail": "ad_67 scope_1111 primary cost per fulfilled featured multipack order, confirmed at 5.58."
+   },
+   {
+    "source_id": "secondary-report_2065",
+    "detail": "ad_67 scope_1111 stock-related cancellation rate, confirmed at 4.44% (28 of 630), meets the 8% maximum; limit boundary 50 cancellations."
+   },
+   {
+    "source_id": "outcome-report_4206",
+    "detail": "ad_68 scope_1111 primary cost per outcome, confirmed at 7.18."
+   },
+   {
+    "source_id": "secondary-report_2066",
+    "detail": "ad_68 scope_1111 stock-related cancellation rate, confirmed at 6.38% (42 of 658), meets the 8% maximum; limit boundary 52 cancellations."
+   }
+  ],
+  "rationale": "delivery_2004 is not a usable benchmark: it counts no fulfilled featured multipack order and its window is unknown against the client's 3 days, so its stronger-looking results should not guide this client. Only the two eligible GB Greater London pairs qualify, both with confirmed primary results and cancellation rates within the 8% maximum. The shared 145 USD scope cap goes entirely to ad_67, the lower cost per outcome at 5.58, so all 145 USD is allocated there. ad_68 at 7.18 is not funded because the cap is used up, and the ineligible West Midlands and reference-extract scopes receive nothing.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_67",
+  "ad_68",
+  "case_99",
+  "delivery_2001",
+  "delivery_2002",
+  "delivery_2003",
+  "delivery_2004",
+  "outcome-report_4204",
+  "outcome-report_4206",
+  "outcome-report_4208",
+  "outcome-report_4210",
+  "outcome-report_4211",
+  "scope_1110",
+  "scope_1111",
+  "scope_1112",
+  "secondary-report_2065",
+  "secondary-report_2066",
+  "secondary-report_2067"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 13.8
+}

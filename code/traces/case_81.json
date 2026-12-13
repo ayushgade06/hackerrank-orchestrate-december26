@@ -1,0 +1,568 @@
+{
+ "case_id": "case_81",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Commit the last $155 to a plan for net contribution from retained Coastal Collection orders",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $155 today?"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Produce a plan before the booking deadline for net contribution from retained Coastal Collection orders",
+    "quote": {
+     "source_id": "question",
+     "text": "wants a plan before the booking deadline"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "min_confirmed_outcomes_unproven": 10,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_81",
+   "campaign_id": "campaign_26",
+   "question": "Can we commit the last $155 today? The client needs net contribution from retained Coastal Collection orders and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+   "as_of": "2026-06-17",
+   "decision_deadline": "2026-06-20",
+   "budget_usd": 155.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "outcome_value_usd": 42.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_81",
+  "question": "Can we commit the last $155 today? The client needs net contribution from retained Coastal Collection orders and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "request": {
+   "campaign_id": "campaign_26",
+   "as_of": "2026-06-17",
+   "decision_deadline": "2026-06-20",
+   "budget_usd": 155.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "outcome_value_usd": 42.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Commit the last $155 to a plan for net contribution from retained Coastal Collection orders"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Produce a plan before the booking deadline for net contribution from retained Coastal Collection orders"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 10,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_355",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Bose shoppers who saved a Coastal Collection color",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_853"
+    ],
+    "spend_usd": 96.14,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "value": 785.86,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1720"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.56,
+     "numerator": 4,
+     "denominator": 72,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_922"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 5,
+      "current_numerator": 4,
+      "steps": "floor(8% x 72) = floor(5.76) = 5"
+     }
+    },
+    "value_per_dollar": 8.17,
+    "caps": {
+     "headroom_usd": 155.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 155.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_124",
+    "scope_id": "scope_355",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Bose shoppers who saved a Coastal Collection color",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_854"
+    ],
+    "spend_usd": 96.14,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "value": 407.86,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1718"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.83,
+     "numerator": 6,
+     "denominator": 103,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_923"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 8,
+      "current_numerator": 6,
+      "steps": "floor(8% x 103) = floor(8.24) = 8"
+     }
+    },
+    "value_per_dollar": 4.24,
+    "caps": {
+     "headroom_usd": 77.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 155.0,
+     "ad_limit_usd": 77.0,
+     "ad_limit_id": "ad-limit_75",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7693,
+   "output_tokens": 1541,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_355",
+        "fund": true,
+        "priority": 1,
+        "reason": "Highest net value per dollar (8.17) among eligible pairs; primary confirmed with 21 confirmed outcomes (above the 10 minimum); secondary return rate 5.56% (4 of 72) is confirmed and within the 8% limit. Scope cap of $155 is the binding constraint, so it can absorb the full remaining budget.",
+        "source_ids": [
+         "outcome-report_1720",
+         "secondary-report_922",
+         "delivery_853"
+        ]
+       },
+       {
+        "ad_id": "ad_124",
+        "scope_id": "scope_355",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible and confirmed on both metrics: 12 confirmed outcomes (meets the 10 minimum) and a 5.83% return rate (6 of 103) within the 8% limit. Net value per dollar is 4.24, below ad_123, so it is second in order and only receives money if headroom remains after ad_123; ad-limit of $77 applies.",
+        "source_ids": [
+         "outcome-report_1718",
+         "secondary-report_923",
+         "delivery_854",
+         "ad-limit_75"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1720",
+        "detail": "ad_123 scope_355 primary confirmed, 21 qualifying outcomes, net value 785.86"
+       },
+       {
+        "source_id": "secondary-report_922",
+        "detail": "ad_123 return rate 4/72 = 5.56%, confirmed, meets <=8%"
+       },
+       {
+        "source_id": "outcome-report_1718",
+        "detail": "ad_124 scope_355 primary confirmed, 12 qualifying outcomes, net value 407.86"
+       },
+       {
+        "source_id": "secondary-report_923",
+        "detail": "ad_124 return rate 6/103 = 5.83%, confirmed, meets <=8%"
+       },
+       {
+        "source_id": "ad-limit_75",
+        "detail": "ad_124 ad-limit of $77 is its binding headroom constraint"
+       }
+      ],
+      "rationale": "Both eligible pairs sit in scope_355 and both have confirmed primary and secondary results that meet the 8% return limit, with at least 10 confirmed outcomes each. Ranked by net value per dollar, ad_123 (8.17) goes first and its $155 scope cap can absorb the full remaining budget, so the $155 goes to ad_123 and ad_124 is listed as a fallback that only receives money if headroom remains. No pending secondaries or unproven options exist, so nothing is held back for later settlement, and no creative or test changes are proposed on this evidence."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9382,
+   "output_tokens": 917,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_355",
+        "fund": true,
+        "priority": 1,
+        "reason": "Highest net value per dollar (8.17) among eligible pairs; primary confirmed with 21 confirmed outcomes (above the 10 minimum); secondary return rate 5.56% (4 of 72) is confirmed and within the 8% limit. Scope cap of $155 is the binding constraint and absorbs the full remaining budget.",
+        "source_ids": [
+         "outcome-report_1720",
+         "secondary-report_922",
+         "delivery_853"
+        ]
+       },
+       {
+        "ad_id": "ad_124",
+        "scope_id": "scope_355",
+        "fund": false,
+        "priority": 2,
+        "reason": "Eligible and confirmed on both metrics (12 confirmed outcomes, 5.83% return rate within the 8% limit), but net value per dollar is 4.24, below ad_123, and the shared scope cap is used up by ad_123, so it receives $0 today.",
+        "source_ids": [
+         "outcome-report_1718",
+         "secondary-report_923",
+         "delivery_854",
+         "ad-limit_75"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1720",
+        "detail": "ad_123 scope_355 primary confirmed, 21 qualifying outcomes, net value 785.86"
+       },
+       {
+        "source_id": "secondary-report_922",
+        "detail": "ad_123 return rate 4/72 = 5.56%, confirmed, meets <=8%"
+       },
+       {
+        "source_id": "outcome-report_1718",
+        "detail": "ad_124 scope_355 primary confirmed, 12 qualifying outcomes, net value 407.86"
+       },
+       {
+        "source_id": "secondary-report_923",
+        "detail": "ad_124 return rate 6/103 = 5.83%, confirmed, meets <=8%"
+       }
+      ],
+      "rationale": "Both eligible pairs sit in scope_355 and both have confirmed primary and secondary results within the 8% return limit, each with at least 10 confirmed outcomes. Ranked by net value per dollar, ad_123 (8.17) is funded first and its scope cap absorbs the full $155, so the entire remaining budget goes to ad_123 and nothing is left unallocated. ad_124 (4.24) is not funded today because the shared scope cap leaves it no money; it remains eligible if the ranking changes on later evidence."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_355",
+      "fund": true,
+      "priority": 1,
+      "reason": "Highest net value per dollar (8.17) among eligible pairs; primary confirmed with 21 confirmed outcomes (above the 10 minimum); secondary return rate 5.56% (4 of 72) is confirmed and within the 8% limit. Scope cap of $155 is the binding constraint, so it can absorb the full remaining budget.",
+      "source_ids": [
+       "outcome-report_1720",
+       "secondary-report_922",
+       "delivery_853"
+      ]
+     },
+     {
+      "ad_id": "ad_124",
+      "scope_id": "scope_355",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible and confirmed on both metrics: 12 confirmed outcomes (meets the 10 minimum) and a 5.83% return rate (6 of 103) within the 8% limit. Net value per dollar is 4.24, below ad_123, so it is second in order and only receives money if headroom remains after ad_123; ad-limit of $77 applies.",
+      "source_ids": [
+       "outcome-report_1718",
+       "secondary-report_923",
+       "delivery_854",
+       "ad-limit_75"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1720",
+      "detail": "ad_123 scope_355 primary confirmed, 21 qualifying outcomes, net value 785.86"
+     },
+     {
+      "source_id": "secondary-report_922",
+      "detail": "ad_123 return rate 4/72 = 5.56%, confirmed, meets <=8%"
+     },
+     {
+      "source_id": "outcome-report_1718",
+      "detail": "ad_124 scope_355 primary confirmed, 12 qualifying outcomes, net value 407.86"
+     },
+     {
+      "source_id": "secondary-report_923",
+      "detail": "ad_124 return rate 6/103 = 5.83%, confirmed, meets <=8%"
+     },
+     {
+      "source_id": "ad-limit_75",
+      "detail": "ad_124 ad-limit of $77 is its binding headroom constraint"
+     }
+    ],
+    "rationale": "Both eligible pairs sit in scope_355 and both have confirmed primary and secondary results that meet the 8% return limit, with at least 10 confirmed outcomes each. Ranked by net value per dollar, ad_123 (8.17) goes first and its $155 scope cap can absorb the full remaining budget, so the $155 goes to ad_123 and ad_124 is listed as a fallback that only receives money if headroom remains. No pending secondaries or unproven options exist, so nothing is held back for later settlement, and no creative or test changes are proposed on this evidence."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_124@scope_355 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_123@scope_355=$155; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_355",
+      "fund": true,
+      "priority": 1,
+      "reason": "Highest net value per dollar (8.17) among eligible pairs; primary confirmed with 21 confirmed outcomes (above the 10 minimum); secondary return rate 5.56% (4 of 72) is confirmed and within the 8% limit. Scope cap of $155 is the binding constraint and absorbs the full remaining budget.",
+      "source_ids": [
+       "outcome-report_1720",
+       "secondary-report_922",
+       "delivery_853"
+      ]
+     },
+     {
+      "ad_id": "ad_124",
+      "scope_id": "scope_355",
+      "fund": false,
+      "priority": 2,
+      "reason": "Eligible and confirmed on both metrics (12 confirmed outcomes, 5.83% return rate within the 8% limit), but net value per dollar is 4.24, below ad_123, and the shared scope cap is used up by ad_123, so it receives $0 today.",
+      "source_ids": [
+       "outcome-report_1718",
+       "secondary-report_923",
+       "delivery_854",
+       "ad-limit_75"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1720",
+      "detail": "ad_123 scope_355 primary confirmed, 21 qualifying outcomes, net value 785.86"
+     },
+     {
+      "source_id": "secondary-report_922",
+      "detail": "ad_123 return rate 4/72 = 5.56%, confirmed, meets <=8%"
+     },
+     {
+      "source_id": "outcome-report_1718",
+      "detail": "ad_124 scope_355 primary confirmed, 12 qualifying outcomes, net value 407.86"
+     },
+     {
+      "source_id": "secondary-report_923",
+      "detail": "ad_124 return rate 6/103 = 5.83%, confirmed, meets <=8%"
+     }
+    ],
+    "rationale": "Both eligible pairs sit in scope_355 and both have confirmed primary and secondary results within the 8% return limit, each with at least 10 confirmed outcomes. Ranked by net value per dollar, ad_123 (8.17) is funded first and its scope cap absorbs the full $155, so the entire remaining budget goes to ad_123 and nothing is left unallocated. ad_124 (4.24) is not funded today because the shared scope cap leaves it no money; it remains eligible if the ranking changes on later evidence."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9382,
+ "plan": {
+  "case_id": "case_81",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope": {
+     "scope_id": "scope_355"
+    },
+    "allocation_usd": 155
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope": {
+     "scope_id": "scope_355"
+    },
+    "spend_usd": 96.14,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "name": "net_value",
+     "value": 785.86,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 5.56,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_124",
+    "scope": {
+     "scope_id": "scope_355"
+    },
+    "spend_usd": 96.14,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "net_value",
+     "value": 407.86,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 5.83,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_1720",
+    "detail": "ad_123 scope_355 primary confirmed, 21 qualifying outcomes, net value 785.86"
+   },
+   {
+    "source_id": "secondary-report_922",
+    "detail": "ad_123 return rate 4/72 = 5.56%, confirmed, meets <=8%"
+   },
+   {
+    "source_id": "outcome-report_1718",
+    "detail": "ad_124 scope_355 primary confirmed, 12 qualifying outcomes, net value 407.86"
+   },
+   {
+    "source_id": "secondary-report_923",
+    "detail": "ad_124 return rate 6/103 = 5.83%, confirmed, meets <=8%"
+   }
+  ],
+  "rationale": "Both eligible pairs sit in scope_355 and both have confirmed primary and secondary results within the 8% return limit, each with at least 10 confirmed outcomes. Ranked by net value per dollar, ad_123 (8.17) is funded first and its scope cap absorbs the full $155, so the entire remaining budget goes to ad_123 and nothing is left unallocated. ad_124 (4.24) is not funded today because the shared scope cap leaves it no money; it remains eligible if the ranking changes on later evidence.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_75",
+  "ad_123",
+  "ad_124",
+  "case_81",
+  "delivery_853",
+  "delivery_854",
+  "outcome-report_1718",
+  "outcome-report_1720",
+  "scope_355",
+  "secondary-report_922",
+  "secondary-report_923"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 15.6
+}

@@ -1,0 +1,1105 @@
+{
+ "case_id": "case_516",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Placement approval requires the shipped creative to use AirPods Max 2 creative."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Identify which existing ad can be funded under the placement review",
+    "quote": {
+     "source_id": "question",
+     "text": "Which existing ad can we fund under the placement review"
+    }
+   },
+   {
+    "kind": "creative_brief",
+    "detail": "Say what exactly should stay visible in the ad",
+    "quote": {
+     "source_id": "question",
+     "text": "what exactly should we keep visible?"
+    }
+   },
+   {
+    "kind": "creative_brief",
+    "detail": "Advise whether holiday pickup availability should lead the ad",
+    "quote": {
+     "source_id": "question",
+     "text": "Should holiday pickup availability lead the ad?"
+    }
+   },
+   {
+    "kind": "placement_check",
+    "detail": "Check that the shipped creative uses AirPods Max 2 creative to meet placement approval",
+    "quote": {
+     "source_id": "question",
+     "text": "Placement approval requires the shipped creative to use AirPods Max 2 creative."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_516",
+   "campaign_id": "campaign_02",
+   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should holiday pickup availability lead the ad? Placement approval requires the shipped creative to use AirPods Max 2 creative. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+   "as_of": "2026-12-18",
+   "decision_deadline": "2026-12-21",
+   "budget_usd": 125.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "net_fulfilled_featured_apple_unit",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_fulfillment_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 6.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_516",
+  "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should holiday pickup availability lead the ad? Placement approval requires the shipped creative to use AirPods Max 2 creative. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+  "request": {
+   "campaign_id": "campaign_02",
+   "as_of": "2026-12-18",
+   "decision_deadline": "2026-12-21",
+   "budget_usd": 125.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "net_fulfilled_featured_apple_unit",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_fulfillment_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 6.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Identify which existing ad can be funded under the placement review"
+    },
+    {
+     "kind": "creative_brief",
+     "detail": "Say what exactly should stay visible in the ad"
+    },
+    {
+     "kind": "creative_brief",
+     "detail": "Advise whether holiday pickup availability should lead the ad"
+    },
+    {
+     "kind": "placement_check",
+     "detail": "Check that the shipped creative uses AirPods Max 2 creative to meet placement approval"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Placement approval requires the shipped creative to use AirPods Max 2 creative."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_1325",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Twin Cities",
+     "audience": "Shoppers comparing featured Apple gifts for December delivery",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_2298"
+    ],
+    "spend_usd": 721.8,
+    "qualifying_outcomes": 170,
+    "primary": {
+     "value": 170.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4827"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.17,
+     "numerator": 20,
+     "denominator": 480,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2317"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 28,
+      "current_numerator": 20,
+      "steps": "floor(6% x 480) = floor(28.80) = 28"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_11",
+    "scope_id": "scope_1325",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Twin Cities",
+     "audience": "Shoppers comparing featured Apple gifts for December delivery",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_2299"
+    ],
+    "spend_usd": 721.8,
+    "qualifying_outcomes": 170,
+    "primary": {
+     "value": 170.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4829"
+     ]
+    },
+    "secondary": {
+     "value_pct": 2.94,
+     "numerator": 15,
+     "denominator": 510,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2318"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 30,
+      "current_numerator": 15,
+      "steps": "floor(6% x 510) = floor(30.60) = 30"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_145",
+    "scope_id": "scope_1326",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "Shoppers comparing featured Apple gifts for December delivery",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_2300"
+    ],
+    "spend_usd": 836.2,
+    "qualifying_outcomes": 230,
+    "primary": {
+     "value": 230.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4831"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.7,
+     "numerator": 27,
+     "denominator": 729,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2319"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 43,
+      "current_numerator": 27,
+      "steps": "floor(6% x 729) = floor(43.74) = 43"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8262,
+   "output_tokens": 329,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_brief",
+     "input": {}
+    },
+    {
+     "name": "inspect_creative",
+     "input": {
+      "ad_id": "ad_09"
+     }
+    },
+    {
+     "name": "inspect_creative",
+     "input": {
+      "ad_id": "ad_11"
+     }
+    },
+    {
+     "name": "get_ad",
+     "input": {
+      "ad_id": "ad_09"
+     }
+    },
+    {
+     "name": "get_ad",
+     "input": {
+      "ad_id": "ad_11"
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10430,
+   "output_tokens": 2147,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_11",
+        "scope_id": "scope_1325",
+        "fund": true,
+        "priority": 1,
+        "reason": "AirPods Max 2 creative meets the placement approval; 170 confirmed outcomes and a confirmed late-gift fulfillment rate of 2.94% (15 of 510), within the 6% limit. Eligible scope with headroom up to the 125 scope cap.",
+        "source_ids": [
+         "outcome-report_4829",
+         "secondary-report_2318",
+         "delivery_2299"
+        ]
+       },
+       {
+        "ad_id": "ad_09",
+        "scope_id": "scope_1325",
+        "fund": false,
+        "priority": null,
+        "reason": "Apple Watch Series 12 creative, not AirPods Max 2, so it fails the placement approval requirement. It is not funded despite confirmed 170 outcomes and 4.17% late-gift rate.",
+        "source_ids": [
+         "outcome-report_4827",
+         "secondary-report_2317",
+         "delivery_2298"
+        ]
+       },
+       {
+        "ad_id": "ad_145",
+        "scope_id": "scope_1326",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Chicago, Android), so it receives no funding whatever its results.",
+        "source_ids": [
+         "delivery_2300",
+         "secondary-report_2319"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_11",
+        "element": "Product visual and model name",
+        "proposed_change": "Keep the AirPods Max 2 product image with the 'AirPods Max 2' wordmark and the 'AirPods Max 2' on-screen text visible.",
+        "reference": "AirPods Max 2 over-ear headphones in multiple colour layers, with 'AirPods Max 2' on-screen text",
+        "reason": "This is the element that satisfies the placement approval requirement and is the asset that was funded.",
+        "source_id": "dataset/campaign_briefs/target.md"
+       },
+       {
+        "ad_variant_id": "ad_11",
+        "element": "Headline and offer line",
+        "proposed_change": "Keep 'Listening. Remastered.' and 'Shop AirPods Max 2 and save 5% with Target Circle Card' with the 'Shop Now' CTA.",
+        "reference": "Ad copy: 'Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply.'",
+        "reason": "These are the lines in the delivered copy; keep them unchanged so the funded creative stays as tested.",
+        "source_id": "ad_11"
+       },
+       {
+        "ad_variant_id": "ad_11",
+        "element": "Holiday pickup availability",
+        "proposed_change": "Do not lead the ad with holiday pickup availability; the current copy and image contain no pickup message.",
+        "reference": null,
+        "reason": "No pickup claim appears in the delivered creative and no test evidence supports it; adding it would be an untested change to a funded ad.",
+        "source_id": "ad_11"
+       }
+      ],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_4829",
+        "detail": "ad_11 in scope_1325: 170 confirmed qualifying outcomes"
+       },
+       {
+        "source_id": "secondary-report_2318",
+        "detail": "ad_11 late-gift fulfillment 2.94% (15/510), confirmed, meets the 6% limit"
+       },
+       {
+        "source_id": "delivery_2299",
+        "detail": "ad_11 delivery in scope_1325 (Google Ads, Twin Cities)"
+       },
+       {
+        "source_id": "dataset/campaign_briefs/target.md",
+        "detail": "Brief: net fulfilled featured Apple units, deduct cancellations and returns"
+       },
+       {
+        "source_id": "outcome-report_4827",
+        "detail": "ad_09 170 confirmed outcomes, not funded because creative is Apple Watch Series 12"
+       },
+       {
+        "source_id": "secondary-report_2317",
+        "detail": "ad_09 late-gift rate 4.17% (20/480), would meet limit but fails placement approval"
+       }
+      ],
+      "rationale": "Only ad_11 (AirPods Max 2 creative) in scope_1325 can be funded: its secondary is confirmed at 2.94% against the 6% maximum and it has 170 confirmed outcomes, and it is the only shipped creative that meets the placement approval. ad_09 performs comparably but shows Apple Watch Series 12, so it is not funded, and ad_145 is in an ineligible scope. The full request budget is capped at the 125 scope cap for ad_11; any money above that stays unallocated rather than going to non-compliant or ineligible pairs. Keep the AirPods Max 2 image, wordmark, 'Listening. Remastered.' and the Circle Card 5% line as delivered; do not lead with holiday pickup availability, since no pickup message exists in the creative to support it."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 12639,
+   "output_tokens": 1704,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_11",
+        "scope_id": "scope_1325",
+        "fund": true,
+        "priority": 1,
+        "reason": "AirPods Max 2 creative meets the placement approval; 170 confirmed outcomes and a confirmed late-gift fulfillment rate of 2.94% (15 of 510), within the 6% limit. Eligible scope with headroom up to the 125 scope cap.",
+        "source_ids": [
+         "outcome-report_4829",
+         "secondary-report_2318",
+         "delivery_2299"
+        ]
+       },
+       {
+        "ad_id": "ad_09",
+        "scope_id": "scope_1325",
+        "fund": false,
+        "priority": null,
+        "reason": "Apple Watch Series 12 creative, not AirPods Max 2, so it fails the placement approval requirement. It is not funded despite confirmed 170 outcomes and 4.17% late-gift rate.",
+        "source_ids": [
+         "outcome-report_4827",
+         "secondary-report_2317",
+         "delivery_2298"
+        ]
+       },
+       {
+        "ad_id": "ad_145",
+        "scope_id": "scope_1326",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Chicago, Android), so it receives no funding whatever its results.",
+        "source_ids": [
+         "delivery_2300",
+         "secondary-report_2319"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_11",
+        "element": "Product visual and model name",
+        "proposed_change": "Keep the AirPods Max 2 product image with the 'AirPods Max 2' wordmark and the 'AirPods Max 2' on-screen text visible.",
+        "reference": "AirPods Max 2 over-ear headphones in multiple colour layers, with 'AirPods Max 2' on-screen text",
+        "reason": "This is the element that satisfies the placement approval requirement and is the asset that was funded.",
+        "source_id": "dataset/campaign_briefs/target.md"
+       },
+       {
+        "ad_variant_id": "ad_11",
+        "element": "Headline and offer line",
+        "proposed_change": "Keep 'Listening. Remastered.' and 'Shop AirPods Max 2 and save 5% with Target Circle Card' with the 'Shop Now' CTA.",
+        "reference": "Ad copy: 'Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply.'",
+        "reason": "These are the lines in the delivered copy; keep them unchanged so the funded creative stays as tested.",
+        "source_id": "ad_11"
+       },
+       {
+        "ad_variant_id": "ad_11",
+        "element": "Holiday pickup availability",
+        "proposed_change": "Do not lead the ad with holiday pickup availability; the current copy and image contain no pickup message.",
+        "reference": null,
+        "reason": "No pickup claim appears in the delivered creative and no test evidence supports it; adding it would be an untested change to a funded ad.",
+        "source_id": "ad_11"
+       }
+      ],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_4829",
+        "detail": "ad_11 in scope_1325: 170 confirmed qualifying outcomes"
+       },
+       {
+        "source_id": "secondary-report_2318",
+        "detail": "ad_11 late-gift fulfillment 2.94% (15/510), confirmed, meets the 6% limit"
+       },
+       {
+        "source_id": "delivery_2299",
+        "detail": "ad_11 delivery in scope_1325 (Google Ads, Twin Cities)"
+       },
+       {
+        "source_id": "dataset/campaign_briefs/target.md",
+        "detail": "Brief: net fulfilled featured Apple units, deduct cancellations and returns"
+       },
+       {
+        "source_id": "outcome-report_4827",
+        "detail": "ad_09 170 confirmed outcomes, not funded because creative is Apple Watch Series 12"
+       },
+       {
+        "source_id": "secondary-report_2317",
+        "detail": "ad_09 late-gift rate 4.17% (20/480), would meet limit but fails placement approval"
+       }
+      ],
+      "rationale": "Only ad_11 (AirPods Max 2 creative) in scope_1325 can be funded: its secondary is confirmed at 2.94% against the 6% maximum, with 170 confirmed outcomes, and it is the only shipped creative that meets placement approval. ad_09 performs comparably but shows Apple Watch Series 12, so it is not funded, and ad_145 is in an ineligible scope. Funding for ad_11 is capped at its 125 scope headroom, and any remaining money stays unallocated rather than going to non-compliant pairs. Keep the AirPods Max 2 image, wordmark, 'Listening. Remastered.' and the Circle Card 5% line as delivered; do not lead with holiday pickup availability, since the creative has no pickup message to support it."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 14405,
+   "output_tokens": 1672,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_11",
+        "scope_id": "scope_1325",
+        "fund": true,
+        "priority": 1,
+        "reason": "AirPods Max 2 creative meets the placement approval; 170 confirmed outcomes and a confirmed late-gift fulfillment rate of 2.94% (15 of 510), within the 6% limit. Eligible scope with headroom up to the 125 scope cap.",
+        "source_ids": [
+         "outcome-report_4829",
+         "secondary-report_2318",
+         "delivery_2299"
+        ]
+       },
+       {
+        "ad_id": "ad_09",
+        "scope_id": "scope_1325",
+        "fund": false,
+        "priority": null,
+        "reason": "Apple Watch Series 12 creative, not AirPods Max 2, so it fails the placement approval requirement. It is not funded despite confirmed 170 outcomes and 4.17% late-gift rate.",
+        "source_ids": [
+         "outcome-report_4827",
+         "secondary-report_2317",
+         "delivery_2298"
+        ]
+       },
+       {
+        "ad_id": "ad_145",
+        "scope_id": "scope_1326",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Chicago, Android), so it receives no funding whatever its results.",
+        "source_ids": [
+         "delivery_2300",
+         "secondary-report_2319"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_11",
+        "element": "Product visual and model name",
+        "proposed_change": "Keep the AirPods Max 2 product image with the 'AirPods Max 2' wordmark and the 'AirPods Max 2' on-screen text visible.",
+        "reference": "AirPods Max 2 over-ear headphones in multiple colour layers, with 'AirPods Max 2' on-screen text",
+        "reason": "This is the element that satisfies the placement approval requirement and is the asset that was funded.",
+        "source_id": "dataset/campaign_briefs/target.md"
+       },
+       {
+        "ad_variant_id": "ad_11",
+        "element": "Headline and offer line",
+        "proposed_change": "Keep 'Listening. Remastered.' and 'Shop AirPods Max 2 and save 5% with Target Circle Card' with the 'Shop Now' CTA.",
+        "reference": "Ad copy: 'Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply.'",
+        "reason": "These are the lines in the delivered copy; keep them unchanged so the funded creative stays as tested.",
+        "source_id": "ad_11"
+       },
+       {
+        "ad_variant_id": "ad_11",
+        "element": "Holiday pickup availability",
+        "proposed_change": "Do not lead the ad with holiday pickup availability; the current copy and image contain no pickup message.",
+        "reference": null,
+        "reason": "No pickup claim appears in the delivered creative and no test evidence supports it; adding it would be an untested change to a funded ad.",
+        "source_id": "ad_11"
+       }
+      ],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_4829",
+        "detail": "ad_11 in scope_1325: 170 confirmed qualifying outcomes"
+       },
+       {
+        "source_id": "secondary-report_2318",
+        "detail": "ad_11 late-gift fulfillment 2.94% (15/510), confirmed, meets the 6% limit"
+       },
+       {
+        "source_id": "delivery_2299",
+        "detail": "ad_11 delivery in scope_1325 (Google Ads, Twin Cities)"
+       },
+       {
+        "source_id": "dataset/campaign_briefs/target.md",
+        "detail": "Brief: net fulfilled featured Apple units, deduct cancellations and returns"
+       },
+       {
+        "source_id": "outcome-report_4827",
+        "detail": "ad_09 170 confirmed outcomes, not funded because creative is Apple Watch Series 12"
+       },
+       {
+        "source_id": "secondary-report_2317",
+        "detail": "ad_09 late-gift rate 4.17% (20/480), would meet limit but fails placement approval"
+       }
+      ],
+      "rationale": "Only ad_11 (AirPods Max 2 creative) in scope_1325 can be funded, since its late-gift rate is confirmed at 2.94% against the 6% maximum and it has 170 confirmed outcomes. ad_09 performs comparably but shows Apple Watch Series 12, so it fails placement approval and is not funded; ad_145 is in an ineligible scope. Funding for ad_11 is capped at its 125 scope headroom, and any remaining money stays unallocated. Keep the AirPods Max 2 image, wordmark, and the Circle Card 5% line as delivered, and do not lead with holiday pickup availability because the creative has no pickup message to support it."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_brief",
+  "inspect_creative",
+  "inspect_creative",
+  "get_ad",
+  "get_ad",
+  "submit_plan",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_11",
+      "scope_id": "scope_1325",
+      "fund": true,
+      "priority": 1,
+      "reason": "AirPods Max 2 creative meets the placement approval; 170 confirmed outcomes and a confirmed late-gift fulfillment rate of 2.94% (15 of 510), within the 6% limit. Eligible scope with headroom up to the 125 scope cap.",
+      "source_ids": [
+       "outcome-report_4829",
+       "secondary-report_2318",
+       "delivery_2299"
+      ]
+     },
+     {
+      "ad_id": "ad_09",
+      "scope_id": "scope_1325",
+      "fund": false,
+      "priority": null,
+      "reason": "Apple Watch Series 12 creative, not AirPods Max 2, so it fails the placement approval requirement. It is not funded despite confirmed 170 outcomes and 4.17% late-gift rate.",
+      "source_ids": [
+       "outcome-report_4827",
+       "secondary-report_2317",
+       "delivery_2298"
+      ]
+     },
+     {
+      "ad_id": "ad_145",
+      "scope_id": "scope_1326",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Chicago, Android), so it receives no funding whatever its results.",
+      "source_ids": [
+       "delivery_2300",
+       "secondary-report_2319"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_11",
+      "element": "Product visual and model name",
+      "proposed_change": "Keep the AirPods Max 2 product image with the 'AirPods Max 2' wordmark and the 'AirPods Max 2' on-screen text visible.",
+      "reference": "AirPods Max 2 over-ear headphones in multiple colour layers, with 'AirPods Max 2' on-screen text",
+      "reason": "This is the element that satisfies the placement approval requirement and is the asset that was funded.",
+      "source_id": "dataset/campaign_briefs/target.md"
+     },
+     {
+      "ad_variant_id": "ad_11",
+      "element": "Headline and offer line",
+      "proposed_change": "Keep 'Listening. Remastered.' and 'Shop AirPods Max 2 and save 5% with Target Circle Card' with the 'Shop Now' CTA.",
+      "reference": "Ad copy: 'Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply.'",
+      "reason": "These are the lines in the delivered copy; keep them unchanged so the funded creative stays as tested.",
+      "source_id": "ad_11"
+     },
+     {
+      "ad_variant_id": "ad_11",
+      "element": "Holiday pickup availability",
+      "proposed_change": "Do not lead the ad with holiday pickup availability; the current copy and image contain no pickup message.",
+      "reference": null,
+      "reason": "No pickup claim appears in the delivered creative and no test evidence supports it; adding it would be an untested change to a funded ad.",
+      "source_id": "ad_11"
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_4829",
+      "detail": "ad_11 in scope_1325: 170 confirmed qualifying outcomes"
+     },
+     {
+      "source_id": "secondary-report_2318",
+      "detail": "ad_11 late-gift fulfillment 2.94% (15/510), confirmed, meets the 6% limit"
+     },
+     {
+      "source_id": "delivery_2299",
+      "detail": "ad_11 delivery in scope_1325 (Google Ads, Twin Cities)"
+     },
+     {
+      "source_id": "dataset/campaign_briefs/target.md",
+      "detail": "Brief: net fulfilled featured Apple units, deduct cancellations and returns"
+     },
+     {
+      "source_id": "outcome-report_4827",
+      "detail": "ad_09 170 confirmed outcomes, not funded because creative is Apple Watch Series 12"
+     },
+     {
+      "source_id": "secondary-report_2317",
+      "detail": "ad_09 late-gift rate 4.17% (20/480), would meet limit but fails placement approval"
+     }
+    ],
+    "rationale": "Only ad_11 (AirPods Max 2 creative) in scope_1325 can be funded: its secondary is confirmed at 2.94% against the 6% maximum and it has 170 confirmed outcomes, and it is the only shipped creative that meets the placement approval. ad_09 performs comparably but shows Apple Watch Series 12, so it is not funded, and ad_145 is in an ineligible scope. The full request budget is capped at the 125 scope cap for ad_11; any money above that stays unallocated rather than going to non-compliant or ineligible pairs. Keep the AirPods Max 2 image, wordmark, 'Listening. Remastered.' and the Circle Card 5% line as delivered; do not lead with holiday pickup availability, since no pickup message exists in the creative to support it."
+   },
+   "errors": [
+    "rationale has 5 sentences; write 2-4 plain sentences"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_11",
+      "scope_id": "scope_1325",
+      "fund": true,
+      "priority": 1,
+      "reason": "AirPods Max 2 creative meets the placement approval; 170 confirmed outcomes and a confirmed late-gift fulfillment rate of 2.94% (15 of 510), within the 6% limit. Eligible scope with headroom up to the 125 scope cap.",
+      "source_ids": [
+       "outcome-report_4829",
+       "secondary-report_2318",
+       "delivery_2299"
+      ]
+     },
+     {
+      "ad_id": "ad_09",
+      "scope_id": "scope_1325",
+      "fund": false,
+      "priority": null,
+      "reason": "Apple Watch Series 12 creative, not AirPods Max 2, so it fails the placement approval requirement. It is not funded despite confirmed 170 outcomes and 4.17% late-gift rate.",
+      "source_ids": [
+       "outcome-report_4827",
+       "secondary-report_2317",
+       "delivery_2298"
+      ]
+     },
+     {
+      "ad_id": "ad_145",
+      "scope_id": "scope_1326",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Chicago, Android), so it receives no funding whatever its results.",
+      "source_ids": [
+       "delivery_2300",
+       "secondary-report_2319"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_11",
+      "element": "Product visual and model name",
+      "proposed_change": "Keep the AirPods Max 2 product image with the 'AirPods Max 2' wordmark and the 'AirPods Max 2' on-screen text visible.",
+      "reference": "AirPods Max 2 over-ear headphones in multiple colour layers, with 'AirPods Max 2' on-screen text",
+      "reason": "This is the element that satisfies the placement approval requirement and is the asset that was funded.",
+      "source_id": "dataset/campaign_briefs/target.md"
+     },
+     {
+      "ad_variant_id": "ad_11",
+      "element": "Headline and offer line",
+      "proposed_change": "Keep 'Listening. Remastered.' and 'Shop AirPods Max 2 and save 5% with Target Circle Card' with the 'Shop Now' CTA.",
+      "reference": "Ad copy: 'Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply.'",
+      "reason": "These are the lines in the delivered copy; keep them unchanged so the funded creative stays as tested.",
+      "source_id": "ad_11"
+     },
+     {
+      "ad_variant_id": "ad_11",
+      "element": "Holiday pickup availability",
+      "proposed_change": "Do not lead the ad with holiday pickup availability; the current copy and image contain no pickup message.",
+      "reference": null,
+      "reason": "No pickup claim appears in the delivered creative and no test evidence supports it; adding it would be an untested change to a funded ad.",
+      "source_id": "ad_11"
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_4829",
+      "detail": "ad_11 in scope_1325: 170 confirmed qualifying outcomes"
+     },
+     {
+      "source_id": "secondary-report_2318",
+      "detail": "ad_11 late-gift fulfillment 2.94% (15/510), confirmed, meets the 6% limit"
+     },
+     {
+      "source_id": "delivery_2299",
+      "detail": "ad_11 delivery in scope_1325 (Google Ads, Twin Cities)"
+     },
+     {
+      "source_id": "dataset/campaign_briefs/target.md",
+      "detail": "Brief: net fulfilled featured Apple units, deduct cancellations and returns"
+     },
+     {
+      "source_id": "outcome-report_4827",
+      "detail": "ad_09 170 confirmed outcomes, not funded because creative is Apple Watch Series 12"
+     },
+     {
+      "source_id": "secondary-report_2317",
+      "detail": "ad_09 late-gift rate 4.17% (20/480), would meet limit but fails placement approval"
+     }
+    ],
+    "rationale": "Only ad_11 (AirPods Max 2 creative) in scope_1325 can be funded: its secondary is confirmed at 2.94% against the 6% maximum, with 170 confirmed outcomes, and it is the only shipped creative that meets placement approval. ad_09 performs comparably but shows Apple Watch Series 12, so it is not funded, and ad_145 is in an ineligible scope. Funding for ad_11 is capped at its 125 scope headroom, and any remaining money stays unallocated rather than going to non-compliant pairs. Keep the AirPods Max 2 image, wordmark, 'Listening. Remastered.' and the Circle Card 5% line as delivered; do not lead with holiday pickup availability, since the creative has no pickup message to support it."
+   },
+   "errors": [
+    "rationale has 5 sentences; write 2-4 plain sentences"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_11",
+      "scope_id": "scope_1325",
+      "fund": true,
+      "priority": 1,
+      "reason": "AirPods Max 2 creative meets the placement approval; 170 confirmed outcomes and a confirmed late-gift fulfillment rate of 2.94% (15 of 510), within the 6% limit. Eligible scope with headroom up to the 125 scope cap.",
+      "source_ids": [
+       "outcome-report_4829",
+       "secondary-report_2318",
+       "delivery_2299"
+      ]
+     },
+     {
+      "ad_id": "ad_09",
+      "scope_id": "scope_1325",
+      "fund": false,
+      "priority": null,
+      "reason": "Apple Watch Series 12 creative, not AirPods Max 2, so it fails the placement approval requirement. It is not funded despite confirmed 170 outcomes and 4.17% late-gift rate.",
+      "source_ids": [
+       "outcome-report_4827",
+       "secondary-report_2317",
+       "delivery_2298"
+      ]
+     },
+     {
+      "ad_id": "ad_145",
+      "scope_id": "scope_1326",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Chicago, Android), so it receives no funding whatever its results.",
+      "source_ids": [
+       "delivery_2300",
+       "secondary-report_2319"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_11",
+      "element": "Product visual and model name",
+      "proposed_change": "Keep the AirPods Max 2 product image with the 'AirPods Max 2' wordmark and the 'AirPods Max 2' on-screen text visible.",
+      "reference": "AirPods Max 2 over-ear headphones in multiple colour layers, with 'AirPods Max 2' on-screen text",
+      "reason": "This is the element that satisfies the placement approval requirement and is the asset that was funded.",
+      "source_id": "dataset/campaign_briefs/target.md"
+     },
+     {
+      "ad_variant_id": "ad_11",
+      "element": "Headline and offer line",
+      "proposed_change": "Keep 'Listening. Remastered.' and 'Shop AirPods Max 2 and save 5% with Target Circle Card' with the 'Shop Now' CTA.",
+      "reference": "Ad copy: 'Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply.'",
+      "reason": "These are the lines in the delivered copy; keep them unchanged so the funded creative stays as tested.",
+      "source_id": "ad_11"
+     },
+     {
+      "ad_variant_id": "ad_11",
+      "element": "Holiday pickup availability",
+      "proposed_change": "Do not lead the ad with holiday pickup availability; the current copy and image contain no pickup message.",
+      "reference": null,
+      "reason": "No pickup claim appears in the delivered creative and no test evidence supports it; adding it would be an untested change to a funded ad.",
+      "source_id": "ad_11"
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_4829",
+      "detail": "ad_11 in scope_1325: 170 confirmed qualifying outcomes"
+     },
+     {
+      "source_id": "secondary-report_2318",
+      "detail": "ad_11 late-gift fulfillment 2.94% (15/510), confirmed, meets the 6% limit"
+     },
+     {
+      "source_id": "delivery_2299",
+      "detail": "ad_11 delivery in scope_1325 (Google Ads, Twin Cities)"
+     },
+     {
+      "source_id": "dataset/campaign_briefs/target.md",
+      "detail": "Brief: net fulfilled featured Apple units, deduct cancellations and returns"
+     },
+     {
+      "source_id": "outcome-report_4827",
+      "detail": "ad_09 170 confirmed outcomes, not funded because creative is Apple Watch Series 12"
+     },
+     {
+      "source_id": "secondary-report_2317",
+      "detail": "ad_09 late-gift rate 4.17% (20/480), would meet limit but fails placement approval"
+     }
+    ],
+    "rationale": "Only ad_11 (AirPods Max 2 creative) in scope_1325 can be funded, since its late-gift rate is confirmed at 2.94% against the 6% maximum and it has 170 confirmed outcomes. ad_09 performs comparably but shows Apple Watch Series 12, so it fails placement approval and is not funded; ad_145 is in an ineligible scope. Funding for ad_11 is capped at its 125 scope headroom, and any remaining money stays unallocated. Keep the AirPods Max 2 image, wordmark, and the Circle Card 5% line as delivered, and do not lead with holiday pickup availability because the creative has no pickup message to support it."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 14405,
+ "plan": {
+  "case_id": "case_516",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_11",
+    "scope": {
+     "scope_id": "scope_1325"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_1325"
+    },
+    "spend_usd": 721.8,
+    "qualifying_outcomes": 170,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 170.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 4.17,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_11",
+    "scope": {
+     "scope_id": "scope_1325"
+    },
+    "spend_usd": 721.8,
+    "qualifying_outcomes": 170,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 170.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 2.94,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_11",
+    "element": "Product visual and model name",
+    "proposed_change": "Keep the AirPods Max 2 product image with the 'AirPods Max 2' wordmark and the 'AirPods Max 2' on-screen text visible.",
+    "reference": "AirPods Max 2 over-ear headphones in multiple colour layers, with 'AirPods Max 2' on-screen text",
+    "reason": "This is the element that satisfies the placement approval requirement and is the asset that was funded.",
+    "source_id": "dataset/campaign_briefs/target.md"
+   },
+   {
+    "ad_variant_id": "ad_11",
+    "element": "Headline and offer line",
+    "proposed_change": "Keep 'Listening. Remastered.' and 'Shop AirPods Max 2 and save 5% with Target Circle Card' with the 'Shop Now' CTA.",
+    "reference": "Ad copy: 'Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply.'",
+    "reason": "These are the lines in the delivered copy; keep them unchanged so the funded creative stays as tested.",
+    "source_id": "ad_11"
+   },
+   {
+    "ad_variant_id": "ad_11",
+    "element": "Holiday pickup availability",
+    "proposed_change": "Do not lead the ad with holiday pickup availability; the current copy and image contain no pickup message.",
+    "reference": null,
+    "reason": "No pickup claim appears in the delivered creative and no test evidence supports it; adding it would be an untested change to a funded ad.",
+    "source_id": "ad_11"
+   }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_4829",
+    "detail": "ad_11 in scope_1325: 170 confirmed qualifying outcomes"
+   },
+   {
+    "source_id": "secondary-report_2318",
+    "detail": "ad_11 late-gift fulfillment 2.94% (15/510), confirmed, meets the 6% limit"
+   },
+   {
+    "source_id": "delivery_2299",
+    "detail": "ad_11 delivery in scope_1325 (Google Ads, Twin Cities)"
+   },
+   {
+    "source_id": "dataset/campaign_briefs/target.md",
+    "detail": "Brief: net fulfilled featured Apple units, deduct cancellations and returns"
+   },
+   {
+    "source_id": "outcome-report_4827",
+    "detail": "ad_09 170 confirmed outcomes, not funded because creative is Apple Watch Series 12"
+   },
+   {
+    "source_id": "secondary-report_2317",
+    "detail": "ad_09 late-gift rate 4.17% (20/480), would meet limit but fails placement approval"
+   }
+  ],
+  "rationale": "Only ad_11 (AirPods Max 2 creative) in scope_1325 can be funded, since its late-gift rate is confirmed at 2.94% against the 6% maximum and it has 170 confirmed outcomes. ad_09 performs comparably but shows Apple Watch Series 12, so it fails placement approval and is not funded; ad_145 is in an ineligible scope. Funding for ad_11 is capped at its 125 scope headroom, and any remaining money stays unallocated. Keep the AirPods Max 2 image, wordmark, and the Circle Card 5% line as delivered, and do not lead with holiday pickup availability because the creative has no pickup message to support it.",
+  "fallback_used": false
+ },
+ "tool_call_count": 5,
+ "repairs": 2,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_09",
+  "ad_11",
+  "ad_145",
+  "case_516",
+  "dataset/campaign_briefs/target.md",
+  "delivery_2298",
+  "delivery_2299",
+  "delivery_2300",
+  "outcome-report_4827",
+  "outcome-report_4829",
+  "outcome-report_4831",
+  "scope_1325",
+  "scope_1326",
+  "secondary-report_2317",
+  "secondary-report_2318",
+  "secondary-report_2319"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 32.3
+}

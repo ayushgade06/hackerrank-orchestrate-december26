@@ -1,0 +1,594 @@
+{
+ "case_id": "case_574",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Identify which additional spend can be used for retained eligible case orders before the next operating cutoff",
+    "quote": {
+     "source_id": "question",
+     "text": "Which additional spend can we actually use for retained eligible case orders before the next operating cutoff?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_574",
+   "campaign_id": "campaign_07",
+   "question": "Which additional spend can we actually use for retained eligible case orders before the next operating cutoff? Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+   "as_of": "2026-05-14",
+   "decision_deadline": "2026-05-16",
+   "budget_usd": 150.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_eligible_stack_case_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "eligible_case_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_574",
+  "question": "Which additional spend can we actually use for retained eligible case orders before the next operating cutoff? Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+  "request": {
+   "campaign_id": "campaign_07",
+   "as_of": "2026-05-14",
+   "decision_deadline": "2026-05-16",
+   "budget_usd": 150.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_eligible_stack_case_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "eligible_case_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Identify which additional spend can be used for retained eligible case orders before the next operating cutoff"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_33",
+    "scope_id": "scope_1027",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Mumbai",
+     "audience": "Compatible iPhone owners checking delivery by PIN code",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1875"
+    ],
+    "spend_usd": 618.48,
+    "qualifying_outcomes": 136,
+    "primary": {
+     "value": 4.55,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3942"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.71,
+     "numerator": 16,
+     "denominator": 280,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1944"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 28,
+      "current_numerator": 16,
+      "steps": "floor(10% x 280) = floor(28.00) = 28"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 150.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 150.0,
+     "ad_limit_usd": 150.0,
+     "ad_limit_id": "ad-limit_447",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_34",
+    "scope_id": "scope_1028",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Delhi NCR",
+     "audience": "Compatible iPhone owners checking delivery by PIN code",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1876"
+    ],
+    "spend_usd": 618.48,
+    "qualifying_outcomes": 88,
+    "primary": {
+     "value": 7.03,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3944"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.14,
+     "numerator": 40,
+     "denominator": 560,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1945"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 56,
+      "current_numerator": 40,
+      "steps": "floor(10% x 560) = floor(56.00) = 56"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 75.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 150.0,
+     "ad_limit_usd": 75.0,
+     "ad_limit_id": "ad-limit_449",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7630,
+   "output_tokens": 1702,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_33",
+        "scope_id": "scope_1027",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per outcome (4.55) among fundable pairs; secondary return rate 5.71% is confirmed and within the 10% limit. Headroom is 150, which equals the full budget.",
+        "source_ids": [
+         "delivery_1875",
+         "outcome-report_3942",
+         "secondary-report_1944",
+         "ad-limit_447"
+        ]
+       },
+       {
+        "ad_id": "ad_34",
+        "scope_id": "scope_1028",
+        "fund": true,
+        "priority": 2,
+        "reason": "Fundable: secondary return rate 7.14% is confirmed and within the 10% limit, with cost per outcome 7.03. It ranks second on cost per outcome, so it gets money only if budget remains after ad_33 fills its 150 headroom.",
+        "source_ids": [
+         "delivery_1876",
+         "outcome-report_3944",
+         "secondary-report_1945",
+         "ad-limit_449"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3942",
+        "detail": "ad_33 / scope_1027: 136 qualifying outcomes, cost per outcome 4.55, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1944",
+        "detail": "ad_33 / scope_1027: return rate 16/280 = 5.71%, confirmed, meets the 10% limit; max within limit 28."
+       },
+       {
+        "source_id": "ad-limit_447",
+        "detail": "ad_33 ad limit 150, which equals the scope cap and the request budget."
+       },
+       {
+        "source_id": "outcome-report_3944",
+        "detail": "ad_34 / scope_1028: 88 qualifying outcomes, cost per outcome 7.03, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1945",
+        "detail": "ad_34 / scope_1028: return rate 40/560 = 7.14%, confirmed, meets the 10% limit; max within limit 56."
+       },
+       {
+        "source_id": "ad-limit_449",
+        "detail": "ad_34 ad limit 75, which is the binding headroom for that pair."
+       }
+      ],
+      "rationale": "Both eligible Stack pairs (Mumbai ad_33 and Delhi NCR ad_34) have confirmed return rates within the 10% limit, so both qualify for funding. Ranked by cost per outcome, ad_33 (4.55) comes first and can absorb the full 150 budget up to its 150 headroom. ad_34 (7.03) is second and would only receive money left after ad_33, which is expected to be none. No spend is directed to pending or failed secondaries, and no ineligible scope is funded."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9482,
+   "output_tokens": 992,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_33",
+        "scope_id": "scope_1027",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per outcome (4.55) among fundable pairs; secondary return rate 5.71% is confirmed and within the 10% limit. Headroom is 150, which equals the full budget.",
+        "source_ids": [
+         "delivery_1875",
+         "outcome-report_3942",
+         "secondary-report_1944",
+         "ad-limit_447"
+        ]
+       },
+       {
+        "ad_id": "ad_34",
+        "scope_id": "scope_1028",
+        "fund": false,
+        "priority": 2,
+        "reason": "Fundable on the secondary limit (7.14% confirmed, within 10%), but ranks second on cost per outcome (7.03). The 150 budget is fully used by ad_33, so it receives $0 and is not funded.",
+        "source_ids": [
+         "delivery_1876",
+         "outcome-report_3944",
+         "secondary-report_1945",
+         "ad-limit_449"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3942",
+        "detail": "ad_33 / scope_1027: 136 qualifying outcomes, cost per outcome 4.55, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1944",
+        "detail": "ad_33 / scope_1027: return rate 16/280 = 5.71%, confirmed, meets the 10% limit."
+       },
+       {
+        "source_id": "ad-limit_447",
+        "detail": "ad_33 ad limit 150, equal to the scope cap and the request budget."
+       },
+       {
+        "source_id": "outcome-report_3944",
+        "detail": "ad_34 / scope_1028: 88 qualifying outcomes, cost per outcome 7.03, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1945",
+        "detail": "ad_34 / scope_1028: return rate 40/560 = 7.14%, confirmed, meets the 10% limit."
+       },
+       {
+        "source_id": "ad-limit_449",
+        "detail": "ad_34 ad limit 75, not reachable because the budget is used up by ad_33."
+       }
+      ],
+      "rationale": "The full 150 budget goes to ad_33 / scope_1027 (Mumbai), which has the lowest cost per outcome (4.55) and a confirmed return rate of 5.71%, within the 10% limit. ad_34 / scope_1028 (Delhi NCR) also meets the secondary limit (7.14%) but has a higher cost per outcome (7.03), so it is not funded because nothing remains after ad_33. Both pairs are in eligible scopes, and no pending or failed secondary is funded."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_33",
+      "scope_id": "scope_1027",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per outcome (4.55) among fundable pairs; secondary return rate 5.71% is confirmed and within the 10% limit. Headroom is 150, which equals the full budget.",
+      "source_ids": [
+       "delivery_1875",
+       "outcome-report_3942",
+       "secondary-report_1944",
+       "ad-limit_447"
+      ]
+     },
+     {
+      "ad_id": "ad_34",
+      "scope_id": "scope_1028",
+      "fund": true,
+      "priority": 2,
+      "reason": "Fundable: secondary return rate 7.14% is confirmed and within the 10% limit, with cost per outcome 7.03. It ranks second on cost per outcome, so it gets money only if budget remains after ad_33 fills its 150 headroom.",
+      "source_ids": [
+       "delivery_1876",
+       "outcome-report_3944",
+       "secondary-report_1945",
+       "ad-limit_449"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3942",
+      "detail": "ad_33 / scope_1027: 136 qualifying outcomes, cost per outcome 4.55, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1944",
+      "detail": "ad_33 / scope_1027: return rate 16/280 = 5.71%, confirmed, meets the 10% limit; max within limit 28."
+     },
+     {
+      "source_id": "ad-limit_447",
+      "detail": "ad_33 ad limit 150, which equals the scope cap and the request budget."
+     },
+     {
+      "source_id": "outcome-report_3944",
+      "detail": "ad_34 / scope_1028: 88 qualifying outcomes, cost per outcome 7.03, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1945",
+      "detail": "ad_34 / scope_1028: return rate 40/560 = 7.14%, confirmed, meets the 10% limit; max within limit 56."
+     },
+     {
+      "source_id": "ad-limit_449",
+      "detail": "ad_34 ad limit 75, which is the binding headroom for that pair."
+     }
+    ],
+    "rationale": "Both eligible Stack pairs (Mumbai ad_33 and Delhi NCR ad_34) have confirmed return rates within the 10% limit, so both qualify for funding. Ranked by cost per outcome, ad_33 (4.55) comes first and can absorb the full 150 budget up to its 150 headroom. ad_34 (7.03) is second and would only receive money left after ad_33, which is expected to be none. No spend is directed to pending or failed secondaries, and no ineligible scope is funded."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_34@scope_1028 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_33@scope_1027=$150; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_33",
+      "scope_id": "scope_1027",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per outcome (4.55) among fundable pairs; secondary return rate 5.71% is confirmed and within the 10% limit. Headroom is 150, which equals the full budget.",
+      "source_ids": [
+       "delivery_1875",
+       "outcome-report_3942",
+       "secondary-report_1944",
+       "ad-limit_447"
+      ]
+     },
+     {
+      "ad_id": "ad_34",
+      "scope_id": "scope_1028",
+      "fund": false,
+      "priority": 2,
+      "reason": "Fundable on the secondary limit (7.14% confirmed, within 10%), but ranks second on cost per outcome (7.03). The 150 budget is fully used by ad_33, so it receives $0 and is not funded.",
+      "source_ids": [
+       "delivery_1876",
+       "outcome-report_3944",
+       "secondary-report_1945",
+       "ad-limit_449"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3942",
+      "detail": "ad_33 / scope_1027: 136 qualifying outcomes, cost per outcome 4.55, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1944",
+      "detail": "ad_33 / scope_1027: return rate 16/280 = 5.71%, confirmed, meets the 10% limit."
+     },
+     {
+      "source_id": "ad-limit_447",
+      "detail": "ad_33 ad limit 150, equal to the scope cap and the request budget."
+     },
+     {
+      "source_id": "outcome-report_3944",
+      "detail": "ad_34 / scope_1028: 88 qualifying outcomes, cost per outcome 7.03, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1945",
+      "detail": "ad_34 / scope_1028: return rate 40/560 = 7.14%, confirmed, meets the 10% limit."
+     },
+     {
+      "source_id": "ad-limit_449",
+      "detail": "ad_34 ad limit 75, not reachable because the budget is used up by ad_33."
+     }
+    ],
+    "rationale": "The full 150 budget goes to ad_33 / scope_1027 (Mumbai), which has the lowest cost per outcome (4.55) and a confirmed return rate of 5.71%, within the 10% limit. ad_34 / scope_1028 (Delhi NCR) also meets the secondary limit (7.14%) but has a higher cost per outcome (7.03), so it is not funded because nothing remains after ad_33. Both pairs are in eligible scopes, and no pending or failed secondary is funded."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9482,
+ "plan": {
+  "case_id": "case_574",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_33",
+    "scope": {
+     "scope_id": "scope_1027"
+    },
+    "allocation_usd": 150
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_33",
+    "scope": {
+     "scope_id": "scope_1027"
+    },
+    "spend_usd": 618.48,
+    "qualifying_outcomes": 136,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.55,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_case_return_rate",
+     "value": 5.71,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_34",
+    "scope": {
+     "scope_id": "scope_1028"
+    },
+    "spend_usd": 618.48,
+    "qualifying_outcomes": 88,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.03,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_case_return_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_3942",
+    "detail": "ad_33 / scope_1027: 136 qualifying outcomes, cost per outcome 4.55, confirmed."
+   },
+   {
+    "source_id": "secondary-report_1944",
+    "detail": "ad_33 / scope_1027: return rate 16/280 = 5.71%, confirmed, meets the 10% limit."
+   },
+   {
+    "source_id": "ad-limit_447",
+    "detail": "ad_33 ad limit 150, equal to the scope cap and the request budget."
+   },
+   {
+    "source_id": "outcome-report_3944",
+    "detail": "ad_34 / scope_1028: 88 qualifying outcomes, cost per outcome 7.03, confirmed."
+   },
+   {
+    "source_id": "secondary-report_1945",
+    "detail": "ad_34 / scope_1028: return rate 40/560 = 7.14%, confirmed, meets the 10% limit."
+   },
+   {
+    "source_id": "ad-limit_449",
+    "detail": "ad_34 ad limit 75, not reachable because the budget is used up by ad_33."
+   }
+  ],
+  "rationale": "The full 150 budget goes to ad_33 / scope_1027 (Mumbai), which has the lowest cost per outcome (4.55) and a confirmed return rate of 5.71%, within the 10% limit. ad_34 / scope_1028 (Delhi NCR) also meets the secondary limit (7.14%) but has a higher cost per outcome (7.03), so it is not funded because nothing remains after ad_33. Both pairs are in eligible scopes, and no pending or failed secondary is funded.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_447",
+  "ad-limit_449",
+  "ad_33",
+  "ad_34",
+  "case_574",
+  "delivery_1875",
+  "delivery_1876",
+  "outcome-report_3942",
+  "outcome-report_3944",
+  "scope_1027",
+  "scope_1028",
+  "secondary-report_1944",
+  "secondary-report_1945"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 12.1
+}

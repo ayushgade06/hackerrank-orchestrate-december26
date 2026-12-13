@@ -1,0 +1,904 @@
+{
+ "case_id": "case_539",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "credit_single_element",
+    "detail": "Verdict on whether the account team's claim that a single creative edit caused the improvement in verified eligible kit requests can be made",
+    "quote": {
+     "source_id": "question",
+     "text": "The account team credits a single creative edit for the improvement in verified eligible kit requests."
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Where the single creative edit could be repeated, i.e. which markets or placements to carry it into",
+    "quote": {
+     "source_id": "question",
+     "text": "where could we repeat it?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_539",
+   "campaign_id": "campaign_01",
+   "question": "The account team credits a single creative edit for the improvement in verified eligible kit requests. What can we claim and where could we repeat it? Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+   "as_of": "2026-01-30",
+   "decision_deadline": "2026-02-02",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "confirmed_eligible_kit_request",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "kit_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_539",
+  "question": "The account team credits a single creative edit for the improvement in verified eligible kit requests. What can we claim and where could we repeat it? Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+  "request": {
+   "campaign_id": "campaign_01",
+   "as_of": "2026-01-30",
+   "decision_deadline": "2026-02-02",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "confirmed_eligible_kit_request",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "kit_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "credit_single_element",
+     "detail": "Verdict on whether the account team's claim that a single creative edit caused the improvement in verified eligible kit requests can be made"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Where the single creative edit could be repeated, i.e. which markets or placements to carry it into"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [
+   "ab-test_539"
+  ],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_01",
+    "scope_id": "scope_127",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York City",
+     "audience": "Dresser owners looking up anchoring instructions",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_523"
+    ],
+    "spend_usd": 668.01,
+    "qualifying_outcomes": 84,
+    "primary": {
+     "value": 7.95,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1102"
+     ]
+    },
+    "secondary": {
+     "value_pct": 10.71,
+     "numerator": 63,
+     "denominator": 588,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_612"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 70,
+      "current_numerator": 63,
+      "steps": "floor(12% x 588) = floor(70.56) = 70"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_143",
+    "scope_id": "scope_127",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York City",
+     "audience": "Dresser owners looking up anchoring instructions",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_524"
+    ],
+    "spend_usd": 668.01,
+    "qualifying_outcomes": 182,
+    "primary": {
+     "value": 3.67,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1104"
+     ]
+    },
+    "secondary": {
+     "value_pct": 11.02,
+     "numerator": 78,
+     "denominator": 708,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_613"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 84,
+      "current_numerator": 78,
+      "steps": "floor(12% x 708) = floor(84.96) = 84"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_05",
+    "scope_id": "scope_128",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "Dresser owners looking up anchoring instructions",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_525"
+    ],
+    "spend_usd": 567.84,
+    "qualifying_outcomes": 217,
+    "primary": {
+     "value": 2.62,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1106"
+     ]
+    },
+    "secondary": {
+     "value_pct": 10.83,
+     "numerator": 91,
+     "denominator": 840,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_614"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 100,
+      "current_numerator": 91,
+      "steps": "floor(12% x 840) = floor(100.80) = 100"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8128,
+   "output_tokens": 154,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_ab_test",
+     "input": {
+      "comparison_id": "ab-test_539"
+     }
+    },
+    {
+     "name": "get_brief",
+     "input": {}
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9496,
+   "output_tokens": 2734,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_143",
+        "scope_id": "scope_127",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per confirmed kit request (3.67 vs 7.95) in the only eligible scope; secondary rejection rate 11.02% is confirmed and within the 12% limit.",
+        "source_ids": [
+         "outcome-report_1104",
+         "secondary-report_613",
+         "ab-test_539"
+        ]
+       },
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_127",
+        "fund": false,
+        "priority": null,
+        "reason": "Control arm of the same test in the same scope; it meets the secondary limit but costs more per outcome (7.95) than ad_143, so funding it would waste budget.",
+        "source_ids": [
+         "outcome-report_1102",
+         "secondary-report_612",
+         "ab-test_539"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_128",
+        "fund": false,
+        "priority": null,
+        "reason": "Chicago scope_128 is ineligible (Android), so it receives no money whatever its results.",
+        "source_ids": [
+         "ab-test_539"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_143",
+        "element": "opening line",
+        "proposed_change": "Keep the opening line 'Check your dresser model before requesting the free anchoring kit.' ahead of the original body copy in the NYC eligible-dresser scope.",
+        "reference": "Opening line: 'Check your dresser model before requesting the free anchoring kit.'",
+        "reason": "In the isolated randomized test the opening-line edit was the only varied element; the variant cut cost per confirmed request from 7.95 to 3.67 while both arms met the 12% secondary limit.",
+        "source_id": "ab-test_539"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_539",
+        "arms": [
+         "arm_01 (control: original opening)",
+         "arm_02 (variant: check-your-model opening line)"
+        ],
+        "varied": [
+         "opening line"
+        ],
+        "held_fixed": [
+         "audience eligibility",
+         "platform and placement",
+         "delivery dates",
+         "media asset",
+         "offer",
+         "original body copy",
+         "CTA label",
+         "total arm spend"
+        ],
+        "decision_rule": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "ab-test_539",
+        "detail": "Isolated opening-line test in NYC; arm_02 cost per confirmed request 3.67 vs arm_01 7.95; both secondary rates met the 12% limit (11.02%, 10.71%)."
+       },
+       {
+        "source_id": "outcome-report_1104",
+        "detail": "ad_143 scope_127 confirmed primary 3.67 on 182 outcomes."
+       },
+       {
+        "source_id": "outcome-report_1102",
+        "detail": "ad_01 scope_127 confirmed primary 7.95 on 84 outcomes."
+       },
+       {
+        "source_id": "secondary-report_613",
+        "detail": "ad_143 rejection rate 78/708 = 11.02%, confirmed, meets limit; limit boundary 84."
+       },
+       {
+        "source_id": "secondary-report_612",
+        "detail": "ad_01 rejection rate 63/588 = 10.71%, confirmed, meets limit."
+       },
+       {
+        "source_id": "dataset/campaign_briefs/ikea.md",
+        "detail": "Brief: primary is cost per unique confirmed eligible kit request; campaign covers NYC and Chicago."
+       }
+      ],
+      "rationale": "The isolated randomized test supports crediting the opening-line edit: ad_143 cut cost per confirmed eligible kit request from 7.95 to 3.67 in NYC while staying within the 12% rejection limit, so the claim can be made for that scope. Only ad_143 in scope_127 is funded (priority 1, the whole headroom is set by code), since it is the cheaper arm and the control ad_01 in the same scope is dominated. The Chicago scope_128 is ineligible, so the edit has no eligible place to be repeated with current data; the remaining budget stays unallocated rather than being spent on ineligible or unproven placements."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 12321,
+   "output_tokens": 1644,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_143",
+        "scope_id": "scope_127",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per confirmed kit request (3.67 vs 7.95) in the only eligible scope; secondary rejection rate 11.02% is confirmed and within the 12% limit.",
+        "source_ids": [
+         "outcome-report_1104",
+         "secondary-report_613",
+         "ab-test_539"
+        ]
+       },
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_127",
+        "fund": false,
+        "priority": null,
+        "reason": "Control arm of the same test in the same scope; it meets the secondary limit but costs more per outcome (7.95) than ad_143, so funding it would waste budget.",
+        "source_ids": [
+         "outcome-report_1102",
+         "secondary-report_612",
+         "ab-test_539"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_128",
+        "fund": false,
+        "priority": null,
+        "reason": "Chicago scope_128 is ineligible (Android), so it receives no money whatever its results.",
+        "source_ids": [
+         "ab-test_539"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_143",
+        "element": "opening line",
+        "proposed_change": "Keep the opening line 'Check your dresser model before requesting the free anchoring kit.' ahead of the original body copy in the NYC eligible-dresser scope.",
+        "reference": "Opening line: 'Check your dresser model before requesting the free anchoring kit.'",
+        "reason": "In the isolated randomized test the opening-line edit was the only varied element; the variant cut cost per confirmed request from 7.95 to 3.67 while both arms met the 12% secondary limit.",
+        "source_id": "ab-test_539"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_539",
+        "arms": [
+         "arm_01 (control: original opening)",
+         "arm_02 (variant: check-your-model opening line)"
+        ],
+        "varied": [
+         "opening line"
+        ],
+        "held_fixed": [
+         "audience eligibility",
+         "platform and placement",
+         "delivery dates",
+         "media asset",
+         "offer",
+         "original body copy",
+         "CTA label",
+         "total arm spend"
+        ],
+        "finding": "arm_01 (control, ad_01): primary cost per confirmed request 7.95 (confirmed, 84 outcomes); secondary rejection 10.71% (63/588), confirmed, meets the 12% limit. arm_02 (variant, ad_143): primary 3.67 (confirmed, 182 outcomes); secondary 11.02% (78/708), confirmed, meets the limit. Both arms met the limit; no results are pending. The variant is isolated, so the opening line is credited.",
+        "decision_rule": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "ab-test_539",
+        "detail": "Isolated opening-line test in NYC; arm_02 cost per confirmed request 3.67 vs arm_01 7.95; both secondary rates met the 12% limit (11.02%, 10.71%)."
+       },
+       {
+        "source_id": "outcome-report_1104",
+        "detail": "ad_143 scope_127 confirmed primary 3.67 on 182 outcomes."
+       },
+       {
+        "source_id": "outcome-report_1102",
+        "detail": "ad_01 scope_127 confirmed primary 7.95 on 84 outcomes."
+       },
+       {
+        "source_id": "secondary-report_613",
+        "detail": "ad_143 rejection rate 78/708 = 11.02%, confirmed, meets limit; limit boundary 84."
+       },
+       {
+        "source_id": "secondary-report_612",
+        "detail": "ad_01 rejection rate 63/588 = 10.71%, confirmed, meets limit."
+       },
+       {
+        "source_id": "dataset/campaign_briefs/ikea.md",
+        "detail": "Brief: primary is cost per unique confirmed eligible kit request; campaign covers NYC and Chicago."
+       }
+      ],
+      "rationale": "The isolated randomized test supports crediting the opening-line edit: ad_143 cut cost per confirmed eligible kit request from 7.95 to 3.67 in NYC while staying within the 12% rejection limit, so the claim can be made for that scope. Only ad_143 in scope_127 is funded (priority 1), since it is the cheaper arm and the control ad_01 in the same scope is dominated. The Chicago scope_128 is ineligible, so the edit has no eligible place to be repeated with current data; the remaining budget stays unallocated rather than being spent on ineligible or unproven placements."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_ab_test",
+  "get_brief",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_143",
+      "scope_id": "scope_127",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per confirmed kit request (3.67 vs 7.95) in the only eligible scope; secondary rejection rate 11.02% is confirmed and within the 12% limit.",
+      "source_ids": [
+       "outcome-report_1104",
+       "secondary-report_613",
+       "ab-test_539"
+      ]
+     },
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_127",
+      "fund": false,
+      "priority": null,
+      "reason": "Control arm of the same test in the same scope; it meets the secondary limit but costs more per outcome (7.95) than ad_143, so funding it would waste budget.",
+      "source_ids": [
+       "outcome-report_1102",
+       "secondary-report_612",
+       "ab-test_539"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_128",
+      "fund": false,
+      "priority": null,
+      "reason": "Chicago scope_128 is ineligible (Android), so it receives no money whatever its results.",
+      "source_ids": [
+       "ab-test_539"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_143",
+      "element": "opening line",
+      "proposed_change": "Keep the opening line 'Check your dresser model before requesting the free anchoring kit.' ahead of the original body copy in the NYC eligible-dresser scope.",
+      "reference": "Opening line: 'Check your dresser model before requesting the free anchoring kit.'",
+      "reason": "In the isolated randomized test the opening-line edit was the only varied element; the variant cut cost per confirmed request from 7.95 to 3.67 while both arms met the 12% secondary limit.",
+      "source_id": "ab-test_539"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_539",
+      "arms": [
+       "arm_01 (control: original opening)",
+       "arm_02 (variant: check-your-model opening line)"
+      ],
+      "varied": [
+       "opening line"
+      ],
+      "held_fixed": [
+       "audience eligibility",
+       "platform and placement",
+       "delivery dates",
+       "media asset",
+       "offer",
+       "original body copy",
+       "CTA label",
+       "total arm spend"
+      ],
+      "finding": null,
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "ab-test_539",
+      "detail": "Isolated opening-line test in NYC; arm_02 cost per confirmed request 3.67 vs arm_01 7.95; both secondary rates met the 12% limit (11.02%, 10.71%)."
+     },
+     {
+      "source_id": "outcome-report_1104",
+      "detail": "ad_143 scope_127 confirmed primary 3.67 on 182 outcomes."
+     },
+     {
+      "source_id": "outcome-report_1102",
+      "detail": "ad_01 scope_127 confirmed primary 7.95 on 84 outcomes."
+     },
+     {
+      "source_id": "secondary-report_613",
+      "detail": "ad_143 rejection rate 78/708 = 11.02%, confirmed, meets limit; limit boundary 84."
+     },
+     {
+      "source_id": "secondary-report_612",
+      "detail": "ad_01 rejection rate 63/588 = 10.71%, confirmed, meets limit."
+     },
+     {
+      "source_id": "dataset/campaign_briefs/ikea.md",
+      "detail": "Brief: primary is cost per unique confirmed eligible kit request; campaign covers NYC and Chicago."
+     }
+    ],
+    "rationale": "The isolated randomized test supports crediting the opening-line edit: ad_143 cut cost per confirmed eligible kit request from 7.95 to 3.67 in NYC while staying within the 12% rejection limit, so the claim can be made for that scope. Only ad_143 in scope_127 is funded (priority 1, the whole headroom is set by code), since it is the cheaper arm and the control ad_01 in the same scope is dominated. The Chicago scope_128 is ineligible, so the edit has no eligible place to be repeated with current data; the remaining budget stays unallocated rather than being spent on ineligible or unproven placements."
+   },
+   "errors": [
+    "analysed comparison ab-test_539: write a finding with each arm's primary and secondary result from get_ab_test, which arms met the limit, and which results are pending"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_143",
+      "scope_id": "scope_127",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per confirmed kit request (3.67 vs 7.95) in the only eligible scope; secondary rejection rate 11.02% is confirmed and within the 12% limit.",
+      "source_ids": [
+       "outcome-report_1104",
+       "secondary-report_613",
+       "ab-test_539"
+      ]
+     },
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_127",
+      "fund": false,
+      "priority": null,
+      "reason": "Control arm of the same test in the same scope; it meets the secondary limit but costs more per outcome (7.95) than ad_143, so funding it would waste budget.",
+      "source_ids": [
+       "outcome-report_1102",
+       "secondary-report_612",
+       "ab-test_539"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_128",
+      "fund": false,
+      "priority": null,
+      "reason": "Chicago scope_128 is ineligible (Android), so it receives no money whatever its results.",
+      "source_ids": [
+       "ab-test_539"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_143",
+      "element": "opening line",
+      "proposed_change": "Keep the opening line 'Check your dresser model before requesting the free anchoring kit.' ahead of the original body copy in the NYC eligible-dresser scope.",
+      "reference": "Opening line: 'Check your dresser model before requesting the free anchoring kit.'",
+      "reason": "In the isolated randomized test the opening-line edit was the only varied element; the variant cut cost per confirmed request from 7.95 to 3.67 while both arms met the 12% secondary limit.",
+      "source_id": "ab-test_539"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_539",
+      "arms": [
+       "arm_01 (control: original opening)",
+       "arm_02 (variant: check-your-model opening line)"
+      ],
+      "varied": [
+       "opening line"
+      ],
+      "held_fixed": [
+       "audience eligibility",
+       "platform and placement",
+       "delivery dates",
+       "media asset",
+       "offer",
+       "original body copy",
+       "CTA label",
+       "total arm spend"
+      ],
+      "finding": "arm_01 (control, ad_01): primary cost per confirmed request 7.95 (confirmed, 84 outcomes); secondary rejection 10.71% (63/588), confirmed, meets the 12% limit. arm_02 (variant, ad_143): primary 3.67 (confirmed, 182 outcomes); secondary 11.02% (78/708), confirmed, meets the limit. Both arms met the limit; no results are pending. The variant is isolated, so the opening line is credited.",
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "ab-test_539",
+      "detail": "Isolated opening-line test in NYC; arm_02 cost per confirmed request 3.67 vs arm_01 7.95; both secondary rates met the 12% limit (11.02%, 10.71%)."
+     },
+     {
+      "source_id": "outcome-report_1104",
+      "detail": "ad_143 scope_127 confirmed primary 3.67 on 182 outcomes."
+     },
+     {
+      "source_id": "outcome-report_1102",
+      "detail": "ad_01 scope_127 confirmed primary 7.95 on 84 outcomes."
+     },
+     {
+      "source_id": "secondary-report_613",
+      "detail": "ad_143 rejection rate 78/708 = 11.02%, confirmed, meets limit; limit boundary 84."
+     },
+     {
+      "source_id": "secondary-report_612",
+      "detail": "ad_01 rejection rate 63/588 = 10.71%, confirmed, meets limit."
+     },
+     {
+      "source_id": "dataset/campaign_briefs/ikea.md",
+      "detail": "Brief: primary is cost per unique confirmed eligible kit request; campaign covers NYC and Chicago."
+     }
+    ],
+    "rationale": "The isolated randomized test supports crediting the opening-line edit: ad_143 cut cost per confirmed eligible kit request from 7.95 to 3.67 in NYC while staying within the 12% rejection limit, so the claim can be made for that scope. Only ad_143 in scope_127 is funded (priority 1), since it is the cheaper arm and the control ad_01 in the same scope is dominated. The Chicago scope_128 is ineligible, so the edit has no eligible place to be repeated with current data; the remaining budget stays unallocated rather than being spent on ineligible or unproven placements."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 12321,
+ "plan": {
+  "case_id": "case_539",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_143",
+    "scope": {
+     "scope_id": "scope_127"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_01",
+    "scope": {
+     "scope_id": "scope_127"
+    },
+    "spend_usd": 668.01,
+    "qualifying_outcomes": 84,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.95,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 10.71,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_143",
+    "scope": {
+     "scope_id": "scope_127"
+    },
+    "spend_usd": 668.01,
+    "qualifying_outcomes": 182,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.67,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 11.02,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_143",
+    "element": "opening line",
+    "proposed_change": "Keep the opening line 'Check your dresser model before requesting the free anchoring kit.' ahead of the original body copy in the NYC eligible-dresser scope.",
+    "reference": "Opening line: 'Check your dresser model before requesting the free anchoring kit.'",
+    "reason": "In the isolated randomized test the opening-line edit was the only varied element; the variant cut cost per confirmed request from 7.95 to 3.67 while both arms met the 12% secondary limit.",
+    "source_id": "ab-test_539"
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_539",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "opening line"
+    ],
+    "held_fixed": [
+     "audience eligibility",
+     "platform and placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ],
+    "finding": "arm_01 (control, ad_01): primary cost per confirmed request 7.95 (confirmed, 84 outcomes); secondary rejection 10.71% (63/588), confirmed, meets the 12% limit. arm_02 (variant, ad_143): primary 3.67 (confirmed, 182 outcomes); secondary 11.02% (78/708), confirmed, meets the limit. Both arms met the limit; no results are pending. The variant is isolated, so the opening line is credited.",
+    "decision_rule": null,
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "ab-test_539",
+    "detail": "Isolated opening-line test in NYC; arm_02 cost per confirmed request 3.67 vs arm_01 7.95; both secondary rates met the 12% limit (11.02%, 10.71%)."
+   },
+   {
+    "source_id": "outcome-report_1104",
+    "detail": "ad_143 scope_127 confirmed primary 3.67 on 182 outcomes."
+   },
+   {
+    "source_id": "outcome-report_1102",
+    "detail": "ad_01 scope_127 confirmed primary 7.95 on 84 outcomes."
+   },
+   {
+    "source_id": "secondary-report_613",
+    "detail": "ad_143 rejection rate 78/708 = 11.02%, confirmed, meets limit; limit boundary 84."
+   },
+   {
+    "source_id": "secondary-report_612",
+    "detail": "ad_01 rejection rate 63/588 = 10.71%, confirmed, meets limit."
+   },
+   {
+    "source_id": "dataset/campaign_briefs/ikea.md",
+    "detail": "Brief: primary is cost per unique confirmed eligible kit request; campaign covers NYC and Chicago."
+   }
+  ],
+  "rationale": "The isolated randomized test supports crediting the opening-line edit: ad_143 cut cost per confirmed eligible kit request from 7.95 to 3.67 in NYC while staying within the 12% rejection limit, so the claim can be made for that scope. Only ad_143 in scope_127 is funded (priority 1), since it is the cheaper arm and the control ad_01 in the same scope is dominated. The Chicago scope_128 is ineligible, so the edit has no eligible place to be repeated with current data; the remaining budget stays unallocated rather than being spent on ineligible or unproven placements.",
+  "fallback_used": false
+ },
+ "tool_call_count": 2,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ab-test_539",
+  "ad_01",
+  "ad_05",
+  "ad_143",
+  "case_539",
+  "dataset/campaign_briefs/ikea.md",
+  "delivery_523",
+  "delivery_524",
+  "delivery_525",
+  "outcome-report_1102",
+  "outcome-report_1104",
+  "outcome-report_1106",
+  "scope_127",
+  "scope_128",
+  "secondary-report_612",
+  "secondary-report_613",
+  "secondary-report_614"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 21.1
+}

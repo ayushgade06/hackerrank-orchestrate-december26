@@ -1,0 +1,804 @@
+{
+ "case_id": "case_245",
+ "spec": {
+  "booking_mode": "at_most_one_full_budget",
+  "projection_rule": "floor_price_x_outcomes_per_dollar",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Use at most one and leave the budget unallocated if neither offers positive net value."
+   },
+   {
+    "source_id": "question",
+    "text": "Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution."
+   },
+   {
+    "source_id": "question",
+    "text": "Use the settled historical secondary rate to check eligibility."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Choose at most one full-budget Mumbai reservation that adds positive net value, or leave the budget unallocated",
+    "quote": {
+     "source_id": "question",
+     "text": "The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value."
+    }
+   },
+   {
+    "kind": "booking_order",
+    "detail": "Project whole qualifying outcomes for each reservation and compare net value after reservation price",
+    "quote": {
+     "source_id": "question",
+     "text": "For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down."
+    }
+   }
+  ],
+  "named_markets": [
+   "Mumbai"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count eligible Stack Leatherette orders paid, fulfilled, and kept after the return window.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": "Use the settled historical secondary rate to check eligibility.",
+  "columns": {
+   "case_id": "case_245",
+   "campaign_id": "campaign_07",
+   "question": "DailyObjects is using its Mumbai budget to improve contribution on kept Stack Leatherette orders. Use the signed contribution for each form of the ad and the request’s offer credit. Which full placement can pay for itself and contribute more? Count eligible Stack Leatherette orders paid, fulfilled, and kept after the return window. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+   "as_of": "2026-05-15",
+   "decision_deadline": "2026-05-17",
+   "budget_usd": 150.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_stack_case_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": 0.75,
+   "secondary_metric": "eligible_case_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [
+   {
+    "limit_id": "ad-limit_743",
+    "ad_id": "ad_33",
+    "term_type": "block_price",
+    "amount": 150.0,
+    "status": "signed",
+    "indivisible": false,
+    "quote": {
+     "source_id": "ad-limit_743",
+     "text": "full $150 booking"
+    },
+    "scope_id": "scope_449",
+    "reported_on": "2026-05-14",
+    "effective_on": "2026-05-14",
+    "grounding_errors": []
+   },
+   {
+    "limit_id": "ad-limit_743",
+    "ad_id": "ad_33",
+    "term_type": "contribution_per_outcome",
+    "amount": 10.5,
+    "status": "signed",
+    "indivisible": false,
+    "quote": {
+     "source_id": "ad-limit_743",
+     "text": "$10.50 per qualifying order"
+    },
+    "scope_id": "scope_449",
+    "reported_on": "2026-05-14",
+    "effective_on": "2026-05-14",
+    "grounding_errors": []
+   },
+   {
+    "limit_id": "ad-limit_745",
+    "ad_id": "ad_34",
+    "term_type": "block_price",
+    "amount": 150.0,
+    "status": "signed",
+    "indivisible": false,
+    "quote": {
+     "source_id": "ad-limit_745",
+     "text": "full $150 booking"
+    },
+    "scope_id": "scope_449",
+    "reported_on": "2026-05-14",
+    "effective_on": "2026-05-14",
+    "grounding_errors": []
+   },
+   {
+    "limit_id": "ad-limit_745",
+    "ad_id": "ad_34",
+    "term_type": "contribution_per_outcome",
+    "amount": 7.4,
+    "status": "signed",
+    "indivisible": false,
+    "quote": {
+     "source_id": "ad-limit_745",
+     "text": "$7.40 per qualifying order"
+    },
+    "scope_id": "scope_449",
+    "reported_on": "2026-05-14",
+    "effective_on": "2026-05-14",
+    "grounding_errors": []
+   }
+  ],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_245",
+  "question": "DailyObjects is using its Mumbai budget to improve contribution on kept Stack Leatherette orders. Use the signed contribution for each form of the ad and the request’s offer credit. Which full placement can pay for itself and contribute more? Count eligible Stack Leatherette orders paid, fulfilled, and kept after the return window. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+  "request": {
+   "campaign_id": "campaign_07",
+   "as_of": "2026-05-15",
+   "decision_deadline": "2026-05-17",
+   "budget_usd": 150.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_stack_case_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": 0.75,
+   "secondary_metric": "eligible_case_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Choose at most one full-budget Mumbai reservation that adds positive net value, or leave the budget unallocated"
+    },
+    {
+     "kind": "booking_order",
+     "detail": "Project whole qualifying outcomes for each reservation and compare net value after reservation price"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Mumbai"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "at_most_one_full_budget",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Use at most one and leave the budget unallocated if neither offers positive net value.",
+    "Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution.",
+    "Use the settled historical secondary rate to check eligibility."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "contribution_per_outcome": [
+   {
+    "ad_id": "ad_33",
+    "scope_id": "scope_449",
+    "usd": 10.5,
+    "source": "ad-limit_743"
+   },
+   {
+    "ad_id": "ad_34",
+    "scope_id": "scope_449",
+    "usd": 7.4,
+    "source": "ad-limit_745"
+   },
+   {
+    "ad_id": "ad_33",
+    "scope_id": "scope_450",
+    "usd": null,
+    "source": "none"
+   }
+  ],
+  "note_terms_in_use": [
+   {
+    "limit_id": "ad-limit_743",
+    "ad_id": "ad_33",
+    "scope_id": "scope_449",
+    "term": "block_price",
+    "amount": 150.0,
+    "indivisible": false,
+    "quote": "full $150 booking"
+   },
+   {
+    "limit_id": "ad-limit_743",
+    "ad_id": "ad_33",
+    "scope_id": "scope_449",
+    "term": "contribution_per_outcome",
+    "amount": 10.5,
+    "indivisible": false,
+    "quote": "$10.50 per qualifying order"
+   },
+   {
+    "limit_id": "ad-limit_745",
+    "ad_id": "ad_34",
+    "scope_id": "scope_449",
+    "term": "block_price",
+    "amount": 150.0,
+    "indivisible": false,
+    "quote": "full $150 booking"
+   },
+   {
+    "limit_id": "ad-limit_745",
+    "ad_id": "ad_34",
+    "scope_id": "scope_449",
+    "term": "contribution_per_outcome",
+    "amount": 7.4,
+    "indivisible": false,
+    "quote": "$7.40 per qualifying order"
+   }
+  ],
+  "test_schedules": [],
+  "booking_options": [
+   {
+    "option_id": "ad_33@scope_449",
+    "ad_id": "ad_33",
+    "scope_id": "scope_449",
+    "price_usd": 150.0,
+    "projected_outcomes": 20,
+    "contribution_per_outcome": 10.5,
+    "net_usd": 45.0,
+    "feasible": true,
+    "steps": [
+     "price = 150 (ad limit)",
+     "projected = floor(150 x 90 / 661.25) = 20",
+     "net = 20 x (10.5 contribution [ad-limit_743] - 0.75 incentive) - 150 = 45.00"
+    ],
+    "legs": []
+   },
+   {
+    "option_id": "ad_34@scope_449",
+    "ad_id": "ad_34",
+    "scope_id": "scope_449",
+    "price_usd": 150.0,
+    "projected_outcomes": 24,
+    "contribution_per_outcome": 7.4,
+    "net_usd": 9.6,
+    "feasible": true,
+    "steps": [
+     "price = 150 (ad limit)",
+     "projected = floor(150 x 110 / 661.25) = 24",
+     "net = 24 x (7.4 contribution [ad-limit_745] - 0.75 incentive) - 150 = 9.60"
+    ],
+    "legs": []
+   }
+  ],
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_33",
+    "scope_id": "scope_449",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Mumbai",
+     "audience": "DailyObjects visitors comparing Stack case finishes",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_997"
+    ],
+    "spend_usd": 661.25,
+    "qualifying_outcomes": 90,
+    "primary": {
+     "value": 216.25,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2052"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.63,
+     "numerator": 36,
+     "denominator": 472,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1066"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 47,
+      "current_numerator": 36,
+      "steps": "floor(10% x 472) = floor(47.20) = 47"
+     }
+    },
+    "value_per_dollar": 0.33,
+    "caps": {
+     "headroom_usd": 150.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 150.0,
+     "ad_limit_usd": 150.0,
+     "ad_limit_id": "ad-limit_743",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_34",
+    "scope_id": "scope_449",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Mumbai",
+     "audience": "DailyObjects visitors comparing Stack case finishes",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_998"
+    ],
+    "spend_usd": 661.25,
+    "qualifying_outcomes": 110,
+    "primary": {
+     "value": 70.25,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2051"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.25,
+     "numerator": 25,
+     "denominator": 345,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1067"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 34,
+      "current_numerator": 25,
+      "steps": "floor(10% x 345) = floor(34.50) = 34"
+     }
+    },
+    "value_per_dollar": 0.11,
+    "caps": {
+     "headroom_usd": 150.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 150.0,
+     "ad_limit_usd": 150.0,
+     "ad_limit_id": "ad-limit_745",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_33",
+    "scope_id": "scope_450",
+    "eligible": false,
+    "scope": {
+     "country": "AE",
+     "region": "Dubai",
+     "audience": "DailyObjects visitors comparing Stack case finishes",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_999"
+    ],
+    "spend_usd": 661.25,
+    "qualifying_outcomes": 165,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": [
+      "outcome-report_2054"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.09,
+     "numerator": 36,
+     "denominator": 508,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1068"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 50,
+      "current_numerator": 36,
+      "steps": "floor(10% x 508) = floor(50.80) = 50"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "primary_unavailable"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 9325,
+   "output_tokens": 2772,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_33",
+        "scope_id": "scope_449",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only Mumbai reservation with positive projected net value that beats the alternative. Secondary return rate is confirmed and within the limit, and the reservation is the full-budget option ad_33@scope_449.",
+        "source_ids": [
+         "delivery_997",
+         "outcome-report_2052",
+         "secondary-report_1066",
+         "ad-limit_743"
+        ]
+       },
+       {
+        "ad_id": "ad_34",
+        "scope_id": "scope_449",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and within the secondary limit, but its full-budget reservation projects lower net value than ad_33@scope_449 and the booking mode allows at most one.",
+        "source_ids": [
+         "delivery_998",
+         "outcome-report_2051",
+         "secondary-report_1067",
+         "ad-limit_745"
+        ]
+       },
+       {
+        "ad_id": "ad_33",
+        "scope_id": "scope_450",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Dubai, not Mumbai) and its primary metric is unavailable, so it receives no money.",
+        "source_ids": [
+         "delivery_999",
+         "outcome-report_2054",
+         "secondary-report_1068"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "ad-limit_743",
+        "detail": "ad_33 at scope_449: full booking price, indivisible false, contribution per qualifying order before incentive."
+       },
+       {
+        "source_id": "ad-limit_745",
+        "detail": "ad_34 at scope_449: full booking price, indivisible false, lower contribution per qualifying order."
+       },
+       {
+        "source_id": "secondary-report_1066",
+        "detail": "ad_33 scope_449 settled secondary return rate confirmed and within the limit."
+       },
+       {
+        "source_id": "secondary-report_1067",
+        "detail": "ad_34 scope_449 settled secondary return rate confirmed and within the limit."
+       },
+       {
+        "source_id": "secondary-report_1068",
+        "detail": "ad_33 scope_450 settled secondary rate, but the scope is ineligible."
+       },
+       {
+        "source_id": "outcome-report_2054",
+        "detail": "ad_33 scope_450 primary metric unavailable."
+       }
+      ],
+      "rationale": "Fund only ad_33 in the Mumbai scope_449 as the single full-budget reservation: it passes the settled return-rate limit and projects positive net value after the reservation price and per-order incentive, and it projects more net value than the ad_34 alternative. The ad_34 reservation is not funded because only one booking is allowed and it projects less net value. The Dubai scope is ineligible and its primary metric is unavailable, so it gets nothing. The rest of the Mumbai budget stays unallocated because no other pair qualifies."
+     }
+    },
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_33",
+        "scope_id": "scope_449",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only Mumbai reservation with positive projected net value that beats the alternative. Secondary return rate is confirmed and within the limit, and the reservation is the full-budget option ad_33@scope_449.",
+        "source_ids": [
+         "delivery_997",
+         "outcome-report_2052",
+         "secondary-report_1066",
+         "ad-limit_743"
+        ]
+       },
+       {
+        "ad_id": "ad_34",
+        "scope_id": "scope_449",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and within the secondary limit, but its full-budget reservation projects lower net value than ad_33@scope_449 and the booking mode allows at most one.",
+        "source_ids": [
+         "delivery_998",
+         "outcome-report_2051",
+         "secondary-report_1067",
+         "ad-limit_745"
+        ]
+       },
+       {
+        "ad_id": "ad_33",
+        "scope_id": "scope_450",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Dubai, not Mumbai) and its primary metric is unavailable, so it receives no money.",
+        "source_ids": [
+         "delivery_999",
+         "outcome-report_2054",
+         "secondary-report_1068"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "ad-limit_743",
+        "detail": "ad_33 at scope_449: full booking price, indivisible false, contribution per qualifying order before incentive."
+       },
+       {
+        "source_id": "ad-limit_745",
+        "detail": "ad_34 at scope_449: full booking price, indivisible false, lower contribution per qualifying order."
+       },
+       {
+        "source_id": "secondary-report_1066",
+        "detail": "ad_33 scope_449 settled secondary return rate confirmed and within the limit."
+       },
+       {
+        "source_id": "secondary-report_1067",
+        "detail": "ad_34 scope_449 settled secondary return rate confirmed and within the limit."
+       },
+       {
+        "source_id": "secondary-report_1068",
+        "detail": "ad_33 scope_450 settled secondary rate, but the scope is ineligible."
+       },
+       {
+        "source_id": "outcome-report_2054",
+        "detail": "ad_33 scope_450 primary metric unavailable."
+       }
+      ],
+      "rationale": "Fund only ad_33 in the Mumbai scope_449 as the single full-budget reservation: it passes the settled return-rate limit and projects positive net value after the reservation price and per-order incentive, and it projects more net value than the ad_34 alternative. The ad_34 reservation is not funded because only one booking is allowed and it projects less net value. The Dubai scope is ineligible and its primary metric is unavailable, so it gets nothing. The rest of the Mumbai budget stays unallocated because no other pair qualifies."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_33",
+      "scope_id": "scope_449",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only Mumbai reservation with positive projected net value that beats the alternative. Secondary return rate is confirmed and within the limit, and the reservation is the full-budget option ad_33@scope_449.",
+      "source_ids": [
+       "delivery_997",
+       "outcome-report_2052",
+       "secondary-report_1066",
+       "ad-limit_743"
+      ]
+     },
+     {
+      "ad_id": "ad_34",
+      "scope_id": "scope_449",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and within the secondary limit, but its full-budget reservation projects lower net value than ad_33@scope_449 and the booking mode allows at most one.",
+      "source_ids": [
+       "delivery_998",
+       "outcome-report_2051",
+       "secondary-report_1067",
+       "ad-limit_745"
+      ]
+     },
+     {
+      "ad_id": "ad_33",
+      "scope_id": "scope_450",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Dubai, not Mumbai) and its primary metric is unavailable, so it receives no money.",
+      "source_ids": [
+       "delivery_999",
+       "outcome-report_2054",
+       "secondary-report_1068"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "ad-limit_743",
+      "detail": "ad_33 at scope_449: full booking price, indivisible false, contribution per qualifying order before incentive."
+     },
+     {
+      "source_id": "ad-limit_745",
+      "detail": "ad_34 at scope_449: full booking price, indivisible false, lower contribution per qualifying order."
+     },
+     {
+      "source_id": "secondary-report_1066",
+      "detail": "ad_33 scope_449 settled secondary return rate confirmed and within the limit."
+     },
+     {
+      "source_id": "secondary-report_1067",
+      "detail": "ad_34 scope_449 settled secondary return rate confirmed and within the limit."
+     },
+     {
+      "source_id": "secondary-report_1068",
+      "detail": "ad_33 scope_450 settled secondary rate, but the scope is ineligible."
+     },
+     {
+      "source_id": "outcome-report_2054",
+      "detail": "ad_33 scope_450 primary metric unavailable."
+     }
+    ],
+    "rationale": "Fund only ad_33 in the Mumbai scope_449 as the single full-budget reservation: it passes the settled return-rate limit and projects positive net value after the reservation price and per-order incentive, and it projects more net value than the ad_34 alternative. The ad_34 reservation is not funded because only one booking is allowed and it projects less net value. The Dubai scope is ineligible and its primary metric is unavailable, so it gets nothing. The rest of the Mumbai budget stays unallocated because no other pair qualifies."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9325,
+ "plan": {
+  "case_id": "case_245",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_33",
+    "scope": {
+     "scope_id": "scope_449"
+    },
+    "allocation_usd": 150
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_33",
+    "scope": {
+     "scope_id": "scope_449"
+    },
+    "spend_usd": 661.25,
+    "qualifying_outcomes": 90,
+    "primary": {
+     "name": "net_value",
+     "value": 216.25,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_case_return_rate",
+     "value": 7.63,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_34",
+    "scope": {
+     "scope_id": "scope_449"
+    },
+    "spend_usd": 661.25,
+    "qualifying_outcomes": 110,
+    "primary": {
+     "name": "net_value",
+     "value": 70.25,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_case_return_rate",
+     "value": 7.25,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "ad-limit_743",
+    "detail": "ad_33 at scope_449: full booking price, indivisible false, contribution per qualifying order before incentive."
+   },
+   {
+    "source_id": "ad-limit_745",
+    "detail": "ad_34 at scope_449: full booking price, indivisible false, lower contribution per qualifying order."
+   },
+   {
+    "source_id": "secondary-report_1066",
+    "detail": "ad_33 scope_449 settled secondary return rate confirmed and within the limit."
+   },
+   {
+    "source_id": "secondary-report_1067",
+    "detail": "ad_34 scope_449 settled secondary return rate confirmed and within the limit."
+   },
+   {
+    "source_id": "secondary-report_1068",
+    "detail": "ad_33 scope_450 settled secondary rate, but the scope is ineligible."
+   },
+   {
+    "source_id": "outcome-report_2054",
+    "detail": "ad_33 scope_450 primary metric unavailable."
+   }
+  ],
+  "rationale": "Fund only ad_33 in the Mumbai scope_449 as the single full-budget reservation: it passes the settled return-rate limit and projects positive net value after the reservation price and per-order incentive, and it projects more net value than the ad_34 alternative. The ad_34 reservation is not funded because only one booking is allowed and it projects less net value. The Dubai scope is ineligible and its primary metric is unavailable, so it gets nothing. The rest of the Mumbai budget stays unallocated because no other pair qualifies.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_743",
+  "ad-limit_745",
+  "ad_33",
+  "ad_34",
+  "case_245",
+  "delivery_997",
+  "delivery_998",
+  "delivery_999",
+  "outcome-report_2051",
+  "outcome-report_2052",
+  "outcome-report_2054",
+  "scope_449",
+  "scope_450",
+  "secondary-report_1066",
+  "secondary-report_1067",
+  "secondary-report_1068"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 11.4
+}

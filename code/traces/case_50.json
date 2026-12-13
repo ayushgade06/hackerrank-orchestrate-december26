@@ -1,0 +1,789 @@
+{
+ "case_id": "case_50",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "surfaces the eligible dresser model check before people request a free kit"
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "propose_test",
+    "detail": "Design a New York City test that surfaces the eligible dresser model check before free kit requests",
+    "quote": {
+     "source_id": "question",
+     "text": "IKEA wants a New York City test that surfaces the eligible dresser model check before people request a free kit."
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Reserve the supported rollout in New York City and Chicago first",
+    "quote": {
+     "source_id": "question",
+     "text": "Reserve the supported rollout in New York City and Chicago first."
+    }
+   },
+   {
+    "kind": "price_test",
+    "detail": "Use the signed New York placement quote to price the test and check whether both arms can report by January 31",
+    "quote": {
+     "source_id": "question",
+     "text": "Use the signed New York placement quote to price the test and decide whether both arms can report by January 31."
+    }
+   }
+  ],
+  "named_markets": [
+   "New York City",
+   "Chicago"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count each eligible anchoring-kit request once after fulfillment confirms it.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": "2026-01-31",
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_50",
+   "campaign_id": "campaign_01",
+   "question": "IKEA wants a New York City test that surfaces the eligible dresser model check before people request a free kit. Reserve the supported rollout in New York City and Chicago first. Use the signed New York placement quote to price the test and decide whether both arms can report by January 31. Count each eligible anchoring-kit request once after fulfillment confirms it.",
+   "as_of": "2026-01-27",
+   "decision_deadline": "2026-01-30",
+   "budget_usd": 166.0,
+   "objective": "cost_per_outcome",
+   "success_event": "confirmed_eligible_kit_request",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "kit_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [
+   {
+    "limit_id": "ad-limit_10",
+    "ad_id": "ad_01",
+    "option_name": null,
+    "status": "signed",
+    "per_arm_cost": {
+     "value": 22.0,
+     "quote": "$22 for each arm"
+    },
+    "total_cost": null,
+    "setup_fee": {
+     "value": 6.0,
+     "quote": "$6 once"
+    },
+    "required_per_arm": {
+     "value": 15.0,
+     "quote": "15 distinct eligible recipients"
+    },
+    "available_per_arm": {
+     "value": 34.0,
+     "quote": "34 available per arm"
+    },
+    "daily_assign_per_arm": {
+     "value": 18.0,
+     "quote": "18 assigned per arm per day"
+    },
+    "review_days": {
+     "value": 2.0,
+     "quote": "two days"
+    },
+    "earliest_start_date": {
+     "value": "2026-01-28",
+     "quote": "January 28"
+    },
+    "day_counting_rule_quote": "The start date is day zero.",
+    "scope_id": "scope_287",
+    "reported_on": "2026-01-26",
+    "effective_on": "2026-01-26",
+    "grounding_errors": []
+   }
+  ],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_50",
+  "question": "IKEA wants a New York City test that surfaces the eligible dresser model check before people request a free kit. Reserve the supported rollout in New York City and Chicago first. Use the signed New York placement quote to price the test and decide whether both arms can report by January 31. Count each eligible anchoring-kit request once after fulfillment confirms it.",
+  "request": {
+   "campaign_id": "campaign_01",
+   "as_of": "2026-01-27",
+   "decision_deadline": "2026-01-30",
+   "budget_usd": 166.0,
+   "objective": "cost_per_outcome",
+   "success_event": "confirmed_eligible_kit_request",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "kit_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "propose_test",
+     "detail": "Design a New York City test that surfaces the eligible dresser model check before free kit requests"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Reserve the supported rollout in New York City and Chicago first"
+    },
+    {
+     "kind": "price_test",
+     "detail": "Use the signed New York placement quote to price the test and check whether both arms can report by January 31"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "New York City",
+    "Chicago"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": "2026-01-31",
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "surfaces the eligible dresser model check before people request a free kit"
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [
+   {
+    "limit_id": "ad-limit_10",
+    "option_name": null,
+    "feasible": true,
+    "blockers": [],
+    "cost_usd": 50.0,
+    "start_date": "2026-01-28",
+    "delivery_days": 1,
+    "review_days": 2,
+    "result_date": "2026-01-31",
+    "fits_needed_by": true,
+    "steps": [
+     "cost = 22 x 2 arms + setup 6 = 50",
+     "delivery_days = ceil(15 / 18 per day) = 1",
+     "start = max(earliest start 2026-01-28, as_of 2026-01-27) = 2026-01-28",
+     "start counts as day zero ('The start date is day zero.')",
+     "result = 2026-01-28 + 1 delivery + 2 review days = 2026-01-31",
+     "needed by 2026-01-31: fits"
+    ]
+   }
+  ],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_01",
+    "scope_id": "scope_287",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York City",
+     "audience": "eligible dresser owners",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_750"
+    ],
+    "spend_usd": 91.0,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "value": 4.33,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1499"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.33,
+     "numerator": 4,
+     "denominator": 48,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_819"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 5,
+      "current_numerator": 4,
+      "steps": "floor(12% x 48) = floor(5.76) = 5"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 47.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 99.0,
+     "ad_limit_usd": 47.0,
+     "ad_limit_id": "ad-limit_10",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_05",
+    "scope_id": "scope_287",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York City",
+     "audience": "eligible dresser owners",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_752"
+    ],
+    "spend_usd": 91.0,
+    "qualifying_outcomes": 28,
+    "primary": {
+     "value": 3.25,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1503"
+     ]
+    },
+    "secondary": {
+     "value_pct": 14.29,
+     "numerator": 8,
+     "denominator": 56,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_821"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 6,
+      "current_numerator": 8,
+      "steps": "floor(12% x 56) = floor(6.72) = 6"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 99.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 99.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_05",
+    "scope_id": "scope_288",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "eligible dresser owners",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_751"
+    ],
+    "spend_usd": 91.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "value": 6.07,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1501"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.89,
+     "numerator": 4,
+     "denominator": 45,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_820"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 5,
+      "current_numerator": 4,
+      "steps": "floor(12% x 45) = floor(5.40) = 5"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 68.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 68.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8474,
+   "output_tokens": 2602,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_287",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per confirmed eligible kit request among fundable pairs (4.33); secondary rejection rate 8.33% is confirmed and within the 12% limit. Headroom is capped by ad-limit_10 at 47 USD.",
+        "source_ids": [
+         "outcome-report_1499",
+         "secondary-report_819",
+         "ad-limit_10",
+         "delivery_750"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_288",
+        "fund": true,
+        "priority": 2,
+        "reason": "Chicago pair is fundable: secondary rejection rate 8.89% is confirmed and within the 12% limit; cost per outcome 6.07 is higher than NYC ad_01 but it is eligible and the rollout reserves Chicago. Headroom is the scope cap of 68 USD.",
+        "source_ids": [
+         "outcome-report_1501",
+         "secondary-report_820",
+         "delivery_751"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_287",
+        "fund": false,
+        "priority": null,
+        "reason": "Not funded: secondary rejection rate 14.29% (8 of 56) is confirmed but fails the 12% maximum; 6 would be the most within limit. The NYC scope stays closed to this ad until the creative change is tested.",
+        "source_ids": [
+         "secondary-report_821",
+         "outcome-report_1503",
+         "delivery_752"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current NYC version (ad_05)",
+         "dresser model check shown before kit request"
+        ],
+        "varied": [
+         "dresser model check placement before the free kit request"
+        ],
+        "held_fixed": [
+         "audience: eligible dresser owners",
+         "placement: Facebook feed, mobile, iOS",
+         "offer",
+         "copy",
+         "spend per arm"
+        ],
+        "decision_rule": "Switch if cost per confirmed eligible kit request falls versus the current version and kit_eligibility_rejection_rate stays at or below 12%.",
+        "estimated_cost_usd": 50.0,
+        "available_for_test_usd": 51.0,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1499",
+        "detail": "ad_01 NYC: 21 confirmed outcomes, cost per outcome 4.33 on 91 USD"
+       },
+       {
+        "source_id": "secondary-report_819",
+        "detail": "ad_01 NYC rejection rate 4 of 48 (8.33%), confirmed, meets 12% limit"
+       },
+       {
+        "source_id": "outcome-report_1501",
+        "detail": "ad_05 Chicago: 15 confirmed outcomes, cost per outcome 6.07 on 91 USD"
+       },
+       {
+        "source_id": "secondary-report_820",
+        "detail": "ad_05 Chicago rejection rate 4 of 45 (8.89%), confirmed, meets limit"
+       },
+       {
+        "source_id": "outcome-report_1503",
+        "detail": "ad_05 NYC: 28 confirmed outcomes, cost per outcome 3.25"
+       },
+       {
+        "source_id": "secondary-report_821",
+        "detail": "ad_05 NYC rejection rate 8 of 56 (14.29%), confirmed, fails 12% maximum"
+       },
+       {
+        "source_id": "ad-limit_10",
+        "detail": "Active ad limit capping ad_01 NYC headroom at 47 USD"
+       },
+       {
+        "source_id": "delivery_750",
+        "detail": "ad_01 NYC delivery"
+       },
+       {
+        "source_id": "delivery_751",
+        "detail": "ad_05 Chicago delivery"
+       },
+       {
+        "source_id": "delivery_752",
+        "detail": "ad_05 NYC delivery"
+       }
+      ],
+      "rationale": "Fund ad_01 in New York City (lowest cost per confirmed eligible kit request, rejection rate 8.33% within the 12% limit) and ad_05 in Chicago (rejection rate 8.89%, within limit), using 115 of the 166 USD budget. Do not fund ad_05 in New York City because its rejection rate of 14.29% fails the 12% maximum even though its cost per outcome is lowest. The proposed NYC dresser-model-check test costs 50 USD from the remaining 51 USD and, per the schedule, would start 2026-01-28 and report 2026-01-31, meeting the January 31 need; the test is proposed, not yet run, and the remaining money stays unallocated until it reports."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_287",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per confirmed eligible kit request among fundable pairs (4.33); secondary rejection rate 8.33% is confirmed and within the 12% limit. Headroom is capped by ad-limit_10 at 47 USD.",
+      "source_ids": [
+       "outcome-report_1499",
+       "secondary-report_819",
+       "ad-limit_10",
+       "delivery_750"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_288",
+      "fund": true,
+      "priority": 2,
+      "reason": "Chicago pair is fundable: secondary rejection rate 8.89% is confirmed and within the 12% limit; cost per outcome 6.07 is higher than NYC ad_01 but it is eligible and the rollout reserves Chicago. Headroom is the scope cap of 68 USD.",
+      "source_ids": [
+       "outcome-report_1501",
+       "secondary-report_820",
+       "delivery_751"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_287",
+      "fund": false,
+      "priority": null,
+      "reason": "Not funded: secondary rejection rate 14.29% (8 of 56) is confirmed but fails the 12% maximum; 6 would be the most within limit. The NYC scope stays closed to this ad until the creative change is tested.",
+      "source_ids": [
+       "secondary-report_821",
+       "outcome-report_1503",
+       "delivery_752"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "current NYC version (ad_05)",
+       "dresser model check shown before kit request"
+      ],
+      "varied": [
+       "dresser model check placement before the free kit request"
+      ],
+      "held_fixed": [
+       "audience: eligible dresser owners",
+       "placement: Facebook feed, mobile, iOS",
+       "offer",
+       "copy",
+       "spend per arm"
+      ],
+      "finding": null,
+      "decision_rule": "Switch if cost per confirmed eligible kit request falls versus the current version and kit_eligibility_rejection_rate stays at or below 12%.",
+      "estimated_cost_usd": 50.0,
+      "available_for_test_usd": 51.0,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1499",
+      "detail": "ad_01 NYC: 21 confirmed outcomes, cost per outcome 4.33 on 91 USD"
+     },
+     {
+      "source_id": "secondary-report_819",
+      "detail": "ad_01 NYC rejection rate 4 of 48 (8.33%), confirmed, meets 12% limit"
+     },
+     {
+      "source_id": "outcome-report_1501",
+      "detail": "ad_05 Chicago: 15 confirmed outcomes, cost per outcome 6.07 on 91 USD"
+     },
+     {
+      "source_id": "secondary-report_820",
+      "detail": "ad_05 Chicago rejection rate 4 of 45 (8.89%), confirmed, meets limit"
+     },
+     {
+      "source_id": "outcome-report_1503",
+      "detail": "ad_05 NYC: 28 confirmed outcomes, cost per outcome 3.25"
+     },
+     {
+      "source_id": "secondary-report_821",
+      "detail": "ad_05 NYC rejection rate 8 of 56 (14.29%), confirmed, fails 12% maximum"
+     },
+     {
+      "source_id": "ad-limit_10",
+      "detail": "Active ad limit capping ad_01 NYC headroom at 47 USD"
+     },
+     {
+      "source_id": "delivery_750",
+      "detail": "ad_01 NYC delivery"
+     },
+     {
+      "source_id": "delivery_751",
+      "detail": "ad_05 Chicago delivery"
+     },
+     {
+      "source_id": "delivery_752",
+      "detail": "ad_05 NYC delivery"
+     }
+    ],
+    "rationale": "Fund ad_01 in New York City (lowest cost per confirmed eligible kit request, rejection rate 8.33% within the 12% limit) and ad_05 in Chicago (rejection rate 8.89%, within limit), using 115 of the 166 USD budget. Do not fund ad_05 in New York City because its rejection rate of 14.29% fails the 12% maximum even though its cost per outcome is lowest. The proposed NYC dresser-model-check test costs 50 USD from the remaining 51 USD and, per the schedule, would start 2026-01-28 and report 2026-01-31, meeting the January 31 need; the test is proposed, not yet run, and the remaining money stays unallocated until it reports."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 8474,
+ "plan": {
+  "case_id": "case_50",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_01",
+    "scope": {
+     "scope_id": "scope_287"
+    },
+    "allocation_usd": 47
+   },
+   {
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_288"
+    },
+    "allocation_usd": 68
+   }
+  ],
+  "unallocated_budget_usd": 51.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_01",
+    "scope": {
+     "scope_id": "scope_287"
+    },
+    "spend_usd": 91.0,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.33,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 8.33,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_287"
+    },
+    "spend_usd": 91.0,
+    "qualifying_outcomes": 28,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.25,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 14.29,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_288"
+    },
+    "spend_usd": 91.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.07,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 8.89,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current NYC version (ad_05)",
+     "dresser model check shown before kit request"
+    ],
+    "varied": [
+     "dresser model check placement before the free kit request"
+    ],
+    "held_fixed": [
+     "audience: eligible dresser owners",
+     "placement: Facebook feed, mobile, iOS",
+     "offer",
+     "copy",
+     "spend per arm"
+    ],
+    "finding": null,
+    "decision_rule": "Switch if cost per confirmed eligible kit request falls versus the current version and kit_eligibility_rejection_rate stays at or below 12%.",
+    "estimated_cost_usd": 50.0,
+    "available_for_test_usd": 51.0,
+    "fits_budget": true,
+    "fits_deadline": true
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_1499",
+    "detail": "ad_01 NYC: 21 confirmed outcomes, cost per outcome 4.33 on 91 USD"
+   },
+   {
+    "source_id": "secondary-report_819",
+    "detail": "ad_01 NYC rejection rate 4 of 48 (8.33%), confirmed, meets 12% limit"
+   },
+   {
+    "source_id": "outcome-report_1501",
+    "detail": "ad_05 Chicago: 15 confirmed outcomes, cost per outcome 6.07 on 91 USD"
+   },
+   {
+    "source_id": "secondary-report_820",
+    "detail": "ad_05 Chicago rejection rate 4 of 45 (8.89%), confirmed, meets limit"
+   },
+   {
+    "source_id": "outcome-report_1503",
+    "detail": "ad_05 NYC: 28 confirmed outcomes, cost per outcome 3.25"
+   },
+   {
+    "source_id": "secondary-report_821",
+    "detail": "ad_05 NYC rejection rate 8 of 56 (14.29%), confirmed, fails 12% maximum"
+   },
+   {
+    "source_id": "ad-limit_10",
+    "detail": "Active ad limit capping ad_01 NYC headroom at 47 USD"
+   },
+   {
+    "source_id": "delivery_750",
+    "detail": "ad_01 NYC delivery"
+   },
+   {
+    "source_id": "delivery_751",
+    "detail": "ad_05 Chicago delivery"
+   },
+   {
+    "source_id": "delivery_752",
+    "detail": "ad_05 NYC delivery"
+   }
+  ],
+  "rationale": "Fund ad_01 in New York City (lowest cost per confirmed eligible kit request, rejection rate 8.33% within the 12% limit) and ad_05 in Chicago (rejection rate 8.89%, within limit), using 115 of the 166 USD budget. Do not fund ad_05 in New York City because its rejection rate of 14.29% fails the 12% maximum even though its cost per outcome is lowest. The proposed NYC dresser-model-check test costs 50 USD from the remaining 51 USD and, per the schedule, would start 2026-01-28 and report 2026-01-31, meeting the January 31 need; the test is proposed, not yet run, and the remaining money stays unallocated until it reports.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_10",
+  "ad_01",
+  "ad_05",
+  "case_50",
+  "delivery_750",
+  "delivery_751",
+  "delivery_752",
+  "outcome-report_1499",
+  "outcome-report_1501",
+  "outcome-report_1503",
+  "scope_287",
+  "scope_288",
+  "secondary-report_819",
+  "secondary-report_820",
+  "secondary-report_821"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 10.9
+}

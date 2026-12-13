@@ -1,0 +1,533 @@
+{
+ "case_id": "case_551",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Pick which creative earns the next $125 for first submitted reviews of passing agent changes",
+    "quote": {
+     "source_id": "question",
+     "text": "Which creative earns the next $125"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_551",
+   "campaign_id": "campaign_29",
+   "question": "Which creative earns the next $125 when the client is optimizing for first submitted reviews of passing agent changes and caps the first exercise test failure rate at 12%? Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+   "as_of": "2026-10-10",
+   "decision_deadline": "2026-10-13",
+   "budget_usd": 125.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_submitted_review_of_passing_agent_change",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_exercise_test_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_551",
+  "question": "Which creative earns the next $125 when the client is optimizing for first submitted reviews of passing agent changes and caps the first exercise test failure rate at 12%? Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+  "request": {
+   "campaign_id": "campaign_29",
+   "as_of": "2026-10-10",
+   "decision_deadline": "2026-10-13",
+   "budget_usd": 125.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_submitted_review_of_passing_agent_change",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_exercise_test_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Pick which creative earns the next $125 for first submitted reviews of passing agent changes"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_135",
+    "scope_id": "scope_613",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Developers reviewing how to run the starter repo tests",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "Linux",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1248"
+    ],
+    "spend_usd": 307.74,
+    "qualifying_outcomes": 66,
+    "primary": {
+     "value": 4.66,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2618"
+     ]
+    },
+    "secondary": {
+     "value_pct": 13.0,
+     "numerator": 26,
+     "denominator": 200,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1317"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 24,
+      "current_numerator": 26,
+      "steps": "floor(12% x 200) = floor(24.00) = 24"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_136",
+    "scope_id": "scope_613",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Developers reviewing how to run the starter repo tests",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "Linux",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1249"
+    ],
+    "spend_usd": 307.74,
+    "qualifying_outcomes": 51,
+    "primary": {
+     "value": 6.03,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2620"
+     ]
+    },
+    "secondary": {
+     "value_pct": 10.0,
+     "numerator": 26,
+     "denominator": 260,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1318"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 31,
+      "current_numerator": 26,
+      "steps": "floor(12% x 260) = floor(31.20) = 31"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_135",
+    "scope_id": "scope_614",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "West Coast",
+     "audience": "Developers reviewing how to run the starter repo tests",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "Linux",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1250"
+    ],
+    "spend_usd": 384.66,
+    "qualifying_outcomes": 84,
+    "primary": {
+     "value": 4.58,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2622"
+     ]
+    },
+    "secondary": {
+     "value_pct": 11.0,
+     "numerator": 33,
+     "denominator": 300,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1319"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 36,
+      "current_numerator": 33,
+      "steps": "floor(12% x 300) = floor(36.00) = 36"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8103,
+   "output_tokens": 1556,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_136",
+        "scope_id": "scope_613",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only eligible pair whose confirmed secondary meets the limit: 10.0% first-exercise failure rate (26/260) against a 12% maximum. Confirmed primary cost per outcome is 6.03, and its $125 headroom covers the full request.",
+        "source_ids": [
+         "delivery_1249",
+         "outcome-report_2620",
+         "secondary-report_1318"
+        ]
+       },
+       {
+        "ad_id": "ad_135",
+        "scope_id": "scope_613",
+        "fund": false,
+        "priority": null,
+        "reason": "Lower confirmed cost per outcome (4.66), but its confirmed secondary fails the limit at 13.0% (26/200), above the 12% maximum. The limit boundary is 24 failures and it has 26.",
+        "source_ids": [
+         "outcome-report_2618",
+         "secondary-report_1317"
+        ]
+       },
+       {
+        "ad_id": "ad_135",
+        "scope_id": "scope_614",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (West Coast), so it receives no money whatever its results.",
+        "source_ids": [
+         "outcome-report_2622",
+         "secondary-report_1319"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2620",
+        "detail": "ad_136 in scope_613: 51 qualifying outcomes, confirmed cost per outcome 6.03."
+       },
+       {
+        "source_id": "secondary-report_1318",
+        "detail": "ad_136 in scope_613: first-exercise failure rate 10.0% (26/260), confirmed and within the 12% limit."
+       },
+       {
+        "source_id": "outcome-report_2618",
+        "detail": "ad_135 in scope_613: 66 qualifying outcomes, confirmed cost per outcome 4.66, but not fundable."
+       },
+       {
+        "source_id": "secondary-report_1317",
+        "detail": "ad_135 in scope_613: failure rate 13.0% (26/200), confirmed and above the 12% limit."
+       },
+       {
+        "source_id": "outcome-report_2622",
+        "detail": "ad_135 in scope_614 (West Coast): ineligible scope, no funding."
+       },
+       {
+        "source_id": "secondary-report_1319",
+        "detail": "ad_135 in scope_614: confirmed 11.0%, but scope is ineligible."
+       }
+      ],
+      "rationale": "The $125 goes to ad_136 in scope_613, the only eligible pair whose confirmed first-exercise failure rate (10.0%, 26/260) meets the 12% maximum. ad_135 in scope_613 has a lower cost per outcome (4.66) but fails the limit at 13.0%, so it is not funded despite the cheaper outcomes. ad_135 in scope_614 is ineligible and receives nothing. No money is left unallocated beyond what ad_136 can absorb within its headroom."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_136",
+      "scope_id": "scope_613",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only eligible pair whose confirmed secondary meets the limit: 10.0% first-exercise failure rate (26/260) against a 12% maximum. Confirmed primary cost per outcome is 6.03, and its $125 headroom covers the full request.",
+      "source_ids": [
+       "delivery_1249",
+       "outcome-report_2620",
+       "secondary-report_1318"
+      ]
+     },
+     {
+      "ad_id": "ad_135",
+      "scope_id": "scope_613",
+      "fund": false,
+      "priority": null,
+      "reason": "Lower confirmed cost per outcome (4.66), but its confirmed secondary fails the limit at 13.0% (26/200), above the 12% maximum. The limit boundary is 24 failures and it has 26.",
+      "source_ids": [
+       "outcome-report_2618",
+       "secondary-report_1317"
+      ]
+     },
+     {
+      "ad_id": "ad_135",
+      "scope_id": "scope_614",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (West Coast), so it receives no money whatever its results.",
+      "source_ids": [
+       "outcome-report_2622",
+       "secondary-report_1319"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2620",
+      "detail": "ad_136 in scope_613: 51 qualifying outcomes, confirmed cost per outcome 6.03."
+     },
+     {
+      "source_id": "secondary-report_1318",
+      "detail": "ad_136 in scope_613: first-exercise failure rate 10.0% (26/260), confirmed and within the 12% limit."
+     },
+     {
+      "source_id": "outcome-report_2618",
+      "detail": "ad_135 in scope_613: 66 qualifying outcomes, confirmed cost per outcome 4.66, but not fundable."
+     },
+     {
+      "source_id": "secondary-report_1317",
+      "detail": "ad_135 in scope_613: failure rate 13.0% (26/200), confirmed and above the 12% limit."
+     },
+     {
+      "source_id": "outcome-report_2622",
+      "detail": "ad_135 in scope_614 (West Coast): ineligible scope, no funding."
+     },
+     {
+      "source_id": "secondary-report_1319",
+      "detail": "ad_135 in scope_614: confirmed 11.0%, but scope is ineligible."
+     }
+    ],
+    "rationale": "The $125 goes to ad_136 in scope_613, the only eligible pair whose confirmed first-exercise failure rate (10.0%, 26/260) meets the 12% maximum. ad_135 in scope_613 has a lower cost per outcome (4.66) but fails the limit at 13.0%, so it is not funded despite the cheaper outcomes. ad_135 in scope_614 is ineligible and receives nothing. No money is left unallocated beyond what ad_136 can absorb within its headroom."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 8103,
+ "plan": {
+  "case_id": "case_551",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_136",
+    "scope": {
+     "scope_id": "scope_613"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_135",
+    "scope": {
+     "scope_id": "scope_613"
+    },
+    "spend_usd": 307.74,
+    "qualifying_outcomes": 66,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.66,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_exercise_test_failure_rate",
+     "value": 13.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_136",
+    "scope": {
+     "scope_id": "scope_613"
+    },
+    "spend_usd": 307.74,
+    "qualifying_outcomes": 51,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.03,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_exercise_test_failure_rate",
+     "value": 10.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2620",
+    "detail": "ad_136 in scope_613: 51 qualifying outcomes, confirmed cost per outcome 6.03."
+   },
+   {
+    "source_id": "secondary-report_1318",
+    "detail": "ad_136 in scope_613: first-exercise failure rate 10.0% (26/260), confirmed and within the 12% limit."
+   },
+   {
+    "source_id": "outcome-report_2618",
+    "detail": "ad_135 in scope_613: 66 qualifying outcomes, confirmed cost per outcome 4.66, but not fundable."
+   },
+   {
+    "source_id": "secondary-report_1317",
+    "detail": "ad_135 in scope_613: failure rate 13.0% (26/200), confirmed and above the 12% limit."
+   },
+   {
+    "source_id": "outcome-report_2622",
+    "detail": "ad_135 in scope_614 (West Coast): ineligible scope, no funding."
+   },
+   {
+    "source_id": "secondary-report_1319",
+    "detail": "ad_135 in scope_614: confirmed 11.0%, but scope is ineligible."
+   }
+  ],
+  "rationale": "The $125 goes to ad_136 in scope_613, the only eligible pair whose confirmed first-exercise failure rate (10.0%, 26/260) meets the 12% maximum. ad_135 in scope_613 has a lower cost per outcome (4.66) but fails the limit at 13.0%, so it is not funded despite the cheaper outcomes. ad_135 in scope_614 is ineligible and receives nothing. No money is left unallocated beyond what ad_136 can absorb within its headroom.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_135",
+  "ad_136",
+  "case_551",
+  "delivery_1248",
+  "delivery_1249",
+  "delivery_1250",
+  "outcome-report_2618",
+  "outcome-report_2620",
+  "outcome-report_2622",
+  "scope_613",
+  "scope_614",
+  "secondary-report_1317",
+  "secondary-report_1318",
+  "secondary-report_1319"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 6.9
+}

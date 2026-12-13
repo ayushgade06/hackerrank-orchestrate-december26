@@ -1,0 +1,455 @@
+{
+ "case_id": "case_298",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide whether to commit the last $150 today to fund retained eligible case orders",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $150 today?"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Provide a plan for spending before the booking deadline",
+    "quote": {
+     "source_id": "question",
+     "text": "wants a plan before the booking deadline"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+  "min_confirmed_outcomes_unproven": 11,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_298",
+   "campaign_id": "campaign_07",
+   "question": "Can we commit the last $150 today? The client needs retained eligible case orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+   "as_of": "2026-05-13",
+   "decision_deadline": "2026-05-15",
+   "budget_usd": 150.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_eligible_stack_case_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "eligible_case_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_298",
+  "question": "Can we commit the last $150 today? The client needs retained eligible case orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+  "request": {
+   "campaign_id": "campaign_07",
+   "as_of": "2026-05-13",
+   "decision_deadline": "2026-05-15",
+   "budget_usd": 150.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_eligible_stack_case_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "eligible_case_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide whether to commit the last $150 today to fund retained eligible case orders"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Provide a plan for spending before the booking deadline"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 11,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_33",
+    "scope_id": "scope_477",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Mumbai",
+     "audience": "iPhone owners comparing case sizes for their model",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1040"
+    ],
+    "spend_usd": 115.66,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "pending",
+     "source_ids": [
+      "outcome-report_2152"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.41,
+     "numerator": 8,
+     "denominator": 108,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1109"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 10,
+      "current_numerator": 8,
+      "steps": "floor(10% x 108) = floor(10.80) = 10"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 150.0,
+     "binding": "budget",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "primary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_34",
+    "scope_id": "scope_477",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Mumbai",
+     "audience": "iPhone owners comparing case sizes for their model",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1041"
+    ],
+    "spend_usd": 115.66,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "value": 8.9,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2151"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.0,
+     "numerator": 8,
+     "denominator": 100,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1110"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 10,
+      "current_numerator": 8,
+      "steps": "floor(10% x 100) = floor(10.00) = 10"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 75.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": null,
+     "ad_limit_usd": 75.0,
+     "ad_limit_id": "ad-limit_101",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7666,
+   "output_tokens": 1412,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_34",
+        "scope_id": "scope_477",
+        "fund": true,
+        "priority": 1,
+        "reason": "Primary is confirmed at 8.9 with 13 qualifying outcomes (at least 11 required), and the secondary return rate is confirmed at 8.0% against the 10% maximum. Funding is limited to the ad-limit headroom.",
+        "source_ids": [
+         "delivery_1041",
+         "outcome-report_2151",
+         "secondary-report_1110",
+         "ad-limit_101"
+        ]
+       },
+       {
+        "ad_id": "ad_33",
+        "scope_id": "scope_477",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary metric is pending with no settlement date, so it cannot be funded today. Its secondary return rate of 7.41% passes, but that does not make up for the missing primary result.",
+        "source_ids": [
+         "delivery_1040",
+         "outcome-report_2152",
+         "secondary-report_1109"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2151",
+        "detail": "ad_34 in scope_477: primary confirmed at 8.9 with 13 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_1110",
+        "detail": "ad_34 in scope_477: eligible case return rate confirmed at 8.0% (8/100), within the 10% limit."
+       },
+       {
+        "source_id": "ad-limit_101",
+        "detail": "Ad limit of $75 on ad_34, which is the binding constraint on its headroom."
+       },
+       {
+        "source_id": "outcome-report_2152",
+        "detail": "ad_33 in scope_477: primary pending, no settlement date."
+       },
+       {
+        "source_id": "secondary-report_1109",
+        "detail": "ad_33 in scope_477: return rate confirmed at 7.41% (8/108), within the limit but not sufficient alone."
+       }
+      ],
+      "rationale": "Only ad_34 in scope_477 qualifies: its primary is confirmed with 13 outcomes, above the 11 minimum, and its return rate of 8.0% meets the 10% limit. It is funded up to its $75 ad-limit headroom, which is the binding cap. ad_33 is not funded because its primary result is still pending with no settlement date. The remaining budget is not allocated because no other pair has confirmed, qualifying support, and the client can revisit it once ad_33's primary settles."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_34",
+      "scope_id": "scope_477",
+      "fund": true,
+      "priority": 1,
+      "reason": "Primary is confirmed at 8.9 with 13 qualifying outcomes (at least 11 required), and the secondary return rate is confirmed at 8.0% against the 10% maximum. Funding is limited to the ad-limit headroom.",
+      "source_ids": [
+       "delivery_1041",
+       "outcome-report_2151",
+       "secondary-report_1110",
+       "ad-limit_101"
+      ]
+     },
+     {
+      "ad_id": "ad_33",
+      "scope_id": "scope_477",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary metric is pending with no settlement date, so it cannot be funded today. Its secondary return rate of 7.41% passes, but that does not make up for the missing primary result.",
+      "source_ids": [
+       "delivery_1040",
+       "outcome-report_2152",
+       "secondary-report_1109"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2151",
+      "detail": "ad_34 in scope_477: primary confirmed at 8.9 with 13 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_1110",
+      "detail": "ad_34 in scope_477: eligible case return rate confirmed at 8.0% (8/100), within the 10% limit."
+     },
+     {
+      "source_id": "ad-limit_101",
+      "detail": "Ad limit of $75 on ad_34, which is the binding constraint on its headroom."
+     },
+     {
+      "source_id": "outcome-report_2152",
+      "detail": "ad_33 in scope_477: primary pending, no settlement date."
+     },
+     {
+      "source_id": "secondary-report_1109",
+      "detail": "ad_33 in scope_477: return rate confirmed at 7.41% (8/108), within the limit but not sufficient alone."
+     }
+    ],
+    "rationale": "Only ad_34 in scope_477 qualifies: its primary is confirmed with 13 outcomes, above the 11 minimum, and its return rate of 8.0% meets the 10% limit. It is funded up to its $75 ad-limit headroom, which is the binding cap. ad_33 is not funded because its primary result is still pending with no settlement date. The remaining budget is not allocated because no other pair has confirmed, qualifying support, and the client can revisit it once ad_33's primary settles."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 7666,
+ "plan": {
+  "case_id": "case_298",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_34",
+    "scope": {
+     "scope_id": "scope_477"
+    },
+    "allocation_usd": 75
+   }
+  ],
+  "unallocated_budget_usd": 75.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_33",
+    "scope": {
+     "scope_id": "scope_477"
+    },
+    "spend_usd": 115.66,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "eligible_case_return_rate",
+     "value": 7.41,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_34",
+    "scope": {
+     "scope_id": "scope_477"
+    },
+    "spend_usd": 115.66,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.9,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_case_return_rate",
+     "value": 8.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2151",
+    "detail": "ad_34 in scope_477: primary confirmed at 8.9 with 13 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1110",
+    "detail": "ad_34 in scope_477: eligible case return rate confirmed at 8.0% (8/100), within the 10% limit."
+   },
+   {
+    "source_id": "ad-limit_101",
+    "detail": "Ad limit of $75 on ad_34, which is the binding constraint on its headroom."
+   },
+   {
+    "source_id": "outcome-report_2152",
+    "detail": "ad_33 in scope_477: primary pending, no settlement date."
+   },
+   {
+    "source_id": "secondary-report_1109",
+    "detail": "ad_33 in scope_477: return rate confirmed at 7.41% (8/108), within the limit but not sufficient alone."
+   }
+  ],
+  "rationale": "Only ad_34 in scope_477 qualifies: its primary is confirmed with 13 outcomes, above the 11 minimum, and its return rate of 8.0% meets the 10% limit. It is funded up to its $75 ad-limit headroom, which is the binding cap. ad_33 is not funded because its primary result is still pending with no settlement date. The remaining budget is not allocated because no other pair has confirmed, qualifying support, and the client can revisit it once ad_33's primary settles.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_101",
+  "ad_33",
+  "ad_34",
+  "case_298",
+  "delivery_1040",
+  "delivery_1041",
+  "outcome-report_2151",
+  "outcome-report_2152",
+  "scope_477",
+  "secondary-report_1109",
+  "secondary-report_1110"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 10.8
+}

@@ -1,0 +1,874 @@
+{
+ "case_id": "case_413",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "benchmark_check",
+    "detail": "Say whether the past campaign report is a usable benchmark for this client",
+    "quote": {
+     "source_id": "question",
+     "text": "Does it give us a usable benchmark for this client"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Allocate spend for retained orders containing a featured Creme Bar",
+    "quote": {
+     "source_id": "question",
+     "text": "where should we spend for retained orders containing a featured Creme Bar?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [
+   "delivery_2244"
+  ],
+  "qualifying_outcome_text": "Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_413",
+   "campaign_id": "campaign_27",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for retained orders containing a featured Creme Bar? Use delivery_2244 as the reference extract for this review. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+   "as_of": "2026-05-09",
+   "decision_deadline": "2026-05-13",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_413",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for retained orders containing a featured Creme Bar? Use delivery_2244 as the reference extract for this review. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+  "request": {
+   "campaign_id": "campaign_27",
+   "as_of": "2026-05-09",
+   "decision_deadline": "2026-05-13",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "benchmark_check",
+     "detail": "Say whether the past campaign report is a usable benchmark for this client"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Allocate spend for retained orders containing a featured Creme Bar"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [
+    "delivery_2244"
+   ],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [
+   {
+    "delivery_id": "delivery_2244",
+    "ad_id": "ad_127",
+    "scope_id": "scope_1283",
+    "usable": false,
+    "reasons": [
+     "counts no outcome event, not the client's retained_order_with_featured_creme_bar",
+     "window unknown days vs the client's [3]"
+    ],
+    "outcome_report_ids": [
+     "outcome-report_4715",
+     "outcome-report_4716"
+    ]
+   }
+  ],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_1283",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Chocolate shoppers comparing Salted Caramel and Affogato",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2244"
+    ],
+    "spend_usd": 872.28,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": []
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": null,
+     "status": "unavailable",
+     "meets_limit": null,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "primary_unavailable",
+     "secondary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_1284",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Chocolate shoppers comparing Salted Caramel and Affogato",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2241"
+    ],
+    "spend_usd": 923.49,
+    "qualifying_outcomes": 198,
+    "primary": {
+     "value": 4.66,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4709"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.11,
+     "numerator": 27,
+     "denominator": 333,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2269"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 33,
+      "current_numerator": 27,
+      "steps": "floor(10% x 333) = floor(33.30) = 33"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_128",
+    "scope_id": "scope_1284",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Chocolate shoppers comparing Salted Caramel and Affogato",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2242"
+    ],
+    "spend_usd": 923.49,
+    "qualifying_outcomes": 162,
+    "primary": {
+     "value": 5.7,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4711"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.81,
+     "numerator": 35,
+     "denominator": 448,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2270"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 44,
+      "current_numerator": 35,
+      "steps": "floor(10% x 448) = floor(44.80) = 44"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_128",
+    "scope_id": "scope_1285",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Midwest",
+     "audience": "Chocolate shoppers comparing Salted Caramel and Affogato",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2243"
+    ],
+    "spend_usd": 1087.65,
+    "qualifying_outcomes": 288,
+    "primary": {
+     "value": 3.78,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4713"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.69,
+     "numerator": 63,
+     "denominator": 819,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2271"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 81,
+      "current_numerator": 63,
+      "steps": "floor(10% x 819) = floor(81.90) = 81"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8715,
+   "output_tokens": 2208,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_1284",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible; primary cost per retained featured-bar order 4.66 confirmed (lowest of the eligible pairs); secondary substitution 8.11% confirmed at or below the 10% limit (27/333, max 33 within limit).",
+        "source_ids": [
+         "outcome-report_4709",
+         "secondary-report_2269"
+        ]
+       },
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_1284",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible and meets the substitution limit (7.81% confirmed, 35/448), but cost per outcome 5.70 is higher than ad_127; ranked second and only receives money if ad_127 headroom is exhausted, which the $160 budget does not leave.",
+        "source_ids": [
+         "outcome-report_4711",
+         "secondary-report_2270"
+        ]
+       },
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_1283",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; receives no money despite the delivery_2244 reference extract.",
+        "source_ids": [
+         "delivery_2244",
+         "outcome-report_4715",
+         "outcome-report_4716"
+        ]
+       },
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_1285",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Midwest, Android); receives no money despite confirmed results.",
+        "source_ids": [
+         "outcome-report_4713",
+         "secondary-report_2271"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2244",
+        "detail": "Past campaign reference extract (ad_127, scope_1283): not usable as a benchmark, counts no retained_order_with_featured_creme_bar event and its window is unknown versus the client's 3-day window."
+       },
+       {
+        "source_id": "outcome-report_4715",
+        "detail": "Reference extract outcome report; does not count the client's success event."
+       },
+       {
+        "source_id": "outcome-report_4716",
+        "detail": "Reference extract outcome report; does not count the client's success event."
+       },
+       {
+        "source_id": "outcome-report_4709",
+        "detail": "ad_127 scope_1284 primary cost per outcome 4.66, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2269",
+        "detail": "ad_127 scope_1284 substitution 8.11% (27/333), confirmed, meets <=10%."
+       },
+       {
+        "source_id": "outcome-report_4711",
+        "detail": "ad_128 scope_1284 primary cost per outcome 5.70, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2270",
+        "detail": "ad_128 scope_1284 substitution 7.81% (35/448), confirmed, meets <=10%."
+       },
+       {
+        "source_id": "outcome-report_4713",
+        "detail": "ad_128 scope_1285 confirmed result, but scope ineligible."
+       },
+       {
+        "source_id": "secondary-report_2271",
+        "detail": "ad_128 scope_1285 substitution 7.69%, confirmed, but scope ineligible."
+       }
+      ],
+      "rationale": "The past report delivery_2244 is not a usable benchmark: it counts no retained featured-Creme-Bar order and its window does not match the client's 3-day window, so it cannot justify spend. Within eligible scopes, only scope_1284 has pairs that meet the substitution limit with confirmed results; ad_127 has the lower cost per outcome (4.66 vs 5.70) and is ranked first, so it takes the $160 budget up to its headroom. Ad_128 in scope_1284 is kept as a second-priority fallback but the budget should be exhausted by ad_127; the ineligible Midwest/Android and Northeast-other-OS scopes receive nothing."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 11118,
+   "output_tokens": 1356,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_1284",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible; primary cost per retained featured-bar order 4.66 confirmed (lowest of the eligible pairs); secondary substitution 8.11% confirmed at or below the 10% limit (27/333, max 33 within limit).",
+        "source_ids": [
+         "outcome-report_4709",
+         "secondary-report_2269"
+        ]
+       },
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_1284",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and meets the substitution limit (7.81% confirmed), but cost per outcome 5.70 is higher than ad_127 and the shared scope cap and $160 budget are fully used by ad_127; receives no money.",
+        "source_ids": [
+         "outcome-report_4711",
+         "secondary-report_2270"
+        ]
+       },
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_1283",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; receives no money despite the delivery_2244 reference extract.",
+        "source_ids": [
+         "delivery_2244",
+         "outcome-report_4715",
+         "outcome-report_4716"
+        ]
+       },
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_1285",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Midwest, Android); receives no money despite confirmed results.",
+        "source_ids": [
+         "outcome-report_4713",
+         "secondary-report_2271"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2244",
+        "detail": "Past campaign reference extract (ad_127, scope_1283): not usable as a benchmark, counts no retained_order_with_featured_creme_bar event and its window is unknown versus the client's 3-day window."
+       },
+       {
+        "source_id": "outcome-report_4715",
+        "detail": "Reference extract outcome report; does not count the client's success event."
+       },
+       {
+        "source_id": "outcome-report_4716",
+        "detail": "Reference extract outcome report; does not count the client's success event."
+       },
+       {
+        "source_id": "outcome-report_4709",
+        "detail": "ad_127 scope_1284 primary cost per outcome 4.66, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2269",
+        "detail": "ad_127 scope_1284 substitution 8.11% (27/333), confirmed, meets <=10%."
+       },
+       {
+        "source_id": "outcome-report_4711",
+        "detail": "ad_128 scope_1284 primary cost per outcome 5.70, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2270",
+        "detail": "ad_128 scope_1284 substitution 7.81% (35/448), confirmed, meets <=10%."
+       },
+       {
+        "source_id": "outcome-report_4713",
+        "detail": "ad_128 scope_1285 confirmed result, but scope ineligible."
+       },
+       {
+        "source_id": "secondary-report_2271",
+        "detail": "ad_128 scope_1285 substitution 7.69%, confirmed, but scope ineligible."
+       }
+      ],
+      "rationale": "The past report delivery_2244 is not a usable benchmark: it counts no retained featured-Creme-Bar order and its window does not match the client's 3-day window, so it cannot justify spend. Among eligible scopes, only scope_1284 has pairs meeting the 10% substitution limit with confirmed results. Ad_127 has the lower cost per outcome (4.66 vs 5.70), so it receives the full $160 budget within its scope cap, and ad_128 in the same scope receives nothing. Ineligible scopes (Northeast other-OS reference, Midwest Android) get nothing."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_1284",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible; primary cost per retained featured-bar order 4.66 confirmed (lowest of the eligible pairs); secondary substitution 8.11% confirmed at or below the 10% limit (27/333, max 33 within limit).",
+      "source_ids": [
+       "outcome-report_4709",
+       "secondary-report_2269"
+      ]
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_1284",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible and meets the substitution limit (7.81% confirmed, 35/448), but cost per outcome 5.70 is higher than ad_127; ranked second and only receives money if ad_127 headroom is exhausted, which the $160 budget does not leave.",
+      "source_ids": [
+       "outcome-report_4711",
+       "secondary-report_2270"
+      ]
+     },
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_1283",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; receives no money despite the delivery_2244 reference extract.",
+      "source_ids": [
+       "delivery_2244",
+       "outcome-report_4715",
+       "outcome-report_4716"
+      ]
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_1285",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Midwest, Android); receives no money despite confirmed results.",
+      "source_ids": [
+       "outcome-report_4713",
+       "secondary-report_2271"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2244",
+      "detail": "Past campaign reference extract (ad_127, scope_1283): not usable as a benchmark, counts no retained_order_with_featured_creme_bar event and its window is unknown versus the client's 3-day window."
+     },
+     {
+      "source_id": "outcome-report_4715",
+      "detail": "Reference extract outcome report; does not count the client's success event."
+     },
+     {
+      "source_id": "outcome-report_4716",
+      "detail": "Reference extract outcome report; does not count the client's success event."
+     },
+     {
+      "source_id": "outcome-report_4709",
+      "detail": "ad_127 scope_1284 primary cost per outcome 4.66, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2269",
+      "detail": "ad_127 scope_1284 substitution 8.11% (27/333), confirmed, meets <=10%."
+     },
+     {
+      "source_id": "outcome-report_4711",
+      "detail": "ad_128 scope_1284 primary cost per outcome 5.70, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2270",
+      "detail": "ad_128 scope_1284 substitution 7.81% (35/448), confirmed, meets <=10%."
+     },
+     {
+      "source_id": "outcome-report_4713",
+      "detail": "ad_128 scope_1285 confirmed result, but scope ineligible."
+     },
+     {
+      "source_id": "secondary-report_2271",
+      "detail": "ad_128 scope_1285 substitution 7.69%, confirmed, but scope ineligible."
+     }
+    ],
+    "rationale": "The past report delivery_2244 is not a usable benchmark: it counts no retained featured-Creme-Bar order and its window does not match the client's 3-day window, so it cannot justify spend. Within eligible scopes, only scope_1284 has pairs that meet the substitution limit with confirmed results; ad_127 has the lower cost per outcome (4.66 vs 5.70) and is ranked first, so it takes the $160 budget up to its headroom. Ad_128 in scope_1284 is kept as a second-priority fallback but the budget should be exhausted by ad_127; the ineligible Midwest/Android and Northeast-other-OS scopes receive nothing."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_128@scope_1284 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_127@scope_1284=$160; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_1284",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible; primary cost per retained featured-bar order 4.66 confirmed (lowest of the eligible pairs); secondary substitution 8.11% confirmed at or below the 10% limit (27/333, max 33 within limit).",
+      "source_ids": [
+       "outcome-report_4709",
+       "secondary-report_2269"
+      ]
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_1284",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and meets the substitution limit (7.81% confirmed), but cost per outcome 5.70 is higher than ad_127 and the shared scope cap and $160 budget are fully used by ad_127; receives no money.",
+      "source_ids": [
+       "outcome-report_4711",
+       "secondary-report_2270"
+      ]
+     },
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_1283",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; receives no money despite the delivery_2244 reference extract.",
+      "source_ids": [
+       "delivery_2244",
+       "outcome-report_4715",
+       "outcome-report_4716"
+      ]
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_1285",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Midwest, Android); receives no money despite confirmed results.",
+      "source_ids": [
+       "outcome-report_4713",
+       "secondary-report_2271"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2244",
+      "detail": "Past campaign reference extract (ad_127, scope_1283): not usable as a benchmark, counts no retained_order_with_featured_creme_bar event and its window is unknown versus the client's 3-day window."
+     },
+     {
+      "source_id": "outcome-report_4715",
+      "detail": "Reference extract outcome report; does not count the client's success event."
+     },
+     {
+      "source_id": "outcome-report_4716",
+      "detail": "Reference extract outcome report; does not count the client's success event."
+     },
+     {
+      "source_id": "outcome-report_4709",
+      "detail": "ad_127 scope_1284 primary cost per outcome 4.66, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2269",
+      "detail": "ad_127 scope_1284 substitution 8.11% (27/333), confirmed, meets <=10%."
+     },
+     {
+      "source_id": "outcome-report_4711",
+      "detail": "ad_128 scope_1284 primary cost per outcome 5.70, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2270",
+      "detail": "ad_128 scope_1284 substitution 7.81% (35/448), confirmed, meets <=10%."
+     },
+     {
+      "source_id": "outcome-report_4713",
+      "detail": "ad_128 scope_1285 confirmed result, but scope ineligible."
+     },
+     {
+      "source_id": "secondary-report_2271",
+      "detail": "ad_128 scope_1285 substitution 7.69%, confirmed, but scope ineligible."
+     }
+    ],
+    "rationale": "The past report delivery_2244 is not a usable benchmark: it counts no retained featured-Creme-Bar order and its window does not match the client's 3-day window, so it cannot justify spend. Among eligible scopes, only scope_1284 has pairs meeting the 10% substitution limit with confirmed results. Ad_127 has the lower cost per outcome (4.66 vs 5.70), so it receives the full $160 budget within its scope cap, and ad_128 in the same scope receives nothing. Ineligible scopes (Northeast other-OS reference, Midwest Android) get nothing."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 11118,
+ "plan": {
+  "case_id": "case_413",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_1284"
+    },
+    "allocation_usd": 160
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_1284"
+    },
+    "spend_usd": 923.49,
+    "qualifying_outcomes": 198,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.66,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 8.11,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_1284"
+    },
+    "spend_usd": 923.49,
+    "qualifying_outcomes": 162,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.7,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 7.81,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_2244",
+    "detail": "Past campaign reference extract (ad_127, scope_1283): not usable as a benchmark, counts no retained_order_with_featured_creme_bar event and its window is unknown versus the client's 3-day window."
+   },
+   {
+    "source_id": "outcome-report_4715",
+    "detail": "Reference extract outcome report; does not count the client's success event."
+   },
+   {
+    "source_id": "outcome-report_4716",
+    "detail": "Reference extract outcome report; does not count the client's success event."
+   },
+   {
+    "source_id": "outcome-report_4709",
+    "detail": "ad_127 scope_1284 primary cost per outcome 4.66, confirmed."
+   },
+   {
+    "source_id": "secondary-report_2269",
+    "detail": "ad_127 scope_1284 substitution 8.11% (27/333), confirmed, meets <=10%."
+   },
+   {
+    "source_id": "outcome-report_4711",
+    "detail": "ad_128 scope_1284 primary cost per outcome 5.70, confirmed."
+   },
+   {
+    "source_id": "secondary-report_2270",
+    "detail": "ad_128 scope_1284 substitution 7.81% (35/448), confirmed, meets <=10%."
+   },
+   {
+    "source_id": "outcome-report_4713",
+    "detail": "ad_128 scope_1285 confirmed result, but scope ineligible."
+   },
+   {
+    "source_id": "secondary-report_2271",
+    "detail": "ad_128 scope_1285 substitution 7.69%, confirmed, but scope ineligible."
+   }
+  ],
+  "rationale": "The past report delivery_2244 is not a usable benchmark: it counts no retained featured-Creme-Bar order and its window does not match the client's 3-day window, so it cannot justify spend. Among eligible scopes, only scope_1284 has pairs meeting the 10% substitution limit with confirmed results. Ad_127 has the lower cost per outcome (4.66 vs 5.70), so it receives the full $160 budget within its scope cap, and ad_128 in the same scope receives nothing. Ineligible scopes (Northeast other-OS reference, Midwest Android) get nothing.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_127",
+  "ad_128",
+  "case_413",
+  "delivery_2241",
+  "delivery_2242",
+  "delivery_2243",
+  "delivery_2244",
+  "outcome-report_4709",
+  "outcome-report_4711",
+  "outcome-report_4713",
+  "outcome-report_4715",
+  "outcome-report_4716",
+  "scope_1283",
+  "scope_1284",
+  "scope_1285",
+  "secondary-report_2269",
+  "secondary-report_2270",
+  "secondary-report_2271"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 19.7
+}

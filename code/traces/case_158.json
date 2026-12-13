@@ -1,0 +1,489 @@
+{
+ "case_id": "case_158",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [
+   {
+    "ad_id": "ad_123",
+    "usd_per_outcome": 22.0,
+    "basis": "net_of_returns_and_credits",
+    "published_on": "2026-06-16",
+    "effective_on": "2026-06-16",
+    "approved_for_current_booking": true,
+    "quote": {
+     "source_id": "question",
+     "text": "$22 per qualifying unit for ad_123"
+    }
+   },
+   {
+    "ad_id": "ad_124",
+    "usd_per_outcome": 25.0,
+    "basis": "net_of_returns_and_credits",
+    "published_on": "2026-06-16",
+    "effective_on": "2026-06-16",
+    "approved_for_current_booking": true,
+    "quote": {
+     "source_id": "question",
+     "text": "$25 for ad_124"
+    }
+   }
+  ],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "while preserving our service limit"
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Pick which product should lead the $155 Bose block by contribution while preserving the service limit",
+    "quote": {
+     "source_id": "question",
+     "text": "Which product should lead?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_158",
+   "campaign_id": "campaign_26",
+   "question": "We can run one more $155 block for Bose. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-06-16 are $22 per qualifying unit for ad_123 and $25 for ad_124. These amounts already reflect returns and offer credits. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+   "as_of": "2026-06-17",
+   "decision_deadline": "2026-06-20",
+   "budget_usd": 155.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_158",
+  "question": "We can run one more $155 block for Bose. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-06-16 are $22 per qualifying unit for ad_123 and $25 for ad_124. These amounts already reflect returns and offer credits. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "request": {
+   "campaign_id": "campaign_26",
+   "as_of": "2026-06-17",
+   "decision_deadline": "2026-06-20",
+   "budget_usd": 155.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Pick which product should lead the $155 Bose block by contribution while preserving the service limit"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [
+    {
+     "ad_id": "ad_123",
+     "usd_per_outcome": 22.0,
+     "basis": "net_of_returns_and_credits",
+     "published_on": "2026-06-16",
+     "effective_on": "2026-06-16",
+     "approved_for_current_booking": true
+    },
+    {
+     "ad_id": "ad_124",
+     "usd_per_outcome": 25.0,
+     "basis": "net_of_returns_and_credits",
+     "published_on": "2026-06-16",
+     "effective_on": "2026-06-16",
+     "approved_for_current_booking": true
+    }
+   ],
+   "test_pricing": null,
+   "other_constraints": [
+    "while preserving our service limit"
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "contribution_per_outcome": [
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_1387",
+    "usd": 22.0,
+    "source": "question"
+   },
+   {
+    "ad_id": "ad_124",
+    "scope_id": "scope_1387",
+    "usd": 25.0,
+    "source": "question"
+   }
+  ],
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_1387",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Audio shoppers checking whether the Coastal finish can ship locally",
+     "platform": "Instagram",
+     "channel": "instagram_stories",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2383"
+    ],
+    "spend_usd": 996.93,
+    "qualifying_outcomes": 220,
+    "primary": {
+     "value": 3843.07,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_5002"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.13,
+     "numerator": 44,
+     "denominator": 858,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2394"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 68,
+      "current_numerator": 44,
+      "steps": "floor(8% x 858) = floor(68.64) = 68"
+     }
+    },
+    "value_per_dollar": 3.85,
+    "caps": {
+     "headroom_usd": 155.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 155.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_124",
+    "scope_id": "scope_1387",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Audio shoppers checking whether the Coastal finish can ship locally",
+     "platform": "Instagram",
+     "channel": "instagram_stories",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2384"
+    ],
+    "spend_usd": 996.93,
+    "qualifying_outcomes": 176,
+    "primary": {
+     "value": 3403.07,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_5004"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.17,
+     "numerator": 30,
+     "denominator": 720,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2395"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 57,
+      "current_numerator": 30,
+      "steps": "floor(8% x 720) = floor(57.60) = 57"
+     }
+    },
+    "value_per_dollar": 3.41,
+    "caps": {
+     "headroom_usd": 155.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 155.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7988,
+   "output_tokens": 2341,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_1387",
+        "fund": true,
+        "priority": 1,
+        "reason": "Leads the $155 block. Contribution per dollar is 220 qualifying units x $22 over $996.93 spend, about $4.85 per $1, versus about $4.41 for ad_124. Secondary return rate 5.13% is confirmed and within the 8% limit (44 of 858).",
+        "source_ids": [
+         "delivery_2383",
+         "outcome-report_5002",
+         "secondary-report_2394"
+        ]
+       },
+       {
+        "ad_id": "ad_124",
+        "scope_id": "scope_1387",
+        "fund": false,
+        "priority": null,
+        "reason": "Not funded. Its $25 per-unit contribution is higher, but it yields fewer qualifying units per dollar (176 over $996.93), so contribution per dollar is lower than ad_123. It passes the 8% return limit at 4.17% (30 of 720), so it stays a fallback only if ad_123 stops delivering.",
+        "source_ids": [
+         "delivery_2384",
+         "outcome-report_5004",
+         "secondary-report_2395"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_5002",
+        "detail": "ad_123 scope_1387: 220 qualifying outcomes, confirmed"
+       },
+       {
+        "source_id": "outcome-report_5004",
+        "detail": "ad_124 scope_1387: 176 qualifying outcomes, confirmed"
+       },
+       {
+        "source_id": "secondary-report_2394",
+        "detail": "ad_123 return rate 5.13% (44/858), confirmed, meets <=8%"
+       },
+       {
+        "source_id": "secondary-report_2395",
+        "detail": "ad_124 return rate 4.17% (30/720), confirmed, meets <=8%"
+       }
+      ],
+      "rationale": "The request asks for the product with the highest retained contribution from the $155 block, and the objective is net value per dollar. Both ads pass the 8% return limit on confirmed data, and both use the same eligible scope (scope_1387). ad_123 gives about $4.85 of contribution per dollar against about $4.41 for ad_124, so it should lead even though ad_124 has a higher per-unit rate. The $155 block goes to ad_123, and ad_124 is held as a fallback."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_1387",
+      "fund": true,
+      "priority": 1,
+      "reason": "Leads the $155 block. Contribution per dollar is 220 qualifying units x $22 over $996.93 spend, about $4.85 per $1, versus about $4.41 for ad_124. Secondary return rate 5.13% is confirmed and within the 8% limit (44 of 858).",
+      "source_ids": [
+       "delivery_2383",
+       "outcome-report_5002",
+       "secondary-report_2394"
+      ]
+     },
+     {
+      "ad_id": "ad_124",
+      "scope_id": "scope_1387",
+      "fund": false,
+      "priority": null,
+      "reason": "Not funded. Its $25 per-unit contribution is higher, but it yields fewer qualifying units per dollar (176 over $996.93), so contribution per dollar is lower than ad_123. It passes the 8% return limit at 4.17% (30 of 720), so it stays a fallback only if ad_123 stops delivering.",
+      "source_ids": [
+       "delivery_2384",
+       "outcome-report_5004",
+       "secondary-report_2395"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_5002",
+      "detail": "ad_123 scope_1387: 220 qualifying outcomes, confirmed"
+     },
+     {
+      "source_id": "outcome-report_5004",
+      "detail": "ad_124 scope_1387: 176 qualifying outcomes, confirmed"
+     },
+     {
+      "source_id": "secondary-report_2394",
+      "detail": "ad_123 return rate 5.13% (44/858), confirmed, meets <=8%"
+     },
+     {
+      "source_id": "secondary-report_2395",
+      "detail": "ad_124 return rate 4.17% (30/720), confirmed, meets <=8%"
+     }
+    ],
+    "rationale": "The request asks for the product with the highest retained contribution from the $155 block, and the objective is net value per dollar. Both ads pass the 8% return limit on confirmed data, and both use the same eligible scope (scope_1387). ad_123 gives about $4.85 of contribution per dollar against about $4.41 for ad_124, so it should lead even though ad_124 has a higher per-unit rate. The $155 block goes to ad_123, and ad_124 is held as a fallback."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 7988,
+ "plan": {
+  "case_id": "case_158",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope": {
+     "scope_id": "scope_1387"
+    },
+    "allocation_usd": 155
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope": {
+     "scope_id": "scope_1387"
+    },
+    "spend_usd": 996.93,
+    "qualifying_outcomes": 220,
+    "primary": {
+     "name": "net_value",
+     "value": 3843.07,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 5.13,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_124",
+    "scope": {
+     "scope_id": "scope_1387"
+    },
+    "spend_usd": 996.93,
+    "qualifying_outcomes": 176,
+    "primary": {
+     "name": "net_value",
+     "value": 3403.07,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 4.17,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_5002",
+    "detail": "ad_123 scope_1387: 220 qualifying outcomes, confirmed"
+   },
+   {
+    "source_id": "outcome-report_5004",
+    "detail": "ad_124 scope_1387: 176 qualifying outcomes, confirmed"
+   },
+   {
+    "source_id": "secondary-report_2394",
+    "detail": "ad_123 return rate 5.13% (44/858), confirmed, meets <=8%"
+   },
+   {
+    "source_id": "secondary-report_2395",
+    "detail": "ad_124 return rate 4.17% (30/720), confirmed, meets <=8%"
+   }
+  ],
+  "rationale": "The request asks for the product with the highest retained contribution from the $155 block, and the objective is net value per dollar. Both ads pass the 8% return limit on confirmed data, and both use the same eligible scope (scope_1387). ad_123 gives about $4.85 of contribution per dollar against about $4.41 for ad_124, so it should lead even though ad_124 has a higher per-unit rate. The $155 block goes to ad_123, and ad_124 is held as a fallback.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_123",
+  "ad_124",
+  "case_158",
+  "delivery_2383",
+  "delivery_2384",
+  "outcome-report_5002",
+  "outcome-report_5004",
+  "scope_1387",
+  "secondary-report_2394",
+  "secondary-report_2395"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 11.2
+}

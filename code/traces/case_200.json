@@ -1,0 +1,925 @@
+{
+ "case_id": "case_200",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "analyze_comparison",
+    "detail": "Review the A/B report for fulfilled first grocery orders",
+    "quote": {
+     "source_id": "question",
+     "text": "Review the A/B report for fulfilled first grocery orders."
+    }
+   },
+   {
+    "kind": "placement_check",
+    "detail": "Check whether the proposed creative edit can be applied in Atlanta before the next flight",
+    "quote": {
+     "source_id": "question",
+     "text": "Can the team apply the proposed creative edit in Atlanta before the next flight?"
+    }
+   }
+  ],
+  "named_markets": [
+   "Atlanta"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one paid and fulfilled first grocery order per eligible customer.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_200",
+   "campaign_id": "campaign_18",
+   "question": "Review the A/B report for fulfilled first grocery orders. Can the team apply the proposed creative edit in Atlanta before the next flight? Count one paid and fulfilled first grocery order per eligible customer.",
+   "as_of": "2026-07-04",
+   "decision_deadline": "2026-07-08",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_eligible_first_grocery_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_200",
+  "question": "Review the A/B report for fulfilled first grocery orders. Can the team apply the proposed creative edit in Atlanta before the next flight? Count one paid and fulfilled first grocery order per eligible customer.",
+  "request": {
+   "campaign_id": "campaign_18",
+   "as_of": "2026-07-04",
+   "decision_deadline": "2026-07-08",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_eligible_first_grocery_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "analyze_comparison",
+     "detail": "Review the A/B report for fulfilled first grocery orders"
+    },
+    {
+     "kind": "placement_check",
+     "detail": "Check whether the proposed creative edit can be applied in Atlanta before the next flight"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Atlanta"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [
+   "ab-test_200"
+  ],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_170",
+    "scope_id": "scope_200",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Atlanta",
+     "audience": "New Amazon Grocery customers checking ZIP-code delivery",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "55+"
+    },
+    "delivery_ids": [
+     "delivery_635"
+    ],
+    "spend_usd": 790.32,
+    "qualifying_outcomes": 132,
+    "primary": {
+     "value": 5.99,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1326"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 528,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-07-09",
+     "settles_by_deadline": false,
+     "source_ids": [
+      "secondary-report_728"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_200",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Atlanta",
+     "audience": "New Amazon Grocery customers checking ZIP-code delivery",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "55+"
+    },
+    "delivery_ids": [
+     "delivery_634"
+    ],
+    "spend_usd": 790.32,
+    "qualifying_outcomes": 78,
+    "primary": {
+     "value": 10.13,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1324"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.85,
+     "numerator": 60,
+     "denominator": 678,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_727"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 67,
+      "current_numerator": 60,
+      "steps": "floor(10% x 678) = floor(67.80) = 67"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_82",
+    "scope_id": "scope_201",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "New Amazon Grocery customers checking ZIP-code delivery",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "55+"
+    },
+    "delivery_ids": [
+     "delivery_636"
+    ],
+    "spend_usd": 671.82,
+    "qualifying_outcomes": 162,
+    "primary": {
+     "value": 4.15,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1328"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.17,
+     "numerator": 66,
+     "denominator": 720,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_730"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 72,
+      "current_numerator": 66,
+      "steps": "floor(10% x 720) = floor(72.00) = 72"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8086,
+   "output_tokens": 340,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_ab_test",
+     "input": {
+      "comparison_id": "ab-test_200"
+     }
+    },
+    {
+     "name": "get_brief",
+     "input": {}
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9638,
+   "output_tokens": 2336,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_200",
+        "fund": true,
+        "priority": 1,
+        "reason": "Atlanta pair with confirmed cost per outcome (10.13) and confirmed substitution rate 8.85%, which meets the <=10% limit. It is the only Atlanta pair that can be funded on settled evidence by the 2026-07-08 deadline.",
+        "source_ids": [
+         "outcome-report_1324",
+         "secondary-report_727",
+         "delivery_634"
+        ]
+       },
+       {
+        "ad_id": "ad_170",
+        "scope_id": "scope_200",
+        "fund": false,
+        "priority": null,
+        "reason": "Lower cost per outcome (5.99) with the new opening line, but its substitution-rate secondary is pending and settles 2026-07-09, after the 2026-07-08 deadline. It cannot be funded on settled evidence today.",
+        "source_ids": [
+         "outcome-report_1326",
+         "secondary-report_728",
+         "delivery_635"
+        ]
+       },
+       {
+        "ad_id": "ad_82",
+        "scope_id": "scope_201",
+        "fund": false,
+        "priority": null,
+        "reason": "Chicago Android scope is ineligible for funding, whatever its results.",
+        "source_ids": [
+         "delivery_636",
+         "outcome-report_1328"
+        ]
+       },
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_201",
+        "fund": false,
+        "priority": null,
+        "reason": "Not a ledger pair in this case; no Chicago scope is eligible for funding.",
+        "source_ids": []
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_170",
+        "element": "opening line",
+        "proposed_change": "Lead the Atlanta ad copy with 'Check grocery delivery for your ZIP code before building a basket.' before the existing 'Planning dinners for the week?' line, holding the rest of the copy, audience, offer and CTA fixed.",
+        "reference": "ab-test_200 arm_02 vs arm_01",
+        "reason": "In the isolated test the new opening line cut cost per fulfilled first order from 10.13 to 5.99 with identical spend. Its substitution-rate secondary is still pending until 2026-07-09, so the edit should be applied only once that settles within the limit, which is after the 2026-07-08 deadline.",
+        "source_id": "ab-test_200"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_200",
+        "arms": [
+         "arm_01: ad_81 control opening line (delivery_634)",
+         "arm_02: ad_170 new opening line (delivery_635)"
+        ],
+        "varied": [
+         "opening line"
+        ],
+        "held_fixed": [
+         "audience",
+         "placement",
+         "delivery dates",
+         "media asset",
+         "offer",
+         "original body copy",
+         "CTA label",
+         "total arm spend"
+        ],
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "ab-test_200",
+        "detail": "Isolated opening-line test in Atlanta: arm_02 (new line) cost per outcome 5.99 with pending secondary settling 2026-07-09; arm_01 (control) cost per outcome 10.13 with confirmed substitution 8.85% meeting <=10%."
+       },
+       {
+        "source_id": "outcome-report_1324",
+        "detail": "ad_81 Atlanta primary cost per outcome 10.13, confirmed, 78 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_727",
+        "detail": "ad_81 Atlanta substitution rate 60/678 = 8.85%, confirmed, meets <=10%; floor(10% x 678)=67 max within limit."
+       },
+       {
+        "source_id": "outcome-report_1326",
+        "detail": "ad_170 Atlanta primary cost per outcome 5.99, confirmed, 132 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_728",
+        "detail": "ad_170 secondary pending, settles 2026-07-09, after the 2026-07-08 decision deadline."
+       },
+       {
+        "source_id": "dataset/campaign_briefs/amazon.md",
+        "detail": "Primary metric is cost per fulfilled first grocery order; decision deadline falls after comparison-window orders settle."
+       }
+      ],
+      "rationale": "Only ad_81 in Atlanta can be funded on settled evidence: its substitution rate is confirmed at 8.85%, under the 10% limit, so it takes the budget up to its scope cap. ad_170 has the better cost per outcome (5.99 vs 10.13) and the isolated opening-line test supports its copy, but its secondary settles on 2026-07-09, after the 2026-07-08 deadline, so it is not funded now. Chicago is ineligible, so nothing goes there. The proposed Atlanta edit can be applied to the next flight only once the secondary settles within the limit, and the unspent remainder stays unallocated until then."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 12092,
+   "output_tokens": 1818,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_200",
+        "fund": true,
+        "priority": 1,
+        "reason": "Atlanta pair with confirmed cost per outcome (10.13) and confirmed substitution rate 8.85%, which meets the <=10% limit. It is the only Atlanta pair that can be funded on settled evidence by the 2026-07-08 deadline.",
+        "source_ids": [
+         "outcome-report_1324",
+         "secondary-report_727",
+         "delivery_634"
+        ]
+       },
+       {
+        "ad_id": "ad_170",
+        "scope_id": "scope_200",
+        "fund": false,
+        "priority": null,
+        "reason": "Lower cost per outcome (5.99) with the new opening line, but its substitution-rate secondary is pending and settles 2026-07-09, after the 2026-07-08 deadline. It cannot be funded on settled evidence today.",
+        "source_ids": [
+         "outcome-report_1326",
+         "secondary-report_728",
+         "delivery_635"
+        ]
+       },
+       {
+        "ad_id": "ad_82",
+        "scope_id": "scope_201",
+        "fund": false,
+        "priority": null,
+        "reason": "Chicago Android scope is ineligible for funding, whatever its results.",
+        "source_ids": [
+         "delivery_636",
+         "outcome-report_1328"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_170",
+        "element": "opening line",
+        "proposed_change": "Lead the Atlanta ad copy with 'Check grocery delivery for your ZIP code before building a basket.' before the existing 'Planning dinners for the week?' line, holding the rest of the copy, audience, offer and CTA fixed.",
+        "reference": "ab-test_200 arm_02 vs arm_01",
+        "reason": "In the isolated test the new opening line cut cost per fulfilled first order from 10.13 to 5.99 with identical spend. Its substitution-rate secondary is still pending until 2026-07-09, so the edit should be applied only once that settles within the limit, which is after the 2026-07-08 deadline.",
+        "source_id": "ab-test_200"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_200",
+        "arms": [
+         "arm_01: ad_81 control opening line (delivery_634)",
+         "arm_02: ad_170 new opening line (delivery_635)"
+        ],
+        "varied": [
+         "opening line"
+        ],
+        "held_fixed": [
+         "audience",
+         "placement",
+         "delivery dates",
+         "media asset",
+         "offer",
+         "original body copy",
+         "CTA label",
+         "total arm spend"
+        ],
+        "finding": "Isolated opening-line test. arm_01 (control, ad_81): cost per outcome 10.13, confirmed; substitution 60/678 = 8.85%, confirmed, meets the <=10% limit. arm_02 (new line, ad_170): cost per outcome 5.99, confirmed; substitution secondary pending, settles 2026-07-09. Only arm_01 meets the limit on settled evidence; arm_02's limit result is pending past the 2026-07-08 deadline.",
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "ab-test_200",
+        "detail": "Isolated opening-line test in Atlanta: arm_02 (new line) cost per outcome 5.99 with pending secondary settling 2026-07-09; arm_01 (control) cost per outcome 10.13 with confirmed substitution 8.85% meeting <=10%."
+       },
+       {
+        "source_id": "outcome-report_1324",
+        "detail": "ad_81 Atlanta primary cost per outcome 10.13, confirmed, 78 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_727",
+        "detail": "ad_81 Atlanta substitution rate 60/678 = 8.85%, confirmed, meets <=10%; floor(10% x 678)=67 max within limit."
+       },
+       {
+        "source_id": "outcome-report_1326",
+        "detail": "ad_170 Atlanta primary cost per outcome 5.99, confirmed, 132 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_728",
+        "detail": "ad_170 secondary pending, settles 2026-07-09, after the 2026-07-08 decision deadline."
+       },
+       {
+        "source_id": "dataset/campaign_briefs/amazon.md",
+        "detail": "Primary metric is cost per fulfilled first grocery order; decision deadline falls after comparison-window orders settle."
+       }
+      ],
+      "rationale": "Only ad_81 in Atlanta can be funded on settled evidence: its substitution rate is confirmed at 8.85%, under the 10% limit, so it takes the budget up to its scope cap. ad_170 has the better cost per outcome (5.99 vs 10.13) and the isolated opening-line test supports its copy, but its secondary settles on 2026-07-09, after the 2026-07-08 deadline, so it is not funded now. Chicago is ineligible, so nothing goes there. The proposed Atlanta edit can be applied to the next flight only once the secondary settles within the limit, and the unspent remainder stays unallocated until then."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_ab_test",
+  "get_brief",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_200",
+      "fund": true,
+      "priority": 1,
+      "reason": "Atlanta pair with confirmed cost per outcome (10.13) and confirmed substitution rate 8.85%, which meets the <=10% limit. It is the only Atlanta pair that can be funded on settled evidence by the 2026-07-08 deadline.",
+      "source_ids": [
+       "outcome-report_1324",
+       "secondary-report_727",
+       "delivery_634"
+      ]
+     },
+     {
+      "ad_id": "ad_170",
+      "scope_id": "scope_200",
+      "fund": false,
+      "priority": null,
+      "reason": "Lower cost per outcome (5.99) with the new opening line, but its substitution-rate secondary is pending and settles 2026-07-09, after the 2026-07-08 deadline. It cannot be funded on settled evidence today.",
+      "source_ids": [
+       "outcome-report_1326",
+       "secondary-report_728",
+       "delivery_635"
+      ]
+     },
+     {
+      "ad_id": "ad_82",
+      "scope_id": "scope_201",
+      "fund": false,
+      "priority": null,
+      "reason": "Chicago Android scope is ineligible for funding, whatever its results.",
+      "source_ids": [
+       "delivery_636",
+       "outcome-report_1328"
+      ]
+     },
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_201",
+      "fund": false,
+      "priority": null,
+      "reason": "Not a ledger pair in this case; no Chicago scope is eligible for funding.",
+      "source_ids": []
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_170",
+      "element": "opening line",
+      "proposed_change": "Lead the Atlanta ad copy with 'Check grocery delivery for your ZIP code before building a basket.' before the existing 'Planning dinners for the week?' line, holding the rest of the copy, audience, offer and CTA fixed.",
+      "reference": "ab-test_200 arm_02 vs arm_01",
+      "reason": "In the isolated test the new opening line cut cost per fulfilled first order from 10.13 to 5.99 with identical spend. Its substitution-rate secondary is still pending until 2026-07-09, so the edit should be applied only once that settles within the limit, which is after the 2026-07-08 deadline.",
+      "source_id": "ab-test_200"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_200",
+      "arms": [
+       "arm_01: ad_81 control opening line (delivery_634)",
+       "arm_02: ad_170 new opening line (delivery_635)"
+      ],
+      "varied": [
+       "opening line"
+      ],
+      "held_fixed": [
+       "audience",
+       "placement",
+       "delivery dates",
+       "media asset",
+       "offer",
+       "original body copy",
+       "CTA label",
+       "total arm spend"
+      ],
+      "finding": null,
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "ab-test_200",
+      "detail": "Isolated opening-line test in Atlanta: arm_02 (new line) cost per outcome 5.99 with pending secondary settling 2026-07-09; arm_01 (control) cost per outcome 10.13 with confirmed substitution 8.85% meeting <=10%."
+     },
+     {
+      "source_id": "outcome-report_1324",
+      "detail": "ad_81 Atlanta primary cost per outcome 10.13, confirmed, 78 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_727",
+      "detail": "ad_81 Atlanta substitution rate 60/678 = 8.85%, confirmed, meets <=10%; floor(10% x 678)=67 max within limit."
+     },
+     {
+      "source_id": "outcome-report_1326",
+      "detail": "ad_170 Atlanta primary cost per outcome 5.99, confirmed, 132 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_728",
+      "detail": "ad_170 secondary pending, settles 2026-07-09, after the 2026-07-08 decision deadline."
+     },
+     {
+      "source_id": "dataset/campaign_briefs/amazon.md",
+      "detail": "Primary metric is cost per fulfilled first grocery order; decision deadline falls after comparison-window orders settle."
+     }
+    ],
+    "rationale": "Only ad_81 in Atlanta can be funded on settled evidence: its substitution rate is confirmed at 8.85%, under the 10% limit, so it takes the budget up to its scope cap. ad_170 has the better cost per outcome (5.99 vs 10.13) and the isolated opening-line test supports its copy, but its secondary settles on 2026-07-09, after the 2026-07-08 deadline, so it is not funded now. Chicago is ineligible, so nothing goes there. The proposed Atlanta edit can be applied to the next flight only once the secondary settles within the limit, and the unspent remainder stays unallocated until then."
+   },
+   "errors": [
+    "funding ad_81 x scope_201: not a pair in this case's ledger table",
+    "analysed comparison ab-test_200: write a finding with each arm's primary and secondary result from get_ab_test, which arms met the limit, and which results are pending"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_200",
+      "fund": true,
+      "priority": 1,
+      "reason": "Atlanta pair with confirmed cost per outcome (10.13) and confirmed substitution rate 8.85%, which meets the <=10% limit. It is the only Atlanta pair that can be funded on settled evidence by the 2026-07-08 deadline.",
+      "source_ids": [
+       "outcome-report_1324",
+       "secondary-report_727",
+       "delivery_634"
+      ]
+     },
+     {
+      "ad_id": "ad_170",
+      "scope_id": "scope_200",
+      "fund": false,
+      "priority": null,
+      "reason": "Lower cost per outcome (5.99) with the new opening line, but its substitution-rate secondary is pending and settles 2026-07-09, after the 2026-07-08 deadline. It cannot be funded on settled evidence today.",
+      "source_ids": [
+       "outcome-report_1326",
+       "secondary-report_728",
+       "delivery_635"
+      ]
+     },
+     {
+      "ad_id": "ad_82",
+      "scope_id": "scope_201",
+      "fund": false,
+      "priority": null,
+      "reason": "Chicago Android scope is ineligible for funding, whatever its results.",
+      "source_ids": [
+       "delivery_636",
+       "outcome-report_1328"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_170",
+      "element": "opening line",
+      "proposed_change": "Lead the Atlanta ad copy with 'Check grocery delivery for your ZIP code before building a basket.' before the existing 'Planning dinners for the week?' line, holding the rest of the copy, audience, offer and CTA fixed.",
+      "reference": "ab-test_200 arm_02 vs arm_01",
+      "reason": "In the isolated test the new opening line cut cost per fulfilled first order from 10.13 to 5.99 with identical spend. Its substitution-rate secondary is still pending until 2026-07-09, so the edit should be applied only once that settles within the limit, which is after the 2026-07-08 deadline.",
+      "source_id": "ab-test_200"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_200",
+      "arms": [
+       "arm_01: ad_81 control opening line (delivery_634)",
+       "arm_02: ad_170 new opening line (delivery_635)"
+      ],
+      "varied": [
+       "opening line"
+      ],
+      "held_fixed": [
+       "audience",
+       "placement",
+       "delivery dates",
+       "media asset",
+       "offer",
+       "original body copy",
+       "CTA label",
+       "total arm spend"
+      ],
+      "finding": "Isolated opening-line test. arm_01 (control, ad_81): cost per outcome 10.13, confirmed; substitution 60/678 = 8.85%, confirmed, meets the <=10% limit. arm_02 (new line, ad_170): cost per outcome 5.99, confirmed; substitution secondary pending, settles 2026-07-09. Only arm_01 meets the limit on settled evidence; arm_02's limit result is pending past the 2026-07-08 deadline.",
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "ab-test_200",
+      "detail": "Isolated opening-line test in Atlanta: arm_02 (new line) cost per outcome 5.99 with pending secondary settling 2026-07-09; arm_01 (control) cost per outcome 10.13 with confirmed substitution 8.85% meeting <=10%."
+     },
+     {
+      "source_id": "outcome-report_1324",
+      "detail": "ad_81 Atlanta primary cost per outcome 10.13, confirmed, 78 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_727",
+      "detail": "ad_81 Atlanta substitution rate 60/678 = 8.85%, confirmed, meets <=10%; floor(10% x 678)=67 max within limit."
+     },
+     {
+      "source_id": "outcome-report_1326",
+      "detail": "ad_170 Atlanta primary cost per outcome 5.99, confirmed, 132 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_728",
+      "detail": "ad_170 secondary pending, settles 2026-07-09, after the 2026-07-08 decision deadline."
+     },
+     {
+      "source_id": "dataset/campaign_briefs/amazon.md",
+      "detail": "Primary metric is cost per fulfilled first grocery order; decision deadline falls after comparison-window orders settle."
+     }
+    ],
+    "rationale": "Only ad_81 in Atlanta can be funded on settled evidence: its substitution rate is confirmed at 8.85%, under the 10% limit, so it takes the budget up to its scope cap. ad_170 has the better cost per outcome (5.99 vs 10.13) and the isolated opening-line test supports its copy, but its secondary settles on 2026-07-09, after the 2026-07-08 deadline, so it is not funded now. Chicago is ineligible, so nothing goes there. The proposed Atlanta edit can be applied to the next flight only once the secondary settles within the limit, and the unspent remainder stays unallocated until then."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 12092,
+ "plan": {
+  "case_id": "case_200",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_200"
+    },
+    "allocation_usd": 160
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_170",
+    "scope": {
+     "scope_id": "scope_200"
+    },
+    "spend_usd": 790.32,
+    "qualifying_outcomes": 132,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.99,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_200"
+    },
+    "spend_usd": 790.32,
+    "qualifying_outcomes": 78,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 10.13,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 8.85,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_170",
+    "element": "opening line",
+    "proposed_change": "Lead the Atlanta ad copy with 'Check grocery delivery for your ZIP code before building a basket.' before the existing 'Planning dinners for the week?' line, holding the rest of the copy, audience, offer and CTA fixed.",
+    "reference": "ab-test_200 arm_02 vs arm_01",
+    "reason": "In the isolated test the new opening line cut cost per fulfilled first order from 10.13 to 5.99 with identical spend. Its substitution-rate secondary is still pending until 2026-07-09, so the edit should be applied only once that settles within the limit, which is after the 2026-07-08 deadline.",
+    "source_id": "ab-test_200"
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_200",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "opening line"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ],
+    "finding": "Isolated opening-line test. arm_01 (control, ad_81): cost per outcome 10.13, confirmed; substitution 60/678 = 8.85%, confirmed, meets the <=10% limit. arm_02 (new line, ad_170): cost per outcome 5.99, confirmed; substitution secondary pending, settles 2026-07-09. Only arm_01 meets the limit on settled evidence; arm_02's limit result is pending past the 2026-07-08 deadline.",
+    "decision_rule": null,
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "ab-test_200",
+    "detail": "Isolated opening-line test in Atlanta: arm_02 (new line) cost per outcome 5.99 with pending secondary settling 2026-07-09; arm_01 (control) cost per outcome 10.13 with confirmed substitution 8.85% meeting <=10%."
+   },
+   {
+    "source_id": "outcome-report_1324",
+    "detail": "ad_81 Atlanta primary cost per outcome 10.13, confirmed, 78 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_727",
+    "detail": "ad_81 Atlanta substitution rate 60/678 = 8.85%, confirmed, meets <=10%; floor(10% x 678)=67 max within limit."
+   },
+   {
+    "source_id": "outcome-report_1326",
+    "detail": "ad_170 Atlanta primary cost per outcome 5.99, confirmed, 132 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_728",
+    "detail": "ad_170 secondary pending, settles 2026-07-09, after the 2026-07-08 decision deadline."
+   },
+   {
+    "source_id": "dataset/campaign_briefs/amazon.md",
+    "detail": "Primary metric is cost per fulfilled first grocery order; decision deadline falls after comparison-window orders settle."
+   }
+  ],
+  "rationale": "Only ad_81 in Atlanta can be funded on settled evidence: its substitution rate is confirmed at 8.85%, under the 10% limit, so it takes the budget up to its scope cap. ad_170 has the better cost per outcome (5.99 vs 10.13) and the isolated opening-line test supports its copy, but its secondary settles on 2026-07-09, after the 2026-07-08 deadline, so it is not funded now. Chicago is ineligible, so nothing goes there. The proposed Atlanta edit can be applied to the next flight only once the secondary settles within the limit, and the unspent remainder stays unallocated until then.",
+  "fallback_used": false
+ },
+ "tool_call_count": 2,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ab-test_200",
+  "ad_170",
+  "ad_81",
+  "ad_82",
+  "case_200",
+  "dataset/campaign_briefs/amazon.md",
+  "delivery_634",
+  "delivery_635",
+  "delivery_636",
+  "outcome-report_1324",
+  "outcome-report_1326",
+  "outcome-report_1328",
+  "scope_200",
+  "scope_201",
+  "secondary-report_727",
+  "secondary-report_728",
+  "secondary-report_730"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 19.6
+}

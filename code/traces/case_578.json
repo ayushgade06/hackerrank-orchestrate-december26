@@ -1,0 +1,866 @@
+{
+ "case_id": "case_578",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Recommend a follow-up creative test for ad_107 only if the current cohort has a settled count of zero."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Say what can be committed now after the disappointing launch",
+    "quote": {
+     "source_id": "question",
+     "text": "What can we commit now"
+    }
+   },
+   {
+    "kind": "creative_brief",
+    "detail": "Decide whether to revise the next creative",
+    "quote": {
+     "source_id": "question",
+     "text": "whether to revise the next creative"
+    }
+   },
+   {
+    "kind": "propose_test",
+    "detail": "Recommend a follow-up creative test for ad_107 only if the current cohort has a settled count of zero",
+    "quote": {
+     "source_id": "question",
+     "text": "Recommend a follow-up creative test for ad_107 only if the current cohort has a settled count of zero."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_578",
+   "campaign_id": "campaign_23",
+   "question": "The client asks whether to revise the next creative after a disappointing launch for first completed assigned test-mode checkouts. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_107 only if the current cohort has a settled count of zero. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+   "as_of": "2026-10-21",
+   "decision_deadline": "2026-10-24",
+   "budget_usd": 140.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_completed_assigned_test_mode_checkout",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "live_mode_misrouting_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 2.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_578",
+  "question": "The client asks whether to revise the next creative after a disappointing launch for first completed assigned test-mode checkouts. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_107 only if the current cohort has a settled count of zero. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+  "request": {
+   "campaign_id": "campaign_23",
+   "as_of": "2026-10-21",
+   "decision_deadline": "2026-10-24",
+   "budget_usd": 140.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_completed_assigned_test_mode_checkout",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "live_mode_misrouting_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 2.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Say what can be committed now after the disappointing launch"
+    },
+    {
+     "kind": "creative_brief",
+     "detail": "Decide whether to revise the next creative"
+    },
+    {
+     "kind": "propose_test",
+     "detail": "Recommend a follow-up creative test for ad_107 only if the current cohort has a settled count of zero"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Recommend a follow-up creative test for ad_107 only if the current cohort has a settled count of zero."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_107",
+    "scope_id": "scope_632",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "US Eastern",
+     "audience": "Small merchants who opened the Payment Links setup guide",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "desktop",
+     "os": "Windows",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1278"
+    ],
+    "spend_usd": 223.68,
+    "qualifying_outcomes": 0,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": [
+      "outcome-report_2688"
+     ]
+    },
+    "secondary": {
+     "value_pct": 0.0,
+     "numerator": 0,
+     "denominator": 564,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1347"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 11,
+      "current_numerator": 0,
+      "steps": "floor(2% x 564) = floor(11.28) = 11"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 140.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 140.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "primary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_108",
+    "scope_id": "scope_632",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "US Eastern",
+     "audience": "Small merchants who opened the Payment Links setup guide",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "desktop",
+     "os": "Windows",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1279"
+    ],
+    "spend_usd": 265.64,
+    "qualifying_outcomes": 52,
+    "primary": {
+     "value": 5.11,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2686"
+     ]
+    },
+    "secondary": {
+     "value_pct": 0.0,
+     "numerator": 0,
+     "denominator": 380,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1348"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 7,
+      "current_numerator": 0,
+      "steps": "floor(2% x 380) = floor(7.60) = 7"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 70.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 140.0,
+     "ad_limit_usd": 70.0,
+     "ad_limit_id": "ad-limit_124",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_107",
+    "scope_id": "scope_633",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "US Pacific",
+     "audience": "Small merchants who opened the Payment Links setup guide",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "desktop",
+     "os": "Windows",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1280"
+    ],
+    "spend_usd": 111.84,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "value": 13.98,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2690"
+     ]
+    },
+    "secondary": {
+     "value_pct": 0.0,
+     "numerator": 0,
+     "denominator": 204,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1349"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 4,
+      "current_numerator": 0,
+      "steps": "floor(2% x 204) = floor(4.08) = 4"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8257,
+   "output_tokens": 642,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_scope_performance",
+     "input": {
+      "ad_id": "ad_107"
+     }
+    },
+    {
+     "name": "get_brief",
+     "input": {}
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10532,
+   "output_tokens": 1752,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_108",
+        "scope_id": "scope_632",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only pair with a confirmed cost per first completed assigned test-mode checkout (5.11 on 52 outcomes) and a confirmed secondary at 0.0% misrouting, within the 2% limit. Fundable up to its ad limit of 70 USD.",
+        "source_ids": [
+         "outcome-report_2686",
+         "secondary-report_1348",
+         "ad-limit_124",
+         "delivery_1279"
+        ]
+       },
+       {
+        "ad_id": "ad_107",
+        "scope_id": "scope_632",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary cost per outcome is unavailable with 0 qualifying outcomes, so the cohort has no settled primary result to justify more money. The secondary is confirmed at 0.0% and meets the limit, but that does not make the primary fundable.",
+        "source_ids": [
+         "outcome-report_2688",
+         "secondary-report_1347",
+         "delivery_1278"
+        ]
+       },
+       {
+        "ad_id": "ad_107",
+        "scope_id": "scope_633",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible, so it receives no money whatever its results (8 outcomes at 13.98 do not change that).",
+        "source_ids": [
+         "outcome-report_2690",
+         "secondary-report_1349",
+         "delivery_1280"
+        ]
+       },
+       {
+        "ad_id": "ad_108",
+        "scope_id": "scope_633",
+        "fund": false,
+        "priority": null,
+        "reason": "No ledger row exists for ad_108 in scope_633 and that scope is not eligible for funding.",
+        "source_ids": [
+         "delivery_1280"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2686",
+        "detail": "ad_108 scope_632 confirmed cost per outcome 5.11 on 52 qualifying outcomes"
+       },
+       {
+        "source_id": "secondary-report_1348",
+        "detail": "ad_108 scope_632 misrouting 0 of 380, confirmed, within 2% limit"
+       },
+       {
+        "source_id": "ad-limit_124",
+        "detail": "ad_108 ad limit 70 USD, binding for its headroom"
+       },
+       {
+        "source_id": "outcome-report_2688",
+        "detail": "ad_107 scope_632 primary unavailable, 0 qualifying outcomes, not settled"
+       },
+       {
+        "source_id": "secondary-report_1347",
+        "detail": "ad_107 scope_632 misrouting 0 of 564, confirmed"
+       },
+       {
+        "source_id": "outcome-report_2690",
+        "detail": "ad_107 scope_633 ineligible scope, 8 outcomes at 13.98"
+       },
+       {
+        "source_id": "dataset/campaign_briefs/stripe.md",
+        "detail": "Brief: primary is cost per completed test checkout on the assigned exercise; decision uses settled test-mode events"
+       }
+      ],
+      "rationale": "Only ad_108 in US Eastern (scope_632) is fundable: its primary is confirmed at 5.11 per outcome and its misrouting secondary is confirmed at 0.0%, within the 2% limit, so it can take up to its 70 USD ad limit. ad_107 in scope_632 has an unavailable primary with zero qualifying outcomes, so the account note's condition for a follow-up creative test is not met on settled evidence (the zero count is not a settled result), and no test is recommended. ad_107 in scope_633 is ineligible and receives nothing. The remainder of the 140 USD request stays unallocated until ad_107's primary settles."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 12402,
+   "output_tokens": 1665,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_108",
+        "scope_id": "scope_632",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only fundable pair: confirmed cost per first completed assigned test-mode checkout (5.11 on 52 outcomes) and confirmed misrouting 0.0%, within the 2% limit. Fundable up to its ad limit of 70 USD.",
+        "source_ids": [
+         "outcome-report_2686",
+         "secondary-report_1348",
+         "ad-limit_124",
+         "delivery_1279"
+        ]
+       },
+       {
+        "ad_id": "ad_107",
+        "scope_id": "scope_632",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary cost per outcome is unavailable with 0 qualifying outcomes, so there is no settled primary result to justify more money. The confirmed 0.0% misrouting meets the limit but does not make the primary fundable.",
+        "source_ids": [
+         "outcome-report_2688",
+         "secondary-report_1347",
+         "delivery_1278"
+        ]
+       },
+       {
+        "ad_id": "ad_107",
+        "scope_id": "scope_633",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible, so it receives no money whatever its results (8 outcomes at 13.98 do not change that).",
+        "source_ids": [
+         "outcome-report_2690",
+         "secondary-report_1349",
+         "delivery_1280"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current ad_107 creative",
+         "revised ad_107 creative"
+        ],
+        "varied": [
+         "creative version"
+        ],
+        "held_fixed": [
+         "audience",
+         "placement",
+         "offer",
+         "spend per arm",
+         "scope_632"
+        ],
+        "decision_rule": "Switch to the revised creative if cost per first completed assigned test-mode checkout falls versus the current creative and live_mode_misrouting_rate stays at or below 2%.",
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2686",
+        "detail": "ad_108 scope_632 confirmed cost per outcome 5.11 on 52 qualifying outcomes"
+       },
+       {
+        "source_id": "secondary-report_1348",
+        "detail": "ad_108 scope_632 misrouting 0 of 380, confirmed, within 2% limit"
+       },
+       {
+        "source_id": "ad-limit_124",
+        "detail": "ad_108 ad limit 70 USD, binding for its headroom"
+       },
+       {
+        "source_id": "outcome-report_2688",
+        "detail": "ad_107 scope_632 primary unavailable, 0 qualifying outcomes, not settled"
+       },
+       {
+        "source_id": "secondary-report_1347",
+        "detail": "ad_107 scope_632 misrouting 0 of 564, confirmed"
+       },
+       {
+        "source_id": "outcome-report_2690",
+        "detail": "ad_107 scope_633 ineligible scope, 8 outcomes at 13.98"
+       },
+       {
+        "source_id": "dataset/campaign_briefs/stripe.md",
+        "detail": "Brief: primary is cost per completed test checkout on the assigned exercise; decision uses settled test-mode events"
+       }
+      ],
+      "rationale": "Only ad_108 in US Eastern (scope_632) is fundable: its primary is confirmed at 5.11 per outcome and its misrouting secondary is confirmed at 0.0%, within the 2% limit, so it can take up to its 70 USD ad limit. ad_107 in scope_632 has an unavailable primary with zero qualifying outcomes; the zero count is not a settled result, so the account condition for a follow-up creative test is not met and the proposed creative comparison is held rather than launched. ad_107 in scope_633 is ineligible and receives nothing. The rest of the 140 USD stays unallocated until ad_107's primary settles."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_scope_performance",
+  "get_brief",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_108",
+      "scope_id": "scope_632",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only pair with a confirmed cost per first completed assigned test-mode checkout (5.11 on 52 outcomes) and a confirmed secondary at 0.0% misrouting, within the 2% limit. Fundable up to its ad limit of 70 USD.",
+      "source_ids": [
+       "outcome-report_2686",
+       "secondary-report_1348",
+       "ad-limit_124",
+       "delivery_1279"
+      ]
+     },
+     {
+      "ad_id": "ad_107",
+      "scope_id": "scope_632",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary cost per outcome is unavailable with 0 qualifying outcomes, so the cohort has no settled primary result to justify more money. The secondary is confirmed at 0.0% and meets the limit, but that does not make the primary fundable.",
+      "source_ids": [
+       "outcome-report_2688",
+       "secondary-report_1347",
+       "delivery_1278"
+      ]
+     },
+     {
+      "ad_id": "ad_107",
+      "scope_id": "scope_633",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible, so it receives no money whatever its results (8 outcomes at 13.98 do not change that).",
+      "source_ids": [
+       "outcome-report_2690",
+       "secondary-report_1349",
+       "delivery_1280"
+      ]
+     },
+     {
+      "ad_id": "ad_108",
+      "scope_id": "scope_633",
+      "fund": false,
+      "priority": null,
+      "reason": "No ledger row exists for ad_108 in scope_633 and that scope is not eligible for funding.",
+      "source_ids": [
+       "delivery_1280"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2686",
+      "detail": "ad_108 scope_632 confirmed cost per outcome 5.11 on 52 qualifying outcomes"
+     },
+     {
+      "source_id": "secondary-report_1348",
+      "detail": "ad_108 scope_632 misrouting 0 of 380, confirmed, within 2% limit"
+     },
+     {
+      "source_id": "ad-limit_124",
+      "detail": "ad_108 ad limit 70 USD, binding for its headroom"
+     },
+     {
+      "source_id": "outcome-report_2688",
+      "detail": "ad_107 scope_632 primary unavailable, 0 qualifying outcomes, not settled"
+     },
+     {
+      "source_id": "secondary-report_1347",
+      "detail": "ad_107 scope_632 misrouting 0 of 564, confirmed"
+     },
+     {
+      "source_id": "outcome-report_2690",
+      "detail": "ad_107 scope_633 ineligible scope, 8 outcomes at 13.98"
+     },
+     {
+      "source_id": "dataset/campaign_briefs/stripe.md",
+      "detail": "Brief: primary is cost per completed test checkout on the assigned exercise; decision uses settled test-mode events"
+     }
+    ],
+    "rationale": "Only ad_108 in US Eastern (scope_632) is fundable: its primary is confirmed at 5.11 per outcome and its misrouting secondary is confirmed at 0.0%, within the 2% limit, so it can take up to its 70 USD ad limit. ad_107 in scope_632 has an unavailable primary with zero qualifying outcomes, so the account note's condition for a follow-up creative test is not met on settled evidence (the zero count is not a settled result), and no test is recommended. ad_107 in scope_633 is ineligible and receives nothing. The remainder of the 140 USD request stays unallocated until ad_107's primary settles."
+   },
+   "errors": [
+    "funding ad_108 x scope_633: not a pair in this case's ledger table",
+    "the request involves a test (asked for, or priced in the request or its notes): add a comparison with status 'proposed' that answers whether it can run; code fills its cost and timing"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_108",
+      "scope_id": "scope_632",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only fundable pair: confirmed cost per first completed assigned test-mode checkout (5.11 on 52 outcomes) and confirmed misrouting 0.0%, within the 2% limit. Fundable up to its ad limit of 70 USD.",
+      "source_ids": [
+       "outcome-report_2686",
+       "secondary-report_1348",
+       "ad-limit_124",
+       "delivery_1279"
+      ]
+     },
+     {
+      "ad_id": "ad_107",
+      "scope_id": "scope_632",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary cost per outcome is unavailable with 0 qualifying outcomes, so there is no settled primary result to justify more money. The confirmed 0.0% misrouting meets the limit but does not make the primary fundable.",
+      "source_ids": [
+       "outcome-report_2688",
+       "secondary-report_1347",
+       "delivery_1278"
+      ]
+     },
+     {
+      "ad_id": "ad_107",
+      "scope_id": "scope_633",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible, so it receives no money whatever its results (8 outcomes at 13.98 do not change that).",
+      "source_ids": [
+       "outcome-report_2690",
+       "secondary-report_1349",
+       "delivery_1280"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "current ad_107 creative",
+       "revised ad_107 creative"
+      ],
+      "varied": [
+       "creative version"
+      ],
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "spend per arm",
+       "scope_632"
+      ],
+      "finding": null,
+      "decision_rule": "Switch to the revised creative if cost per first completed assigned test-mode checkout falls versus the current creative and live_mode_misrouting_rate stays at or below 2%.",
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2686",
+      "detail": "ad_108 scope_632 confirmed cost per outcome 5.11 on 52 qualifying outcomes"
+     },
+     {
+      "source_id": "secondary-report_1348",
+      "detail": "ad_108 scope_632 misrouting 0 of 380, confirmed, within 2% limit"
+     },
+     {
+      "source_id": "ad-limit_124",
+      "detail": "ad_108 ad limit 70 USD, binding for its headroom"
+     },
+     {
+      "source_id": "outcome-report_2688",
+      "detail": "ad_107 scope_632 primary unavailable, 0 qualifying outcomes, not settled"
+     },
+     {
+      "source_id": "secondary-report_1347",
+      "detail": "ad_107 scope_632 misrouting 0 of 564, confirmed"
+     },
+     {
+      "source_id": "outcome-report_2690",
+      "detail": "ad_107 scope_633 ineligible scope, 8 outcomes at 13.98"
+     },
+     {
+      "source_id": "dataset/campaign_briefs/stripe.md",
+      "detail": "Brief: primary is cost per completed test checkout on the assigned exercise; decision uses settled test-mode events"
+     }
+    ],
+    "rationale": "Only ad_108 in US Eastern (scope_632) is fundable: its primary is confirmed at 5.11 per outcome and its misrouting secondary is confirmed at 0.0%, within the 2% limit, so it can take up to its 70 USD ad limit. ad_107 in scope_632 has an unavailable primary with zero qualifying outcomes; the zero count is not a settled result, so the account condition for a follow-up creative test is not met and the proposed creative comparison is held rather than launched. ad_107 in scope_633 is ineligible and receives nothing. The rest of the 140 USD stays unallocated until ad_107's primary settles."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 12402,
+ "plan": {
+  "case_id": "case_578",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_108",
+    "scope": {
+     "scope_id": "scope_632"
+    },
+    "allocation_usd": 70
+   }
+  ],
+  "unallocated_budget_usd": 70.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_107",
+    "scope": {
+     "scope_id": "scope_632"
+    },
+    "spend_usd": 223.68,
+    "qualifying_outcomes": 0,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "unavailable"
+    },
+    "secondary": {
+     "name": "live_mode_misrouting_rate",
+     "value": 0.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 2.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_108",
+    "scope": {
+     "scope_id": "scope_632"
+    },
+    "spend_usd": 265.64,
+    "qualifying_outcomes": 52,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.11,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "live_mode_misrouting_rate",
+     "value": 0.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 2.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current ad_107 creative",
+     "revised ad_107 creative"
+    ],
+    "varied": [
+     "creative version"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer",
+     "spend per arm",
+     "scope_632"
+    ],
+    "finding": null,
+    "decision_rule": "Switch to the revised creative if cost per first completed assigned test-mode checkout falls versus the current creative and live_mode_misrouting_rate stays at or below 2%.",
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2686",
+    "detail": "ad_108 scope_632 confirmed cost per outcome 5.11 on 52 qualifying outcomes"
+   },
+   {
+    "source_id": "secondary-report_1348",
+    "detail": "ad_108 scope_632 misrouting 0 of 380, confirmed, within 2% limit"
+   },
+   {
+    "source_id": "ad-limit_124",
+    "detail": "ad_108 ad limit 70 USD, binding for its headroom"
+   },
+   {
+    "source_id": "outcome-report_2688",
+    "detail": "ad_107 scope_632 primary unavailable, 0 qualifying outcomes, not settled"
+   },
+   {
+    "source_id": "secondary-report_1347",
+    "detail": "ad_107 scope_632 misrouting 0 of 564, confirmed"
+   },
+   {
+    "source_id": "outcome-report_2690",
+    "detail": "ad_107 scope_633 ineligible scope, 8 outcomes at 13.98"
+   },
+   {
+    "source_id": "dataset/campaign_briefs/stripe.md",
+    "detail": "Brief: primary is cost per completed test checkout on the assigned exercise; decision uses settled test-mode events"
+   }
+  ],
+  "rationale": "Only ad_108 in US Eastern (scope_632) is fundable: its primary is confirmed at 5.11 per outcome and its misrouting secondary is confirmed at 0.0%, within the 2% limit, so it can take up to its 70 USD ad limit. ad_107 in scope_632 has an unavailable primary with zero qualifying outcomes; the zero count is not a settled result, so the account condition for a follow-up creative test is not met and the proposed creative comparison is held rather than launched. ad_107 in scope_633 is ineligible and receives nothing. The rest of the 140 USD stays unallocated until ad_107's primary settles.",
+  "fallback_used": false
+ },
+ "tool_call_count": 2,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_124",
+  "ad_107",
+  "ad_108",
+  "case_578",
+  "dataset/campaign_briefs/stripe.md",
+  "delivery_1278",
+  "delivery_1279",
+  "delivery_1280",
+  "outcome-report_2686",
+  "outcome-report_2688",
+  "outcome-report_2690",
+  "scope_632",
+  "scope_633",
+  "secondary-report_1347",
+  "secondary-report_1348",
+  "secondary-report_1349"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 17.8
+}

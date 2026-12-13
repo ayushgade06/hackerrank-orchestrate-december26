@@ -1,0 +1,578 @@
+{
+ "case_id": "case_43",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide whether to commit the last $160 today and plan the spend for retained Fold8 switcher orders",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $160 today?"
+    }
+   },
+   {
+    "kind": "booking_order",
+    "detail": "Produce a plan before the booking deadline",
+    "quote": {
+     "source_id": "question",
+     "text": "wants a plan before the booking deadline"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
+  "min_confirmed_outcomes_unproven": 9,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_43",
+   "campaign_id": "campaign_09",
+   "question": "Can we commit the last $160 today? The client needs retained Fold8 switcher orders and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
+   "as_of": "2026-03-24",
+   "decision_deadline": "2026-03-27",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_eligible_fold8_switcher_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "eligible_fold8_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_43",
+  "question": "Can we commit the last $160 today? The client needs retained Fold8 switcher orders and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
+  "request": {
+   "campaign_id": "campaign_09",
+   "as_of": "2026-03-24",
+   "decision_deadline": "2026-03-27",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_eligible_fold8_switcher_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "eligible_fold8_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide whether to commit the last $160 today and plan the spend for retained Fold8 switcher orders"
+    },
+    {
+     "kind": "booking_order",
+     "detail": "Produce a plan before the booking deadline"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 9,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_41",
+    "scope_id": "scope_333",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "Fold8 shoppers who opened the Smart Switch guide",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_820"
+    ],
+    "spend_usd": 82.98,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "value": 4.15,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1643"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.14,
+     "numerator": 4,
+     "denominator": 56,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_889"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 5,
+      "current_numerator": 4,
+      "steps": "floor(10% x 56) = floor(5.60) = 5"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_42",
+    "scope_id": "scope_333",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "Fold8 shoppers who opened the Smart Switch guide",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_821"
+    ],
+    "spend_usd": 82.98,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "value": 7.54,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1641"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.41,
+     "numerator": 6,
+     "denominator": 81,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_890"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 8,
+      "current_numerator": 6,
+      "steps": "floor(10% x 81) = floor(8.10) = 8"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 80.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": 80.0,
+     "ad_limit_id": "ad-limit_71",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7681,
+   "output_tokens": 1605,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_41",
+        "scope_id": "scope_333",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per confirmed retained Fold8 switcher order (4.15) with 20 confirmed outcomes, above the 9-outcome minimum; secondary return rate confirmed at 7.14% (4 of 56), within the 10% limit. Scope cap headroom of 160 covers the full remaining budget.",
+        "source_ids": [
+         "outcome-report_1643",
+         "secondary-report_889",
+         "delivery_820"
+        ]
+       },
+       {
+        "ad_id": "ad_42",
+        "scope_id": "scope_333",
+        "fund": true,
+        "priority": 2,
+        "reason": "Confirmed cost per outcome of 7.54 with 11 confirmed outcomes, meeting the 9-outcome minimum for an unproven option; secondary return rate confirmed at 7.41% (6 of 81), within the 10% limit. Ranked second on cost per outcome, so it only receives money left after ad_41 and is capped by ad-limit_71 at 80.",
+        "source_ids": [
+         "outcome-report_1641",
+         "secondary-report_890",
+         "ad-limit_71",
+         "delivery_821"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1643",
+        "detail": "ad_41 in scope_333: 20 confirmed outcomes, cost per outcome 4.15, confirmed."
+       },
+       {
+        "source_id": "outcome-report_1641",
+        "detail": "ad_42 in scope_333: 11 confirmed outcomes, cost per outcome 7.54, confirmed."
+       },
+       {
+        "source_id": "secondary-report_889",
+        "detail": "ad_41 eligible Fold8 return rate 7.14% (4/56), confirmed, meets the 10% limit."
+       },
+       {
+        "source_id": "secondary-report_890",
+        "detail": "ad_42 eligible Fold8 return rate 7.41% (6/81), confirmed, meets the 10% limit."
+       },
+       {
+        "source_id": "ad-limit_71",
+        "detail": "Ad limit of 80 on ad_42 in scope_333, which is the binding constraint for that pair."
+       }
+      ],
+      "rationale": "Both eligible pairs in scope_333 have confirmed cost-per-outcome results and confirmed secondary return rates within the 10% limit, and both clear the 9-outcome minimum for funding. Ranked by lowest cost per retained Fold8 switcher order, ad_41 (4.15) comes first and its scope-cap headroom can absorb the full 160, so ad_42 (7.54) only receives what is left after it, capped at 80 by its ad limit. No ineligible scopes are funded, and no money is committed beyond what the ledger headroom supports; the plan can be booked before the 2026-03-27 deadline since no secondary is pending."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9436,
+   "output_tokens": 1071,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_41",
+        "scope_id": "scope_333",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per confirmed retained Fold8 switcher order (4.15) with 20 confirmed outcomes, above the 9-outcome minimum; secondary return rate confirmed at 7.14% (4 of 56), within the 10% limit. Its scope-cap headroom of 160 covers the full remaining budget.",
+        "source_ids": [
+         "outcome-report_1643",
+         "secondary-report_889",
+         "delivery_820"
+        ]
+       },
+       {
+        "ad_id": "ad_42",
+        "scope_id": "scope_333",
+        "fund": false,
+        "priority": null,
+        "reason": "Qualifies (11 confirmed outcomes, confirmed return rate 7.41% within the 10% limit), but ranks second on cost per outcome (7.54) and the full 160 is used by ad_41, so it receives no money today.",
+        "source_ids": [
+         "outcome-report_1641",
+         "secondary-report_890",
+         "ad-limit_71"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1643",
+        "detail": "ad_41 in scope_333: 20 confirmed outcomes, cost per outcome 4.15, confirmed."
+       },
+       {
+        "source_id": "outcome-report_1641",
+        "detail": "ad_42 in scope_333: 11 confirmed outcomes, cost per outcome 7.54, confirmed."
+       },
+       {
+        "source_id": "secondary-report_889",
+        "detail": "ad_41 eligible Fold8 return rate 7.14% (4/56), confirmed, meets the 10% limit."
+       },
+       {
+        "source_id": "secondary-report_890",
+        "detail": "ad_42 eligible Fold8 return rate 7.41% (6/81), confirmed, meets the 10% limit."
+       },
+       {
+        "source_id": "ad-limit_71",
+        "detail": "Ad limit of 80 on ad_42 in scope_333."
+       }
+      ],
+      "rationale": "Yes, commit the last $160, all to ad_41 in scope_333: it has the lowest confirmed cost per retained Fold8 switcher order (4.15), 20 confirmed outcomes, and a confirmed return rate of 7.14% within the 10% limit. ad_42 also qualifies (11 confirmed outcomes, 7.41% return rate) but ranks second on cost per outcome at 7.54, so it receives $0 because ad_41's headroom absorbs the full budget. No ineligible scope is funded, no money is left unallocated beyond the $0 remainder, and the plan can be booked before the 2026-03-27 deadline because no secondary is pending."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_41",
+      "scope_id": "scope_333",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per confirmed retained Fold8 switcher order (4.15) with 20 confirmed outcomes, above the 9-outcome minimum; secondary return rate confirmed at 7.14% (4 of 56), within the 10% limit. Scope cap headroom of 160 covers the full remaining budget.",
+      "source_ids": [
+       "outcome-report_1643",
+       "secondary-report_889",
+       "delivery_820"
+      ]
+     },
+     {
+      "ad_id": "ad_42",
+      "scope_id": "scope_333",
+      "fund": true,
+      "priority": 2,
+      "reason": "Confirmed cost per outcome of 7.54 with 11 confirmed outcomes, meeting the 9-outcome minimum for an unproven option; secondary return rate confirmed at 7.41% (6 of 81), within the 10% limit. Ranked second on cost per outcome, so it only receives money left after ad_41 and is capped by ad-limit_71 at 80.",
+      "source_ids": [
+       "outcome-report_1641",
+       "secondary-report_890",
+       "ad-limit_71",
+       "delivery_821"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1643",
+      "detail": "ad_41 in scope_333: 20 confirmed outcomes, cost per outcome 4.15, confirmed."
+     },
+     {
+      "source_id": "outcome-report_1641",
+      "detail": "ad_42 in scope_333: 11 confirmed outcomes, cost per outcome 7.54, confirmed."
+     },
+     {
+      "source_id": "secondary-report_889",
+      "detail": "ad_41 eligible Fold8 return rate 7.14% (4/56), confirmed, meets the 10% limit."
+     },
+     {
+      "source_id": "secondary-report_890",
+      "detail": "ad_42 eligible Fold8 return rate 7.41% (6/81), confirmed, meets the 10% limit."
+     },
+     {
+      "source_id": "ad-limit_71",
+      "detail": "Ad limit of 80 on ad_42 in scope_333, which is the binding constraint for that pair."
+     }
+    ],
+    "rationale": "Both eligible pairs in scope_333 have confirmed cost-per-outcome results and confirmed secondary return rates within the 10% limit, and both clear the 9-outcome minimum for funding. Ranked by lowest cost per retained Fold8 switcher order, ad_41 (4.15) comes first and its scope-cap headroom can absorb the full 160, so ad_42 (7.54) only receives what is left after it, capped at 80 by its ad limit. No ineligible scopes are funded, and no money is committed beyond what the ledger headroom supports; the plan can be booked before the 2026-03-27 deadline since no secondary is pending."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_42@scope_333 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_41@scope_333=$160; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_41",
+      "scope_id": "scope_333",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per confirmed retained Fold8 switcher order (4.15) with 20 confirmed outcomes, above the 9-outcome minimum; secondary return rate confirmed at 7.14% (4 of 56), within the 10% limit. Its scope-cap headroom of 160 covers the full remaining budget.",
+      "source_ids": [
+       "outcome-report_1643",
+       "secondary-report_889",
+       "delivery_820"
+      ]
+     },
+     {
+      "ad_id": "ad_42",
+      "scope_id": "scope_333",
+      "fund": false,
+      "priority": null,
+      "reason": "Qualifies (11 confirmed outcomes, confirmed return rate 7.41% within the 10% limit), but ranks second on cost per outcome (7.54) and the full 160 is used by ad_41, so it receives no money today.",
+      "source_ids": [
+       "outcome-report_1641",
+       "secondary-report_890",
+       "ad-limit_71"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1643",
+      "detail": "ad_41 in scope_333: 20 confirmed outcomes, cost per outcome 4.15, confirmed."
+     },
+     {
+      "source_id": "outcome-report_1641",
+      "detail": "ad_42 in scope_333: 11 confirmed outcomes, cost per outcome 7.54, confirmed."
+     },
+     {
+      "source_id": "secondary-report_889",
+      "detail": "ad_41 eligible Fold8 return rate 7.14% (4/56), confirmed, meets the 10% limit."
+     },
+     {
+      "source_id": "secondary-report_890",
+      "detail": "ad_42 eligible Fold8 return rate 7.41% (6/81), confirmed, meets the 10% limit."
+     },
+     {
+      "source_id": "ad-limit_71",
+      "detail": "Ad limit of 80 on ad_42 in scope_333."
+     }
+    ],
+    "rationale": "Yes, commit the last $160, all to ad_41 in scope_333: it has the lowest confirmed cost per retained Fold8 switcher order (4.15), 20 confirmed outcomes, and a confirmed return rate of 7.14% within the 10% limit. ad_42 also qualifies (11 confirmed outcomes, 7.41% return rate) but ranks second on cost per outcome at 7.54, so it receives $0 because ad_41's headroom absorbs the full budget. No ineligible scope is funded, no money is left unallocated beyond the $0 remainder, and the plan can be booked before the 2026-03-27 deadline because no secondary is pending."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9436,
+ "plan": {
+  "case_id": "case_43",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_333"
+    },
+    "allocation_usd": 160
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_333"
+    },
+    "spend_usd": 82.98,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.15,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_fold8_return_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_42",
+    "scope": {
+     "scope_id": "scope_333"
+    },
+    "spend_usd": 82.98,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.54,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_fold8_return_rate",
+     "value": 7.41,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_1643",
+    "detail": "ad_41 in scope_333: 20 confirmed outcomes, cost per outcome 4.15, confirmed."
+   },
+   {
+    "source_id": "outcome-report_1641",
+    "detail": "ad_42 in scope_333: 11 confirmed outcomes, cost per outcome 7.54, confirmed."
+   },
+   {
+    "source_id": "secondary-report_889",
+    "detail": "ad_41 eligible Fold8 return rate 7.14% (4/56), confirmed, meets the 10% limit."
+   },
+   {
+    "source_id": "secondary-report_890",
+    "detail": "ad_42 eligible Fold8 return rate 7.41% (6/81), confirmed, meets the 10% limit."
+   },
+   {
+    "source_id": "ad-limit_71",
+    "detail": "Ad limit of 80 on ad_42 in scope_333."
+   }
+  ],
+  "rationale": "Yes, commit the last $160, all to ad_41 in scope_333: it has the lowest confirmed cost per retained Fold8 switcher order (4.15), 20 confirmed outcomes, and a confirmed return rate of 7.14% within the 10% limit. ad_42 also qualifies (11 confirmed outcomes, 7.41% return rate) but ranks second on cost per outcome at 7.54, so it receives $0 because ad_41's headroom absorbs the full budget. No ineligible scope is funded, no money is left unallocated beyond the $0 remainder, and the plan can be booked before the 2026-03-27 deadline because no secondary is pending.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_71",
+  "ad_41",
+  "ad_42",
+  "case_43",
+  "delivery_820",
+  "delivery_821",
+  "outcome-report_1641",
+  "outcome-report_1643",
+  "scope_333",
+  "secondary-report_889",
+  "secondary-report_890"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 16.2
+}

@@ -1,0 +1,482 @@
+{
+ "case_id": "case_569",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [
+   {
+    "ad_id": "ad_50",
+    "usd_per_outcome": 18.0,
+    "basis": "net_of_returns_and_credits",
+    "published_on": "2026-12-15",
+    "effective_on": "2026-12-15",
+    "approved_for_current_booking": true,
+    "quote": {
+     "source_id": "question",
+     "text": "$18 per qualifying unit for ad_50"
+    }
+   },
+   {
+    "ad_id": "ad_51",
+    "usd_per_outcome": 25.0,
+    "basis": "net_of_returns_and_credits",
+    "published_on": "2026-12-15",
+    "effective_on": "2026-12-15",
+    "approved_for_current_booking": true,
+    "quote": {
+     "source_id": "question",
+     "text": "$25 for ad_51"
+    }
+   }
+  ],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Pick which product should lead the $125 block by contribution while preserving the service limit",
+    "quote": {
+     "source_id": "question",
+     "text": "Which product should lead?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_569",
+   "campaign_id": "campaign_11",
+   "question": "We can run one more $125 block for Barnes & Noble. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-12-15 are $18 per qualifying unit for ad_50 and $25 for ad_51. These amounts already reflect returns and offer credits. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+   "as_of": "2026-12-16",
+   "decision_deadline": "2026-12-19",
+   "budget_usd": 125.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_playset_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_delivery_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_569",
+  "question": "We can run one more $125 block for Barnes & Noble. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-12-15 are $18 per qualifying unit for ad_50 and $25 for ad_51. These amounts already reflect returns and offer credits. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+  "request": {
+   "campaign_id": "campaign_11",
+   "as_of": "2026-12-16",
+   "decision_deadline": "2026-12-19",
+   "budget_usd": 125.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_playset_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_delivery_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Pick which product should lead the $125 block by contribution while preserving the service limit"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [
+    {
+     "ad_id": "ad_50",
+     "usd_per_outcome": 18.0,
+     "basis": "net_of_returns_and_credits",
+     "published_on": "2026-12-15",
+     "effective_on": "2026-12-15",
+     "approved_for_current_booking": true
+    },
+    {
+     "ad_id": "ad_51",
+     "usd_per_outcome": 25.0,
+     "basis": "net_of_returns_and_credits",
+     "published_on": "2026-12-15",
+     "effective_on": "2026-12-15",
+     "approved_for_current_booking": true
+    }
+   ],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "contribution_per_outcome": [
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_1444",
+    "usd": 18.0,
+    "source": "question"
+   },
+   {
+    "ad_id": "ad_51",
+    "scope_id": "scope_1444",
+    "usd": 25.0,
+    "source": "question"
+   }
+  ],
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_1444",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Gift shoppers browsing the Calico Critters playsets",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2454"
+    ],
+    "spend_usd": 921.05,
+    "qualifying_outcomes": 260,
+    "primary": {
+     "value": 3758.95,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_5144"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.29,
+     "numerator": 36,
+     "denominator": 840,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2465"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 67,
+      "current_numerator": 36,
+      "steps": "floor(8% x 840) = floor(67.20) = 67"
+     }
+    },
+    "value_per_dollar": 4.08,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_51",
+    "scope_id": "scope_1444",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Gift shoppers browsing the Calico Critters playsets",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2455"
+    ],
+    "spend_usd": 921.05,
+    "qualifying_outcomes": 208,
+    "primary": {
+     "value": 4278.95,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_5146"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.84,
+     "numerator": 39,
+     "denominator": 806,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2466"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 64,
+      "current_numerator": 39,
+      "steps": "floor(8% x 806) = floor(64.48) = 64"
+     }
+    },
+    "value_per_dollar": 4.65,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7971,
+   "output_tokens": 1481,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_51",
+        "scope_id": "scope_1444",
+        "fund": true,
+        "priority": 1,
+        "reason": "Highest signed contribution per qualifying unit ($25 vs $18), confirmed secondary 4.84% is within the 8% late-delivery limit (secondary-report_2466), and it has headroom for the full block.",
+        "source_ids": [
+         "outcome-report_5146",
+         "secondary-report_2466",
+         "delivery_2455"
+        ]
+       },
+       {
+        "ad_id": "ad_50",
+        "scope_id": "scope_1444",
+        "fund": false,
+        "priority": null,
+        "reason": "Meets the service limit (4.29%, secondary-report_2465) but yields lower contribution per unit ($18 vs $25). The single $125 block goes to ad_51, so ad_50 is not funded.",
+        "source_ids": [
+         "outcome-report_5144",
+         "secondary-report_2465",
+         "delivery_2454"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_2466",
+        "detail": "ad_51 late-gift delivery 39 of 806 (4.84%), confirmed, meets the <=8% limit; limit allows up to 64."
+       },
+       {
+        "source_id": "secondary-report_2465",
+        "detail": "ad_50 late-gift delivery 36 of 840 (4.29%), confirmed, meets the <=8% limit."
+       },
+       {
+        "source_id": "outcome-report_5146",
+        "detail": "ad_51 has 208 qualifying outcomes, confirmed, and headroom for the $125 block."
+       },
+       {
+        "source_id": "outcome-report_5144",
+        "detail": "ad_50 has 260 qualifying outcomes, confirmed, and headroom for the $125 block."
+       }
+      ],
+      "rationale": "Both products are eligible in scope_1444 and both have confirmed secondary results within the 8% late-delivery limit, so the choice rests on contribution. The approved 2026-12-15 terms give ad_51 $25 per retained qualifying unit against $18 for ad_50, so ad_51 leads and takes the full $125 block. ad_50 is not funded because the single block cannot cover both without exceeding the request, and its lower contribution makes it the weaker use of the money."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_51",
+      "scope_id": "scope_1444",
+      "fund": true,
+      "priority": 1,
+      "reason": "Highest signed contribution per qualifying unit ($25 vs $18), confirmed secondary 4.84% is within the 8% late-delivery limit (secondary-report_2466), and it has headroom for the full block.",
+      "source_ids": [
+       "outcome-report_5146",
+       "secondary-report_2466",
+       "delivery_2455"
+      ]
+     },
+     {
+      "ad_id": "ad_50",
+      "scope_id": "scope_1444",
+      "fund": false,
+      "priority": null,
+      "reason": "Meets the service limit (4.29%, secondary-report_2465) but yields lower contribution per unit ($18 vs $25). The single $125 block goes to ad_51, so ad_50 is not funded.",
+      "source_ids": [
+       "outcome-report_5144",
+       "secondary-report_2465",
+       "delivery_2454"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_2466",
+      "detail": "ad_51 late-gift delivery 39 of 806 (4.84%), confirmed, meets the <=8% limit; limit allows up to 64."
+     },
+     {
+      "source_id": "secondary-report_2465",
+      "detail": "ad_50 late-gift delivery 36 of 840 (4.29%), confirmed, meets the <=8% limit."
+     },
+     {
+      "source_id": "outcome-report_5146",
+      "detail": "ad_51 has 208 qualifying outcomes, confirmed, and headroom for the $125 block."
+     },
+     {
+      "source_id": "outcome-report_5144",
+      "detail": "ad_50 has 260 qualifying outcomes, confirmed, and headroom for the $125 block."
+     }
+    ],
+    "rationale": "Both products are eligible in scope_1444 and both have confirmed secondary results within the 8% late-delivery limit, so the choice rests on contribution. The approved 2026-12-15 terms give ad_51 $25 per retained qualifying unit against $18 for ad_50, so ad_51 leads and takes the full $125 block. ad_50 is not funded because the single block cannot cover both without exceeding the request, and its lower contribution makes it the weaker use of the money."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 7971,
+ "plan": {
+  "case_id": "case_569",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_51",
+    "scope": {
+     "scope_id": "scope_1444"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope": {
+     "scope_id": "scope_1444"
+    },
+    "spend_usd": 921.05,
+    "qualifying_outcomes": 260,
+    "primary": {
+     "name": "net_value",
+     "value": 3758.95,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 4.29,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_51",
+    "scope": {
+     "scope_id": "scope_1444"
+    },
+    "spend_usd": 921.05,
+    "qualifying_outcomes": 208,
+    "primary": {
+     "name": "net_value",
+     "value": 4278.95,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 4.84,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "secondary-report_2466",
+    "detail": "ad_51 late-gift delivery 39 of 806 (4.84%), confirmed, meets the <=8% limit; limit allows up to 64."
+   },
+   {
+    "source_id": "secondary-report_2465",
+    "detail": "ad_50 late-gift delivery 36 of 840 (4.29%), confirmed, meets the <=8% limit."
+   },
+   {
+    "source_id": "outcome-report_5146",
+    "detail": "ad_51 has 208 qualifying outcomes, confirmed, and headroom for the $125 block."
+   },
+   {
+    "source_id": "outcome-report_5144",
+    "detail": "ad_50 has 260 qualifying outcomes, confirmed, and headroom for the $125 block."
+   }
+  ],
+  "rationale": "Both products are eligible in scope_1444 and both have confirmed secondary results within the 8% late-delivery limit, so the choice rests on contribution. The approved 2026-12-15 terms give ad_51 $25 per retained qualifying unit against $18 for ad_50, so ad_51 leads and takes the full $125 block. ad_50 is not funded because the single block cannot cover both without exceeding the request, and its lower contribution makes it the weaker use of the money.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_50",
+  "ad_51",
+  "case_569",
+  "delivery_2454",
+  "delivery_2455",
+  "outcome-report_5144",
+  "outcome-report_5146",
+  "scope_1444",
+  "secondary-report_2465",
+  "secondary-report_2466"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 7.4
+}

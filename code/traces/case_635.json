@@ -1,0 +1,568 @@
+{
+ "case_id": "case_635",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide whether to commit the last $130 today and provide a plan before the booking deadline",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $130 today?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count the first assigned workflow after an attributed new install if its output matches the expected result.",
+  "min_confirmed_outcomes_unproven": 10,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_635",
+   "campaign_id": "campaign_30",
+   "question": "Can we commit the last $130 today? The client needs first verified assigned workflows after install and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Count the first assigned workflow after an attributed new install if its output matches the expected result.",
+   "as_of": "2026-11-11",
+   "decision_deadline": "2026-11-14",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_verified_assigned_workflow_after_install",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "workflow_verification_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_635",
+  "question": "Can we commit the last $130 today? The client needs first verified assigned workflows after install and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Count the first assigned workflow after an attributed new install if its output matches the expected result.",
+  "request": {
+   "campaign_id": "campaign_30",
+   "as_of": "2026-11-11",
+   "decision_deadline": "2026-11-14",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_verified_assigned_workflow_after_install",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "workflow_verification_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide whether to commit the last $130 today and provide a plan before the booking deadline"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 10,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_139",
+    "scope_id": "scope_654",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "New Copilot app users checking their first workflow result",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_1312"
+    ],
+    "spend_usd": 106.94,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "value": 5.09,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2766"
+     ]
+    },
+    "secondary": {
+     "value_pct": 10.53,
+     "numerator": 10,
+     "denominator": 95,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1381"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 11,
+      "current_numerator": 10,
+      "steps": "floor(12% x 95) = floor(11.40) = 11"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 130.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_140",
+    "scope_id": "scope_654",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "New Copilot app users checking their first workflow result",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_1313"
+    ],
+    "spend_usd": 106.94,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "value": 8.91,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2764"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.82,
+     "numerator": 11,
+     "denominator": 112,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1382"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 13,
+      "current_numerator": 11,
+      "steps": "floor(12% x 112) = floor(13.44) = 13"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 65.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": 65.0,
+     "ad_limit_id": "ad-limit_130",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7637,
+   "output_tokens": 1855,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_139",
+        "scope_id": "scope_654",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per confirmed first verified assigned workflow (5.09) in the scope. Secondary workflow verification failure rate is confirmed at 10.53% (10 of 95), within the 12% limit, and 21 confirmed outcomes clear the 10-outcome minimum.",
+        "source_ids": [
+         "outcome-report_2766",
+         "secondary-report_1381",
+         "delivery_1312"
+        ]
+       },
+       {
+        "ad_id": "ad_140",
+        "scope_id": "scope_654",
+        "fund": true,
+        "priority": 2,
+        "reason": "Qualifies: secondary confirmed at 9.82% (11 of 112), within the 12% limit, and 12 confirmed outcomes clear the 10-outcome minimum. Cost per outcome is higher (8.91) than ad_139, so it ranks second and takes only what remains after ad_139's headroom.",
+        "source_ids": [
+         "outcome-report_2764",
+         "secondary-report_1382",
+         "ad-limit_130",
+         "delivery_1313"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2766",
+        "detail": "ad_139 in scope_654: 21 confirmed qualifying outcomes, cost per outcome 5.09 on 106.94 spend."
+       },
+       {
+        "source_id": "outcome-report_2764",
+        "detail": "ad_140 in scope_654: 12 confirmed qualifying outcomes, cost per outcome 8.91 on 106.94 spend."
+       },
+       {
+        "source_id": "secondary-report_1381",
+        "detail": "ad_139 workflow verification failure rate 10.53% (10/95), confirmed, meets the <=12% limit."
+       },
+       {
+        "source_id": "secondary-report_1382",
+        "detail": "ad_140 workflow verification failure rate 9.82% (11/112), confirmed, meets the <=12% limit."
+       },
+       {
+        "source_id": "ad-limit_130",
+        "detail": "ad_140 is capped at 65 USD by its ad limit; scope_654 cap is 130 USD."
+       }
+      ],
+      "rationale": "Both ad x scope pairs in scope_654 are eligible, have confirmed secondary results within the 12% failure limit, and clear the 10-confirmed-outcome minimum, so both are fundable today. ad_139 is ranked first because it has the lower cost per verified workflow (5.09 vs 8.91). Because ad_139's headroom equals the full 130 USD scope cap, the last $130 will mostly or entirely go to ad_139, and ad_140 receives only what remains after that; no money is pushed beyond what the ledger headroom supports. No comparison or creative change is proposed in this round."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9640,
+   "output_tokens": 1020,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_139",
+        "scope_id": "scope_654",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per confirmed first verified assigned workflow (5.09) in the scope. Secondary workflow verification failure rate is confirmed at 10.53% (10 of 95), within the 12% limit, and 21 confirmed outcomes clear the 10-outcome minimum.",
+        "source_ids": [
+         "outcome-report_2766",
+         "secondary-report_1381",
+         "delivery_1312"
+        ]
+       },
+       {
+        "ad_id": "ad_140",
+        "scope_id": "scope_654",
+        "fund": false,
+        "priority": null,
+        "reason": "Qualifies on its own (secondary confirmed at 9.82%, within the 12% limit; 12 confirmed outcomes), but ad_139 ranks first at lower cost per outcome and its 130 USD headroom uses the full scope cap and budget, leaving $0 for ad_140 today.",
+        "source_ids": [
+         "outcome-report_2764",
+         "secondary-report_1382",
+         "ad-limit_130",
+         "delivery_1313"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2766",
+        "detail": "ad_139 in scope_654: 21 confirmed qualifying outcomes, cost per outcome 5.09 on 106.94 spend."
+       },
+       {
+        "source_id": "outcome-report_2764",
+        "detail": "ad_140 in scope_654: 12 confirmed qualifying outcomes, cost per outcome 8.91 on 106.94 spend."
+       },
+       {
+        "source_id": "secondary-report_1381",
+        "detail": "ad_139 workflow verification failure rate 10.53% (10/95), confirmed, meets the <=12% limit."
+       },
+       {
+        "source_id": "secondary-report_1382",
+        "detail": "ad_140 workflow verification failure rate 9.82% (11/112), confirmed, meets the <=12% limit."
+       },
+       {
+        "source_id": "ad-limit_130",
+        "detail": "ad_140 is capped at 65 USD by its ad limit; scope_654 cap is 130 USD."
+       }
+      ],
+      "rationale": "The full $130 goes to ad_139 in scope_654, which has the lowest cost per confirmed first verified assigned workflow (5.09), a confirmed failure rate of 10.53% within the 12% limit, and 21 confirmed outcomes. ad_140 also qualifies (9.82% failure, 12 outcomes), but at 8.91 per outcome it ranks second and receives $0 because the scope cap and budget are used up. Nothing is left unallocated, and ad_140 can be reconsidered at a later decision if ad_139's headroom changes."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_139",
+      "scope_id": "scope_654",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per confirmed first verified assigned workflow (5.09) in the scope. Secondary workflow verification failure rate is confirmed at 10.53% (10 of 95), within the 12% limit, and 21 confirmed outcomes clear the 10-outcome minimum.",
+      "source_ids": [
+       "outcome-report_2766",
+       "secondary-report_1381",
+       "delivery_1312"
+      ]
+     },
+     {
+      "ad_id": "ad_140",
+      "scope_id": "scope_654",
+      "fund": true,
+      "priority": 2,
+      "reason": "Qualifies: secondary confirmed at 9.82% (11 of 112), within the 12% limit, and 12 confirmed outcomes clear the 10-outcome minimum. Cost per outcome is higher (8.91) than ad_139, so it ranks second and takes only what remains after ad_139's headroom.",
+      "source_ids": [
+       "outcome-report_2764",
+       "secondary-report_1382",
+       "ad-limit_130",
+       "delivery_1313"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2766",
+      "detail": "ad_139 in scope_654: 21 confirmed qualifying outcomes, cost per outcome 5.09 on 106.94 spend."
+     },
+     {
+      "source_id": "outcome-report_2764",
+      "detail": "ad_140 in scope_654: 12 confirmed qualifying outcomes, cost per outcome 8.91 on 106.94 spend."
+     },
+     {
+      "source_id": "secondary-report_1381",
+      "detail": "ad_139 workflow verification failure rate 10.53% (10/95), confirmed, meets the <=12% limit."
+     },
+     {
+      "source_id": "secondary-report_1382",
+      "detail": "ad_140 workflow verification failure rate 9.82% (11/112), confirmed, meets the <=12% limit."
+     },
+     {
+      "source_id": "ad-limit_130",
+      "detail": "ad_140 is capped at 65 USD by its ad limit; scope_654 cap is 130 USD."
+     }
+    ],
+    "rationale": "Both ad x scope pairs in scope_654 are eligible, have confirmed secondary results within the 12% failure limit, and clear the 10-confirmed-outcome minimum, so both are fundable today. ad_139 is ranked first because it has the lower cost per verified workflow (5.09 vs 8.91). Because ad_139's headroom equals the full 130 USD scope cap, the last $130 will mostly or entirely go to ad_139, and ad_140 receives only what remains after that; no money is pushed beyond what the ledger headroom supports. No comparison or creative change is proposed in this round."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_140@scope_654 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_139@scope_654=$130; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_139",
+      "scope_id": "scope_654",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per confirmed first verified assigned workflow (5.09) in the scope. Secondary workflow verification failure rate is confirmed at 10.53% (10 of 95), within the 12% limit, and 21 confirmed outcomes clear the 10-outcome minimum.",
+      "source_ids": [
+       "outcome-report_2766",
+       "secondary-report_1381",
+       "delivery_1312"
+      ]
+     },
+     {
+      "ad_id": "ad_140",
+      "scope_id": "scope_654",
+      "fund": false,
+      "priority": null,
+      "reason": "Qualifies on its own (secondary confirmed at 9.82%, within the 12% limit; 12 confirmed outcomes), but ad_139 ranks first at lower cost per outcome and its 130 USD headroom uses the full scope cap and budget, leaving $0 for ad_140 today.",
+      "source_ids": [
+       "outcome-report_2764",
+       "secondary-report_1382",
+       "ad-limit_130",
+       "delivery_1313"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2766",
+      "detail": "ad_139 in scope_654: 21 confirmed qualifying outcomes, cost per outcome 5.09 on 106.94 spend."
+     },
+     {
+      "source_id": "outcome-report_2764",
+      "detail": "ad_140 in scope_654: 12 confirmed qualifying outcomes, cost per outcome 8.91 on 106.94 spend."
+     },
+     {
+      "source_id": "secondary-report_1381",
+      "detail": "ad_139 workflow verification failure rate 10.53% (10/95), confirmed, meets the <=12% limit."
+     },
+     {
+      "source_id": "secondary-report_1382",
+      "detail": "ad_140 workflow verification failure rate 9.82% (11/112), confirmed, meets the <=12% limit."
+     },
+     {
+      "source_id": "ad-limit_130",
+      "detail": "ad_140 is capped at 65 USD by its ad limit; scope_654 cap is 130 USD."
+     }
+    ],
+    "rationale": "The full $130 goes to ad_139 in scope_654, which has the lowest cost per confirmed first verified assigned workflow (5.09), a confirmed failure rate of 10.53% within the 12% limit, and 21 confirmed outcomes. ad_140 also qualifies (9.82% failure, 12 outcomes), but at 8.91 per outcome it ranks second and receives $0 because the scope cap and budget are used up. Nothing is left unallocated, and ad_140 can be reconsidered at a later decision if ad_139's headroom changes."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9640,
+ "plan": {
+  "case_id": "case_635",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_139",
+    "scope": {
+     "scope_id": "scope_654"
+    },
+    "allocation_usd": 130
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_139",
+    "scope": {
+     "scope_id": "scope_654"
+    },
+    "spend_usd": 106.94,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.09,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "workflow_verification_failure_rate",
+     "value": 10.53,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_140",
+    "scope": {
+     "scope_id": "scope_654"
+    },
+    "spend_usd": 106.94,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.91,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "workflow_verification_failure_rate",
+     "value": 9.82,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2766",
+    "detail": "ad_139 in scope_654: 21 confirmed qualifying outcomes, cost per outcome 5.09 on 106.94 spend."
+   },
+   {
+    "source_id": "outcome-report_2764",
+    "detail": "ad_140 in scope_654: 12 confirmed qualifying outcomes, cost per outcome 8.91 on 106.94 spend."
+   },
+   {
+    "source_id": "secondary-report_1381",
+    "detail": "ad_139 workflow verification failure rate 10.53% (10/95), confirmed, meets the <=12% limit."
+   },
+   {
+    "source_id": "secondary-report_1382",
+    "detail": "ad_140 workflow verification failure rate 9.82% (11/112), confirmed, meets the <=12% limit."
+   },
+   {
+    "source_id": "ad-limit_130",
+    "detail": "ad_140 is capped at 65 USD by its ad limit; scope_654 cap is 130 USD."
+   }
+  ],
+  "rationale": "The full $130 goes to ad_139 in scope_654, which has the lowest cost per confirmed first verified assigned workflow (5.09), a confirmed failure rate of 10.53% within the 12% limit, and 21 confirmed outcomes. ad_140 also qualifies (9.82% failure, 12 outcomes), but at 8.91 per outcome it ranks second and receives $0 because the scope cap and budget are used up. Nothing is left unallocated, and ad_140 can be reconsidered at a later decision if ad_139's headroom changes.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_130",
+  "ad_139",
+  "ad_140",
+  "case_635",
+  "delivery_1312",
+  "delivery_1313",
+  "outcome-report_2764",
+  "outcome-report_2766",
+  "scope_654",
+  "secondary-report_1381",
+  "secondary-report_1382"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 12.9
+}

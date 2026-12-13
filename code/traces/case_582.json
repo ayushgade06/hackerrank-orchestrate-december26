@@ -1,0 +1,801 @@
+{
+ "case_id": "case_582",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "benchmark_check",
+    "detail": "Say whether the past campaign report is a usable benchmark for this client",
+    "quote": {
+     "source_id": "question",
+     "text": "Does it give us a usable benchmark for this client"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Allocate spend for receipt-verified eligible in-store purchases",
+    "quote": {
+     "source_id": "question",
+     "text": "where should we spend for receipt-verified eligible in-store purchases?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [
+   "delivery_2331"
+  ],
+  "qualifying_outcome_text": "Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_582",
+   "campaign_id": "campaign_16",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for receipt-verified eligible in-store purchases? Use delivery_2331 as the reference extract for this review. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+   "as_of": "2026-05-23",
+   "decision_deadline": "2026-05-25",
+   "budget_usd": 150.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_eligible_in_store_purchase",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "invalid_campaign_code_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_582",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for receipt-verified eligible in-store purchases? Use delivery_2331 as the reference extract for this review. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+  "request": {
+   "campaign_id": "campaign_16",
+   "as_of": "2026-05-23",
+   "decision_deadline": "2026-05-25",
+   "budget_usd": 150.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_eligible_in_store_purchase",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "invalid_campaign_code_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "benchmark_check",
+     "detail": "Say whether the past campaign report is a usable benchmark for this client"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Allocate spend for receipt-verified eligible in-store purchases"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [
+    "delivery_2331"
+   ],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [
+   {
+    "delivery_id": "delivery_2331",
+    "ad_id": "ad_72",
+    "scope_id": "scope_1346",
+    "usable": false,
+    "reasons": [
+     "counts no outcome event, not the client's verified_eligible_in_store_purchase",
+     "window unknown days vs the client's [3]"
+    ],
+    "outcome_report_ids": [
+     "outcome-report_4895"
+    ]
+   }
+  ],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_72",
+    "scope_id": "scope_1346",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "Parbhani",
+     "audience": "People checking directions to the local Amul parlour",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2331"
+    ],
+    "spend_usd": 319.0,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": []
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": null,
+     "status": "unavailable",
+     "meets_limit": null,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "primary_unavailable",
+     "secondary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_72",
+    "scope_id": "scope_1347",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Parbhani",
+     "audience": "People checking directions to the local Amul parlour",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2328"
+    ],
+    "spend_usd": 337.76,
+    "qualifying_outcomes": 60,
+    "primary": {
+     "value": 5.63,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4889"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.5,
+     "numerator": 12,
+     "denominator": 160,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2344"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 16,
+      "current_numerator": 12,
+      "steps": "floor(10% x 160) = floor(16.00) = 16"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 150.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 150.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_71",
+    "scope_id": "scope_1348",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Nashik",
+     "audience": "People checking directions to the local Amul parlour",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2329"
+    ],
+    "spend_usd": 337.76,
+    "qualifying_outcomes": 44,
+    "primary": {
+     "value": 7.68,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4891"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.69,
+     "numerator": 20,
+     "denominator": 260,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2345"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 26,
+      "current_numerator": 20,
+      "steps": "floor(10% x 260) = floor(26.00) = 26"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 150.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 150.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_71",
+    "scope_id": "scope_1349",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "Nashik",
+     "audience": "People checking directions to the local Amul parlour",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2330"
+    ],
+    "spend_usd": 397.84,
+    "qualifying_outcomes": 100,
+    "primary": {
+     "value": 3.98,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4893"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.5,
+     "numerator": 36,
+     "denominator": 480,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2346"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 48,
+      "current_numerator": 36,
+      "steps": "floor(10% x 480) = floor(48.00) = 48"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8665,
+   "output_tokens": 1842,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_72",
+        "scope_id": "scope_1347",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; lowest cost per verified outcome among fundable pairs (5.63), secondary invalid-code rate 7.5% confirmed and within the 10% limit; headroom covers the full $150 budget.",
+        "source_ids": [
+         "delivery_2328",
+         "outcome-report_4889",
+         "secondary-report_2344"
+        ]
+       },
+       {
+        "ad_id": "ad_71",
+        "scope_id": "scope_1348",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible and fundable (secondary 7.69% confirmed, within limit) but higher cost per outcome (7.68) than ad_72; it receives money only if budget remains after the priority-1 pair, which the $150 headroom of ad_72 leaves none for.",
+        "source_ids": [
+         "delivery_2329",
+         "outcome-report_4891",
+         "secondary-report_2345"
+        ]
+       },
+       {
+        "ad_id": "ad_72",
+        "scope_id": "scope_1346",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; receives no funding regardless of its reported results.",
+        "source_ids": [
+         "delivery_2331",
+         "outcome-report_4895"
+        ]
+       },
+       {
+        "ad_id": "ad_71",
+        "scope_id": "scope_1349",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; although its primary and secondary are confirmed and meet the limit, it cannot receive money.",
+        "source_ids": [
+         "delivery_2330",
+         "outcome-report_4893",
+         "secondary-report_2346"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2331",
+        "detail": "Reference extract for the past campaign report (ad_72, scope_1346). Not a usable benchmark: it counts no outcome event rather than verified_eligible_in_store_purchase, and its window is unknown versus the client's 3 days. Its scope is also ineligible."
+       },
+       {
+        "source_id": "outcome-report_4889",
+        "detail": "ad_72 in scope_1347: 60 qualifying outcomes, cost per outcome 5.63, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2344",
+        "detail": "ad_72 in scope_1347: invalid campaign code rate 7.5% (12/160), confirmed, within the 10% limit."
+       },
+       {
+        "source_id": "outcome-report_4891",
+        "detail": "ad_71 in scope_1348: 44 qualifying outcomes, cost per outcome 7.68, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2345",
+        "detail": "ad_71 in scope_1348: invalid campaign code rate 7.69% (20/260), confirmed, within the 10% limit."
+       }
+      ],
+      "rationale": "The past campaign report (delivery_2331) is not a usable benchmark for this client: it counts no verified in-store purchase event, its window is unknown against the 3-day window, and its scope is ineligible, so I did not use it to size spend. Among eligible pairs, both scope_1347 (ad_72) and scope_1348 (ad_71) meet the 10% invalid-code limit on confirmed data; scope_1347 has the lower cost per verified outcome (5.63 vs 7.68), so it takes the budget first. Its $150 headroom covers the full budget, so ad_71 in scope_1348 is ranked second and receives nothing unless headroom frees up; scope_1346 and scope_1349 are ineligible and get no money."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10694,
+   "output_tokens": 1266,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_72",
+        "scope_id": "scope_1347",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; lowest cost per verified outcome among fundable pairs (5.63), secondary invalid-code rate 7.5% confirmed and within the 10% limit; headroom covers the full $150 budget.",
+        "source_ids": [
+         "delivery_2328",
+         "outcome-report_4889",
+         "secondary-report_2344"
+        ]
+       },
+       {
+        "ad_id": "ad_71",
+        "scope_id": "scope_1348",
+        "fund": false,
+        "priority": null,
+        "reason": "Fundable on its secondary (7.69% confirmed, within limit) but higher cost per outcome (7.68) than ad_72; the budget is fully used by ad_72 in scope_1347, so it receives nothing.",
+        "source_ids": [
+         "delivery_2329",
+         "outcome-report_4891",
+         "secondary-report_2345"
+        ]
+       },
+       {
+        "ad_id": "ad_72",
+        "scope_id": "scope_1346",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; receives no funding regardless of its reported results.",
+        "source_ids": [
+         "delivery_2331",
+         "outcome-report_4895"
+        ]
+       },
+       {
+        "ad_id": "ad_71",
+        "scope_id": "scope_1349",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; although its primary and secondary are confirmed and meet the limit, it cannot receive money.",
+        "source_ids": [
+         "delivery_2330",
+         "outcome-report_4893",
+         "secondary-report_2346"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2331",
+        "detail": "Reference extract for the past campaign report (ad_72, scope_1346). Not a usable benchmark: it counts no outcome event rather than verified_eligible_in_store_purchase, and its window is unknown versus the client's 3 days. Its scope is also ineligible."
+       },
+       {
+        "source_id": "outcome-report_4889",
+        "detail": "ad_72 in scope_1347: 60 qualifying outcomes, cost per outcome 5.63, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2344",
+        "detail": "ad_72 in scope_1347: invalid campaign code rate 7.5% (12/160), confirmed, within the 10% limit."
+       },
+       {
+        "source_id": "outcome-report_4891",
+        "detail": "ad_71 in scope_1348: 44 qualifying outcomes, cost per outcome 7.68, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2345",
+        "detail": "ad_71 in scope_1348: invalid campaign code rate 7.69% (20/260), confirmed, within the 10% limit."
+       }
+      ],
+      "rationale": "The past campaign report (delivery_2331) is not a usable benchmark for this client: it counts no verified in-store purchase event, its window is unknown against the 3-day window, and its scope is ineligible, so I did not size spend from it. Among eligible pairs, scope_1347 (ad_72) has the lowest cost per verified outcome (5.63) and meets the 10% invalid-code limit on confirmed data, so it receives the full $150 budget. scope_1348 (ad_71) also meets the limit but costs more per outcome (7.68) and is not funded, and scope_1346 and scope_1349 are ineligible; no money is left unallocated beyond what the eligible leader can absorb."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_72",
+      "scope_id": "scope_1347",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; lowest cost per verified outcome among fundable pairs (5.63), secondary invalid-code rate 7.5% confirmed and within the 10% limit; headroom covers the full $150 budget.",
+      "source_ids": [
+       "delivery_2328",
+       "outcome-report_4889",
+       "secondary-report_2344"
+      ]
+     },
+     {
+      "ad_id": "ad_71",
+      "scope_id": "scope_1348",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible and fundable (secondary 7.69% confirmed, within limit) but higher cost per outcome (7.68) than ad_72; it receives money only if budget remains after the priority-1 pair, which the $150 headroom of ad_72 leaves none for.",
+      "source_ids": [
+       "delivery_2329",
+       "outcome-report_4891",
+       "secondary-report_2345"
+      ]
+     },
+     {
+      "ad_id": "ad_72",
+      "scope_id": "scope_1346",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; receives no funding regardless of its reported results.",
+      "source_ids": [
+       "delivery_2331",
+       "outcome-report_4895"
+      ]
+     },
+     {
+      "ad_id": "ad_71",
+      "scope_id": "scope_1349",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; although its primary and secondary are confirmed and meet the limit, it cannot receive money.",
+      "source_ids": [
+       "delivery_2330",
+       "outcome-report_4893",
+       "secondary-report_2346"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2331",
+      "detail": "Reference extract for the past campaign report (ad_72, scope_1346). Not a usable benchmark: it counts no outcome event rather than verified_eligible_in_store_purchase, and its window is unknown versus the client's 3 days. Its scope is also ineligible."
+     },
+     {
+      "source_id": "outcome-report_4889",
+      "detail": "ad_72 in scope_1347: 60 qualifying outcomes, cost per outcome 5.63, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2344",
+      "detail": "ad_72 in scope_1347: invalid campaign code rate 7.5% (12/160), confirmed, within the 10% limit."
+     },
+     {
+      "source_id": "outcome-report_4891",
+      "detail": "ad_71 in scope_1348: 44 qualifying outcomes, cost per outcome 7.68, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2345",
+      "detail": "ad_71 in scope_1348: invalid campaign code rate 7.69% (20/260), confirmed, within the 10% limit."
+     }
+    ],
+    "rationale": "The past campaign report (delivery_2331) is not a usable benchmark for this client: it counts no verified in-store purchase event, its window is unknown against the 3-day window, and its scope is ineligible, so I did not use it to size spend. Among eligible pairs, both scope_1347 (ad_72) and scope_1348 (ad_71) meet the 10% invalid-code limit on confirmed data; scope_1347 has the lower cost per verified outcome (5.63 vs 7.68), so it takes the budget first. Its $150 headroom covers the full budget, so ad_71 in scope_1348 is ranked second and receives nothing unless headroom frees up; scope_1346 and scope_1349 are ineligible and get no money."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_71@scope_1348 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_72@scope_1347=$150; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_72",
+      "scope_id": "scope_1347",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; lowest cost per verified outcome among fundable pairs (5.63), secondary invalid-code rate 7.5% confirmed and within the 10% limit; headroom covers the full $150 budget.",
+      "source_ids": [
+       "delivery_2328",
+       "outcome-report_4889",
+       "secondary-report_2344"
+      ]
+     },
+     {
+      "ad_id": "ad_71",
+      "scope_id": "scope_1348",
+      "fund": false,
+      "priority": null,
+      "reason": "Fundable on its secondary (7.69% confirmed, within limit) but higher cost per outcome (7.68) than ad_72; the budget is fully used by ad_72 in scope_1347, so it receives nothing.",
+      "source_ids": [
+       "delivery_2329",
+       "outcome-report_4891",
+       "secondary-report_2345"
+      ]
+     },
+     {
+      "ad_id": "ad_72",
+      "scope_id": "scope_1346",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; receives no funding regardless of its reported results.",
+      "source_ids": [
+       "delivery_2331",
+       "outcome-report_4895"
+      ]
+     },
+     {
+      "ad_id": "ad_71",
+      "scope_id": "scope_1349",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; although its primary and secondary are confirmed and meet the limit, it cannot receive money.",
+      "source_ids": [
+       "delivery_2330",
+       "outcome-report_4893",
+       "secondary-report_2346"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2331",
+      "detail": "Reference extract for the past campaign report (ad_72, scope_1346). Not a usable benchmark: it counts no outcome event rather than verified_eligible_in_store_purchase, and its window is unknown versus the client's 3 days. Its scope is also ineligible."
+     },
+     {
+      "source_id": "outcome-report_4889",
+      "detail": "ad_72 in scope_1347: 60 qualifying outcomes, cost per outcome 5.63, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2344",
+      "detail": "ad_72 in scope_1347: invalid campaign code rate 7.5% (12/160), confirmed, within the 10% limit."
+     },
+     {
+      "source_id": "outcome-report_4891",
+      "detail": "ad_71 in scope_1348: 44 qualifying outcomes, cost per outcome 7.68, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2345",
+      "detail": "ad_71 in scope_1348: invalid campaign code rate 7.69% (20/260), confirmed, within the 10% limit."
+     }
+    ],
+    "rationale": "The past campaign report (delivery_2331) is not a usable benchmark for this client: it counts no verified in-store purchase event, its window is unknown against the 3-day window, and its scope is ineligible, so I did not size spend from it. Among eligible pairs, scope_1347 (ad_72) has the lowest cost per verified outcome (5.63) and meets the 10% invalid-code limit on confirmed data, so it receives the full $150 budget. scope_1348 (ad_71) also meets the limit but costs more per outcome (7.68) and is not funded, and scope_1346 and scope_1349 are ineligible; no money is left unallocated beyond what the eligible leader can absorb."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10694,
+ "plan": {
+  "case_id": "case_582",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_72",
+    "scope": {
+     "scope_id": "scope_1347"
+    },
+    "allocation_usd": 150
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_72",
+    "scope": {
+     "scope_id": "scope_1347"
+    },
+    "spend_usd": 337.76,
+    "qualifying_outcomes": 60,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.63,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "value": 7.5,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_71",
+    "scope": {
+     "scope_id": "scope_1348"
+    },
+    "spend_usd": 337.76,
+    "qualifying_outcomes": 44,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.68,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "value": 7.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_2331",
+    "detail": "Reference extract for the past campaign report (ad_72, scope_1346). Not a usable benchmark: it counts no outcome event rather than verified_eligible_in_store_purchase, and its window is unknown versus the client's 3 days. Its scope is also ineligible."
+   },
+   {
+    "source_id": "outcome-report_4889",
+    "detail": "ad_72 in scope_1347: 60 qualifying outcomes, cost per outcome 5.63, confirmed."
+   },
+   {
+    "source_id": "secondary-report_2344",
+    "detail": "ad_72 in scope_1347: invalid campaign code rate 7.5% (12/160), confirmed, within the 10% limit."
+   },
+   {
+    "source_id": "outcome-report_4891",
+    "detail": "ad_71 in scope_1348: 44 qualifying outcomes, cost per outcome 7.68, confirmed."
+   },
+   {
+    "source_id": "secondary-report_2345",
+    "detail": "ad_71 in scope_1348: invalid campaign code rate 7.69% (20/260), confirmed, within the 10% limit."
+   }
+  ],
+  "rationale": "The past campaign report (delivery_2331) is not a usable benchmark for this client: it counts no verified in-store purchase event, its window is unknown against the 3-day window, and its scope is ineligible, so I did not size spend from it. Among eligible pairs, scope_1347 (ad_72) has the lowest cost per verified outcome (5.63) and meets the 10% invalid-code limit on confirmed data, so it receives the full $150 budget. scope_1348 (ad_71) also meets the limit but costs more per outcome (7.68) and is not funded, and scope_1346 and scope_1349 are ineligible; no money is left unallocated beyond what the eligible leader can absorb.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_71",
+  "ad_72",
+  "case_582",
+  "delivery_2328",
+  "delivery_2329",
+  "delivery_2330",
+  "delivery_2331",
+  "outcome-report_4889",
+  "outcome-report_4891",
+  "outcome-report_4893",
+  "outcome-report_4895",
+  "scope_1346",
+  "scope_1347",
+  "scope_1348",
+  "scope_1349",
+  "secondary-report_2344",
+  "secondary-report_2345",
+  "secondary-report_2346"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 17.8
+}

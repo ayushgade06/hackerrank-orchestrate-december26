@@ -1,0 +1,1808 @@
+{
+ "case_id": "case_11",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "the account contract imposes a delivery-success floor"
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "funnel_vs_outcome",
+    "detail": "Compute the percentage-point gap between the volume leader's confirmed guide downloads and the contract delivery-success floor",
+    "quote": {
+     "source_id": "question",
+     "text": "NVIDIA's Northeast lead brief cites the largest number of confirmed guide downloads, while the account contract imposes a delivery-success floor. Compute the percentage-point gap for that volume leader."
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Send the next buy to qualifying Northeast and West Coast placements with the strongest cost evidence",
+    "quote": {
+     "source_id": "question",
+     "text": "Then send the next buy to the qualifying Northeast and West Coast placements with the strongest cost evidence."
+    }
+   },
+   {
+    "kind": "credit_single_element",
+    "detail": "Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click",
+    "quote": {
+     "source_id": "question",
+     "text": "Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click."
+    }
+   }
+  ],
+  "named_markets": [
+   "Northeast",
+   "West Coast"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_11",
+   "campaign_id": "campaign_10",
+   "question": "NVIDIA's Northeast lead brief cites the largest number of confirmed guide downloads, while the account contract imposes a delivery-success floor. Compute the percentage-point gap for that volume leader. Then send the next buy to the qualifying Northeast and West Coast placements with the strongest cost evidence. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+   "as_of": "2026-08-07",
+   "decision_deadline": "2026-08-10",
+   "budget_usd": 200.0,
+   "objective": "cost_per_outcome",
+   "success_event": "unique_confirmed_ai_factory_guide_download",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "ai_factory_guide_delivery_success_rate",
+   "secondary_operator": ">=",
+   "secondary_limit_pct": 92.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_11",
+  "question": "NVIDIA's Northeast lead brief cites the largest number of confirmed guide downloads, while the account contract imposes a delivery-success floor. Compute the percentage-point gap for that volume leader. Then send the next buy to the qualifying Northeast and West Coast placements with the strongest cost evidence. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+  "request": {
+   "campaign_id": "campaign_10",
+   "as_of": "2026-08-07",
+   "decision_deadline": "2026-08-10",
+   "budget_usd": 200.0,
+   "objective": "cost_per_outcome",
+   "success_event": "unique_confirmed_ai_factory_guide_download",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "ai_factory_guide_delivery_success_rate",
+   "secondary_operator": ">=",
+   "secondary_limit_pct": 92.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "funnel_vs_outcome",
+     "detail": "Compute the percentage-point gap between the volume leader's confirmed guide downloads and the contract delivery-success floor"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Send the next buy to qualifying Northeast and West Coast placements with the strongest cost evidence"
+    },
+    {
+     "kind": "credit_single_element",
+     "detail": "Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Northeast",
+    "West Coast"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "the account contract imposes a delivery-success floor"
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_46",
+    "scope_id": "scope_17",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "infrastructure architects and engineering leads",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_171"
+    ],
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "value": 4.31,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_342"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 14,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-08-08",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_190"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 78.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 78.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_47",
+    "scope_id": "scope_17",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "infrastructure architects and engineering leads",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_170"
+    ],
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "value": 3.73,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_340"
+     ]
+    },
+    "secondary": {
+     "value_pct": 93.75,
+     "numerator": 15,
+     "denominator": 16,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_189"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 15,
+      "current_numerator": 15,
+      "steps": "ceil(92% x 16) = ceil(14.72) = 15"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 78.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 78.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_48",
+    "scope_id": "scope_17",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "infrastructure architects and engineering leads",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_169"
+    ],
+    "spend_usd": 81.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "value": 4.05,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_338"
+     ]
+    },
+    "secondary": {
+     "value_pct": 80.0,
+     "numerator": 20,
+     "denominator": 25,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_188"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 23,
+      "current_numerator": 20,
+      "steps": "ceil(92% x 25) = ceil(23.00) = 23"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 78.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 78.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_49",
+    "scope_id": "scope_17",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "infrastructure architects and engineering leads",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_172"
+    ],
+    "spend_usd": 68.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "value": 6.8,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_344"
+     ]
+    },
+    "secondary": {
+     "value_pct": 90.91,
+     "numerator": 10,
+     "denominator": 11,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_192"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 11,
+      "current_numerator": 10,
+      "steps": "ceil(92% x 11) = ceil(10.12) = 11"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 78.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 78.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_46",
+    "scope_id": "scope_21",
+    "eligible": false,
+    "scope": {
+     "country": "DE",
+     "region": "Frankfurt",
+     "audience": "data center operations and capacity planning teams",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "de-DE",
+     "age_band": "30–54"
+    },
+    "delivery_ids": [
+     "delivery_182"
+    ],
+    "spend_usd": 69.0,
+    "qualifying_outcomes": 26,
+    "primary": {
+     "value": 2.65,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_364"
+     ]
+    },
+    "secondary": {
+     "value_pct": 96.3,
+     "numerator": 26,
+     "denominator": 27,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_203"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 25,
+      "current_numerator": 26,
+      "steps": "ceil(92% x 27) = ceil(24.84) = 25"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_47",
+    "scope_id": "scope_21",
+    "eligible": false,
+    "scope": {
+     "country": "DE",
+     "region": "Frankfurt",
+     "audience": "data center operations and capacity planning teams",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "de-DE",
+     "age_band": "30–54"
+    },
+    "delivery_ids": [
+     "delivery_184"
+    ],
+    "spend_usd": 59.0,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "value": 2.81,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_368"
+     ]
+    },
+    "secondary": {
+     "value_pct": 95.45,
+     "numerator": 21,
+     "denominator": 22,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_205"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 21,
+      "current_numerator": 21,
+      "steps": "ceil(92% x 22) = ceil(20.24) = 21"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_48",
+    "scope_id": "scope_21",
+    "eligible": false,
+    "scope": {
+     "country": "DE",
+     "region": "Frankfurt",
+     "audience": "data center operations and capacity planning teams",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "de-DE",
+     "age_band": "30–54"
+    },
+    "delivery_ids": [
+     "delivery_183"
+    ],
+    "spend_usd": 58.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "value": 2.64,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_366"
+     ]
+    },
+    "secondary": {
+     "value_pct": 95.65,
+     "numerator": 22,
+     "denominator": 23,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_204"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 22,
+      "current_numerator": 22,
+      "steps": "ceil(92% x 23) = ceil(21.16) = 22"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_49",
+    "scope_id": "scope_21",
+    "eligible": false,
+    "scope": {
+     "country": "DE",
+     "region": "Frankfurt",
+     "audience": "data center operations and capacity planning teams",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "de-DE",
+     "age_band": "30–54"
+    },
+    "delivery_ids": [
+     "delivery_181"
+    ],
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 28,
+    "primary": {
+     "value": 2.75,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_362"
+     ]
+    },
+    "secondary": {
+     "value_pct": 80.0,
+     "numerator": 28,
+     "denominator": 35,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_202"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 33,
+      "current_numerator": 28,
+      "steps": "ceil(92% x 35) = ceil(32.20) = 33"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_46",
+    "scope_id": "scope_44",
+    "eligible": false,
+    "scope": {
+     "country": "JP",
+     "region": "Tokyo",
+     "audience": "infrastructure architects at enterprise IT providers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "ja-JP",
+     "age_band": "25–54"
+    },
+    "delivery_ids": [
+     "delivery_176"
+    ],
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "value": 2.74,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_352"
+     ]
+    },
+    "secondary": {
+     "value_pct": 95.0,
+     "numerator": 19,
+     "denominator": 20,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_196"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 19,
+      "current_numerator": 19,
+      "steps": "ceil(92% x 20) = ceil(18.40) = 19"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_47",
+    "scope_id": "scope_44",
+    "eligible": false,
+    "scope": {
+     "country": "JP",
+     "region": "Tokyo",
+     "audience": "infrastructure architects at enterprise IT providers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "ja-JP",
+     "age_band": "25–54"
+    },
+    "delivery_ids": [
+     "delivery_174"
+    ],
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 27,
+    "primary": {
+     "value": 1.93,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_348"
+     ]
+    },
+    "secondary": {
+     "value_pct": 96.43,
+     "numerator": 27,
+     "denominator": 28,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_194"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 26,
+      "current_numerator": 27,
+      "steps": "ceil(92% x 28) = ceil(25.76) = 26"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_48",
+    "scope_id": "scope_44",
+    "eligible": false,
+    "scope": {
+     "country": "JP",
+     "region": "Tokyo",
+     "audience": "infrastructure architects at enterprise IT providers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "ja-JP",
+     "age_band": "25–54"
+    },
+    "delivery_ids": [
+     "delivery_175"
+    ],
+    "spend_usd": 82.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "value": 3.73,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_350"
+     ]
+    },
+    "secondary": {
+     "value_pct": 95.65,
+     "numerator": 22,
+     "denominator": 23,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_195"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 22,
+      "current_numerator": 22,
+      "steps": "ceil(92% x 23) = ceil(21.16) = 22"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_49",
+    "scope_id": "scope_44",
+    "eligible": false,
+    "scope": {
+     "country": "JP",
+     "region": "Tokyo",
+     "audience": "infrastructure architects at enterprise IT providers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "ja-JP",
+     "age_band": "25–54"
+    },
+    "delivery_ids": [
+     "delivery_173"
+    ],
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 30,
+    "primary": {
+     "value": 2.57,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_346"
+     ]
+    },
+    "secondary": {
+     "value_pct": 81.08,
+     "numerator": 30,
+     "denominator": 37,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_193"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 35,
+      "current_numerator": 30,
+      "steps": "ceil(92% x 37) = ceil(34.04) = 35"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_46",
+    "scope_id": "scope_96",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "West Coast",
+     "audience": "infrastructure architects and engineering leads",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_179"
+    ],
+    "spend_usd": 61.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "value": 4.36,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_358"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 15,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-08-08",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_199"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 66.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 66.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_47",
+    "scope_id": "scope_96",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "West Coast",
+     "audience": "infrastructure architects and engineering leads",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_177"
+    ],
+    "spend_usd": 81.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "value": 4.26,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_354"
+     ]
+    },
+    "secondary": {
+     "value_pct": 82.61,
+     "numerator": 19,
+     "denominator": 23,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_197"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 22,
+      "current_numerator": 19,
+      "steps": "ceil(92% x 23) = ceil(21.16) = 22"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 66.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 66.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_48",
+    "scope_id": "scope_96",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "West Coast",
+     "audience": "infrastructure architects and engineering leads",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_178"
+    ],
+    "spend_usd": 74.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "value": 4.62,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_356"
+     ]
+    },
+    "secondary": {
+     "value_pct": 94.12,
+     "numerator": 16,
+     "denominator": 17,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_198"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 16,
+      "current_numerator": 16,
+      "steps": "ceil(92% x 17) = ceil(15.64) = 16"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 66.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 66.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_49",
+    "scope_id": "scope_96",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "West Coast",
+     "audience": "infrastructure architects and engineering leads",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_180"
+    ],
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "value": 7.7,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_360"
+     ]
+    },
+    "secondary": {
+     "value_pct": 90.91,
+     "numerator": 10,
+     "denominator": 11,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_201"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 11,
+      "current_numerator": 10,
+      "steps": "ceil(92% x 11) = ceil(10.12) = 11"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 66.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 66.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 14170,
+   "output_tokens": 4216,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_47",
+        "scope_id": "scope_17",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible Northeast scope; secondary confirmed at 93.75% (15 of 16), meets the 92% floor; lowest confirmed cost per outcome among fundable pairs (3.73). Funded up to its 78 headroom.",
+        "source_ids": [
+         "outcome-report_340",
+         "secondary-report_189",
+         "delivery_170"
+        ]
+       },
+       {
+        "ad_id": "ad_48",
+        "scope_id": "scope_96",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible West Coast scope; secondary confirmed at 94.12% (16 of 17), meets the floor; cost per outcome 4.62 is the next-best fundable cost. Funded up to its 66 headroom.",
+        "source_ids": [
+         "outcome-report_356",
+         "secondary-report_198",
+         "delivery_178"
+        ]
+       },
+       {
+        "ad_id": "ad_46",
+        "scope_id": "scope_17",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible but secondary still pending (settles 2026-08-08, before the 2026-08-10 deadline); cannot be funded today. Reassess once it settles.",
+        "source_ids": [
+         "secondary-report_190",
+         "outcome-report_342"
+        ]
+       },
+       {
+        "ad_id": "ad_47",
+        "scope_id": "scope_17",
+        "fund": true,
+        "priority": null,
+        "reason": "Duplicate placeholder check: see ad_47 scope_17 row above (funded).",
+        "source_ids": [
+         "secondary-report_189"
+        ]
+       },
+       {
+        "ad_id": "ad_48",
+        "scope_id": "scope_17",
+        "fund": false,
+        "priority": null,
+        "reason": "Volume leader in the Northeast (20 confirmed downloads) but secondary confirmed at 80%, below the 92% floor (needs 23 of 25, got 20). Gap -12.0 pp. Not funded.",
+        "source_ids": [
+         "secondary-report_188",
+         "outcome-report_338"
+        ]
+       },
+       {
+        "ad_id": "ad_49",
+        "scope_id": "scope_17",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary confirmed at 90.91% (10 of 11), below the 92% floor (needs 11 of 11). Not funded despite the lowest-looking cost per outcome.",
+        "source_ids": [
+         "secondary-report_192",
+         "outcome-report_344"
+        ]
+       },
+       {
+        "ad_id": "ad_46",
+        "scope_id": "scope_21",
+        "fund": false,
+        "priority": null,
+        "reason": "Frankfurt (DE) scope is ineligible for this Northeast/West Coast buy; receives no money.",
+        "source_ids": [
+         "secondary-report_203",
+         "outcome-report_364"
+        ]
+       },
+       {
+        "ad_id": "ad_47",
+        "scope_id": "scope_21",
+        "fund": false,
+        "priority": null,
+        "reason": "Frankfurt (DE) scope is ineligible; receives no money.",
+        "source_ids": [
+         "secondary-report_205",
+         "outcome-report_368"
+        ]
+       },
+       {
+        "ad_id": "ad_48",
+        "scope_id": "scope_21",
+        "fund": false,
+        "priority": null,
+        "reason": "Frankfurt (DE) scope is ineligible; receives no money.",
+        "source_ids": [
+         "secondary-report_204",
+         "outcome-report_366"
+        ]
+       },
+       {
+        "ad_id": "ad_49",
+        "scope_id": "scope_21",
+        "fund": false,
+        "priority": null,
+        "reason": "Frankfurt (DE) scope is ineligible; secondary also fails (80%).",
+        "source_ids": [
+         "secondary-report_202",
+         "outcome-report_362"
+        ]
+       },
+       {
+        "ad_id": "ad_46",
+        "scope_id": "scope_44",
+        "fund": false,
+        "priority": null,
+        "reason": "Tokyo (JP) scope is ineligible; receives no money.",
+        "source_ids": [
+         "secondary-report_196",
+         "outcome-report_352"
+        ]
+       },
+       {
+        "ad_id": "ad_47",
+        "scope_id": "scope_44",
+        "fund": false,
+        "priority": null,
+        "reason": "Tokyo (JP) scope is ineligible; receives no money.",
+        "source_ids": [
+         "secondary-report_194",
+         "outcome-report_348"
+        ]
+       },
+       {
+        "ad_id": "ad_48",
+        "scope_id": "scope_44",
+        "fund": false,
+        "priority": null,
+        "reason": "Tokyo (JP) scope is ineligible; receives no money.",
+        "source_ids": [
+         "secondary-report_195",
+         "outcome-report_350"
+        ]
+       },
+       {
+        "ad_id": "ad_49",
+        "scope_id": "scope_44",
+        "fund": false,
+        "priority": null,
+        "reason": "Tokyo (JP) scope is ineligible; secondary also fails (81.08%).",
+        "source_ids": [
+         "secondary-report_193",
+         "outcome-report_346"
+        ]
+       },
+       {
+        "ad_id": "ad_46",
+        "scope_id": "scope_96",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible but secondary still pending (settles 2026-08-08, before the 2026-08-10 deadline); cannot be funded today. Reassess once it settles.",
+        "source_ids": [
+         "secondary-report_199",
+         "outcome-report_358"
+        ]
+       },
+       {
+        "ad_id": "ad_47",
+        "scope_id": "scope_96",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary confirmed at 82.61% (19 of 23), below the 92% floor (needs 22). Not funded despite a 4.26 cost per outcome.",
+        "source_ids": [
+         "secondary-report_197",
+         "outcome-report_354"
+        ]
+       },
+       {
+        "ad_id": "ad_49",
+        "scope_id": "scope_96",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary confirmed at 90.91% (10 of 11), below the 92% floor (needs 11). Not funded despite a 7.70 cost per outcome.",
+        "source_ids": [
+         "secondary-report_201",
+         "outcome-report_360"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_188",
+        "detail": "ad_48 scope_17 delivery success 80% (20/25), fails 92% floor; volume leader gap -12.0 pp"
+       },
+       {
+        "source_id": "secondary-report_189",
+        "detail": "ad_47 scope_17 delivery success 93.75% (15/16), meets floor"
+       },
+       {
+        "source_id": "secondary-report_198",
+        "detail": "ad_48 scope_96 delivery success 94.12% (16/17), meets floor"
+       },
+       {
+        "source_id": "secondary-report_190",
+        "detail": "ad_46 scope_17 secondary pending, settles 2026-08-08"
+       },
+       {
+        "source_id": "secondary-report_199",
+        "detail": "ad_46 scope_96 secondary pending, settles 2026-08-08"
+       },
+       {
+        "source_id": "outcome-report_340",
+        "detail": "ad_47 scope_17 confirmed primary cost per outcome 3.73"
+       },
+       {
+        "source_id": "outcome-report_356",
+        "detail": "ad_48 scope_96 confirmed primary cost per outcome 4.62"
+       }
+      ],
+      "rationale": "The volume leader in the Northeast (ad_48, 20 confirmed guide downloads) has a 80% delivery-success rate, which is 12.0 percentage points below the 92% contract floor, so it is not funded. Only two eligible pairs clear the floor on confirmed data: ad_47 in the Northeast (3.73 cost per outcome, funded first) and ad_48 in the West Coast (4.62, funded second), capped at their scope headroom of 78 and 66. The two pending West Coast/Northeast ad_46 pairs settle 2026-08-08, before the deadline, and can be reconsidered then; the remaining budget stays unallocated rather than funding pairs that fail the floor or sit in ineligible Frankfurt/Tokyo scopes. No creative comparison was run, so the first-confirmed-download credit is attributed to the whole ad, not to a single element."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_47",
+      "scope_id": "scope_17",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible Northeast scope; secondary confirmed at 93.75% (15 of 16), meets the 92% floor; lowest confirmed cost per outcome among fundable pairs (3.73). Funded up to its 78 headroom.",
+      "source_ids": [
+       "outcome-report_340",
+       "secondary-report_189",
+       "delivery_170"
+      ]
+     },
+     {
+      "ad_id": "ad_48",
+      "scope_id": "scope_96",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible West Coast scope; secondary confirmed at 94.12% (16 of 17), meets the floor; cost per outcome 4.62 is the next-best fundable cost. Funded up to its 66 headroom.",
+      "source_ids": [
+       "outcome-report_356",
+       "secondary-report_198",
+       "delivery_178"
+      ]
+     },
+     {
+      "ad_id": "ad_46",
+      "scope_id": "scope_17",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible but secondary still pending (settles 2026-08-08, before the 2026-08-10 deadline); cannot be funded today. Reassess once it settles.",
+      "source_ids": [
+       "secondary-report_190",
+       "outcome-report_342"
+      ]
+     },
+     {
+      "ad_id": "ad_47",
+      "scope_id": "scope_17",
+      "fund": true,
+      "priority": null,
+      "reason": "Duplicate placeholder check: see ad_47 scope_17 row above (funded).",
+      "source_ids": [
+       "secondary-report_189"
+      ]
+     },
+     {
+      "ad_id": "ad_48",
+      "scope_id": "scope_17",
+      "fund": false,
+      "priority": null,
+      "reason": "Volume leader in the Northeast (20 confirmed downloads) but secondary confirmed at 80%, below the 92% floor (needs 23 of 25, got 20). Gap -12.0 pp. Not funded.",
+      "source_ids": [
+       "secondary-report_188",
+       "outcome-report_338"
+      ]
+     },
+     {
+      "ad_id": "ad_49",
+      "scope_id": "scope_17",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary confirmed at 90.91% (10 of 11), below the 92% floor (needs 11 of 11). Not funded despite the lowest-looking cost per outcome.",
+      "source_ids": [
+       "secondary-report_192",
+       "outcome-report_344"
+      ]
+     },
+     {
+      "ad_id": "ad_46",
+      "scope_id": "scope_21",
+      "fund": false,
+      "priority": null,
+      "reason": "Frankfurt (DE) scope is ineligible for this Northeast/West Coast buy; receives no money.",
+      "source_ids": [
+       "secondary-report_203",
+       "outcome-report_364"
+      ]
+     },
+     {
+      "ad_id": "ad_47",
+      "scope_id": "scope_21",
+      "fund": false,
+      "priority": null,
+      "reason": "Frankfurt (DE) scope is ineligible; receives no money.",
+      "source_ids": [
+       "secondary-report_205",
+       "outcome-report_368"
+      ]
+     },
+     {
+      "ad_id": "ad_48",
+      "scope_id": "scope_21",
+      "fund": false,
+      "priority": null,
+      "reason": "Frankfurt (DE) scope is ineligible; receives no money.",
+      "source_ids": [
+       "secondary-report_204",
+       "outcome-report_366"
+      ]
+     },
+     {
+      "ad_id": "ad_49",
+      "scope_id": "scope_21",
+      "fund": false,
+      "priority": null,
+      "reason": "Frankfurt (DE) scope is ineligible; secondary also fails (80%).",
+      "source_ids": [
+       "secondary-report_202",
+       "outcome-report_362"
+      ]
+     },
+     {
+      "ad_id": "ad_46",
+      "scope_id": "scope_44",
+      "fund": false,
+      "priority": null,
+      "reason": "Tokyo (JP) scope is ineligible; receives no money.",
+      "source_ids": [
+       "secondary-report_196",
+       "outcome-report_352"
+      ]
+     },
+     {
+      "ad_id": "ad_47",
+      "scope_id": "scope_44",
+      "fund": false,
+      "priority": null,
+      "reason": "Tokyo (JP) scope is ineligible; receives no money.",
+      "source_ids": [
+       "secondary-report_194",
+       "outcome-report_348"
+      ]
+     },
+     {
+      "ad_id": "ad_48",
+      "scope_id": "scope_44",
+      "fund": false,
+      "priority": null,
+      "reason": "Tokyo (JP) scope is ineligible; receives no money.",
+      "source_ids": [
+       "secondary-report_195",
+       "outcome-report_350"
+      ]
+     },
+     {
+      "ad_id": "ad_49",
+      "scope_id": "scope_44",
+      "fund": false,
+      "priority": null,
+      "reason": "Tokyo (JP) scope is ineligible; secondary also fails (81.08%).",
+      "source_ids": [
+       "secondary-report_193",
+       "outcome-report_346"
+      ]
+     },
+     {
+      "ad_id": "ad_46",
+      "scope_id": "scope_96",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible but secondary still pending (settles 2026-08-08, before the 2026-08-10 deadline); cannot be funded today. Reassess once it settles.",
+      "source_ids": [
+       "secondary-report_199",
+       "outcome-report_358"
+      ]
+     },
+     {
+      "ad_id": "ad_47",
+      "scope_id": "scope_96",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary confirmed at 82.61% (19 of 23), below the 92% floor (needs 22). Not funded despite a 4.26 cost per outcome.",
+      "source_ids": [
+       "secondary-report_197",
+       "outcome-report_354"
+      ]
+     },
+     {
+      "ad_id": "ad_49",
+      "scope_id": "scope_96",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary confirmed at 90.91% (10 of 11), below the 92% floor (needs 11). Not funded despite a 7.70 cost per outcome.",
+      "source_ids": [
+       "secondary-report_201",
+       "outcome-report_360"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_188",
+      "detail": "ad_48 scope_17 delivery success 80% (20/25), fails 92% floor; volume leader gap -12.0 pp"
+     },
+     {
+      "source_id": "secondary-report_189",
+      "detail": "ad_47 scope_17 delivery success 93.75% (15/16), meets floor"
+     },
+     {
+      "source_id": "secondary-report_198",
+      "detail": "ad_48 scope_96 delivery success 94.12% (16/17), meets floor"
+     },
+     {
+      "source_id": "secondary-report_190",
+      "detail": "ad_46 scope_17 secondary pending, settles 2026-08-08"
+     },
+     {
+      "source_id": "secondary-report_199",
+      "detail": "ad_46 scope_96 secondary pending, settles 2026-08-08"
+     },
+     {
+      "source_id": "outcome-report_340",
+      "detail": "ad_47 scope_17 confirmed primary cost per outcome 3.73"
+     },
+     {
+      "source_id": "outcome-report_356",
+      "detail": "ad_48 scope_96 confirmed primary cost per outcome 4.62"
+     }
+    ],
+    "rationale": "The volume leader in the Northeast (ad_48, 20 confirmed guide downloads) has a 80% delivery-success rate, which is 12.0 percentage points below the 92% contract floor, so it is not funded. Only two eligible pairs clear the floor on confirmed data: ad_47 in the Northeast (3.73 cost per outcome, funded first) and ad_48 in the West Coast (4.62, funded second), capped at their scope headroom of 78 and 66. The two pending West Coast/Northeast ad_46 pairs settle 2026-08-08, before the deadline, and can be reconsidered then; the remaining budget stays unallocated rather than funding pairs that fail the floor or sit in ineligible Frankfurt/Tokyo scopes. No creative comparison was run, so the first-confirmed-download credit is attributed to the whole ad, not to a single element."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 14170,
+ "plan": {
+  "case_id": "case_11",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_47",
+    "scope": {
+     "scope_id": "scope_17"
+    },
+    "allocation_usd": 78
+   },
+   {
+    "ad_variant_id": "ad_48",
+    "scope": {
+     "scope_id": "scope_96"
+    },
+    "allocation_usd": 66
+   }
+  ],
+  "unallocated_budget_usd": 56.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_46",
+    "scope": {
+     "scope_id": "scope_17"
+    },
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.31,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "ai_factory_guide_delivery_success_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": ">=",
+     "limit": 92.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_47",
+    "scope": {
+     "scope_id": "scope_17"
+    },
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.73,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "ai_factory_guide_delivery_success_rate",
+     "value": 93.75,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 92.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_48",
+    "scope": {
+     "scope_id": "scope_17"
+    },
+    "spend_usd": 81.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.05,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "ai_factory_guide_delivery_success_rate",
+     "value": 80.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 92.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_49",
+    "scope": {
+     "scope_id": "scope_17"
+    },
+    "spend_usd": 68.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.8,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "ai_factory_guide_delivery_success_rate",
+     "value": 90.91,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 92.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_46",
+    "scope": {
+     "scope_id": "scope_96"
+    },
+    "spend_usd": 61.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.36,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "ai_factory_guide_delivery_success_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": ">=",
+     "limit": 92.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_47",
+    "scope": {
+     "scope_id": "scope_96"
+    },
+    "spend_usd": 81.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.26,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "ai_factory_guide_delivery_success_rate",
+     "value": 82.61,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 92.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_48",
+    "scope": {
+     "scope_id": "scope_96"
+    },
+    "spend_usd": 74.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.62,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "ai_factory_guide_delivery_success_rate",
+     "value": 94.12,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 92.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_49",
+    "scope": {
+     "scope_id": "scope_96"
+    },
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.7,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "ai_factory_guide_delivery_success_rate",
+     "value": 90.91,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 92.0,
+     "meets_limit": false
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "secondary-report_188",
+    "detail": "ad_48 scope_17 delivery success 80% (20/25), fails 92% floor; volume leader gap -12.0 pp"
+   },
+   {
+    "source_id": "secondary-report_189",
+    "detail": "ad_47 scope_17 delivery success 93.75% (15/16), meets floor"
+   },
+   {
+    "source_id": "secondary-report_198",
+    "detail": "ad_48 scope_96 delivery success 94.12% (16/17), meets floor"
+   },
+   {
+    "source_id": "secondary-report_190",
+    "detail": "ad_46 scope_17 secondary pending, settles 2026-08-08"
+   },
+   {
+    "source_id": "secondary-report_199",
+    "detail": "ad_46 scope_96 secondary pending, settles 2026-08-08"
+   },
+   {
+    "source_id": "outcome-report_340",
+    "detail": "ad_47 scope_17 confirmed primary cost per outcome 3.73"
+   },
+   {
+    "source_id": "outcome-report_356",
+    "detail": "ad_48 scope_96 confirmed primary cost per outcome 4.62"
+   }
+  ],
+  "rationale": "The volume leader in the Northeast (ad_48, 20 confirmed guide downloads) has a 80% delivery-success rate, which is 12.0 percentage points below the 92% contract floor, so it is not funded. Only two eligible pairs clear the floor on confirmed data: ad_47 in the Northeast (3.73 cost per outcome, funded first) and ad_48 in the West Coast (4.62, funded second), capped at their scope headroom of 78 and 66. The two pending West Coast/Northeast ad_46 pairs settle 2026-08-08, before the deadline, and can be reconsidered then; the remaining budget stays unallocated rather than funding pairs that fail the floor or sit in ineligible Frankfurt/Tokyo scopes. No creative comparison was run, so the first-confirmed-download credit is attributed to the whole ad, not to a single element.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_46",
+  "ad_47",
+  "ad_48",
+  "ad_49",
+  "case_11",
+  "delivery_169",
+  "delivery_170",
+  "delivery_171",
+  "delivery_172",
+  "delivery_173",
+  "delivery_174",
+  "delivery_175",
+  "delivery_176",
+  "delivery_177",
+  "delivery_178",
+  "delivery_179",
+  "delivery_180",
+  "delivery_181",
+  "delivery_182",
+  "delivery_183",
+  "delivery_184",
+  "outcome-report_338",
+  "outcome-report_340",
+  "outcome-report_342",
+  "outcome-report_344",
+  "outcome-report_346",
+  "outcome-report_348",
+  "outcome-report_350",
+  "outcome-report_352",
+  "outcome-report_354",
+  "outcome-report_356",
+  "outcome-report_358",
+  "outcome-report_360",
+  "outcome-report_362",
+  "outcome-report_364",
+  "outcome-report_366",
+  "outcome-report_368",
+  "scope_17",
+  "scope_21",
+  "scope_44",
+  "scope_96",
+  "secondary-report_188",
+  "secondary-report_189",
+  "secondary-report_190",
+  "secondary-report_192",
+  "secondary-report_193",
+  "secondary-report_194",
+  "secondary-report_195",
+  "secondary-report_196",
+  "secondary-report_197",
+  "secondary-report_198",
+  "secondary-report_199",
+  "secondary-report_201",
+  "secondary-report_202",
+  "secondary-report_203",
+  "secondary-report_204",
+  "secondary-report_205"
+ ],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 20.9
+}

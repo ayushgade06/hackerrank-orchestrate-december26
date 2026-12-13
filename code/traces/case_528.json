@@ -1,0 +1,691 @@
+{
+ "case_id": "case_528",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "analyze_comparison",
+    "detail": "Review the A/B report for fulfilled first app orders",
+    "quote": {
+     "source_id": "question",
+     "text": "Review the A/B report for fulfilled first app orders."
+    }
+   },
+   {
+    "kind": "placement_check",
+    "detail": "Check whether the proposed creative edit can be applied in Colorado before the next flight",
+    "quote": {
+     "source_id": "question",
+     "text": "Can the team apply the proposed creative edit in Colorado before the next flight?"
+    }
+   }
+  ],
+  "named_markets": [
+   "Colorado"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_528",
+   "campaign_id": "campaign_21",
+   "question": "Review the A/B report for fulfilled first app orders. Can the team apply the proposed creative edit in Colorado before the next flight? Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+   "as_of": "2026-10-17",
+   "decision_deadline": "2026-10-21",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_first_app_order_from_new_install",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_528",
+  "question": "Review the A/B report for fulfilled first app orders. Can the team apply the proposed creative edit in Colorado before the next flight? Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+  "request": {
+   "campaign_id": "campaign_21",
+   "as_of": "2026-10-17",
+   "decision_deadline": "2026-10-21",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_first_app_order_from_new_install",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "analyze_comparison",
+     "detail": "Review the A/B report for fulfilled first app orders"
+    },
+    {
+     "kind": "placement_check",
+     "detail": "Check whether the proposed creative edit can be applied in Colorado before the next flight"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Colorado"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [
+   "ab-test_528"
+  ],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_174",
+    "scope_id": "scope_211",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Colorado",
+     "audience": "Mobile shoppers checking early access in the PUMA app",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_652"
+    ],
+    "spend_usd": 486.92,
+    "qualifying_outcomes": 147,
+    "primary": {
+     "value": 3.31,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1360"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.85,
+     "numerator": 70,
+     "denominator": 791,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_746"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 79,
+      "current_numerator": 70,
+      "steps": "floor(10% x 791) = floor(79.10) = 79"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 130.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_97",
+    "scope_id": "scope_211",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Colorado",
+     "audience": "Mobile shoppers checking early access in the PUMA app",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_651"
+    ],
+    "spend_usd": 486.92,
+    "qualifying_outcomes": 84,
+    "primary": {
+     "value": 5.8,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1358"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.47,
+     "numerator": 63,
+     "denominator": 665,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_745"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 66,
+      "current_numerator": 63,
+      "steps": "floor(10% x 665) = floor(66.50) = 66"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 130.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_98",
+    "scope_id": "scope_212",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "Mobile shoppers checking early access in the PUMA app",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_653"
+    ],
+    "spend_usd": 413.91,
+    "qualifying_outcomes": 182,
+    "primary": {
+     "value": 2.27,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1362"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.85,
+     "numerator": 70,
+     "denominator": 791,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_747"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 79,
+      "current_numerator": 70,
+      "steps": "floor(10% x 791) = floor(79.10) = 79"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8125,
+   "output_tokens": 209,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_ab_test",
+     "input": {
+      "comparison_id": "ab-test_528"
+     }
+    },
+    {
+     "name": "get_brief",
+     "input": {}
+    },
+    {
+     "name": "inspect_creative",
+     "input": {
+      "ad_id": "ad_174"
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10048,
+   "output_tokens": 3100,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_174",
+        "scope_id": "scope_211",
+        "fund": true,
+        "priority": 1,
+        "reason": "Colorado scope is eligible. Winning arm of ab-test_528 (opening line added): 3.31 USD cost per fulfilled first app order, confirmed, with 8.85% seven-day uninstall (confirmed, at or below the 10% limit; limit boundary 79 uninstalls). Fund within the scope headroom.",
+        "source_ids": [
+         "outcome-report_1360",
+         "secondary-report_746",
+         "ab-test_528"
+        ]
+       },
+       {
+        "ad_id": "ad_97",
+        "scope_id": "scope_211",
+        "fund": false,
+        "priority": null,
+        "reason": "Control arm of ab-test_528 in the same Colorado scope. Its cost per fulfilled first app order (5.80 USD) is higher than ad_174's, so it is not funded as the same-scope alternative. It meets the 10% uninstall limit (9.47%), so it is not blocked, only dominated.",
+        "source_ids": [
+         "outcome-report_1358",
+         "secondary-report_745",
+         "ab-test_528"
+        ]
+       },
+       {
+        "ad_id": "ad_98",
+        "scope_id": "scope_212",
+        "fund": false,
+        "priority": null,
+        "reason": "Texas scope is ineligible for this campaign's Colorado-focused request; receives no money regardless of its results (2.27 USD per outcome, 8.85% uninstall).",
+        "source_ids": [
+         "outcome-report_1362",
+         "secondary-report_747"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_97",
+        "element": "opening line of ad copy",
+        "proposed_change": "Prepend the line \"Check the PUMA app for products you can order during the drop.\" above the existing body copy, as in the ad_174 arm, keeping the same image, CTA and audience.",
+        "reference": "ab-test_528 arm_02 (ad_174) ad_copy; body copy 'Looking for early-access drops? Check what's available in the PUMA app before placing your first order.'",
+        "reason": "The isolated test (only the opening line varied) shows the added line lowered cost per fulfilled first app order from 5.80 to 3.31 USD while the uninstall rate stayed under the 10% limit for both arms.",
+        "source_id": "ab-test_528"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_528",
+        "arms": [
+         "arm_01 (ad_97, original opening)",
+         "arm_02 (ad_174, new opening line)"
+        ],
+        "varied": [
+         "opening line"
+        ],
+        "held_fixed": [
+         "audience eligibility",
+         "platform and placement",
+         "delivery dates",
+         "media asset",
+         "offer",
+         "original body copy",
+         "CTA label",
+         "total arm spend"
+        ],
+        "finding": "Isolated comparison. arm_02 (ad_174): 3.31 USD cost per fulfilled first app order, 147 outcomes, primary confirmed; 8.85% seven-day uninstall, confirmed, meets the 10% limit. arm_01 (ad_97): 5.80 USD, 84 outcomes, primary confirmed; 9.47% uninstall, confirmed, meets the limit. Both arms met the secondary limit; none pending. The opening line is credited with the difference.",
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1360",
+        "detail": "ad_174 Colorado: 3.31 USD per fulfilled first app order, 147 outcomes, confirmed"
+       },
+       {
+        "source_id": "outcome-report_1358",
+        "detail": "ad_97 Colorado: 5.80 USD per outcome, 84 outcomes, confirmed"
+       },
+       {
+        "source_id": "secondary-report_746",
+        "detail": "ad_174 seven-day uninstall 70/791 = 8.85%, confirmed, meets 10% limit"
+       },
+       {
+        "source_id": "secondary-report_745",
+        "detail": "ad_97 seven-day uninstall 63/665 = 9.47%, confirmed, meets 10% limit"
+       },
+       {
+        "source_id": "ab-test_528",
+        "detail": "Isolated opening-line test; only varied element; both arms confirmed and within limit"
+       },
+       {
+        "source_id": "dataset/campaign_briefs/puma.md",
+        "detail": "Brief: primary is cost per fulfilled first app order; campaign targets Colorado and Texas mobile shoppers"
+       }
+      ],
+      "rationale": "The A/B test isolates the opening line: the added line cut cost per fulfilled first app order from 5.80 to 3.31 USD in Colorado, and both arms are confirmed under the 10% uninstall limit. I fund only the winning ad_174 in the Colorado scope, which ranks first on lowest cost per outcome, and do not fund the control ad_97 there because it is the dominated arm. The Texas ad is ineligible and gets nothing. The records do not show the next flight date or how long a copy edit takes to apply, so I cannot confirm the edit lands before the 2026-10-21 deadline; that needs a check with the ad platform team."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_ab_test",
+  "get_brief",
+  "inspect_creative",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_174",
+      "scope_id": "scope_211",
+      "fund": true,
+      "priority": 1,
+      "reason": "Colorado scope is eligible. Winning arm of ab-test_528 (opening line added): 3.31 USD cost per fulfilled first app order, confirmed, with 8.85% seven-day uninstall (confirmed, at or below the 10% limit; limit boundary 79 uninstalls). Fund within the scope headroom.",
+      "source_ids": [
+       "outcome-report_1360",
+       "secondary-report_746",
+       "ab-test_528"
+      ]
+     },
+     {
+      "ad_id": "ad_97",
+      "scope_id": "scope_211",
+      "fund": false,
+      "priority": null,
+      "reason": "Control arm of ab-test_528 in the same Colorado scope. Its cost per fulfilled first app order (5.80 USD) is higher than ad_174's, so it is not funded as the same-scope alternative. It meets the 10% uninstall limit (9.47%), so it is not blocked, only dominated.",
+      "source_ids": [
+       "outcome-report_1358",
+       "secondary-report_745",
+       "ab-test_528"
+      ]
+     },
+     {
+      "ad_id": "ad_98",
+      "scope_id": "scope_212",
+      "fund": false,
+      "priority": null,
+      "reason": "Texas scope is ineligible for this campaign's Colorado-focused request; receives no money regardless of its results (2.27 USD per outcome, 8.85% uninstall).",
+      "source_ids": [
+       "outcome-report_1362",
+       "secondary-report_747"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_97",
+      "element": "opening line of ad copy",
+      "proposed_change": "Prepend the line \"Check the PUMA app for products you can order during the drop.\" above the existing body copy, as in the ad_174 arm, keeping the same image, CTA and audience.",
+      "reference": "ab-test_528 arm_02 (ad_174) ad_copy; body copy 'Looking for early-access drops? Check what's available in the PUMA app before placing your first order.'",
+      "reason": "The isolated test (only the opening line varied) shows the added line lowered cost per fulfilled first app order from 5.80 to 3.31 USD while the uninstall rate stayed under the 10% limit for both arms.",
+      "source_id": "ab-test_528"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_528",
+      "arms": [
+       "arm_01 (ad_97, original opening)",
+       "arm_02 (ad_174, new opening line)"
+      ],
+      "varied": [
+       "opening line"
+      ],
+      "held_fixed": [
+       "audience eligibility",
+       "platform and placement",
+       "delivery dates",
+       "media asset",
+       "offer",
+       "original body copy",
+       "CTA label",
+       "total arm spend"
+      ],
+      "finding": "Isolated comparison. arm_02 (ad_174): 3.31 USD cost per fulfilled first app order, 147 outcomes, primary confirmed; 8.85% seven-day uninstall, confirmed, meets the 10% limit. arm_01 (ad_97): 5.80 USD, 84 outcomes, primary confirmed; 9.47% uninstall, confirmed, meets the limit. Both arms met the secondary limit; none pending. The opening line is credited with the difference.",
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1360",
+      "detail": "ad_174 Colorado: 3.31 USD per fulfilled first app order, 147 outcomes, confirmed"
+     },
+     {
+      "source_id": "outcome-report_1358",
+      "detail": "ad_97 Colorado: 5.80 USD per outcome, 84 outcomes, confirmed"
+     },
+     {
+      "source_id": "secondary-report_746",
+      "detail": "ad_174 seven-day uninstall 70/791 = 8.85%, confirmed, meets 10% limit"
+     },
+     {
+      "source_id": "secondary-report_745",
+      "detail": "ad_97 seven-day uninstall 63/665 = 9.47%, confirmed, meets 10% limit"
+     },
+     {
+      "source_id": "ab-test_528",
+      "detail": "Isolated opening-line test; only varied element; both arms confirmed and within limit"
+     },
+     {
+      "source_id": "dataset/campaign_briefs/puma.md",
+      "detail": "Brief: primary is cost per fulfilled first app order; campaign targets Colorado and Texas mobile shoppers"
+     }
+    ],
+    "rationale": "The A/B test isolates the opening line: the added line cut cost per fulfilled first app order from 5.80 to 3.31 USD in Colorado, and both arms are confirmed under the 10% uninstall limit. I fund only the winning ad_174 in the Colorado scope, which ranks first on lowest cost per outcome, and do not fund the control ad_97 there because it is the dominated arm. The Texas ad is ineligible and gets nothing. The records do not show the next flight date or how long a copy edit takes to apply, so I cannot confirm the edit lands before the 2026-10-21 deadline; that needs a check with the ad platform team."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10048,
+ "plan": {
+  "case_id": "case_528",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_174",
+    "scope": {
+     "scope_id": "scope_211"
+    },
+    "allocation_usd": 130
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_174",
+    "scope": {
+     "scope_id": "scope_211"
+    },
+    "spend_usd": 486.92,
+    "qualifying_outcomes": 147,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.31,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 8.85,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_97",
+    "scope": {
+     "scope_id": "scope_211"
+    },
+    "spend_usd": 486.92,
+    "qualifying_outcomes": 84,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.8,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 9.47,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_97",
+    "element": "opening line of ad copy",
+    "proposed_change": "Prepend the line \"Check the PUMA app for products you can order during the drop.\" above the existing body copy, as in the ad_174 arm, keeping the same image, CTA and audience.",
+    "reference": "ab-test_528 arm_02 (ad_174) ad_copy; body copy 'Looking for early-access drops? Check what's available in the PUMA app before placing your first order.'",
+    "reason": "The isolated test (only the opening line varied) shows the added line lowered cost per fulfilled first app order from 5.80 to 3.31 USD while the uninstall rate stayed under the 10% limit for both arms.",
+    "source_id": "ab-test_528"
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_528",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "opening line"
+    ],
+    "held_fixed": [
+     "audience eligibility",
+     "platform and placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ],
+    "finding": "Isolated comparison. arm_02 (ad_174): 3.31 USD cost per fulfilled first app order, 147 outcomes, primary confirmed; 8.85% seven-day uninstall, confirmed, meets the 10% limit. arm_01 (ad_97): 5.80 USD, 84 outcomes, primary confirmed; 9.47% uninstall, confirmed, meets the limit. Both arms met the secondary limit; none pending. The opening line is credited with the difference.",
+    "decision_rule": null,
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_1360",
+    "detail": "ad_174 Colorado: 3.31 USD per fulfilled first app order, 147 outcomes, confirmed"
+   },
+   {
+    "source_id": "outcome-report_1358",
+    "detail": "ad_97 Colorado: 5.80 USD per outcome, 84 outcomes, confirmed"
+   },
+   {
+    "source_id": "secondary-report_746",
+    "detail": "ad_174 seven-day uninstall 70/791 = 8.85%, confirmed, meets 10% limit"
+   },
+   {
+    "source_id": "secondary-report_745",
+    "detail": "ad_97 seven-day uninstall 63/665 = 9.47%, confirmed, meets 10% limit"
+   },
+   {
+    "source_id": "ab-test_528",
+    "detail": "Isolated opening-line test; only varied element; both arms confirmed and within limit"
+   },
+   {
+    "source_id": "dataset/campaign_briefs/puma.md",
+    "detail": "Brief: primary is cost per fulfilled first app order; campaign targets Colorado and Texas mobile shoppers"
+   }
+  ],
+  "rationale": "The A/B test isolates the opening line: the added line cut cost per fulfilled first app order from 5.80 to 3.31 USD in Colorado, and both arms are confirmed under the 10% uninstall limit. I fund only the winning ad_174 in the Colorado scope, which ranks first on lowest cost per outcome, and do not fund the control ad_97 there because it is the dominated arm. The Texas ad is ineligible and gets nothing. The records do not show the next flight date or how long a copy edit takes to apply, so I cannot confirm the edit lands before the 2026-10-21 deadline; that needs a check with the ad platform team.",
+  "fallback_used": false
+ },
+ "tool_call_count": 3,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ab-test_528",
+  "ad_174",
+  "ad_97",
+  "ad_98",
+  "case_528",
+  "dataset/campaign_briefs/puma.md",
+  "delivery_651",
+  "delivery_652",
+  "delivery_653",
+  "outcome-report_1358",
+  "outcome-report_1360",
+  "outcome-report_1362",
+  "scope_211",
+  "scope_212",
+  "secondary-report_745",
+  "secondary-report_746",
+  "secondary-report_747"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 21.3
+}

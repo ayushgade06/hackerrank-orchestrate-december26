@@ -1,0 +1,711 @@
+{
+ "case_id": "case_67",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "explain_blocker",
+    "detail": "Explain why featured Coastal Collection orders placed and the final result disagree",
+    "quote": {
+     "source_id": "question",
+     "text": "why featured Coastal Collection orders placed and the final result disagree"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Decide where the next $155 should go",
+    "quote": {
+     "source_id": "question",
+     "text": "Where should the next $155 go?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_67",
+   "campaign_id": "campaign_26",
+   "question": "The client asks why featured Coastal Collection orders placed and the final result disagree. Where should the next $155 go? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+   "as_of": "2026-06-19",
+   "decision_deadline": "2026-06-22",
+   "budget_usd": 155.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "outcome_value_usd": 42.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_67",
+  "question": "The client asks why featured Coastal Collection orders placed and the final result disagree. Where should the next $155 go? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "request": {
+   "campaign_id": "campaign_26",
+   "as_of": "2026-06-19",
+   "decision_deadline": "2026-06-22",
+   "budget_usd": 155.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "outcome_value_usd": 42.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "explain_blocker",
+     "detail": "Explain why featured Coastal Collection orders placed and the final result disagree"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Decide where the next $155 should go"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_349",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Audio shoppers comparing available Coastal Collection colors",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "55+"
+    },
+    "delivery_ids": [
+     "delivery_843"
+    ],
+    "spend_usd": 958.08,
+    "qualifying_outcomes": 80,
+    "primary": {
+     "value": 2401.92,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1696"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.74,
+     "numerator": 28,
+     "denominator": 488,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_912"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 39,
+      "current_numerator": 28,
+      "steps": "floor(8% x 488) = floor(39.04) = 39"
+     }
+    },
+    "value_per_dollar": 2.51,
+    "caps": {
+     "headroom_usd": 155.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 155.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_124",
+    "scope_id": "scope_349",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Audio shoppers comparing available Coastal Collection colors",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "55+"
+    },
+    "delivery_ids": [
+     "delivery_844"
+    ],
+    "spend_usd": 958.08,
+    "qualifying_outcomes": 112,
+    "primary": {
+     "value": 3745.92,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1695"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.32,
+     "numerator": 12,
+     "denominator": 190,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_913"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 15,
+      "current_numerator": 12,
+      "steps": "floor(8% x 190) = floor(15.20) = 15"
+     }
+    },
+    "value_per_dollar": 3.91,
+    "caps": {
+     "headroom_usd": 155.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 155.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_350",
+    "eligible": false,
+    "scope": {
+     "country": "JP",
+     "region": "Osaka",
+     "audience": "Audio shoppers comparing available Coastal Collection colors",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "55+"
+    },
+    "delivery_ids": [
+     "delivery_845"
+    ],
+    "spend_usd": 958.08,
+    "qualifying_outcomes": 200,
+    "primary": {
+     "value": 7441.92,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1698"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.47,
+     "numerator": 14,
+     "denominator": 256,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_914"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 20,
+      "current_numerator": 14,
+      "steps": "floor(8% x 256) = floor(20.48) = 20"
+     }
+    },
+    "value_per_dollar": 7.77,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8135,
+   "output_tokens": 1732,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_124",
+        "scope_id": "scope_349",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible US/New York scope. Highest net value per dollar in the ledger (3.91) and return rate 6.32% is confirmed at or below the 8% limit (12 of 190, limit boundary 15).",
+        "source_ids": [
+         "outcome-report_1695",
+         "secondary-report_913",
+         "delivery_844"
+        ]
+       },
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_349",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible US/New York scope, confirmed return rate 5.74% within the 8% limit, but lower net value per dollar (2.51) than ad_124, so it ranks second for the remaining budget.",
+        "source_ids": [
+         "outcome-report_1696",
+         "secondary-report_912",
+         "delivery_843"
+        ]
+       },
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_350",
+        "fund": false,
+        "priority": null,
+        "reason": "JP scope is ineligible; it receives no funding despite a strong reported value per dollar (7.77).",
+        "source_ids": [
+         "outcome-report_1698",
+         "secondary-report_914",
+         "delivery_845"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1695",
+        "detail": "ad_124 / scope_349 primary value 3745.92, confirmed, 112 qualifying outcomes"
+       },
+       {
+        "source_id": "outcome-report_1696",
+        "detail": "ad_123 / scope_349 primary value 2401.92, confirmed, 80 qualifying outcomes"
+       },
+       {
+        "source_id": "secondary-report_913",
+        "detail": "ad_124 / scope_349 return rate 6.32% (12/190), confirmed, meets the 8% limit"
+       },
+       {
+        "source_id": "secondary-report_912",
+        "detail": "ad_123 / scope_349 return rate 5.74% (28/488), confirmed, meets the 8% limit"
+       },
+       {
+        "source_id": "outcome-report_1698",
+        "detail": "ad_123 / scope_350 (JP) is ineligible; not funded"
+       },
+       {
+        "source_id": "secondary-report_914",
+        "detail": "ad_123 / scope_350 return rate confirmed but scope is ineligible"
+       }
+      ],
+      "rationale": "The $155 goes to scope_349 (US, New York, Instagram feed), where both ads have confirmed primary results and return rates within the 8% limit. ad_124 is first because it has the higher net value per dollar (3.91 vs 2.51), and ad_123 is second for any remaining headroom. The JP scope for ad_123 has the best-looking value per dollar but is ineligible, so it receives nothing. The disagreement between placed and final results most likely comes from the ineligible JP scope and from returns, which the ledger's retained, fulfilled-order count already removes; I did not verify that beyond the ledger rows."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10050,
+   "output_tokens": 1141,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_124",
+        "scope_id": "scope_349",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible US/New York scope. Highest net value per dollar in the ledger (3.91) and return rate 6.32% is confirmed at or below the 8% limit (12 of 190, limit boundary 15).",
+        "source_ids": [
+         "outcome-report_1695",
+         "secondary-report_913",
+         "delivery_844"
+        ]
+       },
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_349",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and within the 8% return limit (5.74%, confirmed), but it ranks second on net value per dollar (2.51 vs 3.91) and the shared scope cap is used up by ad_124, so it receives no money this round.",
+        "source_ids": [
+         "outcome-report_1696",
+         "secondary-report_912",
+         "delivery_843"
+        ]
+       },
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_350",
+        "fund": false,
+        "priority": null,
+        "reason": "JP scope is ineligible; it receives no funding despite a strong reported value per dollar (7.77).",
+        "source_ids": [
+         "outcome-report_1698",
+         "secondary-report_914",
+         "delivery_845"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1695",
+        "detail": "ad_124 / scope_349 primary value 3745.92, confirmed, 112 qualifying outcomes"
+       },
+       {
+        "source_id": "outcome-report_1696",
+        "detail": "ad_123 / scope_349 primary value 2401.92, confirmed, 80 qualifying outcomes"
+       },
+       {
+        "source_id": "secondary-report_913",
+        "detail": "ad_124 / scope_349 return rate 6.32% (12/190), confirmed, meets the 8% limit"
+       },
+       {
+        "source_id": "secondary-report_912",
+        "detail": "ad_123 / scope_349 return rate 5.74% (28/488), confirmed, meets the 8% limit"
+       },
+       {
+        "source_id": "outcome-report_1698",
+        "detail": "ad_123 / scope_350 (JP) is ineligible; not funded"
+       },
+       {
+        "source_id": "secondary-report_914",
+        "detail": "ad_123 / scope_350 return rate confirmed but scope is ineligible"
+       }
+      ],
+      "rationale": "The full $155 goes to ad_124 in scope_349 (US, New York, Instagram feed), the eligible pair with the highest net value per dollar (3.91) whose confirmed return rate meets the 8% limit. ad_123 in the same scope also passes the limit but ranks second at 2.51 per dollar and gets nothing because the shared scope cap is used up, so the rest of the budget stays unallocated. ad_123 in the JP scope has the highest reported value per dollar but is ineligible and receives nothing. The placed-versus-final disagreement most likely comes from the ineligible JP scope and from returns, which the ledger's retained, fulfilled-order count already removes; I did not verify that beyond the ledger rows."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_124",
+      "scope_id": "scope_349",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible US/New York scope. Highest net value per dollar in the ledger (3.91) and return rate 6.32% is confirmed at or below the 8% limit (12 of 190, limit boundary 15).",
+      "source_ids": [
+       "outcome-report_1695",
+       "secondary-report_913",
+       "delivery_844"
+      ]
+     },
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_349",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible US/New York scope, confirmed return rate 5.74% within the 8% limit, but lower net value per dollar (2.51) than ad_124, so it ranks second for the remaining budget.",
+      "source_ids": [
+       "outcome-report_1696",
+       "secondary-report_912",
+       "delivery_843"
+      ]
+     },
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_350",
+      "fund": false,
+      "priority": null,
+      "reason": "JP scope is ineligible; it receives no funding despite a strong reported value per dollar (7.77).",
+      "source_ids": [
+       "outcome-report_1698",
+       "secondary-report_914",
+       "delivery_845"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1695",
+      "detail": "ad_124 / scope_349 primary value 3745.92, confirmed, 112 qualifying outcomes"
+     },
+     {
+      "source_id": "outcome-report_1696",
+      "detail": "ad_123 / scope_349 primary value 2401.92, confirmed, 80 qualifying outcomes"
+     },
+     {
+      "source_id": "secondary-report_913",
+      "detail": "ad_124 / scope_349 return rate 6.32% (12/190), confirmed, meets the 8% limit"
+     },
+     {
+      "source_id": "secondary-report_912",
+      "detail": "ad_123 / scope_349 return rate 5.74% (28/488), confirmed, meets the 8% limit"
+     },
+     {
+      "source_id": "outcome-report_1698",
+      "detail": "ad_123 / scope_350 (JP) is ineligible; not funded"
+     },
+     {
+      "source_id": "secondary-report_914",
+      "detail": "ad_123 / scope_350 return rate confirmed but scope is ineligible"
+     }
+    ],
+    "rationale": "The $155 goes to scope_349 (US, New York, Instagram feed), where both ads have confirmed primary results and return rates within the 8% limit. ad_124 is first because it has the higher net value per dollar (3.91 vs 2.51), and ad_123 is second for any remaining headroom. The JP scope for ad_123 has the best-looking value per dollar but is ineligible, so it receives nothing. The disagreement between placed and final results most likely comes from the ineligible JP scope and from returns, which the ledger's retained, fulfilled-order count already removes; I did not verify that beyond the ledger rows."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_123@scope_349 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_124@scope_349=$155; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_124",
+      "scope_id": "scope_349",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible US/New York scope. Highest net value per dollar in the ledger (3.91) and return rate 6.32% is confirmed at or below the 8% limit (12 of 190, limit boundary 15).",
+      "source_ids": [
+       "outcome-report_1695",
+       "secondary-report_913",
+       "delivery_844"
+      ]
+     },
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_349",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and within the 8% return limit (5.74%, confirmed), but it ranks second on net value per dollar (2.51 vs 3.91) and the shared scope cap is used up by ad_124, so it receives no money this round.",
+      "source_ids": [
+       "outcome-report_1696",
+       "secondary-report_912",
+       "delivery_843"
+      ]
+     },
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_350",
+      "fund": false,
+      "priority": null,
+      "reason": "JP scope is ineligible; it receives no funding despite a strong reported value per dollar (7.77).",
+      "source_ids": [
+       "outcome-report_1698",
+       "secondary-report_914",
+       "delivery_845"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1695",
+      "detail": "ad_124 / scope_349 primary value 3745.92, confirmed, 112 qualifying outcomes"
+     },
+     {
+      "source_id": "outcome-report_1696",
+      "detail": "ad_123 / scope_349 primary value 2401.92, confirmed, 80 qualifying outcomes"
+     },
+     {
+      "source_id": "secondary-report_913",
+      "detail": "ad_124 / scope_349 return rate 6.32% (12/190), confirmed, meets the 8% limit"
+     },
+     {
+      "source_id": "secondary-report_912",
+      "detail": "ad_123 / scope_349 return rate 5.74% (28/488), confirmed, meets the 8% limit"
+     },
+     {
+      "source_id": "outcome-report_1698",
+      "detail": "ad_123 / scope_350 (JP) is ineligible; not funded"
+     },
+     {
+      "source_id": "secondary-report_914",
+      "detail": "ad_123 / scope_350 return rate confirmed but scope is ineligible"
+     }
+    ],
+    "rationale": "The full $155 goes to ad_124 in scope_349 (US, New York, Instagram feed), the eligible pair with the highest net value per dollar (3.91) whose confirmed return rate meets the 8% limit. ad_123 in the same scope also passes the limit but ranks second at 2.51 per dollar and gets nothing because the shared scope cap is used up, so the rest of the budget stays unallocated. ad_123 in the JP scope has the highest reported value per dollar but is ineligible and receives nothing. The placed-versus-final disagreement most likely comes from the ineligible JP scope and from returns, which the ledger's retained, fulfilled-order count already removes; I did not verify that beyond the ledger rows."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10050,
+ "plan": {
+  "case_id": "case_67",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_124",
+    "scope": {
+     "scope_id": "scope_349"
+    },
+    "allocation_usd": 155
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope": {
+     "scope_id": "scope_349"
+    },
+    "spend_usd": 958.08,
+    "qualifying_outcomes": 80,
+    "primary": {
+     "name": "net_value",
+     "value": 2401.92,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 5.74,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_124",
+    "scope": {
+     "scope_id": "scope_349"
+    },
+    "spend_usd": 958.08,
+    "qualifying_outcomes": 112,
+    "primary": {
+     "name": "net_value",
+     "value": 3745.92,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 6.32,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_1695",
+    "detail": "ad_124 / scope_349 primary value 3745.92, confirmed, 112 qualifying outcomes"
+   },
+   {
+    "source_id": "outcome-report_1696",
+    "detail": "ad_123 / scope_349 primary value 2401.92, confirmed, 80 qualifying outcomes"
+   },
+   {
+    "source_id": "secondary-report_913",
+    "detail": "ad_124 / scope_349 return rate 6.32% (12/190), confirmed, meets the 8% limit"
+   },
+   {
+    "source_id": "secondary-report_912",
+    "detail": "ad_123 / scope_349 return rate 5.74% (28/488), confirmed, meets the 8% limit"
+   },
+   {
+    "source_id": "outcome-report_1698",
+    "detail": "ad_123 / scope_350 (JP) is ineligible; not funded"
+   },
+   {
+    "source_id": "secondary-report_914",
+    "detail": "ad_123 / scope_350 return rate confirmed but scope is ineligible"
+   }
+  ],
+  "rationale": "The full $155 goes to ad_124 in scope_349 (US, New York, Instagram feed), the eligible pair with the highest net value per dollar (3.91) whose confirmed return rate meets the 8% limit. ad_123 in the same scope also passes the limit but ranks second at 2.51 per dollar and gets nothing because the shared scope cap is used up, so the rest of the budget stays unallocated. ad_123 in the JP scope has the highest reported value per dollar but is ineligible and receives nothing. The placed-versus-final disagreement most likely comes from the ineligible JP scope and from returns, which the ledger's retained, fulfilled-order count already removes; I did not verify that beyond the ledger rows.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_123",
+  "ad_124",
+  "case_67",
+  "delivery_843",
+  "delivery_844",
+  "delivery_845",
+  "outcome-report_1695",
+  "outcome-report_1696",
+  "outcome-report_1698",
+  "scope_349",
+  "scope_350",
+  "secondary-report_912",
+  "secondary-report_913",
+  "secondary-report_914"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 18.2
+}

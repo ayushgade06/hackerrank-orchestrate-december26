@@ -1,0 +1,681 @@
+{
+ "case_id": "case_507",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Choose which creative earns the next $155",
+    "quote": {
+     "source_id": "question",
+     "text": "Which creative earns the next $155"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count the first completed trade-in estimate for a supported device and condition.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_507",
+   "campaign_id": "campaign_08",
+   "question": "Which creative earns the next $155 when the client is optimizing for first completed eligible trade-in estimates and caps the invalid estimate rate at 8%? Count the first completed trade-in estimate for a supported device and condition.",
+   "as_of": "2026-11-08",
+   "decision_deadline": "2026-11-12",
+   "budget_usd": 155.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_completed_eligible_trade_in_estimate",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "invalid_estimate_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_507",
+  "question": "Which creative earns the next $155 when the client is optimizing for first completed eligible trade-in estimates and caps the invalid estimate rate at 8%? Count the first completed trade-in estimate for a supported device and condition.",
+  "request": {
+   "campaign_id": "campaign_08",
+   "as_of": "2026-11-08",
+   "decision_deadline": "2026-11-12",
+   "budget_usd": 155.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_completed_eligible_trade_in_estimate",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "invalid_estimate_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Choose which creative earns the next $155"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_37",
+    "scope_id": "scope_586",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "Phone owners comparing the upgrade price after trade-in",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1206"
+    ],
+    "spend_usd": 1142.24,
+    "qualifying_outcomes": 209,
+    "primary": {
+     "value": 5.47,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2523"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.0,
+     "numerator": 88,
+     "denominator": 1100,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1275"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 88,
+      "current_numerator": 88,
+      "steps": "floor(8% x 1100) = floor(88.00) = 88"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 155.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 155.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_38",
+    "scope_id": "scope_586",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "Phone owners comparing the upgrade price after trade-in",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1207"
+    ],
+    "spend_usd": 1142.24,
+    "qualifying_outcomes": 154,
+    "primary": {
+     "value": 7.42,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2525"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.0,
+     "numerator": 57,
+     "denominator": 950,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1276"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 76,
+      "current_numerator": 57,
+      "steps": "floor(8% x 950) = floor(76.00) = 76"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 155.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 155.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_37",
+    "scope_id": "scope_587",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Phone owners comparing the upgrade price after trade-in",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1208"
+    ],
+    "spend_usd": 1427.91,
+    "qualifying_outcomes": 275,
+    "primary": {
+     "value": 5.19,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2527"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.0,
+     "numerator": 63,
+     "denominator": 900,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1277"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 72,
+      "current_numerator": 63,
+      "steps": "floor(8% x 900) = floor(72.00) = 72"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8059,
+   "output_tokens": 2062,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_37",
+        "scope_id": "scope_586",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible US/California Facebook feed scope. Lowest cost per first completed trade-in estimate ($5.47 vs $7.42 for ad_38) and confirmed invalid-estimate rate of 8.0% (88/1100) meets the <=8% limit. The margin is zero: any additional invalid estimate would breach the limit.",
+        "source_ids": [
+         "outcome-report_2523",
+         "secondary-report_1275"
+        ]
+       },
+       {
+        "ad_id": "ad_38",
+        "scope_id": "scope_586",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible and meets the 8% invalid-rate limit (6.0%, 57/950), but its cost per outcome ($7.42) is higher than ad_37. It is second in line and only receives money if ad_37's headroom is exhausted, which the $155 does not reach at ad_37's scope.",
+        "source_ids": [
+         "outcome-report_2525",
+         "secondary-report_1276"
+        ]
+       },
+       {
+        "ad_id": "ad_37",
+        "scope_id": "scope_587",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (New York, Android). It receives no money regardless of its results (cost per outcome about $5.19, invalid rate 7%).",
+        "source_ids": [
+         "outcome-report_2527",
+         "secondary-report_1277"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2523",
+        "detail": "ad_37 in scope_586: primary cost per first completed eligible trade-in estimate 5.47 (209 outcomes, $1142.24 spend), confirmed."
+       },
+       {
+        "source_id": "secondary-report_1275",
+        "detail": "ad_37 in scope_586: invalid estimate rate 8.0% (88/1100), confirmed, meets <=8% limit at the boundary; no further invalid estimates allowed."
+       },
+       {
+        "source_id": "outcome-report_2525",
+        "detail": "ad_38 in scope_586: primary cost per outcome 7.42 (154 outcomes), confirmed."
+       },
+       {
+        "source_id": "secondary-report_1276",
+        "detail": "ad_38 in scope_586: invalid estimate rate 6.0% (57/950), confirmed, meets limit."
+       },
+       {
+        "source_id": "outcome-report_2527",
+        "detail": "ad_37 in scope_587 (New York, Android): ineligible scope, not funded."
+       },
+       {
+        "source_id": "secondary-report_1277",
+        "detail": "ad_37 in scope_587: ineligible; secondary 7.0% shown for reference only."
+       }
+      ],
+      "rationale": "The objective is lowest cost per first completed eligible trade-in estimate, subject to an invalid-estimate rate at or below 8%. Within eligible scope_586, ad_37 has the lowest cost per outcome ($5.47 vs $7.42) and its confirmed invalid rate of 8.0% meets the limit exactly, so it takes the $155 as priority 1. Ad_38 also meets the limit and is ranked second, but the budget should be exhausted at ad_37's scope. ad_37 in New York is ineligible and receives nothing. Because ad_37 sits exactly at the 8% limit, it should be monitored closely; if its invalid rate rises, the remaining money should move to ad_38 rather than be forced into ad_37."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10325,
+   "output_tokens": 1121,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_37",
+        "scope_id": "scope_586",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible US/California Facebook feed scope. Lowest cost per first completed trade-in estimate ($5.47 vs $7.42 for ad_38) and confirmed invalid-estimate rate of 8.0% (88/1100) meets the <=8% limit with zero margin.",
+        "source_ids": [
+         "outcome-report_2523",
+         "secondary-report_1275"
+        ]
+       },
+       {
+        "ad_id": "ad_38",
+        "scope_id": "scope_586",
+        "fund": false,
+        "priority": 2,
+        "reason": "Eligible and meets the 8% limit (6.0%), but its cost per outcome ($7.42) is higher than ad_37; the $155 is used up by ad_37, so it receives $0.",
+        "source_ids": [
+         "outcome-report_2525",
+         "secondary-report_1276"
+        ]
+       },
+       {
+        "ad_id": "ad_37",
+        "scope_id": "scope_587",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (New York, Android). It receives no money regardless of its results.",
+        "source_ids": [
+         "outcome-report_2527",
+         "secondary-report_1277"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2523",
+        "detail": "ad_37 in scope_586: primary cost per first completed eligible trade-in estimate 5.47 (209 outcomes, $1142.24 spend), confirmed."
+       },
+       {
+        "source_id": "secondary-report_1275",
+        "detail": "ad_37 in scope_586: invalid estimate rate 8.0% (88/1100), confirmed, meets <=8% limit at the boundary."
+       },
+       {
+        "source_id": "outcome-report_2525",
+        "detail": "ad_38 in scope_586: primary cost per outcome 7.42 (154 outcomes), confirmed."
+       },
+       {
+        "source_id": "secondary-report_1276",
+        "detail": "ad_38 in scope_586: invalid estimate rate 6.0% (57/950), confirmed, meets limit."
+       },
+       {
+        "source_id": "outcome-report_2527",
+        "detail": "ad_37 in scope_587 (New York, Android): ineligible scope, not funded."
+       },
+       {
+        "source_id": "secondary-report_1277",
+        "detail": "ad_37 in scope_587: ineligible; secondary 7.0% shown for reference only."
+       }
+      ],
+      "rationale": "The $155 goes entirely to ad_37 in scope_586, which has the lowest confirmed cost per first completed eligible trade-in estimate ($5.47) and an invalid-estimate rate of 8.0%, exactly at the limit. Ad_38 in the same scope also meets the limit but costs more per outcome ($7.42), so it receives nothing. Ad_37 in New York is ineligible and is not funded. Because ad_37 has no margin under the 8% cap, it should be monitored, and any further rise in its invalid rate would mean reconsidering the allocation."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_37",
+      "scope_id": "scope_586",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible US/California Facebook feed scope. Lowest cost per first completed trade-in estimate ($5.47 vs $7.42 for ad_38) and confirmed invalid-estimate rate of 8.0% (88/1100) meets the <=8% limit. The margin is zero: any additional invalid estimate would breach the limit.",
+      "source_ids": [
+       "outcome-report_2523",
+       "secondary-report_1275"
+      ]
+     },
+     {
+      "ad_id": "ad_38",
+      "scope_id": "scope_586",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible and meets the 8% invalid-rate limit (6.0%, 57/950), but its cost per outcome ($7.42) is higher than ad_37. It is second in line and only receives money if ad_37's headroom is exhausted, which the $155 does not reach at ad_37's scope.",
+      "source_ids": [
+       "outcome-report_2525",
+       "secondary-report_1276"
+      ]
+     },
+     {
+      "ad_id": "ad_37",
+      "scope_id": "scope_587",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (New York, Android). It receives no money regardless of its results (cost per outcome about $5.19, invalid rate 7%).",
+      "source_ids": [
+       "outcome-report_2527",
+       "secondary-report_1277"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2523",
+      "detail": "ad_37 in scope_586: primary cost per first completed eligible trade-in estimate 5.47 (209 outcomes, $1142.24 spend), confirmed."
+     },
+     {
+      "source_id": "secondary-report_1275",
+      "detail": "ad_37 in scope_586: invalid estimate rate 8.0% (88/1100), confirmed, meets <=8% limit at the boundary; no further invalid estimates allowed."
+     },
+     {
+      "source_id": "outcome-report_2525",
+      "detail": "ad_38 in scope_586: primary cost per outcome 7.42 (154 outcomes), confirmed."
+     },
+     {
+      "source_id": "secondary-report_1276",
+      "detail": "ad_38 in scope_586: invalid estimate rate 6.0% (57/950), confirmed, meets limit."
+     },
+     {
+      "source_id": "outcome-report_2527",
+      "detail": "ad_37 in scope_587 (New York, Android): ineligible scope, not funded."
+     },
+     {
+      "source_id": "secondary-report_1277",
+      "detail": "ad_37 in scope_587: ineligible; secondary 7.0% shown for reference only."
+     }
+    ],
+    "rationale": "The objective is lowest cost per first completed eligible trade-in estimate, subject to an invalid-estimate rate at or below 8%. Within eligible scope_586, ad_37 has the lowest cost per outcome ($5.47 vs $7.42) and its confirmed invalid rate of 8.0% meets the limit exactly, so it takes the $155 as priority 1. Ad_38 also meets the limit and is ranked second, but the budget should be exhausted at ad_37's scope. ad_37 in New York is ineligible and receives nothing. Because ad_37 sits exactly at the 8% limit, it should be monitored closely; if its invalid rate rises, the remaining money should move to ad_38 rather than be forced into ad_37."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_38@scope_586 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_37@scope_586=$155; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts.",
+    "rationale has 5 sentences; write 2-4 plain sentences"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_37",
+      "scope_id": "scope_586",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible US/California Facebook feed scope. Lowest cost per first completed trade-in estimate ($5.47 vs $7.42 for ad_38) and confirmed invalid-estimate rate of 8.0% (88/1100) meets the <=8% limit with zero margin.",
+      "source_ids": [
+       "outcome-report_2523",
+       "secondary-report_1275"
+      ]
+     },
+     {
+      "ad_id": "ad_38",
+      "scope_id": "scope_586",
+      "fund": false,
+      "priority": 2,
+      "reason": "Eligible and meets the 8% limit (6.0%), but its cost per outcome ($7.42) is higher than ad_37; the $155 is used up by ad_37, so it receives $0.",
+      "source_ids": [
+       "outcome-report_2525",
+       "secondary-report_1276"
+      ]
+     },
+     {
+      "ad_id": "ad_37",
+      "scope_id": "scope_587",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (New York, Android). It receives no money regardless of its results.",
+      "source_ids": [
+       "outcome-report_2527",
+       "secondary-report_1277"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2523",
+      "detail": "ad_37 in scope_586: primary cost per first completed eligible trade-in estimate 5.47 (209 outcomes, $1142.24 spend), confirmed."
+     },
+     {
+      "source_id": "secondary-report_1275",
+      "detail": "ad_37 in scope_586: invalid estimate rate 8.0% (88/1100), confirmed, meets <=8% limit at the boundary."
+     },
+     {
+      "source_id": "outcome-report_2525",
+      "detail": "ad_38 in scope_586: primary cost per outcome 7.42 (154 outcomes), confirmed."
+     },
+     {
+      "source_id": "secondary-report_1276",
+      "detail": "ad_38 in scope_586: invalid estimate rate 6.0% (57/950), confirmed, meets limit."
+     },
+     {
+      "source_id": "outcome-report_2527",
+      "detail": "ad_37 in scope_587 (New York, Android): ineligible scope, not funded."
+     },
+     {
+      "source_id": "secondary-report_1277",
+      "detail": "ad_37 in scope_587: ineligible; secondary 7.0% shown for reference only."
+     }
+    ],
+    "rationale": "The $155 goes entirely to ad_37 in scope_586, which has the lowest confirmed cost per first completed eligible trade-in estimate ($5.47) and an invalid-estimate rate of 8.0%, exactly at the limit. Ad_38 in the same scope also meets the limit but costs more per outcome ($7.42), so it receives nothing. Ad_37 in New York is ineligible and is not funded. Because ad_37 has no margin under the 8% cap, it should be monitored, and any further rise in its invalid rate would mean reconsidering the allocation."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10325,
+ "plan": {
+  "case_id": "case_507",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_37",
+    "scope": {
+     "scope_id": "scope_586"
+    },
+    "allocation_usd": 155
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_37",
+    "scope": {
+     "scope_id": "scope_586"
+    },
+    "spend_usd": 1142.24,
+    "qualifying_outcomes": 209,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.47,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_estimate_rate",
+     "value": 8.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_38",
+    "scope": {
+     "scope_id": "scope_586"
+    },
+    "spend_usd": 1142.24,
+    "qualifying_outcomes": 154,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.42,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_estimate_rate",
+     "value": 6.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2523",
+    "detail": "ad_37 in scope_586: primary cost per first completed eligible trade-in estimate 5.47 (209 outcomes, $1142.24 spend), confirmed."
+   },
+   {
+    "source_id": "secondary-report_1275",
+    "detail": "ad_37 in scope_586: invalid estimate rate 8.0% (88/1100), confirmed, meets <=8% limit at the boundary."
+   },
+   {
+    "source_id": "outcome-report_2525",
+    "detail": "ad_38 in scope_586: primary cost per outcome 7.42 (154 outcomes), confirmed."
+   },
+   {
+    "source_id": "secondary-report_1276",
+    "detail": "ad_38 in scope_586: invalid estimate rate 6.0% (57/950), confirmed, meets limit."
+   },
+   {
+    "source_id": "outcome-report_2527",
+    "detail": "ad_37 in scope_587 (New York, Android): ineligible scope, not funded."
+   },
+   {
+    "source_id": "secondary-report_1277",
+    "detail": "ad_37 in scope_587: ineligible; secondary 7.0% shown for reference only."
+   }
+  ],
+  "rationale": "The $155 goes entirely to ad_37 in scope_586, which has the lowest confirmed cost per first completed eligible trade-in estimate ($5.47) and an invalid-estimate rate of 8.0%, exactly at the limit. Ad_38 in the same scope also meets the limit but costs more per outcome ($7.42), so it receives nothing. Ad_37 in New York is ineligible and is not funded. Because ad_37 has no margin under the 8% cap, it should be monitored, and any further rise in its invalid rate would mean reconsidering the allocation.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_37",
+  "ad_38",
+  "case_507",
+  "delivery_1206",
+  "delivery_1207",
+  "delivery_1208",
+  "outcome-report_2523",
+  "outcome-report_2525",
+  "outcome-report_2527",
+  "scope_586",
+  "scope_587",
+  "secondary-report_1275",
+  "secondary-report_1276",
+  "secondary-report_1277"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 14.6
+}

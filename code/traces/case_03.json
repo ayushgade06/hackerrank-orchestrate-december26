@@ -1,0 +1,2112 @@
+{
+ "case_id": "case_03",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "max_tolerable_count",
+    "detail": "Largest number of late orders the reviewed Chicago creative cohort could tolerate under the limit",
+    "quote": {
+     "source_id": "question",
+     "text": "Work out the largest number of late orders that its reviewed cohort could tolerate under the limit."
+    }
+   },
+   {
+    "kind": "booking_order",
+    "detail": "Book the Target Chicago holiday pickup slot",
+    "quote": {
+     "source_id": "question",
+     "text": "then book the slot"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Account for the Twin Cities balance",
+    "quote": {
+     "source_id": "question",
+     "text": "account for the Twin Cities balance"
+    }
+   }
+  ],
+  "named_markets": [
+   "Chicago",
+   "Twin Cities"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_03",
+   "campaign_id": "campaign_02",
+   "question": "Target has a Chicago holiday pickup slot open. The Chicago creative with the most eligible fulfilled units also logged late orders. Work out the largest number of late orders that its reviewed cohort could tolerate under the limit. Then book the slot and account for the Twin Cities balance. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+   "as_of": "2026-12-11",
+   "decision_deadline": "2026-12-13",
+   "budget_usd": 185.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "net_fulfilled_featured_apple_unit",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_fulfillment_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 6.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_03",
+  "question": "Target has a Chicago holiday pickup slot open. The Chicago creative with the most eligible fulfilled units also logged late orders. Work out the largest number of late orders that its reviewed cohort could tolerate under the limit. Then book the slot and account for the Twin Cities balance. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+  "request": {
+   "campaign_id": "campaign_02",
+   "as_of": "2026-12-11",
+   "decision_deadline": "2026-12-13",
+   "budget_usd": 185.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "net_fulfilled_featured_apple_unit",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_fulfillment_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 6.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "max_tolerable_count",
+     "detail": "Largest number of late orders the reviewed Chicago creative cohort could tolerate under the limit"
+    },
+    {
+     "kind": "booking_order",
+     "detail": "Book the Target Chicago holiday pickup slot"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Account for the Twin Cities balance"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Chicago",
+    "Twin Cities"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "contribution_per_outcome": null,
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_06",
+    "scope_id": "scope_111",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "eligible holiday gift shoppers",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_44"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "value": 15.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_88"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.25,
+     "numerator": 1,
+     "denominator": 16,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_49"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 0,
+      "current_numerator": 1,
+      "steps": "floor(6% x 16) = floor(0.96) = 0"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_07",
+    "scope_id": "scope_111",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "eligible holiday gift shoppers",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_43"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "value": 19.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_86"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.0,
+     "numerator": 1,
+     "denominator": 20,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_48"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(6% x 20) = floor(1.20) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_08",
+    "scope_id": "scope_111",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "eligible holiday gift shoppers",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_42"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "value": 22.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_84"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.35,
+     "numerator": 1,
+     "denominator": 23,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_47"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(6% x 23) = floor(1.38) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_111",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "eligible holiday gift shoppers",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_41"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 26,
+    "primary": {
+     "value": 26.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_82"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.7,
+     "numerator": 1,
+     "denominator": 27,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_46"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(6% x 27) = floor(1.62) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_11",
+    "scope_id": "scope_111",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "eligible holiday gift shoppers",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_40"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 27,
+    "primary": {
+     "value": 27.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_80"
+     ]
+    },
+    "secondary": {
+     "value_pct": 18.18,
+     "numerator": 6,
+     "denominator": 33,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_45"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 6,
+      "steps": "floor(6% x 33) = floor(1.98) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_06",
+    "scope_id": "scope_115",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Twin Cities",
+     "audience": "eligible holiday gift shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_26"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "value": 14.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_52"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.67,
+     "numerator": 1,
+     "denominator": 15,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_29"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 0,
+      "current_numerator": 1,
+      "steps": "floor(6% x 15) = floor(0.90) = 0"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_07",
+    "scope_id": "scope_115",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Twin Cities",
+     "audience": "eligible holiday gift shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_29"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 6,
+    "primary": {
+     "value": 6.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_58"
+     ]
+    },
+    "secondary": {
+     "value_pct": 14.29,
+     "numerator": 1,
+     "denominator": 7,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_33"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 0,
+      "current_numerator": 1,
+      "steps": "floor(6% x 7) = floor(0.42) = 0"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_08",
+    "scope_id": "scope_115",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Twin Cities",
+     "audience": "eligible holiday gift shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_25"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "value": 17.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_50"
+     ]
+    },
+    "secondary": {
+     "value_pct": 19.05,
+     "numerator": 4,
+     "denominator": 21,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_28"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 4,
+      "steps": "floor(6% x 21) = floor(1.26) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_115",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Twin Cities",
+     "audience": "eligible holiday gift shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_28"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "value": 8.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_56"
+     ]
+    },
+    "secondary": {
+     "value_pct": 11.11,
+     "numerator": 1,
+     "denominator": 9,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_32"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 0,
+      "current_numerator": 1,
+      "steps": "floor(6% x 9) = floor(0.54) = 0"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_11",
+    "scope_id": "scope_115",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Twin Cities",
+     "audience": "eligible holiday gift shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_27"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "value": 11.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_54"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 12,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-12-12",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_30"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero",
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_06",
+    "scope_id": "scope_50",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Twin Cities",
+     "audience": "eligible holiday gift shoppers",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_33"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "value": 20.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_66"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.76,
+     "numerator": 1,
+     "denominator": 21,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_37"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(6% x 21) = floor(1.26) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_07",
+    "scope_id": "scope_50",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Twin Cities",
+     "audience": "eligible holiday gift shoppers",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_34"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "value": 17.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_68"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.56,
+     "numerator": 1,
+     "denominator": 18,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_38"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(6% x 18) = floor(1.08) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_08",
+    "scope_id": "scope_50",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Twin Cities",
+     "audience": "eligible holiday gift shoppers",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_31"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 26,
+    "primary": {
+     "value": 26.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_62"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.7,
+     "numerator": 1,
+     "denominator": 27,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_35"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(6% x 27) = floor(1.62) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_50",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Twin Cities",
+     "audience": "eligible holiday gift shoppers",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_32"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "value": 22.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_64"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.35,
+     "numerator": 1,
+     "denominator": 23,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_36"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(6% x 23) = floor(1.38) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_11",
+    "scope_id": "scope_50",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Twin Cities",
+     "audience": "eligible holiday gift shoppers",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_30"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 29,
+    "primary": {
+     "value": 29.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_60"
+     ]
+    },
+    "secondary": {
+     "value_pct": 19.44,
+     "numerator": 7,
+     "denominator": 36,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_34"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 7,
+      "steps": "floor(6% x 36) = floor(2.16) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_06",
+    "scope_id": "scope_76",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "eligible holiday gift shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_36"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "value": 15.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_72"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.17,
+     "numerator": 1,
+     "denominator": 24,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_40"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(6% x 24) = floor(1.44) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 73.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 73.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_07",
+    "scope_id": "scope_76",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "eligible holiday gift shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_39"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 5,
+    "primary": {
+     "value": 5.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_78"
+     ]
+    },
+    "secondary": {
+     "value_pct": 16.67,
+     "numerator": 1,
+     "denominator": 6,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_44"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 0,
+      "current_numerator": 1,
+      "steps": "floor(6% x 6) = floor(0.36) = 0"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 73.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 73.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_08",
+    "scope_id": "scope_76",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "eligible holiday gift shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_35"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "value": 19.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_70"
+     ]
+    },
+    "secondary": {
+     "value_pct": 17.39,
+     "numerator": 4,
+     "denominator": 23,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_39"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 4,
+      "steps": "floor(6% x 23) = floor(1.38) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 73.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 73.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_76",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "eligible holiday gift shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_38"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 9,
+    "primary": {
+     "value": 9.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_76"
+     ]
+    },
+    "secondary": {
+     "value_pct": 10.0,
+     "numerator": 1,
+     "denominator": 10,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_43"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 0,
+      "current_numerator": 1,
+      "steps": "floor(6% x 10) = floor(0.60) = 0"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 73.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 73.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_11",
+    "scope_id": "scope_76",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "eligible holiday gift shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_37"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "value": 13.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_74"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 14,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-12-12",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_41"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 73.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 73.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 16049,
+   "output_tokens": 821,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_brief",
+     "input": {}
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 17260,
+   "output_tokens": 3445,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_06",
+        "scope_id": "scope_76",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only eligible pair meeting the secondary limit: late rate 1/24 (4.17%) is confirmed and within 6%; 15 confirmed outcomes; scope_76 headroom is 73 USD, the scope cap.",
+        "source_ids": [
+         "outcome-report_72",
+         "secondary-report_40"
+        ]
+       },
+       {
+        "ad_id": "ad_07",
+        "scope_id": "scope_76",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary confirmed but fails the limit: 1/6 late (16.67%); boundary allows 0 late orders.",
+        "source_ids": [
+         "secondary-report_44"
+        ]
+       },
+       {
+        "ad_id": "ad_08",
+        "scope_id": "scope_76",
+        "fund": false,
+        "priority": null,
+        "reason": "Reviewed Chicago cohort with the most eligible fulfilled units (19 confirmed outcomes). Secondary fails: 4/23 late (17.39%) against a 6% limit; the cohort could tolerate at most 1 late order under the limit (floor(6% x 23) = 1).",
+        "source_ids": [
+         "secondary-report_39",
+         "outcome-report_70"
+        ]
+       },
+       {
+        "ad_id": "ad_09",
+        "scope_id": "scope_76",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary confirmed but fails the limit: 1/10 late (10.0%); boundary allows 0 late orders.",
+        "source_ids": [
+         "secondary-report_43"
+        ]
+       },
+       {
+        "ad_id": "ad_11",
+        "scope_id": "scope_76",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary pending (settles 2026-12-12, before the 2026-12-13 deadline) so it cannot be funded as of 2026-12-11; revisit once it settles.",
+        "source_ids": [
+         "secondary-report_41"
+        ]
+       },
+       {
+        "ad_id": "ad_06",
+        "scope_id": "scope_115",
+        "fund": false,
+        "priority": null,
+        "reason": "Twin Cities scope cap is 0 (closed); secondary also fails at 1/15 late (6.67%).",
+        "source_ids": [
+         "secondary-report_29"
+        ]
+       },
+       {
+        "ad_id": "ad_07",
+        "scope_id": "scope_115",
+        "fund": false,
+        "priority": null,
+        "reason": "Twin Cities scope cap is 0 (closed); secondary fails at 1/7 late.",
+        "source_ids": [
+         "secondary-report_33"
+        ]
+       },
+       {
+        "ad_id": "ad_08",
+        "scope_id": "scope_115",
+        "fund": false,
+        "priority": null,
+        "reason": "Twin Cities scope cap is 0 (closed); secondary fails at 4/21 late.",
+        "source_ids": [
+         "secondary-report_28"
+        ]
+       },
+       {
+        "ad_id": "ad_09",
+        "scope_id": "scope_115",
+        "fund": false,
+        "priority": null,
+        "reason": "Twin Cities scope cap is 0 (closed); secondary fails at 1/9 late.",
+        "source_ids": [
+         "secondary-report_32"
+        ]
+       },
+       {
+        "ad_id": "ad_11",
+        "scope_id": "scope_115",
+        "fund": false,
+        "priority": null,
+        "reason": "Twin Cities scope cap is 0 (closed); secondary pending.",
+        "source_ids": [
+         "secondary-report_30"
+        ]
+       },
+       {
+        "ad_id": "ad_06",
+        "scope_id": "scope_50",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Instagram Twin Cities pair); no funding regardless of its passing secondary.",
+        "source_ids": [
+         "secondary-report_37"
+        ]
+       },
+       {
+        "ad_id": "ad_07",
+        "scope_id": "scope_50",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible; no funding.",
+        "source_ids": [
+         "secondary-report_38"
+        ]
+       },
+       {
+        "ad_id": "ad_08",
+        "scope_id": "scope_50",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible; no funding.",
+        "source_ids": [
+         "secondary-report_35"
+        ]
+       },
+       {
+        "ad_id": "ad_09",
+        "scope_id": "scope_50",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible; no funding.",
+        "source_ids": [
+         "secondary-report_36"
+        ]
+       },
+       {
+        "ad_id": "ad_11",
+        "scope_id": "scope_50",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible; secondary fails at 7/36 late.",
+        "source_ids": [
+         "secondary-report_34"
+        ]
+       },
+       {
+        "ad_id": "ad_06",
+        "scope_id": "scope_111",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Instagram Chicago pair); secondary fails at 1/16 late.",
+        "source_ids": [
+         "secondary-report_49"
+        ]
+       },
+       {
+        "ad_id": "ad_07",
+        "scope_id": "scope_111",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible; no funding.",
+        "source_ids": [
+         "secondary-report_48"
+        ]
+       },
+       {
+        "ad_id": "ad_08",
+        "scope_id": "scope_111",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible; no funding.",
+        "source_ids": [
+         "secondary-report_47"
+        ]
+       },
+       {
+        "ad_id": "ad_09",
+        "scope_id": "scope_111",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible; no funding.",
+        "source_ids": [
+         "secondary-report_46"
+        ]
+       },
+       {
+        "ad_id": "ad_11",
+        "scope_id": "scope_111",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible; secondary fails at 6/33 late.",
+        "source_ids": [
+         "secondary-report_45"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_39",
+        "detail": "ad_08 Chicago (scope_76): 4/23 late, fails 6% limit; limit boundary allows at most 1 late order."
+       },
+       {
+        "source_id": "outcome-report_72",
+        "detail": "ad_06 Chicago (scope_76): 15 confirmed outcomes."
+       },
+       {
+        "source_id": "secondary-report_40",
+        "detail": "ad_06 Chicago (scope_76): 1/24 late (4.17%), meets 6% limit, confirmed."
+       },
+       {
+        "source_id": "secondary-report_30",
+        "detail": "ad_11 Twin Cities (scope_115) secondary pending, settles 2026-12-12; scope cap 0."
+       },
+       {
+        "source_id": "secondary-report_41",
+        "detail": "ad_11 Chicago (scope_76) secondary pending, settles 2026-12-12."
+       }
+      ],
+      "rationale": "Book the Chicago holiday pickup slot for ad_06 on scope_76 only: it is the sole eligible pair with a confirmed secondary within the 6% late limit (1/24), and it is funded up to its 73 USD scope headroom. The Chicago creative with the most eligible fulfilled units, ad_08 (19 outcomes), fails the limit at 4/23 late; its reviewed cohort of 23 could tolerate at most 1 late order under 6%. Twin Cities has no spendable balance: scope_115 has a zero cap and its only passing ad is ineligible at scope_50, so that balance stays unallocated. ad_11 on Chicago scope_76 is pending and settles 2026-12-12, before the 2026-12-13 deadline, so it can be reconsidered then; the remaining money is not spent."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_brief",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_06",
+      "scope_id": "scope_76",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only eligible pair meeting the secondary limit: late rate 1/24 (4.17%) is confirmed and within 6%; 15 confirmed outcomes; scope_76 headroom is 73 USD, the scope cap.",
+      "source_ids": [
+       "outcome-report_72",
+       "secondary-report_40"
+      ]
+     },
+     {
+      "ad_id": "ad_07",
+      "scope_id": "scope_76",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary confirmed but fails the limit: 1/6 late (16.67%); boundary allows 0 late orders.",
+      "source_ids": [
+       "secondary-report_44"
+      ]
+     },
+     {
+      "ad_id": "ad_08",
+      "scope_id": "scope_76",
+      "fund": false,
+      "priority": null,
+      "reason": "Reviewed Chicago cohort with the most eligible fulfilled units (19 confirmed outcomes). Secondary fails: 4/23 late (17.39%) against a 6% limit; the cohort could tolerate at most 1 late order under the limit (floor(6% x 23) = 1).",
+      "source_ids": [
+       "secondary-report_39",
+       "outcome-report_70"
+      ]
+     },
+     {
+      "ad_id": "ad_09",
+      "scope_id": "scope_76",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary confirmed but fails the limit: 1/10 late (10.0%); boundary allows 0 late orders.",
+      "source_ids": [
+       "secondary-report_43"
+      ]
+     },
+     {
+      "ad_id": "ad_11",
+      "scope_id": "scope_76",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary pending (settles 2026-12-12, before the 2026-12-13 deadline) so it cannot be funded as of 2026-12-11; revisit once it settles.",
+      "source_ids": [
+       "secondary-report_41"
+      ]
+     },
+     {
+      "ad_id": "ad_06",
+      "scope_id": "scope_115",
+      "fund": false,
+      "priority": null,
+      "reason": "Twin Cities scope cap is 0 (closed); secondary also fails at 1/15 late (6.67%).",
+      "source_ids": [
+       "secondary-report_29"
+      ]
+     },
+     {
+      "ad_id": "ad_07",
+      "scope_id": "scope_115",
+      "fund": false,
+      "priority": null,
+      "reason": "Twin Cities scope cap is 0 (closed); secondary fails at 1/7 late.",
+      "source_ids": [
+       "secondary-report_33"
+      ]
+     },
+     {
+      "ad_id": "ad_08",
+      "scope_id": "scope_115",
+      "fund": false,
+      "priority": null,
+      "reason": "Twin Cities scope cap is 0 (closed); secondary fails at 4/21 late.",
+      "source_ids": [
+       "secondary-report_28"
+      ]
+     },
+     {
+      "ad_id": "ad_09",
+      "scope_id": "scope_115",
+      "fund": false,
+      "priority": null,
+      "reason": "Twin Cities scope cap is 0 (closed); secondary fails at 1/9 late.",
+      "source_ids": [
+       "secondary-report_32"
+      ]
+     },
+     {
+      "ad_id": "ad_11",
+      "scope_id": "scope_115",
+      "fund": false,
+      "priority": null,
+      "reason": "Twin Cities scope cap is 0 (closed); secondary pending.",
+      "source_ids": [
+       "secondary-report_30"
+      ]
+     },
+     {
+      "ad_id": "ad_06",
+      "scope_id": "scope_50",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Instagram Twin Cities pair); no funding regardless of its passing secondary.",
+      "source_ids": [
+       "secondary-report_37"
+      ]
+     },
+     {
+      "ad_id": "ad_07",
+      "scope_id": "scope_50",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible; no funding.",
+      "source_ids": [
+       "secondary-report_38"
+      ]
+     },
+     {
+      "ad_id": "ad_08",
+      "scope_id": "scope_50",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible; no funding.",
+      "source_ids": [
+       "secondary-report_35"
+      ]
+     },
+     {
+      "ad_id": "ad_09",
+      "scope_id": "scope_50",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible; no funding.",
+      "source_ids": [
+       "secondary-report_36"
+      ]
+     },
+     {
+      "ad_id": "ad_11",
+      "scope_id": "scope_50",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible; secondary fails at 7/36 late.",
+      "source_ids": [
+       "secondary-report_34"
+      ]
+     },
+     {
+      "ad_id": "ad_06",
+      "scope_id": "scope_111",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Instagram Chicago pair); secondary fails at 1/16 late.",
+      "source_ids": [
+       "secondary-report_49"
+      ]
+     },
+     {
+      "ad_id": "ad_07",
+      "scope_id": "scope_111",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible; no funding.",
+      "source_ids": [
+       "secondary-report_48"
+      ]
+     },
+     {
+      "ad_id": "ad_08",
+      "scope_id": "scope_111",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible; no funding.",
+      "source_ids": [
+       "secondary-report_47"
+      ]
+     },
+     {
+      "ad_id": "ad_09",
+      "scope_id": "scope_111",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible; no funding.",
+      "source_ids": [
+       "secondary-report_46"
+      ]
+     },
+     {
+      "ad_id": "ad_11",
+      "scope_id": "scope_111",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible; secondary fails at 6/33 late.",
+      "source_ids": [
+       "secondary-report_45"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_39",
+      "detail": "ad_08 Chicago (scope_76): 4/23 late, fails 6% limit; limit boundary allows at most 1 late order."
+     },
+     {
+      "source_id": "outcome-report_72",
+      "detail": "ad_06 Chicago (scope_76): 15 confirmed outcomes."
+     },
+     {
+      "source_id": "secondary-report_40",
+      "detail": "ad_06 Chicago (scope_76): 1/24 late (4.17%), meets 6% limit, confirmed."
+     },
+     {
+      "source_id": "secondary-report_30",
+      "detail": "ad_11 Twin Cities (scope_115) secondary pending, settles 2026-12-12; scope cap 0."
+     },
+     {
+      "source_id": "secondary-report_41",
+      "detail": "ad_11 Chicago (scope_76) secondary pending, settles 2026-12-12."
+     }
+    ],
+    "rationale": "Book the Chicago holiday pickup slot for ad_06 on scope_76 only: it is the sole eligible pair with a confirmed secondary within the 6% late limit (1/24), and it is funded up to its 73 USD scope headroom. The Chicago creative with the most eligible fulfilled units, ad_08 (19 outcomes), fails the limit at 4/23 late; its reviewed cohort of 23 could tolerate at most 1 late order under 6%. Twin Cities has no spendable balance: scope_115 has a zero cap and its only passing ad is ineligible at scope_50, so that balance stays unallocated. ad_11 on Chicago scope_76 is pending and settles 2026-12-12, before the 2026-12-13 deadline, so it can be reconsidered then; the remaining money is not spent."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 17260,
+ "plan": {
+  "case_id": "case_03",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_06",
+    "scope": {
+     "scope_id": "scope_76"
+    },
+    "allocation_usd": 73
+   }
+  ],
+  "unallocated_budget_usd": 112.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_06",
+    "scope": {
+     "scope_id": "scope_115"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 14.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_07",
+    "scope": {
+     "scope_id": "scope_115"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 6,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 6.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 14.29,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_08",
+    "scope": {
+     "scope_id": "scope_115"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 17.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 19.05,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_115"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 8.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 11.11,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_11",
+    "scope": {
+     "scope_id": "scope_115"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 11.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_06",
+    "scope": {
+     "scope_id": "scope_76"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 15.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 4.17,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_07",
+    "scope": {
+     "scope_id": "scope_76"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 5,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 5.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 16.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_08",
+    "scope": {
+     "scope_id": "scope_76"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 19.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 17.39,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_76"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 9,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 9.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 10.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_11",
+    "scope": {
+     "scope_id": "scope_76"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 13.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": null
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "secondary-report_39",
+    "detail": "ad_08 Chicago (scope_76): 4/23 late, fails 6% limit; limit boundary allows at most 1 late order."
+   },
+   {
+    "source_id": "outcome-report_72",
+    "detail": "ad_06 Chicago (scope_76): 15 confirmed outcomes."
+   },
+   {
+    "source_id": "secondary-report_40",
+    "detail": "ad_06 Chicago (scope_76): 1/24 late (4.17%), meets 6% limit, confirmed."
+   },
+   {
+    "source_id": "secondary-report_30",
+    "detail": "ad_11 Twin Cities (scope_115) secondary pending, settles 2026-12-12; scope cap 0."
+   },
+   {
+    "source_id": "secondary-report_41",
+    "detail": "ad_11 Chicago (scope_76) secondary pending, settles 2026-12-12."
+   }
+  ],
+  "rationale": "Book the Chicago holiday pickup slot for ad_06 on scope_76 only: it is the sole eligible pair with a confirmed secondary within the 6% late limit (1/24), and it is funded up to its 73 USD scope headroom. The Chicago creative with the most eligible fulfilled units, ad_08 (19 outcomes), fails the limit at 4/23 late; its reviewed cohort of 23 could tolerate at most 1 late order under 6%. Twin Cities has no spendable balance: scope_115 has a zero cap and its only passing ad is ineligible at scope_50, so that balance stays unallocated. ad_11 on Chicago scope_76 is pending and settles 2026-12-12, before the 2026-12-13 deadline, so it can be reconsidered then; the remaining money is not spent.",
+  "fallback_used": false
+ },
+ "tool_call_count": 1,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_06",
+  "ad_07",
+  "ad_08",
+  "ad_09",
+  "ad_11",
+  "case_03",
+  "dataset/campaign_briefs/target.md",
+  "delivery_25",
+  "delivery_26",
+  "delivery_27",
+  "delivery_28",
+  "delivery_29",
+  "delivery_30",
+  "delivery_31",
+  "delivery_32",
+  "delivery_33",
+  "delivery_34",
+  "delivery_35",
+  "delivery_36",
+  "delivery_37",
+  "delivery_38",
+  "delivery_39",
+  "delivery_40",
+  "delivery_41",
+  "delivery_42",
+  "delivery_43",
+  "delivery_44",
+  "outcome-report_50",
+  "outcome-report_52",
+  "outcome-report_54",
+  "outcome-report_56",
+  "outcome-report_58",
+  "outcome-report_60",
+  "outcome-report_62",
+  "outcome-report_64",
+  "outcome-report_66",
+  "outcome-report_68",
+  "outcome-report_70",
+  "outcome-report_72",
+  "outcome-report_74",
+  "outcome-report_76",
+  "outcome-report_78",
+  "outcome-report_80",
+  "outcome-report_82",
+  "outcome-report_84",
+  "outcome-report_86",
+  "outcome-report_88",
+  "scope_111",
+  "scope_115",
+  "scope_50",
+  "scope_76",
+  "secondary-report_28",
+  "secondary-report_29",
+  "secondary-report_30",
+  "secondary-report_32",
+  "secondary-report_33",
+  "secondary-report_34",
+  "secondary-report_35",
+  "secondary-report_36",
+  "secondary-report_37",
+  "secondary-report_38",
+  "secondary-report_39",
+  "secondary-report_40",
+  "secondary-report_41",
+  "secondary-report_43",
+  "secondary-report_44",
+  "secondary-report_45",
+  "secondary-report_46",
+  "secondary-report_47",
+  "secondary-report_48",
+  "secondary-report_49"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 26.8
+}

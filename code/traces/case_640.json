@@ -1,0 +1,938 @@
+{
+ "case_id": "case_640",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "analyze_comparison",
+    "detail": "Compare whether the Telugu version earned better first-order results in Hyderabad",
+    "quote": {
+     "source_id": "question",
+     "text": "whether the Telugu version earned better first-order results in Hyderabad"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Recommend where the next budget should go",
+    "quote": {
+     "source_id": "question",
+     "text": "Where should the next budget go"
+    }
+   },
+   {
+    "kind": "credit_single_element",
+    "detail": "Verdict on what the team can credit to the translation",
+    "quote": {
+     "source_id": "question",
+     "text": "what can the team credit to the translation"
+    }
+   }
+  ],
+  "named_markets": [
+   "Hyderabad"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_640",
+   "campaign_id": "campaign_19",
+   "question": "Flipkart wants to know whether the Telugu version earned better first-order results in Hyderabad. Where should the next budget go, and what can the team credit to the translation? A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+   "as_of": "2026-11-20",
+   "decision_deadline": "2026-11-23",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_paid_delivered_eligible_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_order_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_640",
+  "question": "Flipkart wants to know whether the Telugu version earned better first-order results in Hyderabad. Where should the next budget go, and what can the team credit to the translation? A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+  "request": {
+   "campaign_id": "campaign_19",
+   "as_of": "2026-11-20",
+   "decision_deadline": "2026-11-23",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_paid_delivered_eligible_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_order_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "analyze_comparison",
+     "detail": "Compare whether the Telugu version earned better first-order results in Hyderabad"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Recommend where the next budget should go"
+    },
+    {
+     "kind": "credit_single_element",
+     "detail": "Verdict on what the team can credit to the translation"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Hyderabad"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [
+   "ab-test_640"
+  ],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_189",
+    "scope_id": "scope_1458",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Hyderabad",
+     "audience": "New Flipkart app shoppers checking PIN-code delivery (Telugu preferred)",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "te-IN",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_2477"
+    ],
+    "spend_usd": 706.79,
+    "qualifying_outcomes": 196,
+    "primary": {
+     "value": 3.61,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_5190"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.09,
+     "numerator": 77,
+     "denominator": 847,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2488"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 84,
+      "current_numerator": 77,
+      "steps": "floor(10% x 847) = floor(84.70) = 84"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_85",
+    "scope_id": "scope_1458",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Hyderabad",
+     "audience": "New Flipkart app shoppers checking PIN-code delivery (Telugu preferred)",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "te-IN",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_2476"
+    ],
+    "spend_usd": 706.79,
+    "qualifying_outcomes": 98,
+    "primary": {
+     "value": 7.21,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_5188"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.09,
+     "numerator": 60,
+     "denominator": 660,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2487"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 66,
+      "current_numerator": 60,
+      "steps": "floor(10% x 660) = floor(66.00) = 66"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_86",
+    "scope_id": "scope_1459",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "Pune",
+     "audience": "New Flipkart app shoppers checking PIN-code delivery",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-IN",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_2478"
+    ],
+    "spend_usd": 600.74,
+    "qualifying_outcomes": 231,
+    "primary": {
+     "value": 2.6,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_5192"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.28,
+     "numerator": 63,
+     "denominator": 679,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2489"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 67,
+      "current_numerator": 63,
+      "steps": "floor(10% x 679) = floor(67.90) = 67"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8209,
+   "output_tokens": 509,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_ab_test",
+     "input": {
+      "comparison_id": "ab-test_640"
+     }
+    },
+    {
+     "name": "get_brief",
+     "input": {}
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10015,
+   "output_tokens": 2634,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_189",
+        "scope_id": "scope_1458",
+        "fund": true,
+        "priority": 1,
+        "reason": "Telugu-copy ad in Hyderabad has the lowest cost per first paid, delivered, eligible app order (3.61, confirmed, 196 outcomes) and its secondary delivery failure rate of 9.09% meets the <=10% limit (confirmed). It takes the available budget in this scope.",
+        "source_ids": [
+         "outcome-report_5190",
+         "secondary-report_2488",
+         "delivery_2477",
+         "ab-test_640"
+        ]
+       },
+       {
+        "ad_id": "ad_85",
+        "scope_id": "scope_1458",
+        "fund": true,
+        "priority": 2,
+        "reason": "Same Hyderabad scope, English copy: cost per outcome 7.21 (confirmed), secondary 9.09% meets limit. Qualifies but is about twice the cost of ad_189 and shares the same 120 scope cap, so it receives only budget left after ad_189.",
+        "source_ids": [
+         "outcome-report_5188",
+         "secondary-report_2487",
+         "delivery_2476",
+         "ab-test_640"
+        ]
+       },
+       {
+        "ad_id": "ad_86",
+        "scope_id": "scope_1459",
+        "fund": false,
+        "priority": null,
+        "reason": "Pune scope is not eligible for funding; its results (2.60 cost per outcome, secondary 9.28%) are not usable for allocation.",
+        "source_ids": [
+         "outcome-report_5192",
+         "secondary-report_2489",
+         "delivery_2478"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_189",
+        "element": "ad_copy language (Telugu)",
+        "proposed_change": "Keep the Telugu copy for Hyderabad; use it as the base for the next Hyderabad flight rather than the English version.",
+        "reference": "Telugu copy: ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+        "reason": "In the isolated A/B test, with audience, placement, media, offer, CTA and spend held fixed, the Telugu copy reached 3.61 cost per outcome versus 7.21 for English, and both met the delivery-failure limit.",
+        "source_id": "ab-test_640"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_640",
+        "arms": [
+         "arm_01 English copy (ad_85)",
+         "arm_02 Telugu copy (ad_189)"
+        ],
+        "varied": [
+         "copy language"
+        ],
+        "held_fixed": [
+         "audience eligibility (Telugu-preferred PIN-code shoppers)",
+         "platform and placement",
+         "delivery dates",
+         "media asset",
+         "offer",
+         "destination",
+         "CTA label",
+         "total arm spend"
+        ],
+        "finding": "Isolated test (verdict true). Telugu copy: cost per outcome 3.61 confirmed, 196 outcomes, delivery failure 9.09% confirmed and meets <=10%. English copy: cost per outcome 7.21 confirmed, 98 outcomes, delivery failure 9.09% confirmed and meets <=10%. Both arms met the limit; none pending.",
+        "decision_rule": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "ab-test_640",
+        "detail": "Isolated copy-language test in Hyderabad; Telugu copy roughly halves cost per outcome vs English with audience and media held fixed."
+       },
+       {
+        "source_id": "outcome-report_5190",
+        "detail": "ad_189 Telugu, cost per outcome 3.61, 196 confirmed outcomes."
+       },
+       {
+        "source_id": "outcome-report_5188",
+        "detail": "ad_85 English, cost per outcome 7.21, 98 confirmed outcomes."
+       },
+       {
+        "source_id": "secondary-report_2488",
+        "detail": "ad_189 delivery failure 77/847 = 9.09%, meets <=10%."
+       },
+       {
+        "source_id": "secondary-report_2487",
+        "detail": "ad_85 delivery failure 60/660 = 9.09%, meets <=10%."
+       },
+       {
+        "source_id": "dataset/campaign_briefs/flipkart.md",
+        "detail": "Primary metric is cost per completed first app order; Pune is outside the eligible scope set for this request."
+       }
+      ],
+      "rationale": "The objective is cost per first paid, delivered, eligible app order, and both Hyderabad pairs meet the delivery-failure limit (9.09% vs <=10%, confirmed). Ad_189 (Telugu copy) is funded first because it has the lower cost per outcome (3.61 vs 7.21) and it fills the 120 Hyderabad scope cap; ad_85 is listed behind it and receives only what remains of that shared cap. The Pune pair is ineligible and receives nothing. The isolated A/B test supports crediting the Telugu copy itself for the gap, since audience, placement, media, offer and spend were held fixed. Any budget beyond the Hyderabad cap stays unallocated because no other eligible pair is supported."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 13294,
+   "output_tokens": 1831,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_189",
+        "scope_id": "scope_1458",
+        "fund": true,
+        "priority": 1,
+        "reason": "Telugu-copy ad in Hyderabad has the lowest cost per first paid, delivered, eligible app order (3.61, confirmed, 196 outcomes) and its secondary delivery failure rate of 9.09% meets the <=10% limit (confirmed). It takes the available budget in this scope.",
+        "source_ids": [
+         "outcome-report_5190",
+         "secondary-report_2488",
+         "delivery_2477",
+         "ab-test_640"
+        ]
+       },
+       {
+        "ad_id": "ad_85",
+        "scope_id": "scope_1458",
+        "fund": false,
+        "priority": null,
+        "reason": "Qualifies on the secondary limit (9.09%, confirmed) but its cost per outcome is 7.21, about twice ad_189, and the shared 120 Hyderabad scope cap is used up by ad_189.",
+        "source_ids": [
+         "outcome-report_5188",
+         "secondary-report_2487",
+         "delivery_2476",
+         "ab-test_640"
+        ]
+       },
+       {
+        "ad_id": "ad_86",
+        "scope_id": "scope_1459",
+        "fund": false,
+        "priority": null,
+        "reason": "Pune scope is not eligible for funding; its results (2.60 cost per outcome, secondary 9.28%) are not usable for allocation.",
+        "source_ids": [
+         "outcome-report_5192",
+         "secondary-report_2489",
+         "delivery_2478"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_189",
+        "element": "ad_copy language (Telugu)",
+        "proposed_change": "Keep the Telugu copy for Hyderabad; use it as the base for the next Hyderabad flight rather than the English version.",
+        "reference": "Telugu copy: ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+        "reason": "In the isolated A/B test, with audience, placement, media, offer, CTA and spend held fixed, the Telugu copy reached 3.61 cost per outcome versus 7.21 for English, and both met the delivery-failure limit.",
+        "source_id": "ab-test_640"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_640",
+        "arms": [
+         "arm_01 English copy (ad_85)",
+         "arm_02 Telugu copy (ad_189)"
+        ],
+        "varied": [
+         "copy language"
+        ],
+        "held_fixed": [
+         "audience eligibility (Telugu-preferred PIN-code shoppers)",
+         "platform and placement",
+         "delivery dates",
+         "media asset",
+         "offer",
+         "destination",
+         "CTA label",
+         "total arm spend"
+        ],
+        "finding": "Isolated test (verdict true). Telugu copy: cost per outcome 3.61 confirmed, 196 outcomes, delivery failure 9.09% confirmed and meets <=10%. English copy: cost per outcome 7.21 confirmed, 98 outcomes, delivery failure 9.09% confirmed and meets <=10%. Both arms met the limit; none pending.",
+        "decision_rule": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "ab-test_640",
+        "detail": "Isolated copy-language test in Hyderabad; Telugu copy roughly halves cost per outcome vs English with audience and media held fixed."
+       },
+       {
+        "source_id": "outcome-report_5190",
+        "detail": "ad_189 Telugu, cost per outcome 3.61, 196 confirmed outcomes."
+       },
+       {
+        "source_id": "outcome-report_5188",
+        "detail": "ad_85 English, cost per outcome 7.21, 98 confirmed outcomes."
+       },
+       {
+        "source_id": "secondary-report_2488",
+        "detail": "ad_189 delivery failure 77/847 = 9.09%, meets <=10%."
+       },
+       {
+        "source_id": "secondary-report_2487",
+        "detail": "ad_85 delivery failure 60/660 = 9.09%, meets <=10%."
+       },
+       {
+        "source_id": "dataset/campaign_briefs/flipkart.md",
+        "detail": "Primary metric is cost per completed first app order; Pune is outside the eligible scope set for this request."
+       }
+      ],
+      "rationale": "The Telugu-copy ad (ad_189) in Hyderabad is funded with the full $120 available, because it has the lower cost per first paid, delivered, eligible app order (3.61 vs 7.21) and meets the delivery-failure limit (9.09% vs <=10%, confirmed). The English-copy ad (ad_85) also meets the limit but receives nothing since the shared Hyderabad cap is used by ad_189. The isolated A/B test supports crediting the translation itself for the gap, since audience, placement, media, offer and spend were held fixed. The Pune pair is ineligible and no other eligible pair is supported, so nothing else is funded."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_ab_test",
+  "get_brief",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_189",
+      "scope_id": "scope_1458",
+      "fund": true,
+      "priority": 1,
+      "reason": "Telugu-copy ad in Hyderabad has the lowest cost per first paid, delivered, eligible app order (3.61, confirmed, 196 outcomes) and its secondary delivery failure rate of 9.09% meets the <=10% limit (confirmed). It takes the available budget in this scope.",
+      "source_ids": [
+       "outcome-report_5190",
+       "secondary-report_2488",
+       "delivery_2477",
+       "ab-test_640"
+      ]
+     },
+     {
+      "ad_id": "ad_85",
+      "scope_id": "scope_1458",
+      "fund": true,
+      "priority": 2,
+      "reason": "Same Hyderabad scope, English copy: cost per outcome 7.21 (confirmed), secondary 9.09% meets limit. Qualifies but is about twice the cost of ad_189 and shares the same 120 scope cap, so it receives only budget left after ad_189.",
+      "source_ids": [
+       "outcome-report_5188",
+       "secondary-report_2487",
+       "delivery_2476",
+       "ab-test_640"
+      ]
+     },
+     {
+      "ad_id": "ad_86",
+      "scope_id": "scope_1459",
+      "fund": false,
+      "priority": null,
+      "reason": "Pune scope is not eligible for funding; its results (2.60 cost per outcome, secondary 9.28%) are not usable for allocation.",
+      "source_ids": [
+       "outcome-report_5192",
+       "secondary-report_2489",
+       "delivery_2478"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_189",
+      "element": "ad_copy language (Telugu)",
+      "proposed_change": "Keep the Telugu copy for Hyderabad; use it as the base for the next Hyderabad flight rather than the English version.",
+      "reference": "Telugu copy: ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+      "reason": "In the isolated A/B test, with audience, placement, media, offer, CTA and spend held fixed, the Telugu copy reached 3.61 cost per outcome versus 7.21 for English, and both met the delivery-failure limit.",
+      "source_id": "ab-test_640"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_640",
+      "arms": [
+       "arm_01 English copy (ad_85)",
+       "arm_02 Telugu copy (ad_189)"
+      ],
+      "varied": [
+       "copy language"
+      ],
+      "held_fixed": [
+       "audience eligibility (Telugu-preferred PIN-code shoppers)",
+       "platform and placement",
+       "delivery dates",
+       "media asset",
+       "offer",
+       "destination",
+       "CTA label",
+       "total arm spend"
+      ],
+      "finding": "Isolated test (verdict true). Telugu copy: cost per outcome 3.61 confirmed, 196 outcomes, delivery failure 9.09% confirmed and meets <=10%. English copy: cost per outcome 7.21 confirmed, 98 outcomes, delivery failure 9.09% confirmed and meets <=10%. Both arms met the limit; none pending.",
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "ab-test_640",
+      "detail": "Isolated copy-language test in Hyderabad; Telugu copy roughly halves cost per outcome vs English with audience and media held fixed."
+     },
+     {
+      "source_id": "outcome-report_5190",
+      "detail": "ad_189 Telugu, cost per outcome 3.61, 196 confirmed outcomes."
+     },
+     {
+      "source_id": "outcome-report_5188",
+      "detail": "ad_85 English, cost per outcome 7.21, 98 confirmed outcomes."
+     },
+     {
+      "source_id": "secondary-report_2488",
+      "detail": "ad_189 delivery failure 77/847 = 9.09%, meets <=10%."
+     },
+     {
+      "source_id": "secondary-report_2487",
+      "detail": "ad_85 delivery failure 60/660 = 9.09%, meets <=10%."
+     },
+     {
+      "source_id": "dataset/campaign_briefs/flipkart.md",
+      "detail": "Primary metric is cost per completed first app order; Pune is outside the eligible scope set for this request."
+     }
+    ],
+    "rationale": "The objective is cost per first paid, delivered, eligible app order, and both Hyderabad pairs meet the delivery-failure limit (9.09% vs <=10%, confirmed). Ad_189 (Telugu copy) is funded first because it has the lower cost per outcome (3.61 vs 7.21) and it fills the 120 Hyderabad scope cap; ad_85 is listed behind it and receives only what remains of that shared cap. The Pune pair is ineligible and receives nothing. The isolated A/B test supports crediting the Telugu copy itself for the gap, since audience, placement, media, offer and spend were held fixed. Any budget beyond the Hyderabad cap stays unallocated because no other eligible pair is supported."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_85@scope_1458 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_189@scope_1458=$120; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts.",
+    "rationale has 5 sentences; write 2-4 plain sentences"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_189",
+      "scope_id": "scope_1458",
+      "fund": true,
+      "priority": 1,
+      "reason": "Telugu-copy ad in Hyderabad has the lowest cost per first paid, delivered, eligible app order (3.61, confirmed, 196 outcomes) and its secondary delivery failure rate of 9.09% meets the <=10% limit (confirmed). It takes the available budget in this scope.",
+      "source_ids": [
+       "outcome-report_5190",
+       "secondary-report_2488",
+       "delivery_2477",
+       "ab-test_640"
+      ]
+     },
+     {
+      "ad_id": "ad_85",
+      "scope_id": "scope_1458",
+      "fund": false,
+      "priority": null,
+      "reason": "Qualifies on the secondary limit (9.09%, confirmed) but its cost per outcome is 7.21, about twice ad_189, and the shared 120 Hyderabad scope cap is used up by ad_189.",
+      "source_ids": [
+       "outcome-report_5188",
+       "secondary-report_2487",
+       "delivery_2476",
+       "ab-test_640"
+      ]
+     },
+     {
+      "ad_id": "ad_86",
+      "scope_id": "scope_1459",
+      "fund": false,
+      "priority": null,
+      "reason": "Pune scope is not eligible for funding; its results (2.60 cost per outcome, secondary 9.28%) are not usable for allocation.",
+      "source_ids": [
+       "outcome-report_5192",
+       "secondary-report_2489",
+       "delivery_2478"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_189",
+      "element": "ad_copy language (Telugu)",
+      "proposed_change": "Keep the Telugu copy for Hyderabad; use it as the base for the next Hyderabad flight rather than the English version.",
+      "reference": "Telugu copy: ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+      "reason": "In the isolated A/B test, with audience, placement, media, offer, CTA and spend held fixed, the Telugu copy reached 3.61 cost per outcome versus 7.21 for English, and both met the delivery-failure limit.",
+      "source_id": "ab-test_640"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_640",
+      "arms": [
+       "arm_01 English copy (ad_85)",
+       "arm_02 Telugu copy (ad_189)"
+      ],
+      "varied": [
+       "copy language"
+      ],
+      "held_fixed": [
+       "audience eligibility (Telugu-preferred PIN-code shoppers)",
+       "platform and placement",
+       "delivery dates",
+       "media asset",
+       "offer",
+       "destination",
+       "CTA label",
+       "total arm spend"
+      ],
+      "finding": "Isolated test (verdict true). Telugu copy: cost per outcome 3.61 confirmed, 196 outcomes, delivery failure 9.09% confirmed and meets <=10%. English copy: cost per outcome 7.21 confirmed, 98 outcomes, delivery failure 9.09% confirmed and meets <=10%. Both arms met the limit; none pending.",
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "ab-test_640",
+      "detail": "Isolated copy-language test in Hyderabad; Telugu copy roughly halves cost per outcome vs English with audience and media held fixed."
+     },
+     {
+      "source_id": "outcome-report_5190",
+      "detail": "ad_189 Telugu, cost per outcome 3.61, 196 confirmed outcomes."
+     },
+     {
+      "source_id": "outcome-report_5188",
+      "detail": "ad_85 English, cost per outcome 7.21, 98 confirmed outcomes."
+     },
+     {
+      "source_id": "secondary-report_2488",
+      "detail": "ad_189 delivery failure 77/847 = 9.09%, meets <=10%."
+     },
+     {
+      "source_id": "secondary-report_2487",
+      "detail": "ad_85 delivery failure 60/660 = 9.09%, meets <=10%."
+     },
+     {
+      "source_id": "dataset/campaign_briefs/flipkart.md",
+      "detail": "Primary metric is cost per completed first app order; Pune is outside the eligible scope set for this request."
+     }
+    ],
+    "rationale": "The Telugu-copy ad (ad_189) in Hyderabad is funded with the full $120 available, because it has the lower cost per first paid, delivered, eligible app order (3.61 vs 7.21) and meets the delivery-failure limit (9.09% vs <=10%, confirmed). The English-copy ad (ad_85) also meets the limit but receives nothing since the shared Hyderabad cap is used by ad_189. The isolated A/B test supports crediting the translation itself for the gap, since audience, placement, media, offer and spend were held fixed. The Pune pair is ineligible and no other eligible pair is supported, so nothing else is funded."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 13294,
+ "plan": {
+  "case_id": "case_640",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_189",
+    "scope": {
+     "scope_id": "scope_1458"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_189",
+    "scope": {
+     "scope_id": "scope_1458"
+    },
+    "spend_usd": 706.79,
+    "qualifying_outcomes": 196,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.61,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 9.09,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_85",
+    "scope": {
+     "scope_id": "scope_1458"
+    },
+    "spend_usd": 706.79,
+    "qualifying_outcomes": 98,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.21,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 9.09,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_189",
+    "element": "ad_copy language (Telugu)",
+    "proposed_change": "Keep the Telugu copy for Hyderabad; use it as the base for the next Hyderabad flight rather than the English version.",
+    "reference": "Telugu copy: ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+    "reason": "In the isolated A/B test, with audience, placement, media, offer, CTA and spend held fixed, the Telugu copy reached 3.61 cost per outcome versus 7.21 for English, and both met the delivery-failure limit.",
+    "source_id": "ab-test_640"
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_640",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "copy language"
+    ],
+    "held_fixed": [
+     "audience eligibility",
+     "platform and placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "destination",
+     "CTA label",
+     "total arm spend"
+    ],
+    "finding": "Isolated test (verdict true). Telugu copy: cost per outcome 3.61 confirmed, 196 outcomes, delivery failure 9.09% confirmed and meets <=10%. English copy: cost per outcome 7.21 confirmed, 98 outcomes, delivery failure 9.09% confirmed and meets <=10%. Both arms met the limit; none pending.",
+    "decision_rule": null,
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "ab-test_640",
+    "detail": "Isolated copy-language test in Hyderabad; Telugu copy roughly halves cost per outcome vs English with audience and media held fixed."
+   },
+   {
+    "source_id": "outcome-report_5190",
+    "detail": "ad_189 Telugu, cost per outcome 3.61, 196 confirmed outcomes."
+   },
+   {
+    "source_id": "outcome-report_5188",
+    "detail": "ad_85 English, cost per outcome 7.21, 98 confirmed outcomes."
+   },
+   {
+    "source_id": "secondary-report_2488",
+    "detail": "ad_189 delivery failure 77/847 = 9.09%, meets <=10%."
+   },
+   {
+    "source_id": "secondary-report_2487",
+    "detail": "ad_85 delivery failure 60/660 = 9.09%, meets <=10%."
+   },
+   {
+    "source_id": "dataset/campaign_briefs/flipkart.md",
+    "detail": "Primary metric is cost per completed first app order; Pune is outside the eligible scope set for this request."
+   }
+  ],
+  "rationale": "The Telugu-copy ad (ad_189) in Hyderabad is funded with the full $120 available, because it has the lower cost per first paid, delivered, eligible app order (3.61 vs 7.21) and meets the delivery-failure limit (9.09% vs <=10%, confirmed). The English-copy ad (ad_85) also meets the limit but receives nothing since the shared Hyderabad cap is used by ad_189. The isolated A/B test supports crediting the translation itself for the gap, since audience, placement, media, offer and spend were held fixed. The Pune pair is ineligible and no other eligible pair is supported, so nothing else is funded.",
+  "fallback_used": false
+ },
+ "tool_call_count": 2,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ab-test_640",
+  "ad_189",
+  "ad_85",
+  "ad_86",
+  "case_640",
+  "dataset/campaign_briefs/flipkart.md",
+  "delivery_2476",
+  "delivery_2477",
+  "delivery_2478",
+  "outcome-report_5188",
+  "outcome-report_5190",
+  "outcome-report_5192",
+  "scope_1458",
+  "scope_1459",
+  "secondary-report_2487",
+  "secondary-report_2488",
+  "secondary-report_2489"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 25.6
+}

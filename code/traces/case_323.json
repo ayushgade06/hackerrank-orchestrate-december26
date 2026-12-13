@@ -1,0 +1,700 @@
+{
+ "case_id": "case_323",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "The account counts one eligible request per household within seven days."
+   },
+   {
+    "source_id": "question",
+    "text": "For each delivery, the latest signed seven-day reconciliation available at the cutoff replaces earlier signed snapshots."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide which creative should receive the $120 for eligible New York City anchoring kit requests",
+    "quote": {
+     "source_id": "question",
+     "text": "Which creative should get the money"
+    }
+   },
+   {
+    "kind": "funnel_vs_outcome",
+    "detail": "Report which reported counts support the plan, with the dashboard export used only to help explain demand",
+    "quote": {
+     "source_id": "question",
+     "text": "which reported counts support the plan?"
+    }
+   }
+  ],
+  "named_markets": [
+   "New York City"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_323",
+   "campaign_id": "campaign_01",
+   "question": "IKEA has $120 left for eligible New York City anchoring kit requests. The delivery dashboard has a newer result than the eligibility team’s signed seven-day reconciliation. The account counts one eligible request per household within seven days. For each delivery, the latest signed seven-day reconciliation available at the cutoff replaces earlier signed snapshots. A dashboard export marked operational can help explain demand. Which creative should get the money, and which reported counts support the plan? Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+   "as_of": "2026-01-29",
+   "decision_deadline": "2026-02-01",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "confirmed_eligible_kit_request",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "kit_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_323",
+  "question": "IKEA has $120 left for eligible New York City anchoring kit requests. The delivery dashboard has a newer result than the eligibility team’s signed seven-day reconciliation. The account counts one eligible request per household within seven days. For each delivery, the latest signed seven-day reconciliation available at the cutoff replaces earlier signed snapshots. A dashboard export marked operational can help explain demand. Which creative should get the money, and which reported counts support the plan? Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+  "request": {
+   "campaign_id": "campaign_01",
+   "as_of": "2026-01-29",
+   "decision_deadline": "2026-02-01",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "confirmed_eligible_kit_request",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "kit_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide which creative should receive the $120 for eligible New York City anchoring kit requests"
+    },
+    {
+     "kind": "funnel_vs_outcome",
+     "detail": "Report which reported counts support the plan, with the dashboard export used only to help explain demand"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "New York City"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "The account counts one eligible request per household within seven days.",
+    "For each delivery, the latest signed seven-day reconciliation available at the cutoff replaces earlier signed snapshots."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_01",
+    "scope_id": "scope_490",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York City",
+     "audience": "eligible dresser owners",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1061"
+    ],
+    "spend_usd": 111.83,
+    "qualifying_outcomes": 27,
+    "primary": {
+     "value": 4.14,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_5211"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.3,
+     "numerator": 12,
+     "denominator": 129,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1130"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 15,
+      "current_numerator": 12,
+      "steps": "floor(12% x 129) = floor(15.48) = 15"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_05",
+    "scope_id": "scope_490",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York City",
+     "audience": "eligible dresser owners",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1062"
+    ],
+    "spend_usd": 111.83,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "value": 6.58,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2199"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.62,
+     "numerator": 10,
+     "denominator": 104,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1131"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 12,
+      "current_numerator": 10,
+      "steps": "floor(12% x 104) = floor(12.48) = 12"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_01",
+    "scope_id": "scope_491",
+    "eligible": false,
+    "scope": {
+     "country": "CA",
+     "region": "Toronto",
+     "audience": "eligible dresser owners",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1063"
+    ],
+    "spend_usd": 111.83,
+    "qualifying_outcomes": 28,
+    "primary": {
+     "value": 3.99,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2202"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.68,
+     "numerator": 9,
+     "denominator": 93,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1132"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 11,
+      "current_numerator": 9,
+      "steps": "floor(12% x 93) = floor(11.16) = 11"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8266,
+   "output_tokens": 2297,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_490",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible NYC scope; lowest cost per confirmed kit request (4.14 vs 6.58). Secondary rejection rate 9.3% (12 of 129) is confirmed and meets the 12% limit.",
+        "source_ids": [
+         "delivery_1061",
+         "outcome-report_5211",
+         "secondary-report_1130"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_490",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible NYC scope and confirmed secondary within limit (9.62%, 10 of 104), but higher cost per outcome (6.58). It ranks second and receives nothing once ad_01 takes the $120.",
+        "source_ids": [
+         "delivery_1062",
+         "outcome-report_2199",
+         "secondary-report_1131"
+        ]
+       },
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_491",
+        "fund": false,
+        "priority": null,
+        "reason": "Toronto, Canada scope is ineligible for the NYC anchoring kit request; receives no money despite confirmed results.",
+        "source_ids": [
+         "delivery_1063",
+         "outcome-report_2202",
+         "secondary-report_1132"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_5211",
+        "detail": "ad_01 NYC: 27 confirmed kit requests on $111.83, cost per outcome 4.14"
+       },
+       {
+        "source_id": "secondary-report_1130",
+        "detail": "ad_01 NYC rejection rate 9.3% (12/129), confirmed, meets <=12%; max within limit 15"
+       },
+       {
+        "source_id": "outcome-report_2199",
+        "detail": "ad_05 NYC: 17 confirmed kit requests on $111.83, cost per outcome 6.58"
+       },
+       {
+        "source_id": "secondary-report_1131",
+        "detail": "ad_05 NYC rejection rate 9.62% (10/104), confirmed, meets <=12%"
+       },
+       {
+        "source_id": "outcome-report_2202",
+        "detail": "ad_01 Toronto (ineligible): 28 outcomes, excluded from funding"
+       }
+      ],
+      "rationale": "The $120 goes to ad_01 in the New York City scope (scope_490), which has the lowest confirmed cost per eligible kit request (4.14) and a confirmed rejection rate of 9.3%, under the 12% limit. ad_05 in the same scope also meets the limit but costs more per outcome (6.58), so it ranks second and receives nothing once ad_01 uses the full budget. The Toronto scope for ad_01 is ineligible and gets no money despite its strong numbers. The ledger's latest signed reconciliation was used for the secondary metrics; the dashboard export was not used to count outcomes."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10713,
+   "output_tokens": 1075,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_490",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible NYC scope; lowest cost per confirmed kit request (4.14 vs 6.58). Secondary rejection rate 9.3% (12 of 129) is confirmed and meets the 12% limit.",
+        "source_ids": [
+         "delivery_1061",
+         "outcome-report_5211",
+         "secondary-report_1130"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_490",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible NYC scope and confirmed secondary within limit (9.62%, 10 of 104), but higher cost per outcome (6.58). Ad_01 in the same scope takes the full $120, so nothing is left for it.",
+        "source_ids": [
+         "delivery_1062",
+         "outcome-report_2199",
+         "secondary-report_1131"
+        ]
+       },
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_491",
+        "fund": false,
+        "priority": null,
+        "reason": "Toronto, Canada scope is ineligible for the NYC anchoring kit request; receives no money despite confirmed results.",
+        "source_ids": [
+         "delivery_1063",
+         "outcome-report_2202",
+         "secondary-report_1132"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_5211",
+        "detail": "ad_01 NYC: 27 confirmed kit requests on $111.83, cost per outcome 4.14"
+       },
+       {
+        "source_id": "secondary-report_1130",
+        "detail": "ad_01 NYC rejection rate 9.3% (12/129), confirmed, meets <=12%; max within limit 15"
+       },
+       {
+        "source_id": "outcome-report_2199",
+        "detail": "ad_05 NYC: 17 confirmed kit requests on $111.83, cost per outcome 6.58"
+       },
+       {
+        "source_id": "secondary-report_1131",
+        "detail": "ad_05 NYC rejection rate 9.62% (10/104), confirmed, meets <=12%"
+       },
+       {
+        "source_id": "outcome-report_2202",
+        "detail": "ad_01 Toronto (ineligible): 28 outcomes, excluded from funding"
+       }
+      ],
+      "rationale": "The full $120 goes to ad_01 in the New York City scope (scope_490), which has the lowest confirmed cost per eligible kit request (4.14) and a confirmed rejection rate of 9.3%, under the 12% limit. ad_05 in the same scope also meets the limit but costs more per outcome (6.58), so it receives nothing because ad_01 uses the whole budget. The Toronto scope for ad_01 is ineligible and gets no money despite its strong numbers. The ledger's latest signed reconciliation was used for the secondary metrics; the dashboard export was not used to count outcomes."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_490",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible NYC scope; lowest cost per confirmed kit request (4.14 vs 6.58). Secondary rejection rate 9.3% (12 of 129) is confirmed and meets the 12% limit.",
+      "source_ids": [
+       "delivery_1061",
+       "outcome-report_5211",
+       "secondary-report_1130"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_490",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible NYC scope and confirmed secondary within limit (9.62%, 10 of 104), but higher cost per outcome (6.58). It ranks second and receives nothing once ad_01 takes the $120.",
+      "source_ids": [
+       "delivery_1062",
+       "outcome-report_2199",
+       "secondary-report_1131"
+      ]
+     },
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_491",
+      "fund": false,
+      "priority": null,
+      "reason": "Toronto, Canada scope is ineligible for the NYC anchoring kit request; receives no money despite confirmed results.",
+      "source_ids": [
+       "delivery_1063",
+       "outcome-report_2202",
+       "secondary-report_1132"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_5211",
+      "detail": "ad_01 NYC: 27 confirmed kit requests on $111.83, cost per outcome 4.14"
+     },
+     {
+      "source_id": "secondary-report_1130",
+      "detail": "ad_01 NYC rejection rate 9.3% (12/129), confirmed, meets <=12%; max within limit 15"
+     },
+     {
+      "source_id": "outcome-report_2199",
+      "detail": "ad_05 NYC: 17 confirmed kit requests on $111.83, cost per outcome 6.58"
+     },
+     {
+      "source_id": "secondary-report_1131",
+      "detail": "ad_05 NYC rejection rate 9.62% (10/104), confirmed, meets <=12%"
+     },
+     {
+      "source_id": "outcome-report_2202",
+      "detail": "ad_01 Toronto (ineligible): 28 outcomes, excluded from funding"
+     }
+    ],
+    "rationale": "The $120 goes to ad_01 in the New York City scope (scope_490), which has the lowest confirmed cost per eligible kit request (4.14) and a confirmed rejection rate of 9.3%, under the 12% limit. ad_05 in the same scope also meets the limit but costs more per outcome (6.58), so it ranks second and receives nothing once ad_01 uses the full budget. The Toronto scope for ad_01 is ineligible and gets no money despite its strong numbers. The ledger's latest signed reconciliation was used for the secondary metrics; the dashboard export was not used to count outcomes."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_05@scope_490 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_01@scope_490=$120; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_490",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible NYC scope; lowest cost per confirmed kit request (4.14 vs 6.58). Secondary rejection rate 9.3% (12 of 129) is confirmed and meets the 12% limit.",
+      "source_ids": [
+       "delivery_1061",
+       "outcome-report_5211",
+       "secondary-report_1130"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_490",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible NYC scope and confirmed secondary within limit (9.62%, 10 of 104), but higher cost per outcome (6.58). Ad_01 in the same scope takes the full $120, so nothing is left for it.",
+      "source_ids": [
+       "delivery_1062",
+       "outcome-report_2199",
+       "secondary-report_1131"
+      ]
+     },
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_491",
+      "fund": false,
+      "priority": null,
+      "reason": "Toronto, Canada scope is ineligible for the NYC anchoring kit request; receives no money despite confirmed results.",
+      "source_ids": [
+       "delivery_1063",
+       "outcome-report_2202",
+       "secondary-report_1132"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_5211",
+      "detail": "ad_01 NYC: 27 confirmed kit requests on $111.83, cost per outcome 4.14"
+     },
+     {
+      "source_id": "secondary-report_1130",
+      "detail": "ad_01 NYC rejection rate 9.3% (12/129), confirmed, meets <=12%; max within limit 15"
+     },
+     {
+      "source_id": "outcome-report_2199",
+      "detail": "ad_05 NYC: 17 confirmed kit requests on $111.83, cost per outcome 6.58"
+     },
+     {
+      "source_id": "secondary-report_1131",
+      "detail": "ad_05 NYC rejection rate 9.62% (10/104), confirmed, meets <=12%"
+     },
+     {
+      "source_id": "outcome-report_2202",
+      "detail": "ad_01 Toronto (ineligible): 28 outcomes, excluded from funding"
+     }
+    ],
+    "rationale": "The full $120 goes to ad_01 in the New York City scope (scope_490), which has the lowest confirmed cost per eligible kit request (4.14) and a confirmed rejection rate of 9.3%, under the 12% limit. ad_05 in the same scope also meets the limit but costs more per outcome (6.58), so it receives nothing because ad_01 uses the whole budget. The Toronto scope for ad_01 is ineligible and gets no money despite its strong numbers. The ledger's latest signed reconciliation was used for the secondary metrics; the dashboard export was not used to count outcomes."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10713,
+ "plan": {
+  "case_id": "case_323",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_01",
+    "scope": {
+     "scope_id": "scope_490"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_01",
+    "scope": {
+     "scope_id": "scope_490"
+    },
+    "spend_usd": 111.83,
+    "qualifying_outcomes": 27,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.14,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 9.3,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_490"
+    },
+    "spend_usd": 111.83,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.58,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 9.62,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_5211",
+    "detail": "ad_01 NYC: 27 confirmed kit requests on $111.83, cost per outcome 4.14"
+   },
+   {
+    "source_id": "secondary-report_1130",
+    "detail": "ad_01 NYC rejection rate 9.3% (12/129), confirmed, meets <=12%; max within limit 15"
+   },
+   {
+    "source_id": "outcome-report_2199",
+    "detail": "ad_05 NYC: 17 confirmed kit requests on $111.83, cost per outcome 6.58"
+   },
+   {
+    "source_id": "secondary-report_1131",
+    "detail": "ad_05 NYC rejection rate 9.62% (10/104), confirmed, meets <=12%"
+   },
+   {
+    "source_id": "outcome-report_2202",
+    "detail": "ad_01 Toronto (ineligible): 28 outcomes, excluded from funding"
+   }
+  ],
+  "rationale": "The full $120 goes to ad_01 in the New York City scope (scope_490), which has the lowest confirmed cost per eligible kit request (4.14) and a confirmed rejection rate of 9.3%, under the 12% limit. ad_05 in the same scope also meets the limit but costs more per outcome (6.58), so it receives nothing because ad_01 uses the whole budget. The Toronto scope for ad_01 is ineligible and gets no money despite its strong numbers. The ledger's latest signed reconciliation was used for the secondary metrics; the dashboard export was not used to count outcomes.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_01",
+  "ad_05",
+  "case_323",
+  "delivery_1061",
+  "delivery_1062",
+  "delivery_1063",
+  "outcome-report_2199",
+  "outcome-report_2202",
+  "outcome-report_5211",
+  "scope_490",
+  "scope_491",
+  "secondary-report_1130",
+  "secondary-report_1131",
+  "secondary-report_1132"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 21.8
+}

@@ -1,0 +1,675 @@
+{
+ "case_id": "case_586",
+ "spec": {
+  "booking_mode": "at_most_one_full_budget",
+  "projection_rule": "floor_price_x_outcomes_per_dollar",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "No partial blocks."
+   },
+   {
+    "source_id": "question",
+    "text": "Use the settled historical secondary rate to check eligibility."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Choose which of the two fixed reservations yields the larger qualifying count within the no-show ceiling",
+    "quote": {
+     "source_id": "question",
+     "text": "Which of the two fixed reservations yields the larger qualifying count while respecting the no-show ceiling?"
+    }
+   },
+   {
+    "kind": "booking_order",
+    "detail": "Book at most one complete block at its signed amount, with no partial blocks",
+    "quote": {
+     "source_id": "question",
+     "text": "Book at most one complete block at its signed amount. No partial blocks."
+    }
+   },
+   {
+    "kind": "max_tolerable_count",
+    "detail": "Check eligibility against the settled historical secondary rate",
+    "quote": {
+     "source_id": "question",
+     "text": "Use the settled historical secondary rate to check eligibility."
+    }
+   }
+  ],
+  "named_markets": [
+   "Greater London"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Credit an eligible business once it attends a test drive in the featured electric trim.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_586",
+   "campaign_id": "campaign_17",
+   "question": "The Renault dealer group wants more attended test drives in Greater London. Which of the two fixed reservations yields the larger qualifying count while respecting the no-show ceiling? Credit an eligible business once it attends a test drive in the featured electric trim. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+   "as_of": "2026-04-24",
+   "decision_deadline": "2026-04-28",
+   "budget_usd": 155.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "dealer_no_show_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 18.0
+  },
+  "grounding_errors": [],
+  "note_terms": [
+   {
+    "limit_id": "ad-limit_728",
+    "ad_id": "ad_75",
+    "term_type": "block_price",
+    "amount": 139.0,
+    "status": "signed",
+    "indivisible": true,
+    "quote": {
+     "source_id": "ad-limit_728",
+     "text": "$139 total"
+    },
+    "scope_id": "scope_638",
+    "reported_on": "2026-04-23",
+    "effective_on": "2026-04-23",
+    "grounding_errors": []
+   },
+   {
+    "limit_id": "ad-limit_730",
+    "ad_id": "ad_76",
+    "term_type": "block_price",
+    "amount": 73.0,
+    "status": "signed",
+    "indivisible": true,
+    "quote": {
+     "source_id": "ad-limit_730",
+     "text": "$73 total"
+    },
+    "scope_id": "scope_638",
+    "reported_on": "2026-04-23",
+    "effective_on": "2026-04-23",
+    "grounding_errors": []
+   }
+  ],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_586",
+  "question": "The Renault dealer group wants more attended test drives in Greater London. Which of the two fixed reservations yields the larger qualifying count while respecting the no-show ceiling? Credit an eligible business once it attends a test drive in the featured electric trim. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+  "request": {
+   "campaign_id": "campaign_17",
+   "as_of": "2026-04-24",
+   "decision_deadline": "2026-04-28",
+   "budget_usd": 155.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "dealer_no_show_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 18.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Choose which of the two fixed reservations yields the larger qualifying count within the no-show ceiling"
+    },
+    {
+     "kind": "booking_order",
+     "detail": "Book at most one complete block at its signed amount, with no partial blocks"
+    },
+    {
+     "kind": "max_tolerable_count",
+     "detail": "Check eligibility against the settled historical secondary rate"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Greater London"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "at_most_one_full_budget",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "No partial blocks.",
+    "Use the settled historical secondary rate to check eligibility."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [
+   {
+    "limit_id": "ad-limit_728",
+    "ad_id": "ad_75",
+    "scope_id": "scope_638",
+    "term": "block_price",
+    "amount": 139.0,
+    "indivisible": true,
+    "quote": "$139 total"
+   },
+   {
+    "limit_id": "ad-limit_730",
+    "ad_id": "ad_76",
+    "scope_id": "scope_638",
+    "term": "block_price",
+    "amount": 73.0,
+    "indivisible": true,
+    "quote": "$73 total"
+   }
+  ],
+  "test_schedules": [],
+  "booking_options": [
+   {
+    "option_id": "ad_75@scope_638",
+    "ad_id": "ad_75",
+    "scope_id": "scope_638",
+    "price_usd": 139.0,
+    "projected_outcomes": 29,
+    "contribution_per_outcome": null,
+    "net_usd": null,
+    "feasible": true,
+    "steps": [
+     "price = 139 (signed block)",
+     "projected = floor(139 x 96 / 454.8) = 29"
+    ],
+    "legs": []
+   },
+   {
+    "option_id": "ad_76@scope_638",
+    "ad_id": "ad_76",
+    "scope_id": "scope_638",
+    "price_usd": 73.0,
+    "projected_outcomes": 19,
+    "contribution_per_outcome": null,
+    "net_usd": null,
+    "feasible": true,
+    "steps": [
+     "price = 73 (signed block)",
+     "projected = floor(73 x 120 / 454.8) = 19"
+    ],
+    "legs": []
+   }
+  ],
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_75",
+    "scope_id": "scope_638",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "Small fleet buyers who opened a participating dealer page",
+     "platform": "Instagram",
+     "channel": "instagram_stories",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1287"
+    ],
+    "spend_usd": 454.8,
+    "qualifying_outcomes": 96,
+    "primary": {
+     "value": 96.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2708"
+     ]
+    },
+    "secondary": {
+     "value_pct": 15.66,
+     "numerator": 65,
+     "denominator": 415,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1356"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 74,
+      "current_numerator": 65,
+      "steps": "floor(18% x 415) = floor(74.70) = 74"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 139.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": null,
+     "ad_limit_usd": 139.0,
+     "ad_limit_id": "ad-limit_728",
+     "block_usd": 139.0
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_76",
+    "scope_id": "scope_638",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "Small fleet buyers who opened a participating dealer page",
+     "platform": "Instagram",
+     "channel": "instagram_stories",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1288"
+    ],
+    "spend_usd": 454.8,
+    "qualifying_outcomes": 120,
+    "primary": {
+     "value": 120.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2707"
+     ]
+    },
+    "secondary": {
+     "value_pct": 15.31,
+     "numerator": 60,
+     "denominator": 392,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1357"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 70,
+      "current_numerator": 60,
+      "steps": "floor(18% x 392) = floor(70.56) = 70"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 73.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": null,
+     "ad_limit_usd": 73.0,
+     "ad_limit_id": "ad-limit_730",
+     "block_usd": 73.0
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_75",
+    "scope_id": "scope_639",
+    "eligible": false,
+    "scope": {
+     "country": "FR",
+     "region": "Lyon",
+     "audience": "Small fleet buyers who opened a participating dealer page",
+     "platform": "Instagram",
+     "channel": "instagram_stories",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1289"
+    ],
+    "spend_usd": 454.8,
+    "qualifying_outcomes": 186,
+    "primary": {
+     "value": 186.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2710"
+     ]
+    },
+    "secondary": {
+     "value_pct": 15.38,
+     "numerator": 84,
+     "denominator": 546,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1358"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 98,
+      "current_numerator": 84,
+      "steps": "floor(18% x 546) = floor(98.28) = 98"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8771,
+   "output_tokens": 1570,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_75",
+        "scope_id": "scope_638",
+        "fund": true,
+        "priority": 1,
+        "reason": "Greater London, eligible. Settled secondary 15.66% (65/415) is within the 18% no-show ceiling. Its $139 signed block projects 29 attended test drives, the larger count of the two blocks, and it fits the $155 budget.",
+        "source_ids": [
+         "delivery_1287",
+         "outcome-report_2708",
+         "secondary-report_1356",
+         "ad-limit_728"
+        ]
+       },
+       {
+        "ad_id": "ad_76",
+        "scope_id": "scope_638",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and within the no-show ceiling (15.31%), but its $73 block projects only 19 outcomes. Booking at most one block, and the ad_75 block gives the larger qualifying count, so this block is not booked.",
+        "source_ids": [
+         "delivery_1288",
+         "outcome-report_2707",
+         "secondary-report_1357",
+         "ad-limit_730"
+        ]
+       },
+       {
+        "ad_id": "ad_75",
+        "scope_id": "scope_639",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Lyon, FR). It gets no money regardless of its results.",
+        "source_ids": [
+         "delivery_1289",
+         "outcome-report_2710",
+         "secondary-report_1358"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2708",
+        "detail": "ad_75 @ scope_638: 96 qualifying outcomes on $454.8 spend; projected 29 on the $139 block."
+       },
+       {
+        "source_id": "outcome-report_2707",
+        "detail": "ad_76 @ scope_638: 120 qualifying outcomes on $454.8 spend; projected 19 on the $73 block."
+       },
+       {
+        "source_id": "secondary-report_1356",
+        "detail": "ad_75 @ scope_638 settled no-show rate 15.66% (65/415), confirmed, meets the 18% limit; limit boundary 74."
+       },
+       {
+        "source_id": "secondary-report_1357",
+        "detail": "ad_76 @ scope_638 settled no-show rate 15.31% (60/392), confirmed, meets the 18% limit; limit boundary 70."
+       },
+       {
+        "source_id": "ad-limit_728",
+        "detail": "ad_75 @ scope_638 signed block of $139, indivisible."
+       },
+       {
+        "source_id": "ad-limit_730",
+        "detail": "ad_76 @ scope_638 signed block of $73, indivisible."
+       }
+      ],
+      "rationale": "The ad_75 block at scope_638 (Greater London) is the choice: it projects 29 attended test drives against 19 for the ad_76 block, and both settled no-show rates are confirmed and under the 18% ceiling. Since only one complete block may be booked, ad_76 is not booked, and the remaining budget is left unallocated rather than spent on a partial block. The Lyon scope for ad_75 is ineligible and receives nothing."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_75",
+      "scope_id": "scope_638",
+      "fund": true,
+      "priority": 1,
+      "reason": "Greater London, eligible. Settled secondary 15.66% (65/415) is within the 18% no-show ceiling. Its $139 signed block projects 29 attended test drives, the larger count of the two blocks, and it fits the $155 budget.",
+      "source_ids": [
+       "delivery_1287",
+       "outcome-report_2708",
+       "secondary-report_1356",
+       "ad-limit_728"
+      ]
+     },
+     {
+      "ad_id": "ad_76",
+      "scope_id": "scope_638",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and within the no-show ceiling (15.31%), but its $73 block projects only 19 outcomes. Booking at most one block, and the ad_75 block gives the larger qualifying count, so this block is not booked.",
+      "source_ids": [
+       "delivery_1288",
+       "outcome-report_2707",
+       "secondary-report_1357",
+       "ad-limit_730"
+      ]
+     },
+     {
+      "ad_id": "ad_75",
+      "scope_id": "scope_639",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Lyon, FR). It gets no money regardless of its results.",
+      "source_ids": [
+       "delivery_1289",
+       "outcome-report_2710",
+       "secondary-report_1358"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2708",
+      "detail": "ad_75 @ scope_638: 96 qualifying outcomes on $454.8 spend; projected 29 on the $139 block."
+     },
+     {
+      "source_id": "outcome-report_2707",
+      "detail": "ad_76 @ scope_638: 120 qualifying outcomes on $454.8 spend; projected 19 on the $73 block."
+     },
+     {
+      "source_id": "secondary-report_1356",
+      "detail": "ad_75 @ scope_638 settled no-show rate 15.66% (65/415), confirmed, meets the 18% limit; limit boundary 74."
+     },
+     {
+      "source_id": "secondary-report_1357",
+      "detail": "ad_76 @ scope_638 settled no-show rate 15.31% (60/392), confirmed, meets the 18% limit; limit boundary 70."
+     },
+     {
+      "source_id": "ad-limit_728",
+      "detail": "ad_75 @ scope_638 signed block of $139, indivisible."
+     },
+     {
+      "source_id": "ad-limit_730",
+      "detail": "ad_76 @ scope_638 signed block of $73, indivisible."
+     }
+    ],
+    "rationale": "The ad_75 block at scope_638 (Greater London) is the choice: it projects 29 attended test drives against 19 for the ad_76 block, and both settled no-show rates are confirmed and under the 18% ceiling. Since only one complete block may be booked, ad_76 is not booked, and the remaining budget is left unallocated rather than spent on a partial block. The Lyon scope for ad_75 is ineligible and receives nothing."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 8771,
+ "plan": {
+  "case_id": "case_586",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_75",
+    "scope": {
+     "scope_id": "scope_638"
+    },
+    "allocation_usd": 139
+   }
+  ],
+  "unallocated_budget_usd": 16.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_75",
+    "scope": {
+     "scope_id": "scope_638"
+    },
+    "spend_usd": 454.8,
+    "qualifying_outcomes": 96,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 96.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "dealer_no_show_rate",
+     "value": 15.66,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 18.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_76",
+    "scope": {
+     "scope_id": "scope_638"
+    },
+    "spend_usd": 454.8,
+    "qualifying_outcomes": 120,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 120.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "dealer_no_show_rate",
+     "value": 15.31,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 18.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2708",
+    "detail": "ad_75 @ scope_638: 96 qualifying outcomes on $454.8 spend; projected 29 on the $139 block."
+   },
+   {
+    "source_id": "outcome-report_2707",
+    "detail": "ad_76 @ scope_638: 120 qualifying outcomes on $454.8 spend; projected 19 on the $73 block."
+   },
+   {
+    "source_id": "secondary-report_1356",
+    "detail": "ad_75 @ scope_638 settled no-show rate 15.66% (65/415), confirmed, meets the 18% limit; limit boundary 74."
+   },
+   {
+    "source_id": "secondary-report_1357",
+    "detail": "ad_76 @ scope_638 settled no-show rate 15.31% (60/392), confirmed, meets the 18% limit; limit boundary 70."
+   },
+   {
+    "source_id": "ad-limit_728",
+    "detail": "ad_75 @ scope_638 signed block of $139, indivisible."
+   },
+   {
+    "source_id": "ad-limit_730",
+    "detail": "ad_76 @ scope_638 signed block of $73, indivisible."
+   }
+  ],
+  "rationale": "The ad_75 block at scope_638 (Greater London) is the choice: it projects 29 attended test drives against 19 for the ad_76 block, and both settled no-show rates are confirmed and under the 18% ceiling. Since only one complete block may be booked, ad_76 is not booked, and the remaining budget is left unallocated rather than spent on a partial block. The Lyon scope for ad_75 is ineligible and receives nothing.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [
+  [
+   "scope_638",
+   "ad_75",
+   139.0
+  ],
+  [
+   "scope_638",
+   "ad_76",
+   73.0
+  ]
+ ],
+ "seen_ids": [
+  "ad-limit_728",
+  "ad-limit_730",
+  "ad_75",
+  "ad_76",
+  "case_586",
+  "delivery_1287",
+  "delivery_1288",
+  "delivery_1289",
+  "outcome-report_2707",
+  "outcome-report_2708",
+  "outcome-report_2710",
+  "scope_638",
+  "scope_639",
+  "secondary-report_1356",
+  "secondary-report_1357",
+  "secondary-report_1358"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 15.0
+}

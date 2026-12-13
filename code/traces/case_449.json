@@ -1,0 +1,871 @@
+{
+ "case_id": "case_449",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "even if the better sales result cannot ship"
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide what goes live using the completed comparison and the latest returns review",
+    "quote": {
+     "source_id": "question",
+     "text": "Use the completed comparison and the latest returns review to decide what goes live"
+    }
+   },
+   {
+    "kind": "analyze_comparison",
+    "detail": "State what the completed test supports even if the better sales result cannot ship",
+    "quote": {
+     "source_id": "question",
+     "text": "say what the test supports even if the better sales result cannot ship"
+    }
+   },
+   {
+    "kind": "propose_test",
+    "detail": "If needed, propose one way to reduce the return risk in a follow-up",
+    "quote": {
+     "source_id": "question",
+     "text": "propose one way to reduce the return risk in a follow-up"
+    }
+   },
+   {
+    "kind": "explain_blocker",
+    "detail": "Explain why the proposed California size message change cannot go live as-is, if the better result is blocked",
+    "quote": {
+     "source_id": "question",
+     "text": "the better sales result cannot ship"
+    }
+   }
+  ],
+  "named_markets": [
+   "California"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one kept eligible Air Monarch IV order after the return window.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_449",
+   "campaign_id": "campaign_20",
+   "question": "California has a proposed change to the Nike size message. Use the completed comparison and the latest returns review to decide what goes live, and say what the test supports even if the better sales result cannot ship. If needed, propose one way to reduce the return risk in a follow-up. Count one kept eligible Air Monarch IV order after the return window.",
+   "as_of": "2026-09-26",
+   "decision_deadline": "2026-09-29",
+   "budget_usd": 125.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_eligible_air_monarch_iv_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "eligible_air_monarch_iv_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_449",
+  "question": "California has a proposed change to the Nike size message. Use the completed comparison and the latest returns review to decide what goes live, and say what the test supports even if the better sales result cannot ship. If needed, propose one way to reduce the return risk in a follow-up. Count one kept eligible Air Monarch IV order after the return window.",
+  "request": {
+   "campaign_id": "campaign_20",
+   "as_of": "2026-09-26",
+   "decision_deadline": "2026-09-29",
+   "budget_usd": 125.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_eligible_air_monarch_iv_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "eligible_air_monarch_iv_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide what goes live using the completed comparison and the latest returns review"
+    },
+    {
+     "kind": "analyze_comparison",
+     "detail": "State what the completed test supports even if the better sales result cannot ship"
+    },
+    {
+     "kind": "propose_test",
+     "detail": "If needed, propose one way to reduce the return risk in a follow-up"
+    },
+    {
+     "kind": "explain_blocker",
+     "detail": "Explain why the proposed California size message change cannot go live as-is, if the better result is blocked"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "California"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "even if the better sales result cannot ship"
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [
+   "ab-test_449"
+  ],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_173",
+    "scope_id": "scope_206",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "People shopping for Air Monarch IV everyday trainers",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_644",
+     "delivery_645"
+    ],
+    "spend_usd": 638.85,
+    "qualifying_outcomes": 120,
+    "primary": {
+     "value": 5.32,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1344",
+      "outcome-report_1346"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.17,
+     "numerator": 50,
+     "denominator": 545,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_738",
+      "secondary-report_739"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 54,
+      "current_numerator": 50,
+      "steps": "floor(10% x 545) = floor(54.50) = 54"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_92",
+    "scope_id": "scope_206",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "People shopping for Air Monarch IV everyday trainers",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_643"
+    ],
+    "spend_usd": 638.85,
+    "qualifying_outcomes": 65,
+    "primary": {
+     "value": 9.83,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1342"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.35,
+     "numerator": 50,
+     "denominator": 535,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_737"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 53,
+      "current_numerator": 50,
+      "steps": "floor(10% x 535) = floor(53.50) = 53"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_93",
+    "scope_id": "scope_207",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "People shopping for Air Monarch IV everyday trainers",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_646"
+    ],
+    "spend_usd": 663.42,
+    "qualifying_outcomes": 174,
+    "primary": {
+     "value": 3.81,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1348"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.47,
+     "numerator": 54,
+     "denominator": 570,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_740"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 57,
+      "current_numerator": 54,
+      "steps": "floor(10% x 570) = floor(57.00) = 57"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8279,
+   "output_tokens": 166,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_ab_test",
+     "input": {
+      "comparison_id": "ab-test_449"
+     }
+    },
+    {
+     "name": "get_brief",
+     "input": {}
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9844,
+   "output_tokens": 737,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_scope_performance",
+     "input": {
+      "scope_id": "scope_206"
+     }
+    },
+    {
+     "name": "get_ad",
+     "input": {
+      "ad_id": "ad_173"
+     }
+    },
+    {
+     "name": "get_ad",
+     "input": {
+      "ad_id": "ad_92"
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 12225,
+   "output_tokens": 4032,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_173",
+        "scope_id": "scope_206",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible California scope; confirmed cost per retained Air Monarch IV order of 5.32 is the lowest of the pairs; confirmed return rate 9.17% (50/545) meets the <=10% limit, with headroom to 54 returns. Funded as a whole ad because the caption sentence itself is not isolated.",
+        "source_ids": [
+         "outcome-report_1344",
+         "outcome-report_1346",
+         "secondary-report_738",
+         "secondary-report_739",
+         "ab-test_449"
+        ]
+       },
+       {
+        "ad_id": "ad_92",
+        "scope_id": "scope_206",
+        "fund": false,
+        "priority": null,
+        "reason": "Same scope and shared scope budget as ad_173 but confirmed cost per outcome is 9.83 versus 5.32; it is the control arm and does not need funding once ad_173 takes the budget. Its return rate 9.35% also meets the limit, so it is a fallback, not a blocker.",
+        "source_ids": [
+         "outcome-report_1342",
+         "secondary-report_737",
+         "ab-test_449"
+        ]
+       },
+       {
+        "ad_id": "ad_93",
+        "scope_id": "scope_207",
+        "fund": false,
+        "priority": null,
+        "reason": "New York scope is ineligible for this request (California only); it gets no money regardless of its 3.81 cost per outcome and confirmed 9.47% return rate.",
+        "source_ids": [
+         "outcome-report_1348",
+         "secondary-report_740"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_173",
+        "element": "caption sentence",
+        "proposed_change": "Keep the leading size line 'Check available Air Monarch IV sizes before ordering.' as the live version for California, and do not credit its sales lift to the sentence alone until a isolated test confirms it.",
+        "reference": "Check available Air Monarch IV sizes before ordering.",
+        "reason": "ad_173 has the lower cost per outcome (5.32 vs 9.83) and a confirmed return rate of 9.17% under the 10% limit; the comparison changed the caption and also differed in audience/placement/spend handling, so the sentence is not isolated.",
+        "source_id": "ab-test_449"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_449",
+        "arms": [
+         "arm_01 control: ad_92 (delivery_643)",
+         "arm_02 size-check caption: ad_173 (delivery_644, delivery_645)"
+        ],
+        "varied": [
+         "caption sentence"
+        ],
+        "held_fixed": [
+         "offer",
+         "CTA",
+         "media",
+         "body copy",
+         "market",
+         "channel",
+         "delivery dates",
+         "assignment roster",
+         "audit window"
+        ],
+        "finding": "Size-check caption arm: cost per retained order 5.32 on 120 outcomes, return rate 9.17% (50/545), confirmed and meets the <=10% limit. Control arm: cost per outcome 9.83 on 65 outcomes, return rate 9.35% (50/535), confirmed and meets the limit. Both arms meet the return limit, nothing pending. The verdict is isolated=false (audience, placement and spend were not stated as held fixed), so the sales gain cannot be credited to the caption sentence alone; it supports shipping the size-check version as a whole ad in this scope, not a causal claim about the sentence."
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current size line (ad_92 copy)",
+         "size-check caption first (ad_173 copy)"
+        ],
+        "varied": [
+         "caption sentence only"
+        ],
+        "held_fixed": [
+         "audience",
+         "placement (Instagram feed, mobile, iOS, en-US, 18-24)",
+         "offer",
+         "CTA",
+         "media",
+         "body copy",
+         "spend per arm",
+         "delivery dates"
+        ],
+        "decision_rule": "Switch to the size-check caption if cost per retained Air Monarch IV order falls versus the current size line and the eligible return rate stays at or below 10%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "ab-test_449",
+        "detail": "Completed comparison; caption sentence varied, isolated=false, so whole-ad credit only."
+       },
+       {
+        "source_id": "outcome-report_1344",
+        "detail": "ad_173 delivery_644/645 cost per retained order 5.32 on 120 outcomes."
+       },
+       {
+        "source_id": "outcome-report_1346",
+        "detail": "ad_173 second delivery for the 5.32 pooled result."
+       },
+       {
+        "source_id": "secondary-report_738",
+        "detail": "ad_173 return rate 9.17% (50/545), confirmed, under 10% limit; limit boundary 54 returns."
+       },
+       {
+        "source_id": "secondary-report_739",
+        "detail": "ad_173 second-delivery return data for the pooled 9.17%."
+       },
+       {
+        "source_id": "outcome-report_1342",
+        "detail": "ad_92 control cost per outcome 9.83 on 65 outcomes."
+       },
+       {
+        "source_id": "secondary-report_737",
+        "detail": "ad_92 return rate 9.35% (50/535), confirmed, meets limit."
+       },
+       {
+        "source_id": "outcome-report_1348",
+        "detail": "ad_93 New York, ineligible scope."
+       },
+       {
+        "source_id": "secondary-report_740",
+        "detail": "ad_93 return rate 9.47%, ineligible scope so not funded."
+       }
+      ],
+      "rationale": "Fund only ad_173 in the eligible California scope (scope_206): it has the lowest confirmed cost per retained Air Monarch IV order (5.32) and a confirmed 9.17% return rate that meets the 10% limit, so it can go live under the $125 remaining scope budget. The completed comparison is not isolated (audience, placement and spend were not held fixed), so the sales lift cannot be credited to the size-check sentence alone; the control ad_92 also passes the return limit, so no return-risk blocker stops the better result from shipping as a whole ad. New York ad_93 is ineligible and gets nothing. For the follow-up, test the caption change alone with audience, placement, spend and dates held fixed, switching only if cost per retained order falls and returns stay at or below 10%."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_ab_test",
+  "get_brief",
+  "get_scope_performance",
+  "get_ad",
+  "get_ad",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_173",
+      "scope_id": "scope_206",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible California scope; confirmed cost per retained Air Monarch IV order of 5.32 is the lowest of the pairs; confirmed return rate 9.17% (50/545) meets the <=10% limit, with headroom to 54 returns. Funded as a whole ad because the caption sentence itself is not isolated.",
+      "source_ids": [
+       "outcome-report_1344",
+       "outcome-report_1346",
+       "secondary-report_738",
+       "secondary-report_739",
+       "ab-test_449"
+      ]
+     },
+     {
+      "ad_id": "ad_92",
+      "scope_id": "scope_206",
+      "fund": false,
+      "priority": null,
+      "reason": "Same scope and shared scope budget as ad_173 but confirmed cost per outcome is 9.83 versus 5.32; it is the control arm and does not need funding once ad_173 takes the budget. Its return rate 9.35% also meets the limit, so it is a fallback, not a blocker.",
+      "source_ids": [
+       "outcome-report_1342",
+       "secondary-report_737",
+       "ab-test_449"
+      ]
+     },
+     {
+      "ad_id": "ad_93",
+      "scope_id": "scope_207",
+      "fund": false,
+      "priority": null,
+      "reason": "New York scope is ineligible for this request (California only); it gets no money regardless of its 3.81 cost per outcome and confirmed 9.47% return rate.",
+      "source_ids": [
+       "outcome-report_1348",
+       "secondary-report_740"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_173",
+      "element": "caption sentence",
+      "proposed_change": "Keep the leading size line 'Check available Air Monarch IV sizes before ordering.' as the live version for California, and do not credit its sales lift to the sentence alone until a isolated test confirms it.",
+      "reference": "Check available Air Monarch IV sizes before ordering.",
+      "reason": "ad_173 has the lower cost per outcome (5.32 vs 9.83) and a confirmed return rate of 9.17% under the 10% limit; the comparison changed the caption and also differed in audience/placement/spend handling, so the sentence is not isolated.",
+      "source_id": "ab-test_449"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_449",
+      "arms": [
+       "arm_01 control: ad_92 (delivery_643)",
+       "arm_02 size-check caption: ad_173 (delivery_644, delivery_645)"
+      ],
+      "varied": [
+       "caption sentence"
+      ],
+      "held_fixed": [
+       "offer",
+       "CTA",
+       "media",
+       "body copy",
+       "market",
+       "channel",
+       "delivery dates",
+       "assignment roster",
+       "audit window"
+      ],
+      "finding": "Size-check caption arm: cost per retained order 5.32 on 120 outcomes, return rate 9.17% (50/545), confirmed and meets the <=10% limit. Control arm: cost per outcome 9.83 on 65 outcomes, return rate 9.35% (50/535), confirmed and meets the limit. Both arms meet the return limit, nothing pending. The verdict is isolated=false (audience, placement and spend were not stated as held fixed), so the sales gain cannot be credited to the caption sentence alone; it supports shipping the size-check version as a whole ad in this scope, not a causal claim about the sentence.",
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     },
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "current size line (ad_92 copy)",
+       "size-check caption first (ad_173 copy)"
+      ],
+      "varied": [
+       "caption sentence only"
+      ],
+      "held_fixed": [
+       "audience",
+       "placement (Instagram feed, mobile, iOS, en-US, 18-24)",
+       "offer",
+       "CTA",
+       "media",
+       "body copy",
+       "spend per arm",
+       "delivery dates"
+      ],
+      "finding": null,
+      "decision_rule": "Switch to the size-check caption if cost per retained Air Monarch IV order falls versus the current size line and the eligible return rate stays at or below 10%.",
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "ab-test_449",
+      "detail": "Completed comparison; caption sentence varied, isolated=false, so whole-ad credit only."
+     },
+     {
+      "source_id": "outcome-report_1344",
+      "detail": "ad_173 delivery_644/645 cost per retained order 5.32 on 120 outcomes."
+     },
+     {
+      "source_id": "outcome-report_1346",
+      "detail": "ad_173 second delivery for the 5.32 pooled result."
+     },
+     {
+      "source_id": "secondary-report_738",
+      "detail": "ad_173 return rate 9.17% (50/545), confirmed, under 10% limit; limit boundary 54 returns."
+     },
+     {
+      "source_id": "secondary-report_739",
+      "detail": "ad_173 second-delivery return data for the pooled 9.17%."
+     },
+     {
+      "source_id": "outcome-report_1342",
+      "detail": "ad_92 control cost per outcome 9.83 on 65 outcomes."
+     },
+     {
+      "source_id": "secondary-report_737",
+      "detail": "ad_92 return rate 9.35% (50/535), confirmed, meets limit."
+     },
+     {
+      "source_id": "outcome-report_1348",
+      "detail": "ad_93 New York, ineligible scope."
+     },
+     {
+      "source_id": "secondary-report_740",
+      "detail": "ad_93 return rate 9.47%, ineligible scope so not funded."
+     }
+    ],
+    "rationale": "Fund only ad_173 in the eligible California scope (scope_206): it has the lowest confirmed cost per retained Air Monarch IV order (5.32) and a confirmed 9.17% return rate that meets the 10% limit, so it can go live under the $125 remaining scope budget. The completed comparison is not isolated (audience, placement and spend were not held fixed), so the sales lift cannot be credited to the size-check sentence alone; the control ad_92 also passes the return limit, so no return-risk blocker stops the better result from shipping as a whole ad. New York ad_93 is ineligible and gets nothing. For the follow-up, test the caption change alone with audience, placement, spend and dates held fixed, switching only if cost per retained order falls and returns stay at or below 10%."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 12225,
+ "plan": {
+  "case_id": "case_449",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_173",
+    "scope": {
+     "scope_id": "scope_206"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_173",
+    "scope": {
+     "scope_id": "scope_206"
+    },
+    "spend_usd": 638.85,
+    "qualifying_outcomes": 120,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.32,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_air_monarch_iv_return_rate",
+     "value": 9.17,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_92",
+    "scope": {
+     "scope_id": "scope_206"
+    },
+    "spend_usd": 638.85,
+    "qualifying_outcomes": 65,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.83,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_air_monarch_iv_return_rate",
+     "value": 9.35,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_173",
+    "element": "caption sentence",
+    "proposed_change": "Keep the leading size line 'Check available Air Monarch IV sizes before ordering.' as the live version for California, and do not credit its sales lift to the sentence alone until a isolated test confirms it.",
+    "reference": "Check available Air Monarch IV sizes before ordering.",
+    "reason": "ad_173 has the lower cost per outcome (5.32 vs 9.83) and a confirmed return rate of 9.17% under the 10% limit; the comparison changed the caption and also differed in audience/placement/spend handling, so the sentence is not isolated.",
+    "source_id": "ab-test_449"
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_449",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "caption sentence"
+    ],
+    "held_fixed": [
+     "offer",
+     "CTA",
+     "media",
+     "body copy",
+     "market",
+     "channel",
+     "delivery dates",
+     "assignment roster",
+     "audit window"
+    ],
+    "finding": "Size-check caption arm: cost per retained order 5.32 on 120 outcomes, return rate 9.17% (50/545), confirmed and meets the <=10% limit. Control arm: cost per outcome 9.83 on 65 outcomes, return rate 9.35% (50/535), confirmed and meets the limit. Both arms meet the return limit, nothing pending. The verdict is isolated=false (audience, placement and spend were not stated as held fixed), so the sales gain cannot be credited to the caption sentence alone; it supports shipping the size-check version as a whole ad in this scope, not a causal claim about the sentence.",
+    "decision_rule": null,
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   },
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current size line (ad_92 copy)",
+     "size-check caption first (ad_173 copy)"
+    ],
+    "varied": [
+     "caption sentence only"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement (Instagram feed, mobile, iOS, en-US, 18-24)",
+     "offer",
+     "CTA",
+     "media",
+     "body copy",
+     "spend per arm",
+     "delivery dates"
+    ],
+    "finding": null,
+    "decision_rule": "Switch to the size-check caption if cost per retained Air Monarch IV order falls versus the current size line and the eligible return rate stays at or below 10%.",
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "ab-test_449",
+    "detail": "Completed comparison; caption sentence varied, isolated=false, so whole-ad credit only."
+   },
+   {
+    "source_id": "outcome-report_1344",
+    "detail": "ad_173 delivery_644/645 cost per retained order 5.32 on 120 outcomes."
+   },
+   {
+    "source_id": "outcome-report_1346",
+    "detail": "ad_173 second delivery for the 5.32 pooled result."
+   },
+   {
+    "source_id": "secondary-report_738",
+    "detail": "ad_173 return rate 9.17% (50/545), confirmed, under 10% limit; limit boundary 54 returns."
+   },
+   {
+    "source_id": "secondary-report_739",
+    "detail": "ad_173 second-delivery return data for the pooled 9.17%."
+   },
+   {
+    "source_id": "outcome-report_1342",
+    "detail": "ad_92 control cost per outcome 9.83 on 65 outcomes."
+   },
+   {
+    "source_id": "secondary-report_737",
+    "detail": "ad_92 return rate 9.35% (50/535), confirmed, meets limit."
+   },
+   {
+    "source_id": "outcome-report_1348",
+    "detail": "ad_93 New York, ineligible scope."
+   },
+   {
+    "source_id": "secondary-report_740",
+    "detail": "ad_93 return rate 9.47%, ineligible scope so not funded."
+   }
+  ],
+  "rationale": "Fund only ad_173 in the eligible California scope (scope_206): it has the lowest confirmed cost per retained Air Monarch IV order (5.32) and a confirmed 9.17% return rate that meets the 10% limit, so it can go live under the $125 remaining scope budget. The completed comparison is not isolated (audience, placement and spend were not held fixed), so the sales lift cannot be credited to the size-check sentence alone; the control ad_92 also passes the return limit, so no return-risk blocker stops the better result from shipping as a whole ad. New York ad_93 is ineligible and gets nothing. For the follow-up, test the caption change alone with audience, placement, spend and dates held fixed, switching only if cost per retained order falls and returns stay at or below 10%.",
+  "fallback_used": false
+ },
+ "tool_call_count": 5,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ab-test_449",
+  "ad_173",
+  "ad_92",
+  "ad_93",
+  "case_449",
+  "dataset/campaign_briefs/nike.md",
+  "delivery_643",
+  "delivery_644",
+  "delivery_645",
+  "delivery_646",
+  "outcome-report_1342",
+  "outcome-report_1344",
+  "outcome-report_1346",
+  "outcome-report_1348",
+  "scope_206",
+  "scope_207",
+  "secondary-report_737",
+  "secondary-report_738",
+  "secondary-report_739",
+  "secondary-report_740"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 24.4
+}

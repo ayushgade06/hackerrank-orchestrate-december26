@@ -1,0 +1,886 @@
+{
+ "case_id": "case_145",
+ "spec": {
+  "booking_mode": "at_most_one_full_budget",
+  "projection_rule": "floor_price_x_outcomes_per_dollar",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "leave the budget unallocated if neither offers positive net value"
+   },
+   {
+    "source_id": "question",
+    "text": "Use the settled historical secondary rate to check eligibility."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "analyze_comparison",
+    "detail": "Compare the signed per-order contribution, expected retained mix and incentive across the two Air Monarch IV ads",
+    "quote": {
+     "source_id": "question",
+     "text": "Compare the signed per-order contribution, the expected retained mix and the incentive before recommending which ad should fill it."
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Recommend which ad fills the single reserved block, using at most one alternative or leaving the budget unallocated if neither has positive net value",
+    "quote": {
+     "source_id": "question",
+     "text": "Use at most one and leave the budget unallocated if neither offers positive net value."
+    }
+   }
+  ],
+  "named_markets": [
+   "California"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count an eligible paid and fulfilled Air Monarch IV order after the return window if it was kept.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": "Use the settled historical secondary rate to check eligibility.",
+  "columns": {
+   "case_id": "case_145",
+   "campaign_id": "campaign_20",
+   "question": "The California Nike team has reserved one Air Monarch IV media block. Compare the signed per-order contribution, the expected retained mix and the incentive before recommending which ad should fill it. Count an eligible paid and fulfilled Air Monarch IV order after the return window if it was kept. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+   "as_of": "2026-09-25",
+   "decision_deadline": "2026-09-28",
+   "budget_usd": 125.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_air_monarch_iv_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": 2.0,
+   "secondary_metric": "eligible_air_monarch_iv_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [
+   {
+    "limit_id": "ad-limit_749",
+    "ad_id": "ad_92",
+    "term_type": "block_price",
+    "amount": 125.0,
+    "status": "signed",
+    "indivisible": false,
+    "quote": {
+     "source_id": "ad-limit_749",
+     "text": "full $125 booking"
+    },
+    "scope_id": "scope_389",
+    "reported_on": "2026-09-24",
+    "effective_on": "2026-09-24",
+    "grounding_errors": []
+   },
+   {
+    "limit_id": "ad-limit_749",
+    "ad_id": "ad_92",
+    "term_type": "contribution_per_outcome",
+    "amount": 28.0,
+    "status": "signed",
+    "indivisible": false,
+    "quote": {
+     "source_id": "ad-limit_749",
+     "text": "$28.00 per qualifying order"
+    },
+    "scope_id": "scope_389",
+    "reported_on": "2026-09-24",
+    "effective_on": "2026-09-24",
+    "grounding_errors": []
+   },
+   {
+    "limit_id": "ad-limit_751",
+    "ad_id": "ad_93",
+    "term_type": "block_price",
+    "amount": 125.0,
+    "status": "signed",
+    "indivisible": false,
+    "quote": {
+     "source_id": "ad-limit_751",
+     "text": "full $125 booking"
+    },
+    "scope_id": "scope_389",
+    "reported_on": "2026-09-24",
+    "effective_on": "2026-09-24",
+    "grounding_errors": []
+   },
+   {
+    "limit_id": "ad-limit_751",
+    "ad_id": "ad_93",
+    "term_type": "contribution_per_outcome",
+    "amount": 18.0,
+    "status": "signed",
+    "indivisible": false,
+    "quote": {
+     "source_id": "ad-limit_751",
+     "text": "$18.00 per qualifying order"
+    },
+    "scope_id": "scope_389",
+    "reported_on": "2026-09-24",
+    "effective_on": "2026-09-24",
+    "grounding_errors": []
+   }
+  ],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_145",
+  "question": "The California Nike team has reserved one Air Monarch IV media block. Compare the signed per-order contribution, the expected retained mix and the incentive before recommending which ad should fill it. Count an eligible paid and fulfilled Air Monarch IV order after the return window if it was kept. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+  "request": {
+   "campaign_id": "campaign_20",
+   "as_of": "2026-09-25",
+   "decision_deadline": "2026-09-28",
+   "budget_usd": 125.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_air_monarch_iv_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": 2.0,
+   "secondary_metric": "eligible_air_monarch_iv_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "analyze_comparison",
+     "detail": "Compare the signed per-order contribution, expected retained mix and incentive across the two Air Monarch IV ads"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Recommend which ad fills the single reserved block, using at most one alternative or leaving the budget unallocated if neither has positive net value"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "California"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "at_most_one_full_budget",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "leave the budget unallocated if neither offers positive net value",
+    "Use the settled historical secondary rate to check eligibility."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "contribution_per_outcome": [
+   {
+    "ad_id": "ad_92",
+    "scope_id": "scope_389",
+    "usd": 28.0,
+    "source": "ad-limit_749"
+   },
+   {
+    "ad_id": "ad_93",
+    "scope_id": "scope_389",
+    "usd": 18.0,
+    "source": "ad-limit_751"
+   },
+   {
+    "ad_id": "ad_92",
+    "scope_id": "scope_390",
+    "usd": null,
+    "source": "none"
+   }
+  ],
+  "note_terms_in_use": [
+   {
+    "limit_id": "ad-limit_749",
+    "ad_id": "ad_92",
+    "scope_id": "scope_389",
+    "term": "block_price",
+    "amount": 125.0,
+    "indivisible": false,
+    "quote": "full $125 booking"
+   },
+   {
+    "limit_id": "ad-limit_749",
+    "ad_id": "ad_92",
+    "scope_id": "scope_389",
+    "term": "contribution_per_outcome",
+    "amount": 28.0,
+    "indivisible": false,
+    "quote": "$28.00 per qualifying order"
+   },
+   {
+    "limit_id": "ad-limit_751",
+    "ad_id": "ad_93",
+    "scope_id": "scope_389",
+    "term": "block_price",
+    "amount": 125.0,
+    "indivisible": false,
+    "quote": "full $125 booking"
+   },
+   {
+    "limit_id": "ad-limit_751",
+    "ad_id": "ad_93",
+    "scope_id": "scope_389",
+    "term": "contribution_per_outcome",
+    "amount": 18.0,
+    "indivisible": false,
+    "quote": "$18.00 per qualifying order"
+   }
+  ],
+  "test_schedules": [],
+  "booking_options": [
+   {
+    "option_id": "ad_92@scope_389",
+    "ad_id": "ad_92",
+    "scope_id": "scope_389",
+    "price_usd": 125.0,
+    "projected_outcomes": 18,
+    "contribution_per_outcome": 28.0,
+    "net_usd": 343.0,
+    "feasible": true,
+    "steps": [
+     "price = 125 (ad limit)",
+     "projected = floor(125 x 221 / 1480.87) = 18",
+     "net = 18 x (28 contribution [ad-limit_749] - 2 incentive) - 125 = 343.00"
+    ],
+    "legs": []
+   },
+   {
+    "option_id": "ad_93@scope_389",
+    "ad_id": "ad_93",
+    "scope_id": "scope_389",
+    "price_usd": 125.0,
+    "projected_outcomes": 24,
+    "contribution_per_outcome": 18.0,
+    "net_usd": 259.0,
+    "feasible": true,
+    "steps": [
+     "price = 125 (ad limit)",
+     "projected = floor(125 x 289 / 1480.87) = 24",
+     "net = 24 x (18 contribution [ad-limit_751] - 2 incentive) - 125 = 259.00"
+    ],
+    "legs": []
+   }
+  ],
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_92",
+    "scope_id": "scope_389",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "Shoppers comparing everyday trainers for long shifts",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_906"
+    ],
+    "spend_usd": 1480.87,
+    "qualifying_outcomes": 221,
+    "primary": {
+     "value": 4265.13,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1844"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.14,
+     "numerator": 102,
+     "denominator": 1428,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_975"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 142,
+      "current_numerator": 102,
+      "steps": "floor(10% x 1428) = floor(142.80) = 142"
+     }
+    },
+    "value_per_dollar": 2.88,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": 125.0,
+     "ad_limit_id": "ad-limit_749",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_93",
+    "scope_id": "scope_389",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "Shoppers comparing everyday trainers for long shifts",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_907"
+    ],
+    "spend_usd": 1480.87,
+    "qualifying_outcomes": 289,
+    "primary": {
+     "value": 3143.13,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1843"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.0,
+     "numerator": 119,
+     "denominator": 1700,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_976"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 170,
+      "current_numerator": 119,
+      "steps": "floor(10% x 1700) = floor(170.00) = 170"
+     }
+    },
+    "value_per_dollar": 2.12,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": 125.0,
+     "ad_limit_id": "ad-limit_751",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_92",
+    "scope_id": "scope_390",
+    "eligible": false,
+    "scope": {
+     "country": "BR",
+     "region": "São Paulo",
+     "audience": "Shoppers comparing everyday trainers for long shifts",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_908"
+    ],
+    "spend_usd": 1480.87,
+    "qualifying_outcomes": 476,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": [
+      "outcome-report_1846"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.63,
+     "numerator": 170,
+     "denominator": 2227,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_977"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 222,
+      "current_numerator": 170,
+      "steps": "floor(10% x 2227) = floor(222.70) = 222"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "primary_unavailable"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 9261,
+   "output_tokens": 1789,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_92",
+        "scope_id": "scope_389",
+        "fund": true,
+        "priority": 1,
+        "reason": "Fills the single reserved $125 block. Projected net is $343 (18 orders x ($28 - $2) - $125), the highest of the two alternatives. Settled secondary return rate is 7.14%, within the 10% limit (confirmed, meets_limit).",
+        "source_ids": [
+         "ad-limit_749",
+         "delivery_906",
+         "outcome-report_1844",
+         "secondary-report_975"
+        ]
+       },
+       {
+        "ad_id": "ad_93",
+        "scope_id": "scope_389",
+        "fund": false,
+        "priority": null,
+        "reason": "Full-budget alternative to ad_92 for the same block. Projected net is $259 (24 orders x ($18 - $2) - $125), lower than ad_92. Only one option can be booked, so it is not funded.",
+        "source_ids": [
+         "ad-limit_751",
+         "delivery_907",
+         "outcome-report_1843",
+         "secondary-report_976"
+        ]
+       },
+       {
+        "ad_id": "ad_92",
+        "scope_id": "scope_390",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Brazil, São Paulo, not the California block) and its primary metric is unavailable. It receives no money.",
+        "source_ids": [
+         "delivery_908",
+         "outcome-report_1846",
+         "secondary-report_977"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "ad-limit_749",
+        "detail": "ad_92 at scope_389: $125 block price, $28 contribution per qualifying order."
+       },
+       {
+        "source_id": "ad-limit_751",
+        "detail": "ad_93 at scope_389: $125 block price, $18 contribution per qualifying order."
+       },
+       {
+        "source_id": "secondary-report_975",
+        "detail": "ad_92 at scope_389 settled return rate 7.14% (102/1428), meets the 10% limit."
+       },
+       {
+        "source_id": "secondary-report_976",
+        "detail": "ad_93 at scope_389 settled return rate 7.0% (119/1700), meets the 10% limit."
+       },
+       {
+        "source_id": "outcome-report_1844",
+        "detail": "ad_92 at scope_389 confirmed primary result over 221 qualifying outcomes on $1,480.87 spend."
+       },
+       {
+        "source_id": "outcome-report_1843",
+        "detail": "ad_93 at scope_389 confirmed primary result over 289 qualifying outcomes on $1,480.87 spend."
+       }
+      ],
+      "rationale": "Both Air Monarch IV alternatives in California (scope_389) meet the 10% return limit on settled evidence, so both are eligible. ad_92 projects 18 kept orders and a net of $343 after the $2 incentive and the $125 reservation, while ad_93 projects 24 orders and a net of $259, so ad_92 fills the block. The reservation is booked as one full-budget option, so ad_93 is not funded. The Brazil scope for ad_92 is ineligible and has no primary result, so it gets nothing. No budget is left unallocated beyond the single $125 block."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 11116,
+   "output_tokens": 1124,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_92",
+        "scope_id": "scope_389",
+        "fund": true,
+        "priority": 1,
+        "reason": "Fills the single reserved $125 block. Projected net is $343 (18 orders x ($28 - $2) - $125), the highest of the two alternatives. Settled secondary return rate is 7.14%, within the 10% limit (confirmed, meets_limit).",
+        "source_ids": [
+         "ad-limit_749",
+         "delivery_906",
+         "outcome-report_1844",
+         "secondary-report_975"
+        ]
+       },
+       {
+        "ad_id": "ad_93",
+        "scope_id": "scope_389",
+        "fund": false,
+        "priority": null,
+        "reason": "Full-budget alternative to ad_92 for the same block. Projected net is $259 (24 orders x ($18 - $2) - $125), lower than ad_92. Only one option can be booked, so it is not funded.",
+        "source_ids": [
+         "ad-limit_751",
+         "delivery_907",
+         "outcome-report_1843",
+         "secondary-report_976"
+        ]
+       },
+       {
+        "ad_id": "ad_92",
+        "scope_id": "scope_390",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Brazil, São Paulo, not the California block) and its primary metric is unavailable. It receives no money.",
+        "source_ids": [
+         "delivery_908",
+         "outcome-report_1846",
+         "secondary-report_977"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "ad-limit_749",
+        "detail": "ad_92 at scope_389: $125 block price, $28 contribution per qualifying order."
+       },
+       {
+        "source_id": "ad-limit_751",
+        "detail": "ad_93 at scope_389: $125 block price, $18 contribution per qualifying order."
+       },
+       {
+        "source_id": "secondary-report_975",
+        "detail": "ad_92 at scope_389 settled return rate 7.14% (102/1428), meets the 10% limit."
+       },
+       {
+        "source_id": "secondary-report_976",
+        "detail": "ad_93 at scope_389 settled return rate 7.0% (119/1700), meets the 10% limit."
+       },
+       {
+        "source_id": "outcome-report_1844",
+        "detail": "ad_92 at scope_389 confirmed primary result over 221 qualifying outcomes on $1,480.87 spend."
+       },
+       {
+        "source_id": "outcome-report_1843",
+        "detail": "ad_93 at scope_389 confirmed primary result over 289 qualifying outcomes on $1,480.87 spend."
+       }
+      ],
+      "rationale": "Both Air Monarch IV alternatives in California (scope_389) meet the 10% return limit on settled evidence, so both are eligible. ad_92 projects 18 kept orders and a net of $343 after the $2 incentive and the $125 reservation, while ad_93 projects 24 orders and a net of $259. The reservations are full-budget alternatives, so ad_92 fills the single block and ad_93 is not funded. The Brazil scope for ad_92 is ineligible and has no primary result, so it gets nothing."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_92",
+      "scope_id": "scope_389",
+      "fund": true,
+      "priority": 1,
+      "reason": "Fills the single reserved $125 block. Projected net is $343 (18 orders x ($28 - $2) - $125), the highest of the two alternatives. Settled secondary return rate is 7.14%, within the 10% limit (confirmed, meets_limit).",
+      "source_ids": [
+       "ad-limit_749",
+       "delivery_906",
+       "outcome-report_1844",
+       "secondary-report_975"
+      ]
+     },
+     {
+      "ad_id": "ad_93",
+      "scope_id": "scope_389",
+      "fund": false,
+      "priority": null,
+      "reason": "Full-budget alternative to ad_92 for the same block. Projected net is $259 (24 orders x ($18 - $2) - $125), lower than ad_92. Only one option can be booked, so it is not funded.",
+      "source_ids": [
+       "ad-limit_751",
+       "delivery_907",
+       "outcome-report_1843",
+       "secondary-report_976"
+      ]
+     },
+     {
+      "ad_id": "ad_92",
+      "scope_id": "scope_390",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Brazil, São Paulo, not the California block) and its primary metric is unavailable. It receives no money.",
+      "source_ids": [
+       "delivery_908",
+       "outcome-report_1846",
+       "secondary-report_977"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "ad-limit_749",
+      "detail": "ad_92 at scope_389: $125 block price, $28 contribution per qualifying order."
+     },
+     {
+      "source_id": "ad-limit_751",
+      "detail": "ad_93 at scope_389: $125 block price, $18 contribution per qualifying order."
+     },
+     {
+      "source_id": "secondary-report_975",
+      "detail": "ad_92 at scope_389 settled return rate 7.14% (102/1428), meets the 10% limit."
+     },
+     {
+      "source_id": "secondary-report_976",
+      "detail": "ad_93 at scope_389 settled return rate 7.0% (119/1700), meets the 10% limit."
+     },
+     {
+      "source_id": "outcome-report_1844",
+      "detail": "ad_92 at scope_389 confirmed primary result over 221 qualifying outcomes on $1,480.87 spend."
+     },
+     {
+      "source_id": "outcome-report_1843",
+      "detail": "ad_93 at scope_389 confirmed primary result over 289 qualifying outcomes on $1,480.87 spend."
+     }
+    ],
+    "rationale": "Both Air Monarch IV alternatives in California (scope_389) meet the 10% return limit on settled evidence, so both are eligible. ad_92 projects 18 kept orders and a net of $343 after the $2 incentive and the $125 reservation, while ad_93 projects 24 orders and a net of $259, so ad_92 fills the block. The reservation is booked as one full-budget option, so ad_93 is not funded. The Brazil scope for ad_92 is ineligible and has no primary result, so it gets nothing. No budget is left unallocated beyond the single $125 block."
+   },
+   "errors": [
+    "rationale has 5 sentences; write 2-4 plain sentences"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_92",
+      "scope_id": "scope_389",
+      "fund": true,
+      "priority": 1,
+      "reason": "Fills the single reserved $125 block. Projected net is $343 (18 orders x ($28 - $2) - $125), the highest of the two alternatives. Settled secondary return rate is 7.14%, within the 10% limit (confirmed, meets_limit).",
+      "source_ids": [
+       "ad-limit_749",
+       "delivery_906",
+       "outcome-report_1844",
+       "secondary-report_975"
+      ]
+     },
+     {
+      "ad_id": "ad_93",
+      "scope_id": "scope_389",
+      "fund": false,
+      "priority": null,
+      "reason": "Full-budget alternative to ad_92 for the same block. Projected net is $259 (24 orders x ($18 - $2) - $125), lower than ad_92. Only one option can be booked, so it is not funded.",
+      "source_ids": [
+       "ad-limit_751",
+       "delivery_907",
+       "outcome-report_1843",
+       "secondary-report_976"
+      ]
+     },
+     {
+      "ad_id": "ad_92",
+      "scope_id": "scope_390",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Brazil, São Paulo, not the California block) and its primary metric is unavailable. It receives no money.",
+      "source_ids": [
+       "delivery_908",
+       "outcome-report_1846",
+       "secondary-report_977"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "ad-limit_749",
+      "detail": "ad_92 at scope_389: $125 block price, $28 contribution per qualifying order."
+     },
+     {
+      "source_id": "ad-limit_751",
+      "detail": "ad_93 at scope_389: $125 block price, $18 contribution per qualifying order."
+     },
+     {
+      "source_id": "secondary-report_975",
+      "detail": "ad_92 at scope_389 settled return rate 7.14% (102/1428), meets the 10% limit."
+     },
+     {
+      "source_id": "secondary-report_976",
+      "detail": "ad_93 at scope_389 settled return rate 7.0% (119/1700), meets the 10% limit."
+     },
+     {
+      "source_id": "outcome-report_1844",
+      "detail": "ad_92 at scope_389 confirmed primary result over 221 qualifying outcomes on $1,480.87 spend."
+     },
+     {
+      "source_id": "outcome-report_1843",
+      "detail": "ad_93 at scope_389 confirmed primary result over 289 qualifying outcomes on $1,480.87 spend."
+     }
+    ],
+    "rationale": "Both Air Monarch IV alternatives in California (scope_389) meet the 10% return limit on settled evidence, so both are eligible. ad_92 projects 18 kept orders and a net of $343 after the $2 incentive and the $125 reservation, while ad_93 projects 24 orders and a net of $259. The reservations are full-budget alternatives, so ad_92 fills the single block and ad_93 is not funded. The Brazil scope for ad_92 is ineligible and has no primary result, so it gets nothing."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 11116,
+ "plan": {
+  "case_id": "case_145",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_92",
+    "scope": {
+     "scope_id": "scope_389"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_92",
+    "scope": {
+     "scope_id": "scope_389"
+    },
+    "spend_usd": 1480.87,
+    "qualifying_outcomes": 221,
+    "primary": {
+     "name": "net_value",
+     "value": 4265.13,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_air_monarch_iv_return_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_93",
+    "scope": {
+     "scope_id": "scope_389"
+    },
+    "spend_usd": 1480.87,
+    "qualifying_outcomes": 289,
+    "primary": {
+     "name": "net_value",
+     "value": 3143.13,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_air_monarch_iv_return_rate",
+     "value": 7.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "ad-limit_749",
+    "detail": "ad_92 at scope_389: $125 block price, $28 contribution per qualifying order."
+   },
+   {
+    "source_id": "ad-limit_751",
+    "detail": "ad_93 at scope_389: $125 block price, $18 contribution per qualifying order."
+   },
+   {
+    "source_id": "secondary-report_975",
+    "detail": "ad_92 at scope_389 settled return rate 7.14% (102/1428), meets the 10% limit."
+   },
+   {
+    "source_id": "secondary-report_976",
+    "detail": "ad_93 at scope_389 settled return rate 7.0% (119/1700), meets the 10% limit."
+   },
+   {
+    "source_id": "outcome-report_1844",
+    "detail": "ad_92 at scope_389 confirmed primary result over 221 qualifying outcomes on $1,480.87 spend."
+   },
+   {
+    "source_id": "outcome-report_1843",
+    "detail": "ad_93 at scope_389 confirmed primary result over 289 qualifying outcomes on $1,480.87 spend."
+   }
+  ],
+  "rationale": "Both Air Monarch IV alternatives in California (scope_389) meet the 10% return limit on settled evidence, so both are eligible. ad_92 projects 18 kept orders and a net of $343 after the $2 incentive and the $125 reservation, while ad_93 projects 24 orders and a net of $259. The reservations are full-budget alternatives, so ad_92 fills the single block and ad_93 is not funded. The Brazil scope for ad_92 is ineligible and has no primary result, so it gets nothing.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_749",
+  "ad-limit_751",
+  "ad_92",
+  "ad_93",
+  "case_145",
+  "delivery_906",
+  "delivery_907",
+  "delivery_908",
+  "outcome-report_1843",
+  "outcome-report_1844",
+  "outcome-report_1846",
+  "scope_389",
+  "scope_390",
+  "secondary-report_975",
+  "secondary-report_976",
+  "secondary-report_977"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 13.9
+}

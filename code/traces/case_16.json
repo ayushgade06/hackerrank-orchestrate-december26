@@ -1,0 +1,2369 @@
+{
+ "case_id": "case_16",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "The Red Bull retailer will take part of the London booking for the cheapest qualifying multipack ad"
+   },
+   {
+    "source_id": "question",
+    "text": "offers additional eligible capacity elsewhere"
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "booking_order",
+    "detail": "Order in which to place the ad-specific London top-up, the West Midlands buy, and the other London booking",
+    "quote": {
+     "source_id": "question",
+     "text": "Show the order in which you would place the ad-specific London top-up, the West Midlands buy, and the other London booking."
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Reconcile what remains of the budget after all three bookings",
+    "quote": {
+     "source_id": "question",
+     "text": "Reconcile what remains after all three."
+    }
+   }
+  ],
+  "named_markets": [
+   "London",
+   "West Midlands"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count each paid order for the featured multipack once it is fulfilled.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_16",
+   "campaign_id": "campaign_15",
+   "question": "The Red Bull retailer will take part of the London booking for the cheapest qualifying multipack ad and offers additional eligible capacity elsewhere. Show the order in which you would place the ad-specific London top-up, the West Midlands buy, and the other London booking. Reconcile what remains after all three. Count each paid order for the featured multipack once it is fulfilled.",
+   "as_of": "2026-12-17",
+   "decision_deadline": "2026-12-19",
+   "budget_usd": 200.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_featured_multipack_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "multipack_stock_cancellation_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [
+   {
+    "limit_id": "ad-limit_05",
+    "ad_id": "ad_69",
+    "term_type": "cap",
+    "amount": 30.0,
+    "status": "informational",
+    "indivisible": false,
+    "quote": {
+     "source_id": "ad-limit_05",
+     "text": "$30 of additional spend"
+    },
+    "scope_id": "scope_93",
+    "reported_on": "2026-12-17",
+    "effective_on": "2026-12-17",
+    "grounding_errors": []
+   }
+  ],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_16",
+  "question": "The Red Bull retailer will take part of the London booking for the cheapest qualifying multipack ad and offers additional eligible capacity elsewhere. Show the order in which you would place the ad-specific London top-up, the West Midlands buy, and the other London booking. Reconcile what remains after all three. Count each paid order for the featured multipack once it is fulfilled.",
+  "request": {
+   "campaign_id": "campaign_15",
+   "as_of": "2026-12-17",
+   "decision_deadline": "2026-12-19",
+   "budget_usd": 200.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_featured_multipack_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "multipack_stock_cancellation_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "booking_order",
+     "detail": "Order in which to place the ad-specific London top-up, the West Midlands buy, and the other London booking"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Reconcile what remains of the budget after all three bookings"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "London",
+    "West Midlands"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "The Red Bull retailer will take part of the London booking for the cheapest qualifying multipack ad",
+    "offers additional eligible capacity elsewhere"
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_67",
+    "scope_id": "scope_121",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "West Midlands",
+     "audience": "adults in eligible retailer delivery areas",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_261"
+    ],
+    "spend_usd": 59.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "value": 2.95,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_522"
+     ]
+    },
+    "secondary": {
+     "value_pct": 20.0,
+     "numerator": 5,
+     "denominator": 25,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_291"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 5,
+      "steps": "floor(10% x 25) = floor(2.50) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 89.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 89.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_68",
+    "scope_id": "scope_121",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "West Midlands",
+     "audience": "adults in eligible retailer delivery areas",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_264"
+    ],
+    "spend_usd": 76.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "value": 6.33,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_528"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.69,
+     "numerator": 1,
+     "denominator": 13,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_295"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(10% x 13) = floor(1.30) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 89.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 89.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_69",
+    "scope_id": "scope_121",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "West Midlands",
+     "audience": "adults in eligible retailer delivery areas",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_263"
+    ],
+    "spend_usd": 61.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "value": 4.36,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_526"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 15,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-12-18",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_293"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 89.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 89.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_70",
+    "scope_id": "scope_121",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "West Midlands",
+     "audience": "adults in eligible retailer delivery areas",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_262"
+    ],
+    "spend_usd": 82.0,
+    "qualifying_outcomes": 18,
+    "primary": {
+     "value": 4.56,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_524"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.26,
+     "numerator": 1,
+     "denominator": 19,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_292"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(10% x 19) = floor(1.90) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 89.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 89.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_67",
+    "scope_id": "scope_30",
+    "eligible": false,
+    "scope": {
+     "country": "GB",
+     "region": "West Midlands",
+     "audience": "adults in eligible retailer delivery areas",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_265"
+    ],
+    "spend_usd": 70.0,
+    "qualifying_outcomes": 29,
+    "primary": {
+     "value": 2.41,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_530"
+     ]
+    },
+    "secondary": {
+     "value_pct": 19.44,
+     "numerator": 7,
+     "denominator": 36,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_296"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 7,
+      "steps": "floor(10% x 36) = floor(3.60) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_68",
+    "scope_id": "scope_30",
+    "eligible": false,
+    "scope": {
+     "country": "GB",
+     "region": "West Midlands",
+     "audience": "adults in eligible retailer delivery areas",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_268"
+    ],
+    "spend_usd": 57.0,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "value": 2.71,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_536"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.55,
+     "numerator": 1,
+     "denominator": 22,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_299"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(10% x 22) = floor(2.20) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_69",
+    "scope_id": "scope_30",
+    "eligible": false,
+    "scope": {
+     "country": "GB",
+     "region": "West Midlands",
+     "audience": "adults in eligible retailer delivery areas",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_266"
+    ],
+    "spend_usd": 80.0,
+    "qualifying_outcomes": 28,
+    "primary": {
+     "value": 2.86,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_532"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.45,
+     "numerator": 1,
+     "denominator": 29,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_297"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(10% x 29) = floor(2.90) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_70",
+    "scope_id": "scope_30",
+    "eligible": false,
+    "scope": {
+     "country": "GB",
+     "region": "West Midlands",
+     "audience": "adults in eligible retailer delivery areas",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_267"
+    ],
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 25,
+    "primary": {
+     "value": 3.08,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_534"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.85,
+     "numerator": 1,
+     "denominator": 26,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_298"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(10% x 26) = floor(2.60) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_67",
+    "scope_id": "scope_77",
+    "eligible": false,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "adults in eligible retailer delivery areas",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_260"
+    ],
+    "spend_usd": 59.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "value": 2.68,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_520"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.35,
+     "numerator": 1,
+     "denominator": 23,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_290"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(10% x 23) = floor(2.30) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_68",
+    "scope_id": "scope_77",
+    "eligible": false,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "adults in eligible retailer delivery areas",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_259"
+    ],
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 23,
+    "primary": {
+     "value": 2.26,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_518"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.17,
+     "numerator": 1,
+     "denominator": 24,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_289"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(10% x 24) = floor(2.40) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_69",
+    "scope_id": "scope_77",
+    "eligible": false,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "adults in eligible retailer delivery areas",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_257"
+    ],
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 29,
+    "primary": {
+     "value": 1.79,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_514"
+     ]
+    },
+    "secondary": {
+     "value_pct": 19.44,
+     "numerator": 7,
+     "denominator": 36,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_287"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 7,
+      "steps": "floor(10% x 36) = floor(3.60) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_70",
+    "scope_id": "scope_77",
+    "eligible": false,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "adults in eligible retailer delivery areas",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_258"
+    ],
+    "spend_usd": 72.0,
+    "qualifying_outcomes": 27,
+    "primary": {
+     "value": 2.67,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_516"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.57,
+     "numerator": 1,
+     "denominator": 28,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_288"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(10% x 28) = floor(2.80) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_67",
+    "scope_id": "scope_93",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "adults in eligible retailer delivery areas",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_255"
+    ],
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "value": 4.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_510"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 14,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-12-18",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_284"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 75.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 75.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_68",
+    "scope_id": "scope_93",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "adults in eligible retailer delivery areas",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_253"
+    ],
+    "spend_usd": 67.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "value": 3.35,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_506"
+     ]
+    },
+    "secondary": {
+     "value_pct": 20.0,
+     "numerator": 5,
+     "denominator": 25,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_282"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 5,
+      "steps": "floor(10% x 25) = floor(2.50) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 75.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 75.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_69",
+    "scope_id": "scope_93",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "adults in eligible retailer delivery areas",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_254"
+    ],
+    "spend_usd": 58.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "value": 3.62,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_508"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.88,
+     "numerator": 1,
+     "denominator": 17,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_283"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(10% x 17) = floor(1.70) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 30.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 75.0,
+     "ad_limit_usd": 30.0,
+     "ad_limit_id": "ad-limit_05",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_70",
+    "scope_id": "scope_93",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "adults in eligible retailer delivery areas",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_256"
+    ],
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "value": 6.64,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_512"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.33,
+     "numerator": 1,
+     "denominator": 12,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_286"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(10% x 12) = floor(1.20) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 75.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 75.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 14032,
+   "output_tokens": 1632,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_brief",
+     "input": {}
+    },
+    {
+     "name": "inspect_creative",
+     "input": {
+      "ad_id": "ad_69"
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 17244,
+   "output_tokens": 3408,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_69",
+        "scope_id": "scope_93",
+        "fund": true,
+        "priority": 1,
+        "reason": "London ad-specific top-up: cheapest qualifying multipack pair (cost per outcome 3.62, secondary 5.88% <= 10% confirmed). Headroom limited to 30 by ad-limit-05.",
+        "source_ids": [
+         "outcome-report_508",
+         "secondary-report_283",
+         "ad-limit_05"
+        ]
+       },
+       {
+        "ad_id": "ad_70",
+        "scope_id": "scope_121",
+        "fund": true,
+        "priority": 2,
+        "reason": "West Midlands buy, second-cheapest qualifying pair (cost per outcome 4.56, secondary 5.26% confirmed under 10%). Fills up to its 89 scope headroom.",
+        "source_ids": [
+         "outcome-report_524",
+         "secondary-report_292"
+        ]
+       },
+       {
+        "ad_id": "ad_68",
+        "scope_id": "scope_121",
+        "fund": true,
+        "priority": 3,
+        "reason": "West Midlands, next by cost per outcome (6.33, secondary 7.69% confirmed under 10%). Receives only the remaining budget after priorities 1 and 2.",
+        "source_ids": [
+         "outcome-report_528",
+         "secondary-report_295"
+        ]
+       },
+       {
+        "ad_id": "ad_70",
+        "scope_id": "scope_93",
+        "fund": true,
+        "priority": 4,
+        "reason": "Other London booking: qualifying (cost per outcome 6.64, secondary 8.33% confirmed) but ranked last by cost per outcome; expected to receive no money because the 200 budget is used by priorities 1-3.",
+        "source_ids": [
+         "outcome-report_512",
+         "secondary-report_286"
+        ]
+       },
+       {
+        "ad_id": "ad_67",
+        "scope_id": "scope_121",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary fails: 20% cancellation (5 of 25) confirmed, above the 10% limit.",
+        "source_ids": [
+         "outcome-report_522",
+         "secondary-report_291"
+        ]
+       },
+       {
+        "ad_id": "ad_69",
+        "scope_id": "scope_121",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary pending; settles 2026-12-18, before the 2026-12-19 deadline, but cannot be funded on today's evidence.",
+        "source_ids": [
+         "outcome-report_526",
+         "secondary-report_293"
+        ]
+       },
+       {
+        "ad_id": "ad_67",
+        "scope_id": "scope_93",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary pending; settles 2026-12-18 before deadline, not fundable today.",
+        "source_ids": [
+         "outcome-report_510",
+         "secondary-report_284"
+        ]
+       },
+       {
+        "ad_id": "ad_68",
+        "scope_id": "scope_93",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary fails: 20% cancellation (5 of 25) confirmed, above 10%.",
+        "source_ids": [
+         "outcome-report_506",
+         "secondary-report_282"
+        ]
+       },
+       {
+        "ad_id": "ad_67",
+        "scope_id": "scope_30",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible (West Midlands desktop); also secondary fails at 19.44%.",
+        "source_ids": [
+         "outcome-report_530",
+         "secondary-report_296"
+        ]
+       },
+       {
+        "ad_id": "ad_68",
+        "scope_id": "scope_30",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible (West Midlands desktop); no money.",
+        "source_ids": [
+         "outcome-report_536",
+         "secondary-report_299"
+        ]
+       },
+       {
+        "ad_id": "ad_69",
+        "scope_id": "scope_30",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible (West Midlands desktop); no money.",
+        "source_ids": [
+         "outcome-report_532",
+         "secondary-report_297"
+        ]
+       },
+       {
+        "ad_id": "ad_70",
+        "scope_id": "scope_30",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible (West Midlands desktop); no money.",
+        "source_ids": [
+         "outcome-report_534",
+         "secondary-report_298"
+        ]
+       },
+       {
+        "ad_id": "ad_67",
+        "scope_id": "scope_77",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible (Greater London desktop); no money.",
+        "source_ids": [
+         "outcome-report_520",
+         "secondary-report_290"
+        ]
+       },
+       {
+        "ad_id": "ad_68",
+        "scope_id": "scope_77",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible (Greater London desktop); no money.",
+        "source_ids": [
+         "outcome-report_518",
+         "secondary-report_289"
+        ]
+       },
+       {
+        "ad_id": "ad_69",
+        "scope_id": "scope_77",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible (Greater London desktop); no money.",
+        "source_ids": [
+         "outcome-report_514",
+         "secondary-report_287"
+        ]
+       },
+       {
+        "ad_id": "ad_70",
+        "scope_id": "scope_77",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible (Greater London desktop); no money.",
+        "source_ids": [
+         "outcome-report_516",
+         "secondary-report_288"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "dataset/campaign_briefs/red-bull.md",
+        "detail": "Primary metric is cost per verified multipack order; featured pack counted once when paid and fulfilled."
+       },
+       {
+        "source_id": "ad-limit_05",
+        "detail": "Caps ad_69 in Greater London at 30 USD headroom."
+       },
+       {
+        "source_id": "outcome-report_508",
+        "detail": "ad_69 London: cost per outcome 3.62, 16 outcomes."
+       },
+       {
+        "source_id": "secondary-report_283",
+        "detail": "ad_69 London: cancellation 5.88% (1 of 17), meets 10%."
+       },
+       {
+        "source_id": "outcome-report_524",
+        "detail": "ad_70 West Midlands: cost per outcome 4.56, 18 outcomes."
+       },
+       {
+        "source_id": "secondary-report_292",
+        "detail": "ad_70 West Midlands: cancellation 5.26% (1 of 19), meets 10%."
+       },
+       {
+        "source_id": "outcome-report_528",
+        "detail": "ad_68 West Midlands: cost per outcome 6.33, 12 outcomes."
+       },
+       {
+        "source_id": "secondary-report_295",
+        "detail": "ad_68 West Midlands: cancellation 7.69% (1 of 13), meets 10%."
+       },
+       {
+        "source_id": "outcome-report_512",
+        "detail": "ad_70 London: cost per outcome 6.64, 11 outcomes."
+       },
+       {
+        "source_id": "secondary-report_286",
+        "detail": "ad_70 London: cancellation 8.33% (1 of 12), meets 10%."
+       },
+       {
+        "source_id": "secondary-report_291",
+        "detail": "ad_67 West Midlands: cancellation 20% (5 of 25), fails 10%."
+       },
+       {
+        "source_id": "secondary-report_293",
+        "detail": "ad_69 West Midlands: pending, settles 2026-12-18."
+       }
+      ],
+      "rationale": "Only four ad x scope pairs are eligible, confirmed and within the 10% cancellation limit: ad_69 London (3.62), ad_70 West Midlands (4.56), ad_68 West Midlands (6.33) and ad_70 London (6.64). Ordering by lowest cost per fulfilled multipack order gives the London top-up (ad_69, capped at 30) first, then the West Midlands ad_70 (89 headroom), then ad_68 West Midlands for the remaining 81. That uses the full 200 budget, so the other London booking (ad_70, 6.64) is ranked last and receives nothing. Ad_69 West Midlands and ad_67 London wait on pending secondaries, and all desktop scopes and ad_67 West Midlands are excluded (ineligible or failing the limit)."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 20949,
+   "output_tokens": 3243,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_69",
+        "scope_id": "scope_93",
+        "fund": true,
+        "priority": 1,
+        "reason": "London ad-specific top-up: cheapest qualifying multipack pair (cost per outcome 3.62, cancellation 5.88% confirmed under 10%). Limited to 30 by ad-limit-05; London scope cap is shared with ad_70.",
+        "source_ids": [
+         "outcome-report_508",
+         "secondary-report_283",
+         "ad-limit_05"
+        ]
+       },
+       {
+        "ad_id": "ad_70",
+        "scope_id": "scope_121",
+        "fund": true,
+        "priority": 2,
+        "reason": "West Midlands buy: second-cheapest qualifying pair (cost per outcome 4.56, cancellation 5.26% confirmed). Takes the full 89 West Midlands scope cap.",
+        "source_ids": [
+         "outcome-report_524",
+         "secondary-report_292"
+        ]
+       },
+       {
+        "ad_id": "ad_68",
+        "scope_id": "scope_121",
+        "fund": false,
+        "priority": 3,
+        "reason": "Qualifies (cost per outcome 6.33, cancellation 7.69% confirmed) but the West Midlands scope cap of 89 is fully used by ad_70 at priority 2, so no money remains for it.",
+        "source_ids": [
+         "outcome-report_528",
+         "secondary-report_295"
+        ]
+       },
+       {
+        "ad_id": "ad_70",
+        "scope_id": "scope_93",
+        "fund": true,
+        "priority": 4,
+        "reason": "Other London booking: qualifies (cost per outcome 6.64, cancellation 8.33% confirmed) and takes the remaining London scope cap after ad_69; ranked last by cost per outcome.",
+        "source_ids": [
+         "outcome-report_512",
+         "secondary-report_286"
+        ]
+       },
+       {
+        "ad_id": "ad_67",
+        "scope_id": "scope_121",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary fails: 20% cancellation (5 of 25) confirmed, above the 10% limit.",
+        "source_ids": [
+         "outcome-report_522",
+         "secondary-report_291"
+        ]
+       },
+       {
+        "ad_id": "ad_69",
+        "scope_id": "scope_121",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary pending; settles 2026-12-18, before the 2026-12-19 deadline, but cannot be funded on today's evidence.",
+        "source_ids": [
+         "outcome-report_526",
+         "secondary-report_293"
+        ]
+       },
+       {
+        "ad_id": "ad_67",
+        "scope_id": "scope_93",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary pending; settles 2026-12-18 before deadline, not fundable today.",
+        "source_ids": [
+         "outcome-report_510",
+         "secondary-report_284"
+        ]
+       },
+       {
+        "ad_id": "ad_68",
+        "scope_id": "scope_93",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary fails: 20% cancellation (5 of 25) confirmed, above 10%.",
+        "source_ids": [
+         "outcome-report_506",
+         "secondary-report_282"
+        ]
+       },
+       {
+        "ad_id": "ad_67",
+        "scope_id": "scope_30",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible (West Midlands desktop); also secondary fails at 19.44%.",
+        "source_ids": [
+         "outcome-report_530",
+         "secondary-report_296"
+        ]
+       },
+       {
+        "ad_id": "ad_68",
+        "scope_id": "scope_30",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible (West Midlands desktop); no money.",
+        "source_ids": [
+         "outcome-report_536",
+         "secondary-report_299"
+        ]
+       },
+       {
+        "ad_id": "ad_69",
+        "scope_id": "scope_30",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible (West Midlands desktop); no money.",
+        "source_ids": [
+         "outcome-report_532",
+         "secondary-report_297"
+        ]
+       },
+       {
+        "ad_id": "ad_70",
+        "scope_id": "scope_30",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible (West Midlands desktop); no money.",
+        "source_ids": [
+         "outcome-report_534",
+         "secondary-report_298"
+        ]
+       },
+       {
+        "ad_id": "ad_67",
+        "scope_id": "scope_77",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible (Greater London desktop); no money.",
+        "source_ids": [
+         "outcome-report_520",
+         "secondary-report_290"
+        ]
+       },
+       {
+        "ad_id": "ad_68",
+        "scope_id": "scope_77",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible (Greater London desktop); no money.",
+        "source_ids": [
+         "outcome-report_518",
+         "secondary-report_289"
+        ]
+       },
+       {
+        "ad_id": "ad_69",
+        "scope_id": "scope_77",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible (Greater London desktop); no money.",
+        "source_ids": [
+         "outcome-report_514",
+         "secondary-report_287"
+        ]
+       },
+       {
+        "ad_id": "ad_70",
+        "scope_id": "scope_77",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope ineligible (Greater London desktop); no money.",
+        "source_ids": [
+         "outcome-report_516",
+         "secondary-report_288"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "dataset/campaign_briefs/red-bull.md",
+        "detail": "Primary metric is cost per verified multipack order; featured pack counted once when paid and fulfilled."
+       },
+       {
+        "source_id": "ad-limit_05",
+        "detail": "Caps ad_69 in Greater London at 30 USD headroom."
+       },
+       {
+        "source_id": "outcome-report_508",
+        "detail": "ad_69 London: cost per outcome 3.62, 16 outcomes."
+       },
+       {
+        "source_id": "secondary-report_283",
+        "detail": "ad_69 London: cancellation 5.88% (1 of 17), meets 10%."
+       },
+       {
+        "source_id": "outcome-report_524",
+        "detail": "ad_70 West Midlands: cost per outcome 4.56, 18 outcomes."
+       },
+       {
+        "source_id": "secondary-report_292",
+        "detail": "ad_70 West Midlands: cancellation 5.26% (1 of 19), meets 10%."
+       },
+       {
+        "source_id": "outcome-report_528",
+        "detail": "ad_68 West Midlands: cost per outcome 6.33, 12 outcomes; scope cap exhausted by ad_70."
+       },
+       {
+        "source_id": "secondary-report_295",
+        "detail": "ad_68 West Midlands: cancellation 7.69% (1 of 13), meets 10%."
+       },
+       {
+        "source_id": "outcome-report_512",
+        "detail": "ad_70 London: cost per outcome 6.64, 11 outcomes."
+       },
+       {
+        "source_id": "secondary-report_286",
+        "detail": "ad_70 London: cancellation 8.33% (1 of 12), meets 10%."
+       },
+       {
+        "source_id": "secondary-report_291",
+        "detail": "ad_67 West Midlands: cancellation 20% (5 of 25), fails 10%."
+       },
+       {
+        "source_id": "secondary-report_293",
+        "detail": "ad_69 West Midlands: pending, settles 2026-12-18."
+       }
+      ],
+      "rationale": "Four ad x scope pairs are eligible, confirmed and within the 10% cancellation limit, but the two West Midlands and two London pairs share scope caps. In cost-per-fulfilled-order order, the London top-up ad_69 takes 30 (its ad limit), then ad_70 West Midlands takes its full 89 scope cap, which leaves ad_68 West Midlands with no room because that scope cap is shared. The other London booking, ad_70, takes the remaining 45 of the London cap, so 119 + 45 = 164 is funded and 36 of the 200 budget stays unallocated. Ad_69 West Midlands and ad_67 London wait on pending secondaries, and desktop scopes and failing ads are excluded."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_brief",
+  "inspect_creative",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_69",
+      "scope_id": "scope_93",
+      "fund": true,
+      "priority": 1,
+      "reason": "London ad-specific top-up: cheapest qualifying multipack pair (cost per outcome 3.62, secondary 5.88% <= 10% confirmed). Headroom limited to 30 by ad-limit-05.",
+      "source_ids": [
+       "outcome-report_508",
+       "secondary-report_283",
+       "ad-limit_05"
+      ]
+     },
+     {
+      "ad_id": "ad_70",
+      "scope_id": "scope_121",
+      "fund": true,
+      "priority": 2,
+      "reason": "West Midlands buy, second-cheapest qualifying pair (cost per outcome 4.56, secondary 5.26% confirmed under 10%). Fills up to its 89 scope headroom.",
+      "source_ids": [
+       "outcome-report_524",
+       "secondary-report_292"
+      ]
+     },
+     {
+      "ad_id": "ad_68",
+      "scope_id": "scope_121",
+      "fund": true,
+      "priority": 3,
+      "reason": "West Midlands, next by cost per outcome (6.33, secondary 7.69% confirmed under 10%). Receives only the remaining budget after priorities 1 and 2.",
+      "source_ids": [
+       "outcome-report_528",
+       "secondary-report_295"
+      ]
+     },
+     {
+      "ad_id": "ad_70",
+      "scope_id": "scope_93",
+      "fund": true,
+      "priority": 4,
+      "reason": "Other London booking: qualifying (cost per outcome 6.64, secondary 8.33% confirmed) but ranked last by cost per outcome; expected to receive no money because the 200 budget is used by priorities 1-3.",
+      "source_ids": [
+       "outcome-report_512",
+       "secondary-report_286"
+      ]
+     },
+     {
+      "ad_id": "ad_67",
+      "scope_id": "scope_121",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary fails: 20% cancellation (5 of 25) confirmed, above the 10% limit.",
+      "source_ids": [
+       "outcome-report_522",
+       "secondary-report_291"
+      ]
+     },
+     {
+      "ad_id": "ad_69",
+      "scope_id": "scope_121",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary pending; settles 2026-12-18, before the 2026-12-19 deadline, but cannot be funded on today's evidence.",
+      "source_ids": [
+       "outcome-report_526",
+       "secondary-report_293"
+      ]
+     },
+     {
+      "ad_id": "ad_67",
+      "scope_id": "scope_93",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary pending; settles 2026-12-18 before deadline, not fundable today.",
+      "source_ids": [
+       "outcome-report_510",
+       "secondary-report_284"
+      ]
+     },
+     {
+      "ad_id": "ad_68",
+      "scope_id": "scope_93",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary fails: 20% cancellation (5 of 25) confirmed, above 10%.",
+      "source_ids": [
+       "outcome-report_506",
+       "secondary-report_282"
+      ]
+     },
+     {
+      "ad_id": "ad_67",
+      "scope_id": "scope_30",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible (West Midlands desktop); also secondary fails at 19.44%.",
+      "source_ids": [
+       "outcome-report_530",
+       "secondary-report_296"
+      ]
+     },
+     {
+      "ad_id": "ad_68",
+      "scope_id": "scope_30",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible (West Midlands desktop); no money.",
+      "source_ids": [
+       "outcome-report_536",
+       "secondary-report_299"
+      ]
+     },
+     {
+      "ad_id": "ad_69",
+      "scope_id": "scope_30",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible (West Midlands desktop); no money.",
+      "source_ids": [
+       "outcome-report_532",
+       "secondary-report_297"
+      ]
+     },
+     {
+      "ad_id": "ad_70",
+      "scope_id": "scope_30",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible (West Midlands desktop); no money.",
+      "source_ids": [
+       "outcome-report_534",
+       "secondary-report_298"
+      ]
+     },
+     {
+      "ad_id": "ad_67",
+      "scope_id": "scope_77",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible (Greater London desktop); no money.",
+      "source_ids": [
+       "outcome-report_520",
+       "secondary-report_290"
+      ]
+     },
+     {
+      "ad_id": "ad_68",
+      "scope_id": "scope_77",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible (Greater London desktop); no money.",
+      "source_ids": [
+       "outcome-report_518",
+       "secondary-report_289"
+      ]
+     },
+     {
+      "ad_id": "ad_69",
+      "scope_id": "scope_77",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible (Greater London desktop); no money.",
+      "source_ids": [
+       "outcome-report_514",
+       "secondary-report_287"
+      ]
+     },
+     {
+      "ad_id": "ad_70",
+      "scope_id": "scope_77",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible (Greater London desktop); no money.",
+      "source_ids": [
+       "outcome-report_516",
+       "secondary-report_288"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "dataset/campaign_briefs/red-bull.md",
+      "detail": "Primary metric is cost per verified multipack order; featured pack counted once when paid and fulfilled."
+     },
+     {
+      "source_id": "ad-limit_05",
+      "detail": "Caps ad_69 in Greater London at 30 USD headroom."
+     },
+     {
+      "source_id": "outcome-report_508",
+      "detail": "ad_69 London: cost per outcome 3.62, 16 outcomes."
+     },
+     {
+      "source_id": "secondary-report_283",
+      "detail": "ad_69 London: cancellation 5.88% (1 of 17), meets 10%."
+     },
+     {
+      "source_id": "outcome-report_524",
+      "detail": "ad_70 West Midlands: cost per outcome 4.56, 18 outcomes."
+     },
+     {
+      "source_id": "secondary-report_292",
+      "detail": "ad_70 West Midlands: cancellation 5.26% (1 of 19), meets 10%."
+     },
+     {
+      "source_id": "outcome-report_528",
+      "detail": "ad_68 West Midlands: cost per outcome 6.33, 12 outcomes."
+     },
+     {
+      "source_id": "secondary-report_295",
+      "detail": "ad_68 West Midlands: cancellation 7.69% (1 of 13), meets 10%."
+     },
+     {
+      "source_id": "outcome-report_512",
+      "detail": "ad_70 London: cost per outcome 6.64, 11 outcomes."
+     },
+     {
+      "source_id": "secondary-report_286",
+      "detail": "ad_70 London: cancellation 8.33% (1 of 12), meets 10%."
+     },
+     {
+      "source_id": "secondary-report_291",
+      "detail": "ad_67 West Midlands: cancellation 20% (5 of 25), fails 10%."
+     },
+     {
+      "source_id": "secondary-report_293",
+      "detail": "ad_69 West Midlands: pending, settles 2026-12-18."
+     }
+    ],
+    "rationale": "Only four ad x scope pairs are eligible, confirmed and within the 10% cancellation limit: ad_69 London (3.62), ad_70 West Midlands (4.56), ad_68 West Midlands (6.33) and ad_70 London (6.64). Ordering by lowest cost per fulfilled multipack order gives the London top-up (ad_69, capped at 30) first, then the West Midlands ad_70 (89 headroom), then ad_68 West Midlands for the remaining 81. That uses the full 200 budget, so the other London booking (ad_70, 6.64) is ranked last and receives nothing. Ad_69 West Midlands and ad_67 London wait on pending secondaries, and all desktop scopes and ad_67 West Midlands are excluded (ineligible or failing the limit)."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_68@scope_121 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_69@scope_93=$30, ad_70@scope_121=$89, ad_70@scope_93=$45; unallocated $36. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_69",
+      "scope_id": "scope_93",
+      "fund": true,
+      "priority": 1,
+      "reason": "London ad-specific top-up: cheapest qualifying multipack pair (cost per outcome 3.62, cancellation 5.88% confirmed under 10%). Limited to 30 by ad-limit-05; London scope cap is shared with ad_70.",
+      "source_ids": [
+       "outcome-report_508",
+       "secondary-report_283",
+       "ad-limit_05"
+      ]
+     },
+     {
+      "ad_id": "ad_70",
+      "scope_id": "scope_121",
+      "fund": true,
+      "priority": 2,
+      "reason": "West Midlands buy: second-cheapest qualifying pair (cost per outcome 4.56, cancellation 5.26% confirmed). Takes the full 89 West Midlands scope cap.",
+      "source_ids": [
+       "outcome-report_524",
+       "secondary-report_292"
+      ]
+     },
+     {
+      "ad_id": "ad_68",
+      "scope_id": "scope_121",
+      "fund": false,
+      "priority": 3,
+      "reason": "Qualifies (cost per outcome 6.33, cancellation 7.69% confirmed) but the West Midlands scope cap of 89 is fully used by ad_70 at priority 2, so no money remains for it.",
+      "source_ids": [
+       "outcome-report_528",
+       "secondary-report_295"
+      ]
+     },
+     {
+      "ad_id": "ad_70",
+      "scope_id": "scope_93",
+      "fund": true,
+      "priority": 4,
+      "reason": "Other London booking: qualifies (cost per outcome 6.64, cancellation 8.33% confirmed) and takes the remaining London scope cap after ad_69; ranked last by cost per outcome.",
+      "source_ids": [
+       "outcome-report_512",
+       "secondary-report_286"
+      ]
+     },
+     {
+      "ad_id": "ad_67",
+      "scope_id": "scope_121",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary fails: 20% cancellation (5 of 25) confirmed, above the 10% limit.",
+      "source_ids": [
+       "outcome-report_522",
+       "secondary-report_291"
+      ]
+     },
+     {
+      "ad_id": "ad_69",
+      "scope_id": "scope_121",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary pending; settles 2026-12-18, before the 2026-12-19 deadline, but cannot be funded on today's evidence.",
+      "source_ids": [
+       "outcome-report_526",
+       "secondary-report_293"
+      ]
+     },
+     {
+      "ad_id": "ad_67",
+      "scope_id": "scope_93",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary pending; settles 2026-12-18 before deadline, not fundable today.",
+      "source_ids": [
+       "outcome-report_510",
+       "secondary-report_284"
+      ]
+     },
+     {
+      "ad_id": "ad_68",
+      "scope_id": "scope_93",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary fails: 20% cancellation (5 of 25) confirmed, above 10%.",
+      "source_ids": [
+       "outcome-report_506",
+       "secondary-report_282"
+      ]
+     },
+     {
+      "ad_id": "ad_67",
+      "scope_id": "scope_30",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible (West Midlands desktop); also secondary fails at 19.44%.",
+      "source_ids": [
+       "outcome-report_530",
+       "secondary-report_296"
+      ]
+     },
+     {
+      "ad_id": "ad_68",
+      "scope_id": "scope_30",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible (West Midlands desktop); no money.",
+      "source_ids": [
+       "outcome-report_536",
+       "secondary-report_299"
+      ]
+     },
+     {
+      "ad_id": "ad_69",
+      "scope_id": "scope_30",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible (West Midlands desktop); no money.",
+      "source_ids": [
+       "outcome-report_532",
+       "secondary-report_297"
+      ]
+     },
+     {
+      "ad_id": "ad_70",
+      "scope_id": "scope_30",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible (West Midlands desktop); no money.",
+      "source_ids": [
+       "outcome-report_534",
+       "secondary-report_298"
+      ]
+     },
+     {
+      "ad_id": "ad_67",
+      "scope_id": "scope_77",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible (Greater London desktop); no money.",
+      "source_ids": [
+       "outcome-report_520",
+       "secondary-report_290"
+      ]
+     },
+     {
+      "ad_id": "ad_68",
+      "scope_id": "scope_77",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible (Greater London desktop); no money.",
+      "source_ids": [
+       "outcome-report_518",
+       "secondary-report_289"
+      ]
+     },
+     {
+      "ad_id": "ad_69",
+      "scope_id": "scope_77",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible (Greater London desktop); no money.",
+      "source_ids": [
+       "outcome-report_514",
+       "secondary-report_287"
+      ]
+     },
+     {
+      "ad_id": "ad_70",
+      "scope_id": "scope_77",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope ineligible (Greater London desktop); no money.",
+      "source_ids": [
+       "outcome-report_516",
+       "secondary-report_288"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "dataset/campaign_briefs/red-bull.md",
+      "detail": "Primary metric is cost per verified multipack order; featured pack counted once when paid and fulfilled."
+     },
+     {
+      "source_id": "ad-limit_05",
+      "detail": "Caps ad_69 in Greater London at 30 USD headroom."
+     },
+     {
+      "source_id": "outcome-report_508",
+      "detail": "ad_69 London: cost per outcome 3.62, 16 outcomes."
+     },
+     {
+      "source_id": "secondary-report_283",
+      "detail": "ad_69 London: cancellation 5.88% (1 of 17), meets 10%."
+     },
+     {
+      "source_id": "outcome-report_524",
+      "detail": "ad_70 West Midlands: cost per outcome 4.56, 18 outcomes."
+     },
+     {
+      "source_id": "secondary-report_292",
+      "detail": "ad_70 West Midlands: cancellation 5.26% (1 of 19), meets 10%."
+     },
+     {
+      "source_id": "outcome-report_528",
+      "detail": "ad_68 West Midlands: cost per outcome 6.33, 12 outcomes; scope cap exhausted by ad_70."
+     },
+     {
+      "source_id": "secondary-report_295",
+      "detail": "ad_68 West Midlands: cancellation 7.69% (1 of 13), meets 10%."
+     },
+     {
+      "source_id": "outcome-report_512",
+      "detail": "ad_70 London: cost per outcome 6.64, 11 outcomes."
+     },
+     {
+      "source_id": "secondary-report_286",
+      "detail": "ad_70 London: cancellation 8.33% (1 of 12), meets 10%."
+     },
+     {
+      "source_id": "secondary-report_291",
+      "detail": "ad_67 West Midlands: cancellation 20% (5 of 25), fails 10%."
+     },
+     {
+      "source_id": "secondary-report_293",
+      "detail": "ad_69 West Midlands: pending, settles 2026-12-18."
+     }
+    ],
+    "rationale": "Four ad x scope pairs are eligible, confirmed and within the 10% cancellation limit, but the two West Midlands and two London pairs share scope caps. In cost-per-fulfilled-order order, the London top-up ad_69 takes 30 (its ad limit), then ad_70 West Midlands takes its full 89 scope cap, which leaves ad_68 West Midlands with no room because that scope cap is shared. The other London booking, ad_70, takes the remaining 45 of the London cap, so 119 + 45 = 164 is funded and 36 of the 200 budget stays unallocated. Ad_69 West Midlands and ad_67 London wait on pending secondaries, and desktop scopes and failing ads are excluded."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 20949,
+ "plan": {
+  "case_id": "case_16",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_69",
+    "scope": {
+     "scope_id": "scope_93"
+    },
+    "allocation_usd": 30
+   },
+   {
+    "ad_variant_id": "ad_70",
+    "scope": {
+     "scope_id": "scope_121"
+    },
+    "allocation_usd": 89
+   },
+   {
+    "ad_variant_id": "ad_70",
+    "scope": {
+     "scope_id": "scope_93"
+    },
+    "allocation_usd": 45
+   }
+  ],
+  "unallocated_budget_usd": 36.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_67",
+    "scope": {
+     "scope_id": "scope_121"
+    },
+    "spend_usd": 59.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.95,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "multipack_stock_cancellation_rate",
+     "value": 20.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_68",
+    "scope": {
+     "scope_id": "scope_121"
+    },
+    "spend_usd": 76.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.33,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "multipack_stock_cancellation_rate",
+     "value": 7.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_69",
+    "scope": {
+     "scope_id": "scope_121"
+    },
+    "spend_usd": 61.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.36,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "multipack_stock_cancellation_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_70",
+    "scope": {
+     "scope_id": "scope_121"
+    },
+    "spend_usd": 82.0,
+    "qualifying_outcomes": 18,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.56,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "multipack_stock_cancellation_rate",
+     "value": 5.26,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_67",
+    "scope": {
+     "scope_id": "scope_93"
+    },
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "multipack_stock_cancellation_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_68",
+    "scope": {
+     "scope_id": "scope_93"
+    },
+    "spend_usd": 67.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.35,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "multipack_stock_cancellation_rate",
+     "value": 20.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_69",
+    "scope": {
+     "scope_id": "scope_93"
+    },
+    "spend_usd": 58.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.62,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "multipack_stock_cancellation_rate",
+     "value": 5.88,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_70",
+    "scope": {
+     "scope_id": "scope_93"
+    },
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.64,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "multipack_stock_cancellation_rate",
+     "value": 8.33,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "dataset/campaign_briefs/red-bull.md",
+    "detail": "Primary metric is cost per verified multipack order; featured pack counted once when paid and fulfilled."
+   },
+   {
+    "source_id": "ad-limit_05",
+    "detail": "Caps ad_69 in Greater London at 30 USD headroom."
+   },
+   {
+    "source_id": "outcome-report_508",
+    "detail": "ad_69 London: cost per outcome 3.62, 16 outcomes."
+   },
+   {
+    "source_id": "secondary-report_283",
+    "detail": "ad_69 London: cancellation 5.88% (1 of 17), meets 10%."
+   },
+   {
+    "source_id": "outcome-report_524",
+    "detail": "ad_70 West Midlands: cost per outcome 4.56, 18 outcomes."
+   },
+   {
+    "source_id": "secondary-report_292",
+    "detail": "ad_70 West Midlands: cancellation 5.26% (1 of 19), meets 10%."
+   },
+   {
+    "source_id": "outcome-report_528",
+    "detail": "ad_68 West Midlands: cost per outcome 6.33, 12 outcomes; scope cap exhausted by ad_70."
+   },
+   {
+    "source_id": "secondary-report_295",
+    "detail": "ad_68 West Midlands: cancellation 7.69% (1 of 13), meets 10%."
+   },
+   {
+    "source_id": "outcome-report_512",
+    "detail": "ad_70 London: cost per outcome 6.64, 11 outcomes."
+   },
+   {
+    "source_id": "secondary-report_286",
+    "detail": "ad_70 London: cancellation 8.33% (1 of 12), meets 10%."
+   },
+   {
+    "source_id": "secondary-report_291",
+    "detail": "ad_67 West Midlands: cancellation 20% (5 of 25), fails 10%."
+   },
+   {
+    "source_id": "secondary-report_293",
+    "detail": "ad_69 West Midlands: pending, settles 2026-12-18."
+   }
+  ],
+  "rationale": "Four ad x scope pairs are eligible, confirmed and within the 10% cancellation limit, but the two West Midlands and two London pairs share scope caps. In cost-per-fulfilled-order order, the London top-up ad_69 takes 30 (its ad limit), then ad_70 West Midlands takes its full 89 scope cap, which leaves ad_68 West Midlands with no room because that scope cap is shared. The other London booking, ad_70, takes the remaining 45 of the London cap, so 119 + 45 = 164 is funded and 36 of the 200 budget stays unallocated. Ad_69 West Midlands and ad_67 London wait on pending secondaries, and desktop scopes and failing ads are excluded.",
+  "fallback_used": false
+ },
+ "tool_call_count": 2,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_05",
+  "ad_67",
+  "ad_68",
+  "ad_69",
+  "ad_70",
+  "case_16",
+  "dataset/campaign_briefs/red-bull.md",
+  "delivery_253",
+  "delivery_254",
+  "delivery_255",
+  "delivery_256",
+  "delivery_257",
+  "delivery_258",
+  "delivery_259",
+  "delivery_260",
+  "delivery_261",
+  "delivery_262",
+  "delivery_263",
+  "delivery_264",
+  "delivery_265",
+  "delivery_266",
+  "delivery_267",
+  "delivery_268",
+  "outcome-report_506",
+  "outcome-report_508",
+  "outcome-report_510",
+  "outcome-report_512",
+  "outcome-report_514",
+  "outcome-report_516",
+  "outcome-report_518",
+  "outcome-report_520",
+  "outcome-report_522",
+  "outcome-report_524",
+  "outcome-report_526",
+  "outcome-report_528",
+  "outcome-report_530",
+  "outcome-report_532",
+  "outcome-report_534",
+  "outcome-report_536",
+  "scope_121",
+  "scope_30",
+  "scope_77",
+  "scope_93",
+  "secondary-report_282",
+  "secondary-report_283",
+  "secondary-report_284",
+  "secondary-report_286",
+  "secondary-report_287",
+  "secondary-report_288",
+  "secondary-report_289",
+  "secondary-report_290",
+  "secondary-report_291",
+  "secondary-report_292",
+  "secondary-report_293",
+  "secondary-report_295",
+  "secondary-report_296",
+  "secondary-report_297",
+  "secondary-report_298",
+  "secondary-report_299"
+ ],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 40.3
+}

@@ -1,0 +1,541 @@
+{
+ "case_id": "case_349",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "ads whose delivered guides pass the audience audit"
+   },
+   {
+    "source_id": "question",
+    "text": "The audited rate must be at least 80%."
+   },
+   {
+    "source_id": "question",
+    "text": "The audit combines role verification with the guide’s audience list."
+   },
+   {
+    "source_id": "question",
+    "text": "It excludes failed deliveries from the denominator."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Minimize cost per confirmed intended-guide download among ads whose delivered guides pass the audience audit, for the next US guide buy",
+    "quote": {
+     "source_id": "question",
+     "text": "Minimize cost per confirmed intended-guide download among ads whose delivered guides pass the audience audit."
+    }
+   }
+  ],
+  "named_markets": [
+   "US"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Credit the first confirmed delivery of the version advertised to that person.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": "Divide audited successful PDF deliveries to people whose role fits the advertised guide by all audited successful PDF deliveries.",
+  "columns": {
+   "case_id": "case_349",
+   "campaign_id": "campaign_05",
+   "question": "Postman’s acquisition lead needs to justify the next US guide buy. Minimize cost per confirmed intended-guide download among ads whose delivered guides pass the audience audit. Credit the first confirmed delivery of the version advertised to that person. The audited rate must be at least 80%. Divide audited successful PDF deliveries to people whose role fits the advertised guide by all audited successful PDF deliveries. The audit combines role verification with the guide’s audience list. It excludes failed deliveries from the denominator.",
+   "as_of": "2026-02-20",
+   "decision_deadline": "2026-02-23",
+   "budget_usd": 140.0,
+   "objective": "cost_per_outcome",
+   "success_event": "unique_confirmed_intended_guide_download",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "intended_audience_share_of_delivered_guides",
+   "secondary_operator": ">=",
+   "secondary_limit_pct": 80.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_349",
+  "question": "Postman’s acquisition lead needs to justify the next US guide buy. Minimize cost per confirmed intended-guide download among ads whose delivered guides pass the audience audit. Credit the first confirmed delivery of the version advertised to that person. The audited rate must be at least 80%. Divide audited successful PDF deliveries to people whose role fits the advertised guide by all audited successful PDF deliveries. The audit combines role verification with the guide’s audience list. It excludes failed deliveries from the denominator.",
+  "request": {
+   "campaign_id": "campaign_05",
+   "as_of": "2026-02-20",
+   "decision_deadline": "2026-02-23",
+   "budget_usd": 140.0,
+   "objective": "cost_per_outcome",
+   "success_event": "unique_confirmed_intended_guide_download",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "intended_audience_share_of_delivered_guides",
+   "secondary_operator": ">=",
+   "secondary_limit_pct": 80.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Minimize cost per confirmed intended-guide download among ads whose delivered guides pass the audience audit, for the next US guide buy"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "US"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "ads whose delivered guides pass the audience audit",
+    "The audited rate must be at least 80%.",
+    "The audit combines role verification with the guide’s audience list.",
+    "It excludes failed deliveries from the denominator."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_24",
+    "scope_id": "scope_507",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "United States",
+     "audience": "API architects comparing ways to manage duplicate services",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1086"
+    ],
+    "spend_usd": 631.08,
+    "qualifying_outcomes": 126,
+    "primary": {
+     "value": 5.01,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2256"
+     ]
+    },
+    "secondary": {
+     "value_pct": 77.5,
+     "numerator": 93,
+     "denominator": 120,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2501"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 96,
+      "current_numerator": 93,
+      "steps": "ceil(80% x 120) = ceil(96.00) = 96"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 140.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 140.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_25",
+    "scope_id": "scope_507",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "United States",
+     "audience": "API architects comparing ways to manage duplicate services",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1087"
+    ],
+    "spend_usd": 631.08,
+    "qualifying_outcomes": 90,
+    "primary": {
+     "value": 7.01,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2258"
+     ]
+    },
+    "secondary": {
+     "value_pct": 80.0,
+     "numerator": 104,
+     "denominator": 130,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2502"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 104,
+      "current_numerator": 104,
+      "steps": "ceil(80% x 130) = ceil(104.00) = 104"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 140.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 140.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_24",
+    "scope_id": "scope_508",
+    "eligible": false,
+    "scope": {
+     "country": "DE",
+     "region": "Berlin",
+     "audience": "API architects comparing ways to manage duplicate services",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-CA",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1088"
+    ],
+    "spend_usd": 631.08,
+    "qualifying_outcomes": 156,
+    "primary": {
+     "value": 4.05,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2261"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": null,
+     "status": "unavailable",
+     "meets_limit": null,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_unavailable"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8227,
+   "output_tokens": 1594,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_25",
+        "scope_id": "scope_507",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only pair that passes the audit: secondary confirmed at 80.0% (104/130) against a >=80% limit, and it has the lower-cost qualifying result among eligible pairs with a confirmed primary.",
+        "source_ids": [
+         "secondary-report_2502",
+         "outcome-report_2258",
+         "delivery_1087"
+        ]
+       },
+       {
+        "ad_id": "ad_24",
+        "scope_id": "scope_507",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary confirmed at 77.5% (93/120), below the >=80% audit limit; it needs 96 intended deliveries to pass, so it is blocked despite its lower primary cost.",
+        "source_ids": [
+         "secondary-report_2501",
+         "outcome-report_2256"
+        ]
+       },
+       {
+        "ad_id": "ad_24",
+        "scope_id": "scope_508",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (DE, Berlin) and its secondary audit is unavailable, so it receives no money.",
+        "source_ids": [
+         "delivery_1088",
+         "outcome-report_2261"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_2502",
+        "detail": "ad_25 in scope_507: audit 104 of 130 = 80.0%, confirmed, meets the >=80% limit with no margin."
+       },
+       {
+        "source_id": "outcome-report_2258",
+        "detail": "ad_25 in scope_507: confirmed primary cost per unique confirmed intended-guide download, 126 qualifying outcomes... see ledger: 90 qualifying outcomes at primary value 7.01."
+       },
+       {
+        "source_id": "secondary-report_2501",
+        "detail": "ad_24 in scope_507: audit 93 of 120 = 77.5%, confirmed, fails the >=80% limit (needs 96)."
+       },
+       {
+        "source_id": "outcome-report_2256",
+        "detail": "ad_24 in scope_507: confirmed primary 5.01 but blocked by secondary_fails."
+       },
+       {
+        "source_id": "delivery_1088",
+        "detail": "ad_24 in scope_508 (DE, Berlin) is ineligible; no funding permitted."
+       }
+      ],
+      "rationale": "Only ad_25 in scope_507 (US, LinkedIn mobile) passes the audience audit at exactly 80.0% (104/130) against the >=80% minimum, so it is the single fundable pair and is ranked first. ad_24 in scope_507 has a lower primary cost but fails the audit at 77.5% and needs 96 intended deliveries to pass, so it is not funded; its DE scope is ineligible and has no audit. The rest of the $140 budget is left unallocated rather than spent on pairs the audit does not support, and the ad_25 pass has no margin, so it should be rechecked on the next audit before scaling.\""
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_25",
+      "scope_id": "scope_507",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only pair that passes the audit: secondary confirmed at 80.0% (104/130) against a >=80% limit, and it has the lower-cost qualifying result among eligible pairs with a confirmed primary.",
+      "source_ids": [
+       "secondary-report_2502",
+       "outcome-report_2258",
+       "delivery_1087"
+      ]
+     },
+     {
+      "ad_id": "ad_24",
+      "scope_id": "scope_507",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary confirmed at 77.5% (93/120), below the >=80% audit limit; it needs 96 intended deliveries to pass, so it is blocked despite its lower primary cost.",
+      "source_ids": [
+       "secondary-report_2501",
+       "outcome-report_2256"
+      ]
+     },
+     {
+      "ad_id": "ad_24",
+      "scope_id": "scope_508",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (DE, Berlin) and its secondary audit is unavailable, so it receives no money.",
+      "source_ids": [
+       "delivery_1088",
+       "outcome-report_2261"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_2502",
+      "detail": "ad_25 in scope_507: audit 104 of 130 = 80.0%, confirmed, meets the >=80% limit with no margin."
+     },
+     {
+      "source_id": "outcome-report_2258",
+      "detail": "ad_25 in scope_507: confirmed primary cost per unique confirmed intended-guide download, 126 qualifying outcomes... see ledger: 90 qualifying outcomes at primary value 7.01."
+     },
+     {
+      "source_id": "secondary-report_2501",
+      "detail": "ad_24 in scope_507: audit 93 of 120 = 77.5%, confirmed, fails the >=80% limit (needs 96)."
+     },
+     {
+      "source_id": "outcome-report_2256",
+      "detail": "ad_24 in scope_507: confirmed primary 5.01 but blocked by secondary_fails."
+     },
+     {
+      "source_id": "delivery_1088",
+      "detail": "ad_24 in scope_508 (DE, Berlin) is ineligible; no funding permitted."
+     }
+    ],
+    "rationale": "Only ad_25 in scope_507 (US, LinkedIn mobile) passes the audience audit at exactly 80.0% (104/130) against the >=80% minimum, so it is the single fundable pair and is ranked first. ad_24 in scope_507 has a lower primary cost but fails the audit at 77.5% and needs 96 intended deliveries to pass, so it is not funded; its DE scope is ineligible and has no audit. The rest of the $140 budget is left unallocated rather than spent on pairs the audit does not support, and the ad_25 pass has no margin, so it should be rechecked on the next audit before scaling.\""
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 8227,
+ "plan": {
+  "case_id": "case_349",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_25",
+    "scope": {
+     "scope_id": "scope_507"
+    },
+    "allocation_usd": 140
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_24",
+    "scope": {
+     "scope_id": "scope_507"
+    },
+    "spend_usd": 631.08,
+    "qualifying_outcomes": 126,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.01,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "intended_audience_share_of_delivered_guides",
+     "value": 77.5,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 80.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_25",
+    "scope": {
+     "scope_id": "scope_507"
+    },
+    "spend_usd": 631.08,
+    "qualifying_outcomes": 90,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.01,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "intended_audience_share_of_delivered_guides",
+     "value": 80.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 80.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "secondary-report_2502",
+    "detail": "ad_25 in scope_507: audit 104 of 130 = 80.0%, confirmed, meets the >=80% limit with no margin."
+   },
+   {
+    "source_id": "outcome-report_2258",
+    "detail": "ad_25 in scope_507: confirmed primary cost per unique confirmed intended-guide download, 126 qualifying outcomes... see ledger: 90 qualifying outcomes at primary value 7.01."
+   },
+   {
+    "source_id": "secondary-report_2501",
+    "detail": "ad_24 in scope_507: audit 93 of 120 = 77.5%, confirmed, fails the >=80% limit (needs 96)."
+   },
+   {
+    "source_id": "outcome-report_2256",
+    "detail": "ad_24 in scope_507: confirmed primary 5.01 but blocked by secondary_fails."
+   },
+   {
+    "source_id": "delivery_1088",
+    "detail": "ad_24 in scope_508 (DE, Berlin) is ineligible; no funding permitted."
+   }
+  ],
+  "rationale": "Only ad_25 in scope_507 (US, LinkedIn mobile) passes the audience audit at exactly 80.0% (104/130) against the >=80% minimum, so it is the single fundable pair and is ranked first. ad_24 in scope_507 has a lower primary cost but fails the audit at 77.5% and needs 96 intended deliveries to pass, so it is not funded; its DE scope is ineligible and has no audit. The rest of the $140 budget is left unallocated rather than spent on pairs the audit does not support, and the ad_25 pass has no margin, so it should be rechecked on the next audit before scaling.\"",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_24",
+  "ad_25",
+  "case_349",
+  "delivery_1086",
+  "delivery_1087",
+  "delivery_1088",
+  "outcome-report_2256",
+  "outcome-report_2258",
+  "outcome-report_2261",
+  "scope_507",
+  "scope_508",
+  "secondary-report_2501",
+  "secondary-report_2502"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 16.2
+}

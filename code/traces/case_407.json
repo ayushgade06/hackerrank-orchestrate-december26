@@ -1,0 +1,841 @@
+{
+ "case_id": "case_407",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Placement approval requires the shipped creative to use Country Home play-focused creative."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Pick which existing ad to fund under the placement review",
+    "quote": {
+     "source_id": "question",
+     "text": "Which existing ad can we fund under the placement review"
+    }
+   },
+   {
+    "kind": "creative_brief",
+    "detail": "Say what exactly should stay visible in the creative",
+    "quote": {
+     "source_id": "question",
+     "text": "what exactly should we keep visible?"
+    }
+   },
+   {
+    "kind": "creative_brief",
+    "detail": "Judge whether a delivery promise callout would help late gift shoppers",
+    "quote": {
+     "source_id": "question",
+     "text": "Would a delivery promise callout help late gift shoppers?"
+    }
+   },
+   {
+    "kind": "placement_check",
+    "detail": "Check that the shipped creative uses Country Home play-focused creative to meet placement approval",
+    "quote": {
+     "source_id": "question",
+     "text": "Placement approval requires the shipped creative to use Country Home play-focused creative."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_407",
+   "campaign_id": "campaign_11",
+   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would a delivery promise callout help late gift shoppers? Placement approval requires the shipped creative to use Country Home play-focused creative. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+   "as_of": "2026-12-18",
+   "decision_deadline": "2026-12-21",
+   "budget_usd": 125.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_playset_order",
+   "outcome_value_usd": 26.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_delivery_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_407",
+  "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would a delivery promise callout help late gift shoppers? Placement approval requires the shipped creative to use Country Home play-focused creative. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+  "request": {
+   "campaign_id": "campaign_11",
+   "as_of": "2026-12-18",
+   "decision_deadline": "2026-12-21",
+   "budget_usd": 125.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_playset_order",
+   "outcome_value_usd": 26.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_delivery_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Pick which existing ad to fund under the placement review"
+    },
+    {
+     "kind": "creative_brief",
+     "detail": "Say what exactly should stay visible in the creative"
+    },
+    {
+     "kind": "creative_brief",
+     "detail": "Judge whether a delivery promise callout would help late gift shoppers"
+    },
+    {
+     "kind": "placement_check",
+     "detail": "Check that the shipped creative uses Country Home play-focused creative to meet placement approval"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Placement approval requires the shipped creative to use Country Home play-focused creative."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_1279",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Adults comparing Cozy Cottage and Country Home as gifts",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "tablet",
+     "os": "iPadOS",
+     "language": "en-US",
+     "age_band": "55+"
+    },
+    "delivery_ids": [
+     "delivery_2235"
+    ],
+    "spend_usd": 686.49,
+    "qualifying_outcomes": 77,
+    "primary": {
+     "value": 1315.51,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4697"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.77,
+     "numerator": 21,
+     "denominator": 364,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2263"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 29,
+      "current_numerator": 21,
+      "steps": "floor(8% x 364) = floor(29.12) = 29"
+     }
+    },
+    "value_per_dollar": 1.92,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_51",
+    "scope_id": "scope_1279",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Adults comparing Cozy Cottage and Country Home as gifts",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "tablet",
+     "os": "iPadOS",
+     "language": "en-US",
+     "age_band": "55+"
+    },
+    "delivery_ids": [
+     "delivery_2236"
+    ],
+    "spend_usd": 686.49,
+    "qualifying_outcomes": 77,
+    "primary": {
+     "value": 1315.51,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4699"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.92,
+     "numerator": 21,
+     "denominator": 427,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2264"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 34,
+      "current_numerator": 21,
+      "steps": "floor(8% x 427) = floor(34.16) = 34"
+     }
+    },
+    "value_per_dollar": 1.92,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_53",
+    "scope_id": "scope_1280",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Midwest",
+     "audience": "Adults comparing Cozy Cottage and Country Home as gifts",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "55+"
+    },
+    "delivery_ids": [
+     "delivery_2237"
+    ],
+    "spend_usd": 758.31,
+    "qualifying_outcomes": 119,
+    "primary": {
+     "value": 2335.69,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4701"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.09,
+     "numerator": 49,
+     "denominator": 805,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2265"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 64,
+      "current_numerator": 49,
+      "steps": "floor(8% x 805) = floor(64.40) = 64"
+     }
+    },
+    "value_per_dollar": 3.08,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8268,
+   "output_tokens": 352,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_brief",
+     "input": {}
+    },
+    {
+     "name": "inspect_creative",
+     "input": {
+      "ad_id": "ad_50"
+     }
+    },
+    {
+     "name": "inspect_creative",
+     "input": {
+      "ad_id": "ad_51"
+     }
+    },
+    {
+     "name": "get_ad",
+     "input": {
+      "ad_id": "ad_50"
+     }
+    },
+    {
+     "name": "get_ad",
+     "input": {
+      "ad_id": "ad_51"
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 11490,
+   "output_tokens": 2152,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_51",
+        "scope_id": "scope_1279",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only Country Home play-focused creative in the pool, so it meets placement approval. Eligible scope, primary confirmed (77 outcomes), secondary late-delivery rate 4.92% confirmed and within the 8% limit; headroom is the scope cap of 125 USD.",
+        "source_ids": [
+         "delivery_2236",
+         "outcome-report_4699",
+         "secondary-report_2264"
+        ]
+       },
+       {
+        "ad_id": "ad_50",
+        "scope_id": "scope_1279",
+        "fund": false,
+        "priority": null,
+        "reason": "Shows the Cozy Cottage playset, not Country Home, so it fails the placement approval requirement. It meets the secondary limit (5.77%), but that does not offset the placement failure.",
+        "source_ids": [
+         "delivery_2235",
+         "outcome-report_4697",
+         "secondary-report_2263"
+        ]
+       },
+       {
+        "ad_id": "ad_53",
+        "scope_id": "scope_1280",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Midwest, Android), so it gets no money regardless of results.",
+        "source_ids": [
+         "delivery_2237",
+         "secondary-report_2265"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_51",
+        "element": "Country Home product shot and playset framing",
+        "proposed_change": "Keep the Red Roof Country Home dollhouse playset as the visible hero in the shipped creative; keep the Calico Critters® logo on screen.",
+        "reference": "00:00-00:05.6 Country Home playset on table; logo banner at top",
+        "reason": "Placement approval depends on Country Home play-focused creative, and the ad's observed content shows that product throughout.",
+        "source_id": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4"
+       },
+       {
+        "ad_variant_id": "ad_51",
+        "element": "Disclaimer caption 'Each set sold separately.'",
+        "proposed_change": "Keep the caption on screen long enough to read and make it larger; it currently appears only at 00:05.6 as small text.",
+        "reference": "00:05.6 caption 'Each set sold separately.'",
+        "reason": "The observation flags it as small and possibly unreadable, a placement risk for the approved creative.",
+        "source_id": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4"
+       },
+       {
+        "ad_variant_id": "ad_51",
+        "element": "Delivery promise callout for late gift shoppers",
+        "proposed_change": "Do not add a delivery promise callout to this ad now; no comparison tests it.",
+        "reference": null,
+        "reason": "No completed comparison isolates a delivery callout. The ad already meets the late-delivery limit at 4.92% (confirmed), so a callout is unproven and should be tested separately before use.",
+        "source_id": null
+       }
+      ],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_2264",
+        "detail": "ad_51 late-delivery rate 21/427 = 4.92%, confirmed, meets the 8% limit"
+       },
+       {
+        "source_id": "outcome-report_4699",
+        "detail": "ad_51 primary confirmed, 77 qualifying outcomes"
+       },
+       {
+        "source_id": "dataset/campaign_briefs/barnes-and-noble.md",
+        "detail": "Brief: success is a paid, fulfilled eligible playset order kept through the return window; decision deadline before the last gift-delivery date"
+       }
+      ],
+      "rationale": "Fund only ad_51 in scope_1279: it is the one Country Home play-focused creative, so it is the only pair that meets placement approval, and its confirmed late-delivery rate (4.92%) is within the 8% limit. ad_50 has a passing secondary but shows Cozy Cottage, so it is not funded; ad_53 is in an ineligible scope. Keep the Country Home playset and the logo visible, and make the \"Each set sold separately\" caption legible. No delivery callout is funded because no test isolates it. The remaining budget stays unallocated because no other pair is both eligible and placement-compliant."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 13759,
+   "output_tokens": 1497,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_51",
+        "scope_id": "scope_1279",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only Country Home play-focused creative in the pool, so it meets placement approval. Eligible scope, primary confirmed (77 outcomes), secondary late-delivery rate 4.92% confirmed and within the 8% limit; headroom is the scope cap of 125 USD.",
+        "source_ids": [
+         "delivery_2236",
+         "outcome-report_4699",
+         "secondary-report_2264"
+        ]
+       },
+       {
+        "ad_id": "ad_50",
+        "scope_id": "scope_1279",
+        "fund": false,
+        "priority": null,
+        "reason": "Shows the Cozy Cottage playset, not Country Home, so it fails the placement approval requirement. It meets the secondary limit (5.77%), but that does not offset the placement failure.",
+        "source_ids": [
+         "delivery_2235",
+         "outcome-report_4697",
+         "secondary-report_2263"
+        ]
+       },
+       {
+        "ad_id": "ad_53",
+        "scope_id": "scope_1280",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Midwest, Android), so it gets no money regardless of results.",
+        "source_ids": [
+         "delivery_2237",
+         "secondary-report_2265"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_51",
+        "element": "Country Home product shot and playset framing",
+        "proposed_change": "Keep the Red Roof Country Home dollhouse playset as the visible hero in the shipped creative; keep the Calico Critters logo on screen.",
+        "reference": "00:00-00:05.6 Country Home playset on table; logo banner at top",
+        "reason": "Placement approval depends on Country Home play-focused creative, and the ad's observed content shows that product throughout.",
+        "source_id": "ad_51"
+       },
+       {
+        "ad_variant_id": "ad_51",
+        "element": "Disclaimer caption 'Each set sold separately.'",
+        "proposed_change": "Keep the caption on screen long enough to read and make it larger; it currently appears only at 00:05.6 as small text.",
+        "reference": "00:05.6 caption 'Each set sold separately.'",
+        "reason": "The observation flags it as small and possibly unreadable, a placement risk for the approved creative.",
+        "source_id": "ad_51"
+       },
+       {
+        "ad_variant_id": "ad_51",
+        "element": "Delivery promise callout for late gift shoppers",
+        "proposed_change": "Do not add a delivery promise callout to this ad now; no comparison tests it.",
+        "reference": null,
+        "reason": "No completed comparison isolates a delivery callout. The ad already meets the late-delivery limit at 4.92% (confirmed), so a callout is unproven and should be tested separately before use.",
+        "source_id": null
+       }
+      ],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_2264",
+        "detail": "ad_51 late-delivery rate 21/427 = 4.92%, confirmed, meets the 8% limit"
+       },
+       {
+        "source_id": "outcome-report_4699",
+        "detail": "ad_51 primary confirmed, 77 qualifying outcomes"
+       },
+       {
+        "source_id": "ad_51",
+        "detail": "Country Home playset is the on-screen product; caption 'Each set sold separately.' flagged as small text"
+       }
+      ],
+      "rationale": "Fund only ad_51 in scope_1279, the one Country Home play-focused creative, so it is the only pair that meets placement approval, and its confirmed late-delivery rate (4.92%) is within the 8% limit. ad_50 is not funded because it shows Cozy Cottage and fails placement, and ad_53 is in an ineligible scope. Keep the Country Home playset and logo visible, and make the \"Each set sold separately\" caption legible. No delivery callout is funded because no test isolates it, and the unused budget stays unallocated."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_brief",
+  "inspect_creative",
+  "inspect_creative",
+  "get_ad",
+  "get_ad",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_51",
+      "scope_id": "scope_1279",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only Country Home play-focused creative in the pool, so it meets placement approval. Eligible scope, primary confirmed (77 outcomes), secondary late-delivery rate 4.92% confirmed and within the 8% limit; headroom is the scope cap of 125 USD.",
+      "source_ids": [
+       "delivery_2236",
+       "outcome-report_4699",
+       "secondary-report_2264"
+      ]
+     },
+     {
+      "ad_id": "ad_50",
+      "scope_id": "scope_1279",
+      "fund": false,
+      "priority": null,
+      "reason": "Shows the Cozy Cottage playset, not Country Home, so it fails the placement approval requirement. It meets the secondary limit (5.77%), but that does not offset the placement failure.",
+      "source_ids": [
+       "delivery_2235",
+       "outcome-report_4697",
+       "secondary-report_2263"
+      ]
+     },
+     {
+      "ad_id": "ad_53",
+      "scope_id": "scope_1280",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Midwest, Android), so it gets no money regardless of results.",
+      "source_ids": [
+       "delivery_2237",
+       "secondary-report_2265"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_51",
+      "element": "Country Home product shot and playset framing",
+      "proposed_change": "Keep the Red Roof Country Home dollhouse playset as the visible hero in the shipped creative; keep the Calico Critters® logo on screen.",
+      "reference": "00:00-00:05.6 Country Home playset on table; logo banner at top",
+      "reason": "Placement approval depends on Country Home play-focused creative, and the ad's observed content shows that product throughout.",
+      "source_id": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4"
+     },
+     {
+      "ad_variant_id": "ad_51",
+      "element": "Disclaimer caption 'Each set sold separately.'",
+      "proposed_change": "Keep the caption on screen long enough to read and make it larger; it currently appears only at 00:05.6 as small text.",
+      "reference": "00:05.6 caption 'Each set sold separately.'",
+      "reason": "The observation flags it as small and possibly unreadable, a placement risk for the approved creative.",
+      "source_id": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4"
+     },
+     {
+      "ad_variant_id": "ad_51",
+      "element": "Delivery promise callout for late gift shoppers",
+      "proposed_change": "Do not add a delivery promise callout to this ad now; no comparison tests it.",
+      "reference": null,
+      "reason": "No completed comparison isolates a delivery callout. The ad already meets the late-delivery limit at 4.92% (confirmed), so a callout is unproven and should be tested separately before use.",
+      "source_id": null
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_2264",
+      "detail": "ad_51 late-delivery rate 21/427 = 4.92%, confirmed, meets the 8% limit"
+     },
+     {
+      "source_id": "outcome-report_4699",
+      "detail": "ad_51 primary confirmed, 77 qualifying outcomes"
+     },
+     {
+      "source_id": "dataset/campaign_briefs/barnes-and-noble.md",
+      "detail": "Brief: success is a paid, fulfilled eligible playset order kept through the return window; decision deadline before the last gift-delivery date"
+     }
+    ],
+    "rationale": "Fund only ad_51 in scope_1279: it is the one Country Home play-focused creative, so it is the only pair that meets placement approval, and its confirmed late-delivery rate (4.92%) is within the 8% limit. ad_50 has a passing secondary but shows Cozy Cottage, so it is not funded; ad_53 is in an ineligible scope. Keep the Country Home playset and the logo visible, and make the \"Each set sold separately\" caption legible. No delivery callout is funded because no test isolates it. The remaining budget stays unallocated because no other pair is both eligible and placement-compliant."
+   },
+   "errors": [
+    "cited IDs that no tool or the case summary returned: ['media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4']",
+    "rationale has 5 sentences; write 2-4 plain sentences"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_51",
+      "scope_id": "scope_1279",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only Country Home play-focused creative in the pool, so it meets placement approval. Eligible scope, primary confirmed (77 outcomes), secondary late-delivery rate 4.92% confirmed and within the 8% limit; headroom is the scope cap of 125 USD.",
+      "source_ids": [
+       "delivery_2236",
+       "outcome-report_4699",
+       "secondary-report_2264"
+      ]
+     },
+     {
+      "ad_id": "ad_50",
+      "scope_id": "scope_1279",
+      "fund": false,
+      "priority": null,
+      "reason": "Shows the Cozy Cottage playset, not Country Home, so it fails the placement approval requirement. It meets the secondary limit (5.77%), but that does not offset the placement failure.",
+      "source_ids": [
+       "delivery_2235",
+       "outcome-report_4697",
+       "secondary-report_2263"
+      ]
+     },
+     {
+      "ad_id": "ad_53",
+      "scope_id": "scope_1280",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Midwest, Android), so it gets no money regardless of results.",
+      "source_ids": [
+       "delivery_2237",
+       "secondary-report_2265"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_51",
+      "element": "Country Home product shot and playset framing",
+      "proposed_change": "Keep the Red Roof Country Home dollhouse playset as the visible hero in the shipped creative; keep the Calico Critters logo on screen.",
+      "reference": "00:00-00:05.6 Country Home playset on table; logo banner at top",
+      "reason": "Placement approval depends on Country Home play-focused creative, and the ad's observed content shows that product throughout.",
+      "source_id": "ad_51"
+     },
+     {
+      "ad_variant_id": "ad_51",
+      "element": "Disclaimer caption 'Each set sold separately.'",
+      "proposed_change": "Keep the caption on screen long enough to read and make it larger; it currently appears only at 00:05.6 as small text.",
+      "reference": "00:05.6 caption 'Each set sold separately.'",
+      "reason": "The observation flags it as small and possibly unreadable, a placement risk for the approved creative.",
+      "source_id": "ad_51"
+     },
+     {
+      "ad_variant_id": "ad_51",
+      "element": "Delivery promise callout for late gift shoppers",
+      "proposed_change": "Do not add a delivery promise callout to this ad now; no comparison tests it.",
+      "reference": null,
+      "reason": "No completed comparison isolates a delivery callout. The ad already meets the late-delivery limit at 4.92% (confirmed), so a callout is unproven and should be tested separately before use.",
+      "source_id": null
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_2264",
+      "detail": "ad_51 late-delivery rate 21/427 = 4.92%, confirmed, meets the 8% limit"
+     },
+     {
+      "source_id": "outcome-report_4699",
+      "detail": "ad_51 primary confirmed, 77 qualifying outcomes"
+     },
+     {
+      "source_id": "ad_51",
+      "detail": "Country Home playset is the on-screen product; caption 'Each set sold separately.' flagged as small text"
+     }
+    ],
+    "rationale": "Fund only ad_51 in scope_1279, the one Country Home play-focused creative, so it is the only pair that meets placement approval, and its confirmed late-delivery rate (4.92%) is within the 8% limit. ad_50 is not funded because it shows Cozy Cottage and fails placement, and ad_53 is in an ineligible scope. Keep the Country Home playset and logo visible, and make the \"Each set sold separately\" caption legible. No delivery callout is funded because no test isolates it, and the unused budget stays unallocated."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 13759,
+ "plan": {
+  "case_id": "case_407",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_51",
+    "scope": {
+     "scope_id": "scope_1279"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope": {
+     "scope_id": "scope_1279"
+    },
+    "spend_usd": 686.49,
+    "qualifying_outcomes": 77,
+    "primary": {
+     "name": "net_value",
+     "value": 1315.51,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 5.77,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_51",
+    "scope": {
+     "scope_id": "scope_1279"
+    },
+    "spend_usd": 686.49,
+    "qualifying_outcomes": 77,
+    "primary": {
+     "name": "net_value",
+     "value": 1315.51,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 4.92,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_51",
+    "element": "Country Home product shot and playset framing",
+    "proposed_change": "Keep the Red Roof Country Home dollhouse playset as the visible hero in the shipped creative; keep the Calico Critters logo on screen.",
+    "reference": "00:00-00:05.6 Country Home playset on table; logo banner at top",
+    "reason": "Placement approval depends on Country Home play-focused creative, and the ad's observed content shows that product throughout.",
+    "source_id": "ad_51"
+   },
+   {
+    "ad_variant_id": "ad_51",
+    "element": "Disclaimer caption 'Each set sold separately.'",
+    "proposed_change": "Keep the caption on screen long enough to read and make it larger; it currently appears only at 00:05.6 as small text.",
+    "reference": "00:05.6 caption 'Each set sold separately.'",
+    "reason": "The observation flags it as small and possibly unreadable, a placement risk for the approved creative.",
+    "source_id": "ad_51"
+   },
+   {
+    "ad_variant_id": "ad_51",
+    "element": "Delivery promise callout for late gift shoppers",
+    "proposed_change": "Do not add a delivery promise callout to this ad now; no comparison tests it.",
+    "reference": null,
+    "reason": "No completed comparison isolates a delivery callout. The ad already meets the late-delivery limit at 4.92% (confirmed), so a callout is unproven and should be tested separately before use.",
+    "source_id": null
+   }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "secondary-report_2264",
+    "detail": "ad_51 late-delivery rate 21/427 = 4.92%, confirmed, meets the 8% limit"
+   },
+   {
+    "source_id": "outcome-report_4699",
+    "detail": "ad_51 primary confirmed, 77 qualifying outcomes"
+   },
+   {
+    "source_id": "ad_51",
+    "detail": "Country Home playset is the on-screen product; caption 'Each set sold separately.' flagged as small text"
+   }
+  ],
+  "rationale": "Fund only ad_51 in scope_1279, the one Country Home play-focused creative, so it is the only pair that meets placement approval, and its confirmed late-delivery rate (4.92%) is within the 8% limit. ad_50 is not funded because it shows Cozy Cottage and fails placement, and ad_53 is in an ineligible scope. Keep the Country Home playset and logo visible, and make the \"Each set sold separately\" caption legible. No delivery callout is funded because no test isolates it, and the unused budget stays unallocated.",
+  "fallback_used": false
+ },
+ "tool_call_count": 5,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_50",
+  "ad_51",
+  "ad_53",
+  "case_407",
+  "dataset/campaign_briefs/barnes-and-noble.md",
+  "delivery_2235",
+  "delivery_2236",
+  "delivery_2237",
+  "outcome-report_4697",
+  "outcome-report_4699",
+  "outcome-report_4701",
+  "scope_1279",
+  "scope_1280",
+  "secondary-report_2263",
+  "secondary-report_2264",
+  "secondary-report_2265"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 23.8
+}

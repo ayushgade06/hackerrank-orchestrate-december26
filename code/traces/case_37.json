@@ -1,0 +1,749 @@
+{
+ "case_id": "case_37",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Use the available room in each approved market where the delivery-level results support it."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Choose which creative version to fund, where, and how much",
+    "quote": {
+     "source_id": "question",
+     "text": "Which version should we fund, where, and how much?"
+    }
+   },
+   {
+    "kind": "credit_single_element",
+    "detail": "Verdict on the performance deck claim that one creative drove fulfilled first app orders",
+    "quote": {
+     "source_id": "question",
+     "text": "The latest performance deck credits one creative for fulfilled first app orders."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_37",
+   "campaign_id": "campaign_21",
+   "question": "The latest performance deck credits one creative for fulfilled first app orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+   "as_of": "2026-10-15",
+   "decision_deadline": "2026-10-19",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_first_app_order_from_new_install",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_37",
+  "question": "The latest performance deck credits one creative for fulfilled first app orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+  "request": {
+   "campaign_id": "campaign_21",
+   "as_of": "2026-10-15",
+   "decision_deadline": "2026-10-19",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_first_app_order_from_new_install",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Choose which creative version to fund, where, and how much"
+    },
+    {
+     "kind": "credit_single_element",
+     "detail": "Verdict on the performance deck claim that one creative drove fulfilled first app orders"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Use the available room in each approved market where the delivery-level results support it."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_97",
+    "scope_id": "scope_655",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Colorado",
+     "audience": "Early-access subscribers with no PUMA app purchase",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1315"
+    ],
+    "spend_usd": 1045.0,
+    "qualifying_outcomes": 88,
+    "primary": {
+     "value": 11.88,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2770"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.88,
+     "numerator": 33,
+     "denominator": 561,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1384"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 56,
+      "current_numerator": 33,
+      "steps": "floor(10% x 561) = floor(56.10) = 56"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 65.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 65.0,
+     "ad_limit_usd": 65.0,
+     "ad_limit_id": "ad-limit_132",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_98",
+    "scope_id": "scope_655",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Colorado",
+     "audience": "Early-access subscribers with no PUMA app purchase",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1314"
+    ],
+    "spend_usd": 1045.0,
+    "qualifying_outcomes": 154,
+    "primary": {
+     "value": 6.79,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2768"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.91,
+     "numerator": 88,
+     "denominator": 1112,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1383"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 111,
+      "current_numerator": 88,
+      "steps": "floor(10% x 1112) = floor(111.20) = 111"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 65.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 65.0,
+     "ad_limit_usd": 65.0,
+     "ad_limit_id": "ad-limit_131",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_98",
+    "scope_id": "scope_656",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "Early-access subscribers with no PUMA app purchase",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1316"
+    ],
+    "spend_usd": 1110.34,
+    "qualifying_outcomes": 55,
+    "primary": {
+     "value": 20.19,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2772"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.25,
+     "numerator": 22,
+     "denominator": 352,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1385"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 35,
+      "current_numerator": 22,
+      "steps": "floor(10% x 352) = floor(35.20) = 35"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 35.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 35.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8172,
+   "output_tokens": 2162,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_98",
+        "scope_id": "scope_655",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per fulfilled first app order in the ledger (6.79) with confirmed secondary 7.91% at or below the 10% limit (88 of 1112, limit boundary 111); headroom 65 under the scope and ad cap.",
+        "source_ids": [
+         "delivery_1314",
+         "outcome-report_2768",
+         "secondary-report_1383",
+         "ad-limit_131"
+        ]
+       },
+       {
+        "ad_id": "ad_97",
+        "scope_id": "scope_655",
+        "fund": true,
+        "priority": 2,
+        "reason": "Second-lowest cost per outcome (11.88) in the same Colorado scope; confirmed secondary 5.88% meets the limit (33 of 561, boundary 56); funded with the remaining budget after ad_98.",
+        "source_ids": [
+         "delivery_1315",
+         "outcome-report_2770",
+         "secondary-report_1384",
+         "ad-limit_132"
+        ]
+       },
+       {
+        "ad_id": "ad_98",
+        "scope_id": "scope_656",
+        "fund": true,
+        "priority": 3,
+        "reason": "Eligible and confirmed secondary 6.25% meets the limit, but cost per outcome is highest (20.19) and the 130 budget is used up by the two Colorado pairs, so it receives no money this round; its 35 headroom in Texas stays unallocated.",
+        "source_ids": [
+         "delivery_1316",
+         "outcome-report_2772",
+         "secondary-report_1385"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2768",
+        "detail": "ad_98 Colorado (scope_655) primary cost per fulfilled first app order 6.79, confirmed, 154 outcomes"
+       },
+       {
+        "source_id": "outcome-report_2770",
+        "detail": "ad_97 Colorado (scope_655) primary cost per outcome 11.88, confirmed, 88 outcomes"
+       },
+       {
+        "source_id": "outcome-report_2772",
+        "detail": "ad_98 Texas (scope_656) primary cost per outcome 20.19, confirmed, 55 outcomes"
+       },
+       {
+        "source_id": "secondary-report_1383",
+        "detail": "ad_98 Colorado seven-day uninstall 7.91% (88/1112), confirmed, meets <=10%"
+       },
+       {
+        "source_id": "secondary-report_1384",
+        "detail": "ad_97 Colorado seven-day uninstall 5.88% (33/561), confirmed, meets <=10%"
+       },
+       {
+        "source_id": "secondary-report_1385",
+        "detail": "ad_98 Texas seven-day uninstall 6.25% (22/352), confirmed, meets <=10%"
+       }
+      ],
+      "rationale": "The objective is lowest cost per fulfilled first app order, and all three ad x scope pairs have confirmed secondary results under the 10% uninstall limit, so all are eligible on the evidence. Budget goes first to ad_98 in Colorado (lowest cost per outcome, 65 headroom), then to ad_97 in Colorado (65 headroom), which uses the full 130. ad_98 in Texas is fundable but ranks last on cost per outcome and receives nothing once the budget is exhausted, so its 35 of market room is left unallocated. The deck's claim that one creative drove the orders cannot be credited to a single element: no completed comparison isolates a creative element in this case, so the credit applies to the whole ad (ad_98 leads in Colorado, where it was delivered alongside ad_97 with the same audience, placement and market)."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10495,
+   "output_tokens": 1495,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_98",
+        "scope_id": "scope_655",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per fulfilled first app order in the ledger (6.79) with confirmed secondary 7.91% at or below the 10% limit (88 of 1112, limit boundary 111); takes the Colorado scope cap of 65.",
+        "source_ids": [
+         "delivery_1314",
+         "outcome-report_2768",
+         "secondary-report_1383",
+         "ad-limit_131"
+        ]
+       },
+       {
+        "ad_id": "ad_98",
+        "scope_id": "scope_656",
+        "fund": true,
+        "priority": 2,
+        "reason": "Confirmed secondary 6.25% meets the limit (22 of 352, boundary 35) and cost per outcome is 20.19; it is the only other fundable pair and takes its Texas room of 35.",
+        "source_ids": [
+         "delivery_1316",
+         "outcome-report_2772",
+         "secondary-report_1385"
+        ]
+       },
+       {
+        "ad_id": "ad_97",
+        "scope_id": "scope_655",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and confirmed secondary 5.88% meets the limit, but cost per outcome is 11.88 and the Colorado scope cap of 65 is already taken by ad_98, which ranks higher; no money is allocated.",
+        "source_ids": [
+         "delivery_1315",
+         "outcome-report_2770",
+         "secondary-report_1384",
+         "ad-limit_132"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2768",
+        "detail": "ad_98 Colorado (scope_655) primary cost per fulfilled first app order 6.79, confirmed, 154 outcomes"
+       },
+       {
+        "source_id": "outcome-report_2770",
+        "detail": "ad_97 Colorado (scope_655) primary cost per outcome 11.88, confirmed, 88 outcomes"
+       },
+       {
+        "source_id": "outcome-report_2772",
+        "detail": "ad_98 Texas (scope_656) primary cost per outcome 20.19, confirmed, 55 outcomes"
+       },
+       {
+        "source_id": "secondary-report_1383",
+        "detail": "ad_98 Colorado seven-day uninstall 7.91% (88/1112), confirmed, meets <=10%"
+       },
+       {
+        "source_id": "secondary-report_1384",
+        "detail": "ad_97 Colorado seven-day uninstall 5.88% (33/561), confirmed, meets <=10%"
+       },
+       {
+        "source_id": "secondary-report_1385",
+        "detail": "ad_98 Texas seven-day uninstall 6.25% (22/352), confirmed, meets <=10%"
+       }
+      ],
+      "rationale": "The objective is lowest cost per fulfilled first app order, and all three ad x scope pairs have confirmed secondary results under the 10% uninstall limit. ad_98 in Colorado gets 65, which fills the Colorado scope cap and ranks first on cost per outcome; ad_97 in Colorado gets nothing because that shared cap is already used. ad_98 in Texas gets its available room of 35, so 100 is funded and 30 of the 130 budget stays unallocated because no other pair has supported room. The performance-deck claim that one creative drove the orders cannot be credited to a single element, since no completed comparison isolates a creative element here; credit applies to the whole ad."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_98",
+      "scope_id": "scope_655",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per fulfilled first app order in the ledger (6.79) with confirmed secondary 7.91% at or below the 10% limit (88 of 1112, limit boundary 111); headroom 65 under the scope and ad cap.",
+      "source_ids": [
+       "delivery_1314",
+       "outcome-report_2768",
+       "secondary-report_1383",
+       "ad-limit_131"
+      ]
+     },
+     {
+      "ad_id": "ad_97",
+      "scope_id": "scope_655",
+      "fund": true,
+      "priority": 2,
+      "reason": "Second-lowest cost per outcome (11.88) in the same Colorado scope; confirmed secondary 5.88% meets the limit (33 of 561, boundary 56); funded with the remaining budget after ad_98.",
+      "source_ids": [
+       "delivery_1315",
+       "outcome-report_2770",
+       "secondary-report_1384",
+       "ad-limit_132"
+      ]
+     },
+     {
+      "ad_id": "ad_98",
+      "scope_id": "scope_656",
+      "fund": true,
+      "priority": 3,
+      "reason": "Eligible and confirmed secondary 6.25% meets the limit, but cost per outcome is highest (20.19) and the 130 budget is used up by the two Colorado pairs, so it receives no money this round; its 35 headroom in Texas stays unallocated.",
+      "source_ids": [
+       "delivery_1316",
+       "outcome-report_2772",
+       "secondary-report_1385"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2768",
+      "detail": "ad_98 Colorado (scope_655) primary cost per fulfilled first app order 6.79, confirmed, 154 outcomes"
+     },
+     {
+      "source_id": "outcome-report_2770",
+      "detail": "ad_97 Colorado (scope_655) primary cost per outcome 11.88, confirmed, 88 outcomes"
+     },
+     {
+      "source_id": "outcome-report_2772",
+      "detail": "ad_98 Texas (scope_656) primary cost per outcome 20.19, confirmed, 55 outcomes"
+     },
+     {
+      "source_id": "secondary-report_1383",
+      "detail": "ad_98 Colorado seven-day uninstall 7.91% (88/1112), confirmed, meets <=10%"
+     },
+     {
+      "source_id": "secondary-report_1384",
+      "detail": "ad_97 Colorado seven-day uninstall 5.88% (33/561), confirmed, meets <=10%"
+     },
+     {
+      "source_id": "secondary-report_1385",
+      "detail": "ad_98 Texas seven-day uninstall 6.25% (22/352), confirmed, meets <=10%"
+     }
+    ],
+    "rationale": "The objective is lowest cost per fulfilled first app order, and all three ad x scope pairs have confirmed secondary results under the 10% uninstall limit, so all are eligible on the evidence. Budget goes first to ad_98 in Colorado (lowest cost per outcome, 65 headroom), then to ad_97 in Colorado (65 headroom), which uses the full 130. ad_98 in Texas is fundable but ranks last on cost per outcome and receives nothing once the budget is exhausted, so its 35 of market room is left unallocated. The deck's claim that one creative drove the orders cannot be credited to a single element: no completed comparison isolates a creative element in this case, so the credit applies to the whole ad (ad_98 leads in Colorado, where it was delivered alongside ad_97 with the same audience, placement and market)."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_97@scope_655 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_98@scope_655=$65, ad_98@scope_656=$35; unallocated $30. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_98",
+      "scope_id": "scope_655",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per fulfilled first app order in the ledger (6.79) with confirmed secondary 7.91% at or below the 10% limit (88 of 1112, limit boundary 111); takes the Colorado scope cap of 65.",
+      "source_ids": [
+       "delivery_1314",
+       "outcome-report_2768",
+       "secondary-report_1383",
+       "ad-limit_131"
+      ]
+     },
+     {
+      "ad_id": "ad_98",
+      "scope_id": "scope_656",
+      "fund": true,
+      "priority": 2,
+      "reason": "Confirmed secondary 6.25% meets the limit (22 of 352, boundary 35) and cost per outcome is 20.19; it is the only other fundable pair and takes its Texas room of 35.",
+      "source_ids": [
+       "delivery_1316",
+       "outcome-report_2772",
+       "secondary-report_1385"
+      ]
+     },
+     {
+      "ad_id": "ad_97",
+      "scope_id": "scope_655",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and confirmed secondary 5.88% meets the limit, but cost per outcome is 11.88 and the Colorado scope cap of 65 is already taken by ad_98, which ranks higher; no money is allocated.",
+      "source_ids": [
+       "delivery_1315",
+       "outcome-report_2770",
+       "secondary-report_1384",
+       "ad-limit_132"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2768",
+      "detail": "ad_98 Colorado (scope_655) primary cost per fulfilled first app order 6.79, confirmed, 154 outcomes"
+     },
+     {
+      "source_id": "outcome-report_2770",
+      "detail": "ad_97 Colorado (scope_655) primary cost per outcome 11.88, confirmed, 88 outcomes"
+     },
+     {
+      "source_id": "outcome-report_2772",
+      "detail": "ad_98 Texas (scope_656) primary cost per outcome 20.19, confirmed, 55 outcomes"
+     },
+     {
+      "source_id": "secondary-report_1383",
+      "detail": "ad_98 Colorado seven-day uninstall 7.91% (88/1112), confirmed, meets <=10%"
+     },
+     {
+      "source_id": "secondary-report_1384",
+      "detail": "ad_97 Colorado seven-day uninstall 5.88% (33/561), confirmed, meets <=10%"
+     },
+     {
+      "source_id": "secondary-report_1385",
+      "detail": "ad_98 Texas seven-day uninstall 6.25% (22/352), confirmed, meets <=10%"
+     }
+    ],
+    "rationale": "The objective is lowest cost per fulfilled first app order, and all three ad x scope pairs have confirmed secondary results under the 10% uninstall limit. ad_98 in Colorado gets 65, which fills the Colorado scope cap and ranks first on cost per outcome; ad_97 in Colorado gets nothing because that shared cap is already used. ad_98 in Texas gets its available room of 35, so 100 is funded and 30 of the 130 budget stays unallocated because no other pair has supported room. The performance-deck claim that one creative drove the orders cannot be credited to a single element, since no completed comparison isolates a creative element here; credit applies to the whole ad."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10495,
+ "plan": {
+  "case_id": "case_37",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_655"
+    },
+    "allocation_usd": 65
+   },
+   {
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_656"
+    },
+    "allocation_usd": 35
+   }
+  ],
+  "unallocated_budget_usd": 30.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_97",
+    "scope": {
+     "scope_id": "scope_655"
+    },
+    "spend_usd": 1045.0,
+    "qualifying_outcomes": 88,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 11.88,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 5.88,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_655"
+    },
+    "spend_usd": 1045.0,
+    "qualifying_outcomes": 154,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.79,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.91,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_656"
+    },
+    "spend_usd": 1110.34,
+    "qualifying_outcomes": 55,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 20.19,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 6.25,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2768",
+    "detail": "ad_98 Colorado (scope_655) primary cost per fulfilled first app order 6.79, confirmed, 154 outcomes"
+   },
+   {
+    "source_id": "outcome-report_2770",
+    "detail": "ad_97 Colorado (scope_655) primary cost per outcome 11.88, confirmed, 88 outcomes"
+   },
+   {
+    "source_id": "outcome-report_2772",
+    "detail": "ad_98 Texas (scope_656) primary cost per outcome 20.19, confirmed, 55 outcomes"
+   },
+   {
+    "source_id": "secondary-report_1383",
+    "detail": "ad_98 Colorado seven-day uninstall 7.91% (88/1112), confirmed, meets <=10%"
+   },
+   {
+    "source_id": "secondary-report_1384",
+    "detail": "ad_97 Colorado seven-day uninstall 5.88% (33/561), confirmed, meets <=10%"
+   },
+   {
+    "source_id": "secondary-report_1385",
+    "detail": "ad_98 Texas seven-day uninstall 6.25% (22/352), confirmed, meets <=10%"
+   }
+  ],
+  "rationale": "The objective is lowest cost per fulfilled first app order, and all three ad x scope pairs have confirmed secondary results under the 10% uninstall limit. ad_98 in Colorado gets 65, which fills the Colorado scope cap and ranks first on cost per outcome; ad_97 in Colorado gets nothing because that shared cap is already used. ad_98 in Texas gets its available room of 35, so 100 is funded and 30 of the 130 budget stays unallocated because no other pair has supported room. The performance-deck claim that one creative drove the orders cannot be credited to a single element, since no completed comparison isolates a creative element here; credit applies to the whole ad.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_131",
+  "ad-limit_132",
+  "ad_97",
+  "ad_98",
+  "case_37",
+  "delivery_1314",
+  "delivery_1315",
+  "delivery_1316",
+  "outcome-report_2768",
+  "outcome-report_2770",
+  "outcome-report_2772",
+  "scope_655",
+  "scope_656",
+  "secondary-report_1383",
+  "secondary-report_1384",
+  "secondary-report_1385"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 21.6
+}

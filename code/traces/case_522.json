@@ -1,0 +1,443 @@
+{
+ "case_id": "case_522",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide whether to commit the last $125 today to fund Air Monarch IV orders",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $125 today?"
+    }
+   },
+   {
+    "kind": "booking_order",
+    "detail": "Produce a plan for the spend before the booking deadline",
+    "quote": {
+     "source_id": "question",
+     "text": "wants a plan before the booking deadline"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+  "min_confirmed_outcomes_unproven": 8,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_522",
+   "campaign_id": "campaign_20",
+   "question": "Can we commit the last $125 today? The client needs retained eligible Air Monarch IV orders and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+   "as_of": "2026-09-23",
+   "decision_deadline": "2026-09-26",
+   "budget_usd": 125.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_eligible_air_monarch_iv_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "eligible_air_monarch_iv_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_522",
+  "question": "Can we commit the last $125 today? The client needs retained eligible Air Monarch IV orders and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+  "request": {
+   "campaign_id": "campaign_20",
+   "as_of": "2026-09-23",
+   "decision_deadline": "2026-09-26",
+   "budget_usd": 125.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_eligible_air_monarch_iv_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "eligible_air_monarch_iv_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide whether to commit the last $125 today to fund Air Monarch IV orders"
+    },
+    {
+     "kind": "booking_order",
+     "detail": "Produce a plan for the spend before the booking deadline"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 8,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_92",
+    "scope_id": "scope_600",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "Air Monarch IV visitors who opened the size guide",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "55+"
+    },
+    "delivery_ids": [
+     "delivery_1227"
+    ],
+    "spend_usd": 81.98,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "pending",
+     "source_ids": [
+      "outcome-report_2570"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.89,
+     "numerator": 6,
+     "denominator": 76,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1296"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 7,
+      "current_numerator": 6,
+      "steps": "floor(10% x 76) = floor(7.60) = 7"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "budget",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "primary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_93",
+    "scope_id": "scope_600",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "Air Monarch IV visitors who opened the size guide",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "55+"
+    },
+    "delivery_ids": [
+     "delivery_1228"
+    ],
+    "spend_usd": 81.98,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "value": 8.2,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2569"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.69,
+     "numerator": 4,
+     "denominator": 52,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1297"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 5,
+      "current_numerator": 4,
+      "steps": "floor(10% x 52) = floor(5.20) = 5"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 62.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": null,
+     "ad_limit_usd": 62.0,
+     "ad_limit_id": "ad-limit_116",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7676,
+   "output_tokens": 1419,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_93",
+        "scope_id": "scope_600",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only pair that clears every gate: 10 confirmed qualifying outcomes (meets the 8-outcome minimum), a confirmed primary cost per outcome, and a confirmed return rate of 7.69% against the 10% limit. Funded up to its 62 USD ad-limit headroom.",
+        "source_ids": [
+         "outcome-report_2569",
+         "secondary-report_1297",
+         "delivery_1228",
+         "ad-limit_116"
+        ]
+       },
+       {
+        "ad_id": "ad_92",
+        "scope_id": "scope_600",
+        "fund": false,
+        "priority": null,
+        "reason": "Not fundable today: the primary outcome is pending with no qualifying outcomes reported, so cost per retained order cannot be judged, even though its 7.89% return rate is confirmed under the limit.",
+        "source_ids": [
+         "outcome-report_2570",
+         "secondary-report_1296",
+         "delivery_1227"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2569",
+        "detail": "ad_93 in scope_600: 10 confirmed qualifying outcomes, primary confirmed at 8.2."
+       },
+       {
+        "source_id": "secondary-report_1297",
+        "detail": "ad_93 return rate 4 of 52 = 7.69%, confirmed and within the 10% limit (boundary 5 returns)."
+       },
+       {
+        "source_id": "outcome-report_2570",
+        "detail": "ad_92 primary outcome still pending; no qualifying outcomes reported yet."
+       },
+       {
+        "source_id": "secondary-report_1296",
+        "detail": "ad_92 return rate 6 of 76 = 7.89%, confirmed and within the 10% limit."
+       }
+      ],
+      "rationale": "Commit only the part of the $125 that the evidence supports: ad_93 in scope_600 is the one pair with 10 confirmed retained-order outcomes (above the 8 minimum) and a confirmed return rate under 10%, so it is funded up to its 62 USD ad-limit headroom. ad_92 is held because its primary result is still pending and it has no qualifying outcomes yet; it can be reconsidered once that outcome report settles. The remaining roughly 63 USD is left unallocated rather than spent on an unproven option, and it should be revisited after the pending result lands."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_93",
+      "scope_id": "scope_600",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only pair that clears every gate: 10 confirmed qualifying outcomes (meets the 8-outcome minimum), a confirmed primary cost per outcome, and a confirmed return rate of 7.69% against the 10% limit. Funded up to its 62 USD ad-limit headroom.",
+      "source_ids": [
+       "outcome-report_2569",
+       "secondary-report_1297",
+       "delivery_1228",
+       "ad-limit_116"
+      ]
+     },
+     {
+      "ad_id": "ad_92",
+      "scope_id": "scope_600",
+      "fund": false,
+      "priority": null,
+      "reason": "Not fundable today: the primary outcome is pending with no qualifying outcomes reported, so cost per retained order cannot be judged, even though its 7.89% return rate is confirmed under the limit.",
+      "source_ids": [
+       "outcome-report_2570",
+       "secondary-report_1296",
+       "delivery_1227"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2569",
+      "detail": "ad_93 in scope_600: 10 confirmed qualifying outcomes, primary confirmed at 8.2."
+     },
+     {
+      "source_id": "secondary-report_1297",
+      "detail": "ad_93 return rate 4 of 52 = 7.69%, confirmed and within the 10% limit (boundary 5 returns)."
+     },
+     {
+      "source_id": "outcome-report_2570",
+      "detail": "ad_92 primary outcome still pending; no qualifying outcomes reported yet."
+     },
+     {
+      "source_id": "secondary-report_1296",
+      "detail": "ad_92 return rate 6 of 76 = 7.89%, confirmed and within the 10% limit."
+     }
+    ],
+    "rationale": "Commit only the part of the $125 that the evidence supports: ad_93 in scope_600 is the one pair with 10 confirmed retained-order outcomes (above the 8 minimum) and a confirmed return rate under 10%, so it is funded up to its 62 USD ad-limit headroom. ad_92 is held because its primary result is still pending and it has no qualifying outcomes yet; it can be reconsidered once that outcome report settles. The remaining roughly 63 USD is left unallocated rather than spent on an unproven option, and it should be revisited after the pending result lands."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 7676,
+ "plan": {
+  "case_id": "case_522",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_93",
+    "scope": {
+     "scope_id": "scope_600"
+    },
+    "allocation_usd": 62
+   }
+  ],
+  "unallocated_budget_usd": 63.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_92",
+    "scope": {
+     "scope_id": "scope_600"
+    },
+    "spend_usd": 81.98,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "eligible_air_monarch_iv_return_rate",
+     "value": 7.89,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_93",
+    "scope": {
+     "scope_id": "scope_600"
+    },
+    "spend_usd": 81.98,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.2,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_air_monarch_iv_return_rate",
+     "value": 7.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2569",
+    "detail": "ad_93 in scope_600: 10 confirmed qualifying outcomes, primary confirmed at 8.2."
+   },
+   {
+    "source_id": "secondary-report_1297",
+    "detail": "ad_93 return rate 4 of 52 = 7.69%, confirmed and within the 10% limit (boundary 5 returns)."
+   },
+   {
+    "source_id": "outcome-report_2570",
+    "detail": "ad_92 primary outcome still pending; no qualifying outcomes reported yet."
+   },
+   {
+    "source_id": "secondary-report_1296",
+    "detail": "ad_92 return rate 6 of 76 = 7.89%, confirmed and within the 10% limit."
+   }
+  ],
+  "rationale": "Commit only the part of the $125 that the evidence supports: ad_93 in scope_600 is the one pair with 10 confirmed retained-order outcomes (above the 8 minimum) and a confirmed return rate under 10%, so it is funded up to its 62 USD ad-limit headroom. ad_92 is held because its primary result is still pending and it has no qualifying outcomes yet; it can be reconsidered once that outcome report settles. The remaining roughly 63 USD is left unallocated rather than spent on an unproven option, and it should be revisited after the pending result lands.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_116",
+  "ad_92",
+  "ad_93",
+  "case_522",
+  "delivery_1227",
+  "delivery_1228",
+  "outcome-report_2569",
+  "outcome-report_2570",
+  "scope_600",
+  "secondary-report_1296",
+  "secondary-report_1297"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 7.2
+}

@@ -1,0 +1,620 @@
+{
+ "case_id": "case_621",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide whether to commit the last $120 today and plan its use for first paid delivered eligible app orders",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $120 today?"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Provide a plan for first paid delivered eligible app orders before the booking deadline",
+    "quote": {
+     "source_id": "question",
+     "text": "wants a plan before the booking deadline"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+  "min_confirmed_outcomes_unproven": 11,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_621",
+   "campaign_id": "campaign_19",
+   "question": "Can we commit the last $120 today? The client needs first paid delivered eligible app orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+   "as_of": "2026-11-17",
+   "decision_deadline": "2026-11-20",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_paid_delivered_eligible_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_order_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_621",
+  "question": "Can we commit the last $120 today? The client needs first paid delivered eligible app orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+  "request": {
+   "campaign_id": "campaign_19",
+   "as_of": "2026-11-17",
+   "decision_deadline": "2026-11-20",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_paid_delivered_eligible_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_order_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide whether to commit the last $120 today and plan its use for first paid delivered eligible app orders"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Provide a plan for first paid delivered eligible app orders before the booking deadline"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 11,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_85",
+    "scope_id": "scope_648",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Hyderabad",
+     "audience": "New app shoppers who saved an eligible clothing item",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1302"
+    ],
+    "spend_usd": 98.05,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "value": 4.46,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2743"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.08,
+     "numerator": 8,
+     "denominator": 113,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1371"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 11,
+      "current_numerator": 8,
+      "steps": "floor(10% x 113) = floor(11.30) = 11"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_86",
+    "scope_id": "scope_648",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Hyderabad",
+     "audience": "New app shoppers who saved an eligible clothing item",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1303"
+    ],
+    "spend_usd": 98.05,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "value": 7.54,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2741"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.22,
+     "numerator": 6,
+     "denominator": 73,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1372"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 7,
+      "current_numerator": 6,
+      "steps": "floor(10% x 73) = floor(7.30) = 7"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 60.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": 60.0,
+     "ad_limit_id": "ad-limit_128",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7697,
+   "output_tokens": 1696,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_85",
+        "scope_id": "scope_648",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per confirmed first paid delivered eligible app order in the ledger (primary 4.46 on 22 confirmed outcomes); secondary failure rate 7.08% confirmed and within the 10% limit; headroom 120 is the full remaining budget.",
+        "source_ids": [
+         "outcome-report_2743",
+         "secondary-report_1371",
+         "delivery_1302"
+        ]
+       },
+       {
+        "ad_id": "ad_86",
+        "scope_id": "scope_648",
+        "fund": true,
+        "priority": 2,
+        "reason": "Confirmed secondary 8.22% within the 10% limit and 13 confirmed outcomes meet the 11-outcome minimum, but cost per outcome is higher (7.54) than ad_85, so it ranks second; with ad_85 taking the full $120, it receives no money from this request unless ad_85 headroom changes.",
+        "source_ids": [
+         "outcome-report_2741",
+         "secondary-report_1372",
+         "ad-limit_128",
+         "delivery_1303"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2743",
+        "detail": "ad_85 scope_648: 22 qualifying outcomes, primary cost per outcome 4.46, confirmed"
+       },
+       {
+        "source_id": "secondary-report_1371",
+        "detail": "ad_85 scope_648 failure rate 8 of 113 = 7.08%, confirmed, meets <=10%"
+       },
+       {
+        "source_id": "outcome-report_2741",
+        "detail": "ad_86 scope_648: 13 qualifying outcomes, primary cost per outcome 7.54, confirmed"
+       },
+       {
+        "source_id": "secondary-report_1372",
+        "detail": "ad_86 scope_648 failure rate 6 of 73 = 8.22%, confirmed, meets <=10%"
+       },
+       {
+        "source_id": "ad-limit_128",
+        "detail": "ad_86 spend limit 60 USD on scope_648"
+       },
+       {
+        "source_id": "delivery_1302",
+        "detail": "ad_85 delivery in scope_648 with spend 98.05"
+       },
+       {
+        "source_id": "delivery_1303",
+        "detail": "ad_86 delivery in scope_648 with spend 98.05"
+       }
+      ],
+      "rationale": "Commit the $120 today: both ad x scope pairs are in an eligible scope with confirmed secondary results within the 10% failure limit and at least 11 confirmed outcomes, so nothing is pending and no deadline risk applies. Ad_85 has the lower cost per first paid delivered eligible app order (4.46 vs 7.54), so it is filled first up to its $120 headroom, which uses the full remaining budget. Ad_86 is ranked second and is funded only as a fallback within its $60 ad limit; under the current ranking it receives no money because ad_85 absorbs the full $120. No money goes to ineligible scopes."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9541,
+   "output_tokens": 1109,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_85",
+        "scope_id": "scope_648",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per confirmed first paid delivered eligible app order in the ledger (primary 4.46 on 22 confirmed outcomes); secondary failure rate 7.08% confirmed and within the 10% limit; headroom 120 is the full remaining budget.",
+        "source_ids": [
+         "outcome-report_2743",
+         "secondary-report_1371",
+         "delivery_1302"
+        ]
+       },
+       {
+        "ad_id": "ad_86",
+        "scope_id": "scope_648",
+        "fund": false,
+        "priority": 2,
+        "reason": "Qualifies on confirmed secondary (8.22% within 10%) and 13 confirmed outcomes, but cost per outcome is higher (7.54) than ad_85, and ad_85 uses the full $120 budget, so it receives $0 here.",
+        "source_ids": [
+         "outcome-report_2741",
+         "secondary-report_1372",
+         "ad-limit_128",
+         "delivery_1303"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2743",
+        "detail": "ad_85 scope_648: 22 qualifying outcomes, primary cost per outcome 4.46, confirmed"
+       },
+       {
+        "source_id": "secondary-report_1371",
+        "detail": "ad_85 scope_648 failure rate 8 of 113 = 7.08%, confirmed, meets <=10%"
+       },
+       {
+        "source_id": "outcome-report_2741",
+        "detail": "ad_86 scope_648: 13 qualifying outcomes, primary cost per outcome 7.54, confirmed"
+       },
+       {
+        "source_id": "secondary-report_1372",
+        "detail": "ad_86 scope_648 failure rate 6 of 73 = 8.22%, confirmed, meets <=10%"
+       },
+       {
+        "source_id": "ad-limit_128",
+        "detail": "ad_86 spend limit 60 USD on scope_648"
+       },
+       {
+        "source_id": "delivery_1302",
+        "detail": "ad_85 delivery in scope_648 with spend 98.05"
+       },
+       {
+        "source_id": "delivery_1303",
+        "detail": "ad_86 delivery in scope_648 with spend 98.05"
+       }
+      ],
+      "rationale": "Commit the $120 today to ad_85 at scope_648: it is an eligible scope, its confirmed secondary (7.08% failure, limit 10%) passes, and it has 22 confirmed outcomes at the lowest cost per first paid delivered eligible app order (4.46). Its $120 headroom is the full remaining budget, so code allocates $120 to ad_85 and $0 to ad_86. Ad_86 also passes its secondary limit (8.22%) with 13 confirmed outcomes but costs more per outcome (7.54), so it is not funded and remains a fallback if ad_85 headroom changes. Nothing is pending, so no deadline risk applies and no money goes to ineligible scopes."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_85",
+      "scope_id": "scope_648",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per confirmed first paid delivered eligible app order in the ledger (primary 4.46 on 22 confirmed outcomes); secondary failure rate 7.08% confirmed and within the 10% limit; headroom 120 is the full remaining budget.",
+      "source_ids": [
+       "outcome-report_2743",
+       "secondary-report_1371",
+       "delivery_1302"
+      ]
+     },
+     {
+      "ad_id": "ad_86",
+      "scope_id": "scope_648",
+      "fund": true,
+      "priority": 2,
+      "reason": "Confirmed secondary 8.22% within the 10% limit and 13 confirmed outcomes meet the 11-outcome minimum, but cost per outcome is higher (7.54) than ad_85, so it ranks second; with ad_85 taking the full $120, it receives no money from this request unless ad_85 headroom changes.",
+      "source_ids": [
+       "outcome-report_2741",
+       "secondary-report_1372",
+       "ad-limit_128",
+       "delivery_1303"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2743",
+      "detail": "ad_85 scope_648: 22 qualifying outcomes, primary cost per outcome 4.46, confirmed"
+     },
+     {
+      "source_id": "secondary-report_1371",
+      "detail": "ad_85 scope_648 failure rate 8 of 113 = 7.08%, confirmed, meets <=10%"
+     },
+     {
+      "source_id": "outcome-report_2741",
+      "detail": "ad_86 scope_648: 13 qualifying outcomes, primary cost per outcome 7.54, confirmed"
+     },
+     {
+      "source_id": "secondary-report_1372",
+      "detail": "ad_86 scope_648 failure rate 6 of 73 = 8.22%, confirmed, meets <=10%"
+     },
+     {
+      "source_id": "ad-limit_128",
+      "detail": "ad_86 spend limit 60 USD on scope_648"
+     },
+     {
+      "source_id": "delivery_1302",
+      "detail": "ad_85 delivery in scope_648 with spend 98.05"
+     },
+     {
+      "source_id": "delivery_1303",
+      "detail": "ad_86 delivery in scope_648 with spend 98.05"
+     }
+    ],
+    "rationale": "Commit the $120 today: both ad x scope pairs are in an eligible scope with confirmed secondary results within the 10% failure limit and at least 11 confirmed outcomes, so nothing is pending and no deadline risk applies. Ad_85 has the lower cost per first paid delivered eligible app order (4.46 vs 7.54), so it is filled first up to its $120 headroom, which uses the full remaining budget. Ad_86 is ranked second and is funded only as a fallback within its $60 ad limit; under the current ranking it receives no money because ad_85 absorbs the full $120. No money goes to ineligible scopes."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_86@scope_648 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_85@scope_648=$120; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_85",
+      "scope_id": "scope_648",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per confirmed first paid delivered eligible app order in the ledger (primary 4.46 on 22 confirmed outcomes); secondary failure rate 7.08% confirmed and within the 10% limit; headroom 120 is the full remaining budget.",
+      "source_ids": [
+       "outcome-report_2743",
+       "secondary-report_1371",
+       "delivery_1302"
+      ]
+     },
+     {
+      "ad_id": "ad_86",
+      "scope_id": "scope_648",
+      "fund": false,
+      "priority": 2,
+      "reason": "Qualifies on confirmed secondary (8.22% within 10%) and 13 confirmed outcomes, but cost per outcome is higher (7.54) than ad_85, and ad_85 uses the full $120 budget, so it receives $0 here.",
+      "source_ids": [
+       "outcome-report_2741",
+       "secondary-report_1372",
+       "ad-limit_128",
+       "delivery_1303"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2743",
+      "detail": "ad_85 scope_648: 22 qualifying outcomes, primary cost per outcome 4.46, confirmed"
+     },
+     {
+      "source_id": "secondary-report_1371",
+      "detail": "ad_85 scope_648 failure rate 8 of 113 = 7.08%, confirmed, meets <=10%"
+     },
+     {
+      "source_id": "outcome-report_2741",
+      "detail": "ad_86 scope_648: 13 qualifying outcomes, primary cost per outcome 7.54, confirmed"
+     },
+     {
+      "source_id": "secondary-report_1372",
+      "detail": "ad_86 scope_648 failure rate 6 of 73 = 8.22%, confirmed, meets <=10%"
+     },
+     {
+      "source_id": "ad-limit_128",
+      "detail": "ad_86 spend limit 60 USD on scope_648"
+     },
+     {
+      "source_id": "delivery_1302",
+      "detail": "ad_85 delivery in scope_648 with spend 98.05"
+     },
+     {
+      "source_id": "delivery_1303",
+      "detail": "ad_86 delivery in scope_648 with spend 98.05"
+     }
+    ],
+    "rationale": "Commit the $120 today to ad_85 at scope_648: it is an eligible scope, its confirmed secondary (7.08% failure, limit 10%) passes, and it has 22 confirmed outcomes at the lowest cost per first paid delivered eligible app order (4.46). Its $120 headroom is the full remaining budget, so code allocates $120 to ad_85 and $0 to ad_86. Ad_86 also passes its secondary limit (8.22%) with 13 confirmed outcomes but costs more per outcome (7.54), so it is not funded and remains a fallback if ad_85 headroom changes. Nothing is pending, so no deadline risk applies and no money goes to ineligible scopes."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9541,
+ "plan": {
+  "case_id": "case_621",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope": {
+     "scope_id": "scope_648"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope": {
+     "scope_id": "scope_648"
+    },
+    "spend_usd": 98.05,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.46,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 7.08,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_86",
+    "scope": {
+     "scope_id": "scope_648"
+    },
+    "spend_usd": 98.05,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.54,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 8.22,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2743",
+    "detail": "ad_85 scope_648: 22 qualifying outcomes, primary cost per outcome 4.46, confirmed"
+   },
+   {
+    "source_id": "secondary-report_1371",
+    "detail": "ad_85 scope_648 failure rate 8 of 113 = 7.08%, confirmed, meets <=10%"
+   },
+   {
+    "source_id": "outcome-report_2741",
+    "detail": "ad_86 scope_648: 13 qualifying outcomes, primary cost per outcome 7.54, confirmed"
+   },
+   {
+    "source_id": "secondary-report_1372",
+    "detail": "ad_86 scope_648 failure rate 6 of 73 = 8.22%, confirmed, meets <=10%"
+   },
+   {
+    "source_id": "ad-limit_128",
+    "detail": "ad_86 spend limit 60 USD on scope_648"
+   },
+   {
+    "source_id": "delivery_1302",
+    "detail": "ad_85 delivery in scope_648 with spend 98.05"
+   },
+   {
+    "source_id": "delivery_1303",
+    "detail": "ad_86 delivery in scope_648 with spend 98.05"
+   }
+  ],
+  "rationale": "Commit the $120 today to ad_85 at scope_648: it is an eligible scope, its confirmed secondary (7.08% failure, limit 10%) passes, and it has 22 confirmed outcomes at the lowest cost per first paid delivered eligible app order (4.46). Its $120 headroom is the full remaining budget, so code allocates $120 to ad_85 and $0 to ad_86. Ad_86 also passes its secondary limit (8.22%) with 13 confirmed outcomes but costs more per outcome (7.54), so it is not funded and remains a fallback if ad_85 headroom changes. Nothing is pending, so no deadline risk applies and no money goes to ineligible scopes.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_128",
+  "ad_85",
+  "ad_86",
+  "case_621",
+  "delivery_1302",
+  "delivery_1303",
+  "outcome-report_2741",
+  "outcome-report_2743",
+  "scope_648",
+  "secondary-report_1371",
+  "secondary-report_1372"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 12.8
+}

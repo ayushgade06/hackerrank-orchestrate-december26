@@ -1,0 +1,1775 @@
+{
+ "case_id": "case_21",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "max_tolerable_count",
+    "detail": "Check how close the Air Monarch IV recommendations are to the return ceiling before repeating either buy",
+    "quote": {
+     "source_id": "question",
+     "text": "how close the Air Monarch IV recommendations are to the return ceiling before it repeats either buy"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Identify the two ads to fund in California and New York",
+    "quote": {
+     "source_id": "question",
+     "text": "Identify the two ads to fund in California and New York"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Calculate the percentage-point cushion for each funded ad",
+    "quote": {
+     "source_id": "question",
+     "text": "calculate the percentage-point cushion for each"
+    }
+   }
+  ],
+  "named_markets": [
+   "California",
+   "New York"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_21",
+   "campaign_id": "campaign_20",
+   "question": "Nike wants to know how close the Air Monarch IV recommendations are to the return ceiling before it repeats either buy. Identify the two ads to fund in California and New York and calculate the percentage-point cushion for each. Use retained orders when judging the spend. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+   "as_of": "2026-09-30",
+   "decision_deadline": "2026-10-03",
+   "budget_usd": 154.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_eligible_air_monarch_iv_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "air_monarch_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_21",
+  "question": "Nike wants to know how close the Air Monarch IV recommendations are to the return ceiling before it repeats either buy. Identify the two ads to fund in California and New York and calculate the percentage-point cushion for each. Use retained orders when judging the spend. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+  "request": {
+   "campaign_id": "campaign_20",
+   "as_of": "2026-09-30",
+   "decision_deadline": "2026-10-03",
+   "budget_usd": 154.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_eligible_air_monarch_iv_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "air_monarch_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "max_tolerable_count",
+     "detail": "Check how close the Air Monarch IV recommendations are to the return ceiling before repeating either buy"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Identify the two ads to fund in California and New York"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Calculate the percentage-point cushion for each funded ad"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "California",
+    "New York"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_92",
+    "scope_id": "scope_08",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "eligible Air Monarch IV shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_348"
+    ],
+    "spend_usd": 55.0,
+    "qualifying_outcomes": 9,
+    "primary": {
+     "value": 6.11,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_696"
+     ]
+    },
+    "secondary": {
+     "value_pct": 10.0,
+     "numerator": 1,
+     "denominator": 10,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_389"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(10% x 10) = floor(1.00) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 71.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 71.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_93",
+    "scope_id": "scope_08",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "eligible Air Monarch IV shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_345"
+    ],
+    "spend_usd": 80.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "value": 4.21,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_690"
+     ]
+    },
+    "secondary": {
+     "value_pct": 17.39,
+     "numerator": 4,
+     "denominator": 23,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_385"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 4,
+      "steps": "floor(10% x 23) = floor(2.30) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 71.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 71.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_94",
+    "scope_id": "scope_08",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "eligible Air Monarch IV shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_346"
+    ],
+    "spend_usd": 80.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "value": 4.71,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_692"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.56,
+     "numerator": 1,
+     "denominator": 18,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_386"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(10% x 18) = floor(1.80) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 71.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 71.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_96",
+    "scope_id": "scope_08",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "eligible Air Monarch IV shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_347"
+    ],
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "value": 5.92,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_694"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 14,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-10-01",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_387"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 71.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 71.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_92",
+    "scope_id": "scope_68",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "eligible Air Monarch IV shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_338"
+    ],
+    "spend_usd": 63.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "value": 3.94,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_676"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.88,
+     "numerator": 1,
+     "denominator": 17,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_377"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(10% x 17) = floor(1.70) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 99.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 99.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_93",
+    "scope_id": "scope_68",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "eligible Air Monarch IV shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_339"
+    ],
+    "spend_usd": 63.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "value": 4.5,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_678"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 15,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-10-01",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_378"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 99.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 99.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_94",
+    "scope_id": "scope_68",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "eligible Air Monarch IV shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_340"
+    ],
+    "spend_usd": 80.0,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "value": 7.27,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_680"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.33,
+     "numerator": 1,
+     "denominator": 12,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_380"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(10% x 12) = floor(1.20) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 99.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 99.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_96",
+    "scope_id": "scope_68",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "eligible Air Monarch IV shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_337"
+    ],
+    "spend_usd": 60.0,
+    "qualifying_outcomes": 18,
+    "primary": {
+     "value": 3.33,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_674"
+     ]
+    },
+    "secondary": {
+     "value_pct": 18.18,
+     "numerator": 4,
+     "denominator": 22,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_376"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 4,
+      "steps": "floor(10% x 22) = floor(2.20) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 99.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 99.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_92",
+    "scope_id": "scope_89",
+    "eligible": false,
+    "scope": {
+     "country": "MX",
+     "region": "Guadalajara",
+     "audience": "gym members and recreational sports shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "es-MX",
+     "age_band": "25–44"
+    },
+    "delivery_ids": [
+     "delivery_349"
+    ],
+    "spend_usd": 50.0,
+    "qualifying_outcomes": 30,
+    "primary": {
+     "value": 1.67,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_698"
+     ]
+    },
+    "secondary": {
+     "value_pct": 18.92,
+     "numerator": 7,
+     "denominator": 37,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_390"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 7,
+      "steps": "floor(10% x 37) = floor(3.70) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_93",
+    "scope_id": "scope_89",
+    "eligible": false,
+    "scope": {
+     "country": "MX",
+     "region": "Guadalajara",
+     "audience": "gym members and recreational sports shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "es-MX",
+     "age_band": "25–44"
+    },
+    "delivery_ids": [
+     "delivery_351"
+    ],
+    "spend_usd": 79.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "value": 3.59,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_702"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.35,
+     "numerator": 1,
+     "denominator": 23,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_392"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(10% x 23) = floor(2.30) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_94",
+    "scope_id": "scope_89",
+    "eligible": false,
+    "scope": {
+     "country": "MX",
+     "region": "Guadalajara",
+     "audience": "gym members and recreational sports shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "es-MX",
+     "age_band": "25–44"
+    },
+    "delivery_ids": [
+     "delivery_352"
+    ],
+    "spend_usd": 63.0,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "value": 3.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_704"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.55,
+     "numerator": 1,
+     "denominator": 22,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_393"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(10% x 22) = floor(2.20) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_96",
+    "scope_id": "scope_89",
+    "eligible": false,
+    "scope": {
+     "country": "MX",
+     "region": "Guadalajara",
+     "audience": "gym members and recreational sports shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "es-MX",
+     "age_band": "25–44"
+    },
+    "delivery_ids": [
+     "delivery_350"
+    ],
+    "spend_usd": 55.0,
+    "qualifying_outcomes": 27,
+    "primary": {
+     "value": 2.04,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_700"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.57,
+     "numerator": 1,
+     "denominator": 28,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_391"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(10% x 28) = floor(2.80) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_92",
+    "scope_id": "scope_97",
+    "eligible": false,
+    "scope": {
+     "country": "BR",
+     "region": "São Paulo",
+     "audience": "shoppers looking for sneakers for everyday wear",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "pt-BR",
+     "age_band": "18–34"
+    },
+    "delivery_ids": [
+     "delivery_343"
+    ],
+    "spend_usd": 51.0,
+    "qualifying_outcomes": 23,
+    "primary": {
+     "value": 2.22,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_686"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.17,
+     "numerator": 1,
+     "denominator": 24,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_383"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(10% x 24) = floor(2.40) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_93",
+    "scope_id": "scope_97",
+    "eligible": false,
+    "scope": {
+     "country": "BR",
+     "region": "São Paulo",
+     "audience": "shoppers looking for sneakers for everyday wear",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "pt-BR",
+     "age_band": "18–34"
+    },
+    "delivery_ids": [
+     "delivery_342"
+    ],
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 25,
+    "primary": {
+     "value": 2.24,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_684"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.85,
+     "numerator": 1,
+     "denominator": 26,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_382"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(10% x 26) = floor(2.60) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_94",
+    "scope_id": "scope_97",
+    "eligible": false,
+    "scope": {
+     "country": "BR",
+     "region": "São Paulo",
+     "audience": "shoppers looking for sneakers for everyday wear",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "pt-BR",
+     "age_band": "18–34"
+    },
+    "delivery_ids": [
+     "delivery_344"
+    ],
+    "spend_usd": 57.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "value": 2.85,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_688"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.76,
+     "numerator": 1,
+     "denominator": 21,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_384"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(10% x 21) = floor(2.10) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_96",
+    "scope_id": "scope_97",
+    "eligible": false,
+    "scope": {
+     "country": "BR",
+     "region": "São Paulo",
+     "audience": "shoppers looking for sneakers for everyday wear",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "pt-BR",
+     "age_band": "18–34"
+    },
+    "delivery_ids": [
+     "delivery_341"
+    ],
+    "spend_usd": 72.0,
+    "qualifying_outcomes": 30,
+    "primary": {
+     "value": 2.4,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_682"
+     ]
+    },
+    "secondary": {
+     "value_pct": 18.92,
+     "numerator": 7,
+     "denominator": 37,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_381"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 7,
+      "steps": "floor(10% x 37) = floor(3.70) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 13998,
+   "output_tokens": 4588,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_92",
+        "scope_id": "scope_68",
+        "fund": true,
+        "priority": 1,
+        "reason": "California: lowest confirmed cost per outcome among fundable pairs (3.94), confirmed return rate 5.88% meets the 10% ceiling. Cushion 4.12 pp.",
+        "source_ids": [
+         "delivery_338",
+         "outcome-report_676",
+         "secondary-report_377"
+        ]
+       },
+       {
+        "ad_id": "ad_94",
+        "scope_id": "scope_08",
+        "fund": true,
+        "priority": 2,
+        "reason": "New York: confirmed cost per outcome 4.71, confirmed return rate 5.56% meets the 10% ceiling. Cushion 4.44 pp. Together with the California buy it uses the full 154 budget.",
+        "source_ids": [
+         "delivery_346",
+         "outcome-report_692",
+         "secondary-report_386"
+        ]
+       },
+       {
+        "ad_id": "ad_93",
+        "scope_id": "scope_68",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary return rate still pending (settles 2026-10-01, before deadline); cannot be funded today. Budget is already committed to the two recommended ads.",
+        "source_ids": [
+         "delivery_339",
+         "secondary-report_378"
+        ]
+       },
+       {
+        "ad_id": "ad_94",
+        "scope_id": "scope_68",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed meets the limit (8.33%), but cost per outcome 7.27 ranks last among fundable pairs; the 154 budget is consumed by the two recommended buys.",
+        "source_ids": [
+         "delivery_340",
+         "outcome-report_680",
+         "secondary-report_380"
+        ]
+       },
+       {
+        "ad_id": "ad_96",
+        "scope_id": "scope_68",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed return rate 18.18% (4 of 22) fails the 10% ceiling; boundary allows at most 2 returns.",
+        "source_ids": [
+         "delivery_337",
+         "outcome-report_674",
+         "secondary-report_376"
+        ]
+       },
+       {
+        "ad_id": "ad_92",
+        "scope_id": "scope_08",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed and meets the limit (10.0%, 1 of 10), but the limit is reached exactly with zero cushion; cost per outcome 6.11 ranks below the two recommended buys and budget is used.",
+        "source_ids": [
+         "delivery_348",
+         "outcome-report_696",
+         "secondary-report_389"
+        ]
+       },
+       {
+        "ad_id": "ad_93",
+        "scope_id": "scope_08",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed return rate 17.39% (4 of 23) fails the 10% ceiling; boundary allows at most 2 returns.",
+        "source_ids": [
+         "delivery_345",
+         "outcome-report_690",
+         "secondary-report_385"
+        ]
+       },
+       {
+        "ad_id": "ad_96",
+        "scope_id": "scope_08",
+        "fund": false,
+        "priority": null,
+        "reason": "Return rate still pending (settles 2026-10-01, before deadline); cannot be funded today.",
+        "source_ids": [
+         "delivery_347",
+         "outcome-report_694",
+         "secondary-report_387"
+        ]
+       },
+       {
+        "ad_id": "ad_92",
+        "scope_id": "scope_89",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Guadalajara, MX); also return rate 18.92% fails the limit.",
+        "source_ids": [
+         "delivery_349",
+         "secondary-report_390"
+        ]
+       },
+       {
+        "ad_id": "ad_93",
+        "scope_id": "scope_89",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Guadalajara, MX).",
+        "source_ids": [
+         "delivery_351",
+         "secondary-report_392"
+        ]
+       },
+       {
+        "ad_id": "ad_94",
+        "scope_id": "scope_89",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Guadalajara, MX).",
+        "source_ids": [
+         "delivery_352",
+         "secondary-report_393"
+        ]
+       },
+       {
+        "ad_id": "ad_96",
+        "scope_id": "scope_89",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Guadalajara, MX).",
+        "source_ids": [
+         "delivery_350",
+         "secondary-report_391"
+        ]
+       },
+       {
+        "ad_id": "ad_92",
+        "scope_id": "scope_97",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (São Paulo, BR).",
+        "source_ids": [
+         "delivery_343",
+         "secondary-report_383"
+        ]
+       },
+       {
+        "ad_id": "ad_93",
+        "scope_id": "scope_97",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (São Paulo, BR).",
+        "source_ids": [
+         "delivery_342",
+         "secondary-report_382"
+        ]
+       },
+       {
+        "ad_id": "ad_94",
+        "scope_id": "scope_97",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (São Paulo, BR).",
+        "source_ids": [
+         "delivery_344",
+         "secondary-report_384"
+        ]
+       },
+       {
+        "ad_id": "ad_96",
+        "scope_id": "scope_97",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (São Paulo, BR); return rate 18.92% also fails the limit.",
+        "source_ids": [
+         "delivery_341",
+         "secondary-report_381"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_377",
+        "detail": "CA ad_92 return rate 5.88% (1 of 17), confirmed, meets 10% limit; boundary allows 1 return at this denominator."
+       },
+       {
+        "source_id": "secondary-report_386",
+        "detail": "NY ad_94 return rate 5.56% (1 of 18), confirmed, meets 10% limit; boundary allows 1 return at this denominator."
+       },
+       {
+        "source_id": "outcome-report_676",
+        "detail": "CA ad_92 confirmed cost per outcome 3.94 on 63 USD spend, 16 outcomes."
+       },
+       {
+        "source_id": "outcome-report_692",
+        "detail": "NY ad_94 confirmed cost per outcome 4.71 on 80 USD spend, 17 outcomes."
+       },
+       {
+        "source_id": "secondary-report_378",
+        "detail": "CA ad_93 return rate pending, settles 2026-10-01 before deadline."
+       },
+       {
+        "source_id": "secondary-report_387",
+        "detail": "NY ad_96 return rate pending, settles 2026-10-01 before deadline."
+       }
+      ],
+      "rationale": "Fund Air Monarch IV in California (ad_92, scope_68) and New York (ad_94, scope_08): these are the lowest-cost confirmed pairs that meet the 10% return ceiling, and together they use the full 154 budget. Cushions against the ceiling are 4.12 pp in California (5.88%) and 4.44 pp in New York (5.56%), but both sit at the count boundary (one return allowed at 17 and 18 orders), so a single additional return would breach the limit. Pending ads ad_93 (CA) and ad_96 (NY) settle before the deadline but are not funded today; failing or ineligible pairs receive nothing, and the remaining pairs are left unfunded."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_92",
+      "scope_id": "scope_68",
+      "fund": true,
+      "priority": 1,
+      "reason": "California: lowest confirmed cost per outcome among fundable pairs (3.94), confirmed return rate 5.88% meets the 10% ceiling. Cushion 4.12 pp.",
+      "source_ids": [
+       "delivery_338",
+       "outcome-report_676",
+       "secondary-report_377"
+      ]
+     },
+     {
+      "ad_id": "ad_94",
+      "scope_id": "scope_08",
+      "fund": true,
+      "priority": 2,
+      "reason": "New York: confirmed cost per outcome 4.71, confirmed return rate 5.56% meets the 10% ceiling. Cushion 4.44 pp. Together with the California buy it uses the full 154 budget.",
+      "source_ids": [
+       "delivery_346",
+       "outcome-report_692",
+       "secondary-report_386"
+      ]
+     },
+     {
+      "ad_id": "ad_93",
+      "scope_id": "scope_68",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary return rate still pending (settles 2026-10-01, before deadline); cannot be funded today. Budget is already committed to the two recommended ads.",
+      "source_ids": [
+       "delivery_339",
+       "secondary-report_378"
+      ]
+     },
+     {
+      "ad_id": "ad_94",
+      "scope_id": "scope_68",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed meets the limit (8.33%), but cost per outcome 7.27 ranks last among fundable pairs; the 154 budget is consumed by the two recommended buys.",
+      "source_ids": [
+       "delivery_340",
+       "outcome-report_680",
+       "secondary-report_380"
+      ]
+     },
+     {
+      "ad_id": "ad_96",
+      "scope_id": "scope_68",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed return rate 18.18% (4 of 22) fails the 10% ceiling; boundary allows at most 2 returns.",
+      "source_ids": [
+       "delivery_337",
+       "outcome-report_674",
+       "secondary-report_376"
+      ]
+     },
+     {
+      "ad_id": "ad_92",
+      "scope_id": "scope_08",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed and meets the limit (10.0%, 1 of 10), but the limit is reached exactly with zero cushion; cost per outcome 6.11 ranks below the two recommended buys and budget is used.",
+      "source_ids": [
+       "delivery_348",
+       "outcome-report_696",
+       "secondary-report_389"
+      ]
+     },
+     {
+      "ad_id": "ad_93",
+      "scope_id": "scope_08",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed return rate 17.39% (4 of 23) fails the 10% ceiling; boundary allows at most 2 returns.",
+      "source_ids": [
+       "delivery_345",
+       "outcome-report_690",
+       "secondary-report_385"
+      ]
+     },
+     {
+      "ad_id": "ad_96",
+      "scope_id": "scope_08",
+      "fund": false,
+      "priority": null,
+      "reason": "Return rate still pending (settles 2026-10-01, before deadline); cannot be funded today.",
+      "source_ids": [
+       "delivery_347",
+       "outcome-report_694",
+       "secondary-report_387"
+      ]
+     },
+     {
+      "ad_id": "ad_92",
+      "scope_id": "scope_89",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Guadalajara, MX); also return rate 18.92% fails the limit.",
+      "source_ids": [
+       "delivery_349",
+       "secondary-report_390"
+      ]
+     },
+     {
+      "ad_id": "ad_93",
+      "scope_id": "scope_89",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Guadalajara, MX).",
+      "source_ids": [
+       "delivery_351",
+       "secondary-report_392"
+      ]
+     },
+     {
+      "ad_id": "ad_94",
+      "scope_id": "scope_89",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Guadalajara, MX).",
+      "source_ids": [
+       "delivery_352",
+       "secondary-report_393"
+      ]
+     },
+     {
+      "ad_id": "ad_96",
+      "scope_id": "scope_89",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Guadalajara, MX).",
+      "source_ids": [
+       "delivery_350",
+       "secondary-report_391"
+      ]
+     },
+     {
+      "ad_id": "ad_92",
+      "scope_id": "scope_97",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (São Paulo, BR).",
+      "source_ids": [
+       "delivery_343",
+       "secondary-report_383"
+      ]
+     },
+     {
+      "ad_id": "ad_93",
+      "scope_id": "scope_97",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (São Paulo, BR).",
+      "source_ids": [
+       "delivery_342",
+       "secondary-report_382"
+      ]
+     },
+     {
+      "ad_id": "ad_94",
+      "scope_id": "scope_97",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (São Paulo, BR).",
+      "source_ids": [
+       "delivery_344",
+       "secondary-report_384"
+      ]
+     },
+     {
+      "ad_id": "ad_96",
+      "scope_id": "scope_97",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (São Paulo, BR); return rate 18.92% also fails the limit.",
+      "source_ids": [
+       "delivery_341",
+       "secondary-report_381"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_377",
+      "detail": "CA ad_92 return rate 5.88% (1 of 17), confirmed, meets 10% limit; boundary allows 1 return at this denominator."
+     },
+     {
+      "source_id": "secondary-report_386",
+      "detail": "NY ad_94 return rate 5.56% (1 of 18), confirmed, meets 10% limit; boundary allows 1 return at this denominator."
+     },
+     {
+      "source_id": "outcome-report_676",
+      "detail": "CA ad_92 confirmed cost per outcome 3.94 on 63 USD spend, 16 outcomes."
+     },
+     {
+      "source_id": "outcome-report_692",
+      "detail": "NY ad_94 confirmed cost per outcome 4.71 on 80 USD spend, 17 outcomes."
+     },
+     {
+      "source_id": "secondary-report_378",
+      "detail": "CA ad_93 return rate pending, settles 2026-10-01 before deadline."
+     },
+     {
+      "source_id": "secondary-report_387",
+      "detail": "NY ad_96 return rate pending, settles 2026-10-01 before deadline."
+     }
+    ],
+    "rationale": "Fund Air Monarch IV in California (ad_92, scope_68) and New York (ad_94, scope_08): these are the lowest-cost confirmed pairs that meet the 10% return ceiling, and together they use the full 154 budget. Cushions against the ceiling are 4.12 pp in California (5.88%) and 4.44 pp in New York (5.56%), but both sit at the count boundary (one return allowed at 17 and 18 orders), so a single additional return would breach the limit. Pending ads ad_93 (CA) and ad_96 (NY) settle before the deadline but are not funded today; failing or ineligible pairs receive nothing, and the remaining pairs are left unfunded."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 13998,
+ "plan": {
+  "case_id": "case_21",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_92",
+    "scope": {
+     "scope_id": "scope_68"
+    },
+    "allocation_usd": 99
+   },
+   {
+    "ad_variant_id": "ad_94",
+    "scope": {
+     "scope_id": "scope_08"
+    },
+    "allocation_usd": 55
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_92",
+    "scope": {
+     "scope_id": "scope_08"
+    },
+    "spend_usd": 55.0,
+    "qualifying_outcomes": 9,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.11,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "air_monarch_return_rate",
+     "value": 10.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_93",
+    "scope": {
+     "scope_id": "scope_08"
+    },
+    "spend_usd": 80.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.21,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "air_monarch_return_rate",
+     "value": 17.39,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_94",
+    "scope": {
+     "scope_id": "scope_08"
+    },
+    "spend_usd": 80.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.71,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "air_monarch_return_rate",
+     "value": 5.56,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_96",
+    "scope": {
+     "scope_id": "scope_08"
+    },
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.92,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "air_monarch_return_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_92",
+    "scope": {
+     "scope_id": "scope_68"
+    },
+    "spend_usd": 63.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.94,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "air_monarch_return_rate",
+     "value": 5.88,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_93",
+    "scope": {
+     "scope_id": "scope_68"
+    },
+    "spend_usd": 63.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.5,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "air_monarch_return_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_94",
+    "scope": {
+     "scope_id": "scope_68"
+    },
+    "spend_usd": 80.0,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.27,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "air_monarch_return_rate",
+     "value": 8.33,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_96",
+    "scope": {
+     "scope_id": "scope_68"
+    },
+    "spend_usd": 60.0,
+    "qualifying_outcomes": 18,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.33,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "air_monarch_return_rate",
+     "value": 18.18,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": false
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "secondary-report_377",
+    "detail": "CA ad_92 return rate 5.88% (1 of 17), confirmed, meets 10% limit; boundary allows 1 return at this denominator."
+   },
+   {
+    "source_id": "secondary-report_386",
+    "detail": "NY ad_94 return rate 5.56% (1 of 18), confirmed, meets 10% limit; boundary allows 1 return at this denominator."
+   },
+   {
+    "source_id": "outcome-report_676",
+    "detail": "CA ad_92 confirmed cost per outcome 3.94 on 63 USD spend, 16 outcomes."
+   },
+   {
+    "source_id": "outcome-report_692",
+    "detail": "NY ad_94 confirmed cost per outcome 4.71 on 80 USD spend, 17 outcomes."
+   },
+   {
+    "source_id": "secondary-report_378",
+    "detail": "CA ad_93 return rate pending, settles 2026-10-01 before deadline."
+   },
+   {
+    "source_id": "secondary-report_387",
+    "detail": "NY ad_96 return rate pending, settles 2026-10-01 before deadline."
+   }
+  ],
+  "rationale": "Fund Air Monarch IV in California (ad_92, scope_68) and New York (ad_94, scope_08): these are the lowest-cost confirmed pairs that meet the 10% return ceiling, and together they use the full 154 budget. Cushions against the ceiling are 4.12 pp in California (5.88%) and 4.44 pp in New York (5.56%), but both sit at the count boundary (one return allowed at 17 and 18 orders), so a single additional return would breach the limit. Pending ads ad_93 (CA) and ad_96 (NY) settle before the deadline but are not funded today; failing or ineligible pairs receive nothing, and the remaining pairs are left unfunded.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_92",
+  "ad_93",
+  "ad_94",
+  "ad_96",
+  "case_21",
+  "delivery_337",
+  "delivery_338",
+  "delivery_339",
+  "delivery_340",
+  "delivery_341",
+  "delivery_342",
+  "delivery_343",
+  "delivery_344",
+  "delivery_345",
+  "delivery_346",
+  "delivery_347",
+  "delivery_348",
+  "delivery_349",
+  "delivery_350",
+  "delivery_351",
+  "delivery_352",
+  "outcome-report_674",
+  "outcome-report_676",
+  "outcome-report_678",
+  "outcome-report_680",
+  "outcome-report_682",
+  "outcome-report_684",
+  "outcome-report_686",
+  "outcome-report_688",
+  "outcome-report_690",
+  "outcome-report_692",
+  "outcome-report_694",
+  "outcome-report_696",
+  "outcome-report_698",
+  "outcome-report_700",
+  "outcome-report_702",
+  "outcome-report_704",
+  "scope_08",
+  "scope_68",
+  "scope_89",
+  "scope_97",
+  "secondary-report_376",
+  "secondary-report_377",
+  "secondary-report_378",
+  "secondary-report_380",
+  "secondary-report_381",
+  "secondary-report_382",
+  "secondary-report_383",
+  "secondary-report_384",
+  "secondary-report_385",
+  "secondary-report_386",
+  "secondary-report_387",
+  "secondary-report_389",
+  "secondary-report_390",
+  "secondary-report_391",
+  "secondary-report_392",
+  "secondary-report_393"
+ ],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 23.2
+}

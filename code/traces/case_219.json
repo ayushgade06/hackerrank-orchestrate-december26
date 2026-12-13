@@ -1,0 +1,1337 @@
+{
+ "case_id": "case_219",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Count the first paid app order from an attributed new install only when a participating store fulfills it."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "placement_check",
+    "detail": "Check whether Seattle can take one version of the Starbucks pickup ad for the next booking",
+    "quote": {
+     "source_id": "question",
+     "text": "Seattle needs one version of the Starbucks pickup ad for the next booking."
+    }
+   },
+   {
+    "kind": "credit_single_element",
+    "detail": "Review whether the reported caption lift can be credited to the new opening",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we credit the new opening and promote it"
+    }
+   },
+   {
+    "kind": "propose_test",
+    "detail": "Say whether the next test needs a different assignment",
+    "quote": {
+     "source_id": "question",
+     "text": "or does the next test need a different assignment?"
+    }
+   },
+   {
+    "kind": "analyze_comparison",
+    "detail": "Review the two delivery blocks behind the reported caption lift",
+    "quote": {
+     "source_id": "question",
+     "text": "Review the two delivery blocks behind the reported caption lift."
+    }
+   }
+  ],
+  "named_markets": [
+   "Seattle"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count the first paid app order from an attributed new install only when a participating store fulfills it.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_219",
+   "campaign_id": "campaign_03",
+   "question": "Seattle needs one version of the Starbucks pickup ad for the next booking. Review the two delivery blocks behind the reported caption lift. Can we credit the new opening and promote it, or does the next test need a different assignment? Count the first paid app order from an attributed new install only when a participating store fulfills it.",
+   "as_of": "2026-06-05",
+   "decision_deadline": "2026-06-07",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_fulfilled_attributed_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_219",
+  "question": "Seattle needs one version of the Starbucks pickup ad for the next booking. Review the two delivery blocks behind the reported caption lift. Can we credit the new opening and promote it, or does the next test need a different assignment? Count the first paid app order from an attributed new install only when a participating store fulfills it.",
+  "request": {
+   "campaign_id": "campaign_03",
+   "as_of": "2026-06-05",
+   "decision_deadline": "2026-06-07",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_fulfilled_attributed_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "placement_check",
+     "detail": "Check whether Seattle can take one version of the Starbucks pickup ad for the next booking"
+    },
+    {
+     "kind": "credit_single_element",
+     "detail": "Review whether the reported caption lift can be credited to the new opening"
+    },
+    {
+     "kind": "propose_test",
+     "detail": "Say whether the next test needs a different assignment"
+    },
+    {
+     "kind": "analyze_comparison",
+     "detail": "Review the two delivery blocks behind the reported caption lift"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Seattle"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Count the first paid app order from an attributed new install only when a participating store fulfills it."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [
+   "ab-test_219"
+  ],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_13",
+    "scope_id": "scope_137",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Seattle",
+     "audience": "iPhone users browsing pickup at nearby Starbucks stores",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_539"
+    ],
+    "spend_usd": 880.16,
+    "qualifying_outcomes": 104,
+    "primary": {
+     "value": 8.46,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1134"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.73,
+     "numerator": 88,
+     "denominator": 1008,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_629"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 100,
+      "current_numerator": 88,
+      "steps": "floor(10% x 1008) = floor(100.80) = 100"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 130.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_146",
+    "scope_id": "scope_137",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Seattle",
+     "audience": "iPhone users browsing pickup at nearby Starbucks stores",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_540"
+    ],
+    "spend_usd": 528.08,
+    "qualifying_outcomes": 48,
+    "primary": {
+     "value": 11.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1136"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.0,
+     "numerator": 32,
+     "denominator": 400,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_630"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 40,
+      "current_numerator": 32,
+      "steps": "floor(10% x 400) = floor(40.00) = 40"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 130.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_12",
+    "scope_id": "scope_138",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Boston",
+     "audience": "iPhone users browsing pickup at nearby Starbucks stores",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_542"
+    ],
+    "spend_usd": 748.0,
+    "qualifying_outcomes": 232,
+    "primary": {
+     "value": 3.22,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1140"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.17,
+     "numerator": 88,
+     "denominator": 960,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_632"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 96,
+      "current_numerator": 88,
+      "steps": "floor(10% x 960) = floor(96.00) = 96"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_146",
+    "scope_id": "scope_139",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Seattle",
+     "audience": "Open prospecting outside the assigned eligibility cohort",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_541"
+    ],
+    "spend_usd": 352.08,
+    "qualifying_outcomes": 144,
+    "primary": {
+     "value": 2.44,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1138"
+     ]
+    },
+    "secondary": {
+     "value_pct": 10.0,
+     "numerator": 32,
+     "denominator": 320,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_631"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 32,
+      "current_numerator": 32,
+      "steps": "floor(10% x 320) = floor(32.00) = 32"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8738,
+   "output_tokens": 437,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_ab_test",
+     "input": {
+      "comparison_id": "ab-test_219"
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10217,
+   "output_tokens": 2861,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_13",
+        "scope_id": "scope_137",
+        "fund": true,
+        "priority": 1,
+        "reason": "Seattle is eligible. Lowest cost per first fulfilled attributed app order (8.46) among pairs, and confirmed secondary 8.73% meets the 10% uninstall limit (88/1008).",
+        "source_ids": [
+         "outcome-report_1134",
+         "secondary-report_629",
+         "delivery_539"
+        ]
+       },
+       {
+        "ad_id": "ad_146",
+        "scope_id": "scope_137",
+        "fund": true,
+        "priority": 2,
+        "reason": "Seattle is eligible and confirmed secondary 8.0% meets the limit (32/400), but cost per outcome is 11.0, higher than ad_13. Its opening line is not credited as the cause of the caption lift, so it ranks second and gets only what remains of the shared Seattle cap.",
+        "source_ids": [
+         "outcome-report_1136",
+         "secondary-report_630",
+         "delivery_540"
+        ]
+       },
+       {
+        "ad_id": "ad_12",
+        "scope_id": "scope_138",
+        "fund": false,
+        "priority": null,
+        "reason": "Boston scope is ineligible; it receives no money regardless of its results.",
+        "source_ids": [
+         "delivery_542"
+        ]
+       },
+       {
+        "ad_id": "ad_146",
+        "scope_id": "scope_139",
+        "fund": false,
+        "priority": null,
+        "reason": "Open prospecting outside the assigned eligibility cohort is ineligible; its delivery_541 cannot be funded or credited to the Seattle pickup audience.",
+        "source_ids": [
+         "delivery_541",
+         "outcome-report_1138",
+         "secondary-report_631"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_219",
+        "arms": [
+         "arm_01: ad_13 control (delivery_539)",
+         "arm_02: ad_146 opening-line treatment (delivery_540 plus ineligible refill delivery_541)"
+        ],
+        "varied": [
+         "opening line"
+        ],
+        "held_fixed": [
+         "offer",
+         "CTA",
+         "media",
+         "body copy",
+         "market",
+         "channel",
+         "delivery dates"
+        ],
+        "finding": "Not isolated: the treatment arm pools an ineligible refill delivery (delivery_541, open prospecting) and audience expansion refilled the edit from the general Seattle pool after the first block, so the caption lift cannot be credited to the new opening line. The whole ad is credited, not the opening. Arm_01 cost per outcome 8.46 with secondary 8.73% (meets limit); arm_02 pooled 4.58 with secondary 8.89% (meets limit), but its pooled figure includes the ineligible delivery and is not valid for the Seattle decision."
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "ab-test_219",
+        "detail": "Comparison not isolated; the opening line change is confounded with audience expansion refill and an ineligible refill delivery."
+       },
+       {
+        "source_id": "outcome-report_1134",
+        "detail": "ad_13 Seattle cost per first fulfilled attributed app order 8.46, 104 outcomes, confirmed."
+       },
+       {
+        "source_id": "secondary-report_629",
+        "detail": "ad_13 Seattle seven-day uninstall 8.73% (88/1008), confirmed, meets 10% limit."
+       },
+       {
+        "source_id": "outcome-report_1136",
+        "detail": "ad_146 Seattle delivery_540 cost per outcome 11.0, confirmed."
+       },
+       {
+        "source_id": "secondary-report_630",
+        "detail": "ad_146 Seattle delivery_540 uninstall 8.0% (32/400), confirmed, meets limit."
+       },
+       {
+        "source_id": "delivery_541",
+        "detail": "Ineligible open-prospecting refill delivery included in the treatment arm pool; excluded from funding."
+       }
+      ],
+      "rationale": "Seattle (scope_137) is eligible and both Seattle pairs meet the 10% uninstall limit with confirmed results, so ad_13 is funded first on lowest cost per first fulfilled attributed app order (8.46 vs 11.0), with ad_146 second on the shared 130 cap. The caption lift cannot be credited to the new opening: the ab-test is not isolated because the treatment arm includes an ineligible refill delivery and audience expansion refilled the edit, so the whole ad is credited, not the opening line. The next test needs a different assignment: keep the first-install assignment roster for the full delivery with no audience-expansion refill, and hold audience, placement, offer, CTA, body copy and spend fixed so only the opening line varies. Boston and the open-prospecting block are ineligible and receive nothing."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 13219,
+   "output_tokens": 1875,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_13",
+        "scope_id": "scope_137",
+        "fund": true,
+        "priority": 1,
+        "reason": "Seattle is eligible. Lowest cost per first fulfilled attributed app order (8.46) among pairs, and confirmed secondary 8.73% meets the 10% uninstall limit (88/1008).",
+        "source_ids": [
+         "outcome-report_1134",
+         "secondary-report_629",
+         "delivery_539"
+        ]
+       },
+       {
+        "ad_id": "ad_146",
+        "scope_id": "scope_137",
+        "fund": true,
+        "priority": 2,
+        "reason": "Seattle is eligible and confirmed secondary 8.0% meets the limit (32/400), but cost per outcome is 11.0, higher than ad_13. Its opening line is not credited as the cause of the caption lift, so it ranks second and gets only what remains of the shared Seattle cap.",
+        "source_ids": [
+         "outcome-report_1136",
+         "secondary-report_630",
+         "delivery_540"
+        ]
+       },
+       {
+        "ad_id": "ad_12",
+        "scope_id": "scope_138",
+        "fund": false,
+        "priority": null,
+        "reason": "Boston scope is ineligible; it receives no money regardless of its results.",
+        "source_ids": [
+         "delivery_542"
+        ]
+       },
+       {
+        "ad_id": "ad_146",
+        "scope_id": "scope_139",
+        "fund": false,
+        "priority": null,
+        "reason": "Open prospecting outside the assigned eligibility cohort is ineligible; its delivery_541 cannot be funded or credited to the Seattle pickup audience.",
+        "source_ids": [
+         "delivery_541",
+         "outcome-report_1138",
+         "secondary-report_631"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_219",
+        "arms": [
+         "arm_01: ad_13 control (delivery_539)",
+         "arm_02: ad_146 opening-line treatment (delivery_540 plus ineligible refill delivery_541)"
+        ],
+        "varied": [
+         "opening line"
+        ],
+        "held_fixed": [
+         "offer",
+         "CTA",
+         "media",
+         "body copy",
+         "market",
+         "channel",
+         "delivery dates"
+        ],
+        "finding": "Not isolated: the treatment arm pools an ineligible refill delivery (delivery_541, open prospecting) and audience expansion refilled the edit from the general Seattle pool after the first block, so the caption lift cannot be credited to the new opening line. The whole ad is credited, not the opening. Arm_01 cost per outcome 8.46 with secondary 8.73% (meets limit); arm_02 pooled 4.58 with secondary 8.89% (meets limit), but its pooled figure includes the ineligible delivery and is not valid for the Seattle decision."
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "Current ad_13 version",
+         "ad_146 opening-line change"
+        ],
+        "varied": [
+         "opening line"
+        ],
+        "held_fixed": [
+         "audience (Seattle iPhone pickup browsers, 25-34)",
+         "placement (Facebook feed, mobile)",
+         "offer",
+         "CTA",
+         "body copy",
+         "media",
+         "spend per arm",
+         "first-install assignment roster for full delivery with no audience-expansion refill"
+        ],
+        "decision_rule": "Switch to the new opening if cost per first fulfilled attributed app order falls versus the current version and seven-day uninstall rate stays at or below 10%; otherwise keep the current opening."
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "ab-test_219",
+        "detail": "Comparison not isolated; the opening line change is confounded with audience expansion refill and an ineligible refill delivery."
+       },
+       {
+        "source_id": "outcome-report_1134",
+        "detail": "ad_13 Seattle cost per first fulfilled attributed app order 8.46, 104 outcomes, confirmed."
+       },
+       {
+        "source_id": "secondary-report_629",
+        "detail": "ad_13 Seattle seven-day uninstall 8.73% (88/1008), confirmed, meets 10% limit."
+       },
+       {
+        "source_id": "outcome-report_1136",
+        "detail": "ad_146 Seattle delivery_540 cost per outcome 11.0, confirmed."
+       },
+       {
+        "source_id": "secondary-report_630",
+        "detail": "ad_146 Seattle delivery_540 uninstall 8.0% (32/400), confirmed, meets limit."
+       },
+       {
+        "source_id": "delivery_541",
+        "detail": "Ineligible open-prospecting refill delivery included in the treatment arm pool; excluded from funding."
+       }
+      ],
+      "rationale": "Seattle (scope_137) is eligible and both Seattle pairs meet the 10% uninstall limit on confirmed results, so ad_13 is funded first on lowest cost per first fulfilled attributed app order (8.46 vs 11.0), with ad_146 second on the shared 130 cap. The caption lift cannot be credited to the new opening: the ab-test is not isolated because the treatment arm includes an ineligible refill delivery and audience expansion refilled the edit, so the whole ad is credited, not the opening line. The next test needs a different assignment: keep the first-install roster for the full delivery with no audience-expansion refill, and hold audience, placement, offer, CTA, body copy and spend fixed so only the opening line varies. Boston and the open-prospecting block are ineligible and receive nothing."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 15244,
+   "output_tokens": 2009,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_13",
+        "scope_id": "scope_137",
+        "fund": true,
+        "priority": 1,
+        "reason": "Seattle is eligible. Lowest cost per first fulfilled attributed app order (8.46) among pairs, and confirmed secondary 8.73% meets the 10% uninstall limit (88/1008).",
+        "source_ids": [
+         "outcome-report_1134",
+         "secondary-report_629",
+         "delivery_539"
+        ]
+       },
+       {
+        "ad_id": "ad_146",
+        "scope_id": "scope_137",
+        "fund": false,
+        "priority": 2,
+        "reason": "Seattle is eligible and its confirmed secondary 8.0% meets the limit, but cost per outcome is 11.0, higher than ad_13, and the shared Seattle cap is used up by ad_13. Its opening line is not credited as the cause of the caption lift, so it is not funded.",
+        "source_ids": [
+         "outcome-report_1136",
+         "secondary-report_630",
+         "delivery_540"
+        ]
+       },
+       {
+        "ad_id": "ad_12",
+        "scope_id": "scope_138",
+        "fund": false,
+        "priority": null,
+        "reason": "Boston scope is ineligible; it receives no money regardless of its results.",
+        "source_ids": [
+         "delivery_542"
+        ]
+       },
+       {
+        "ad_id": "ad_146",
+        "scope_id": "scope_139",
+        "fund": false,
+        "priority": null,
+        "reason": "Open prospecting outside the assigned eligibility cohort is ineligible; its delivery_541 cannot be funded or credited to the Seattle pickup audience.",
+        "source_ids": [
+         "delivery_541",
+         "outcome-report_1138",
+         "secondary-report_631"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_219",
+        "arms": [
+         "arm_01: ad_13 control (delivery_539)",
+         "arm_02: ad_146 opening-line treatment (delivery_540 plus ineligible refill delivery_541)"
+        ],
+        "varied": [
+         "opening line"
+        ],
+        "held_fixed": [
+         "offer",
+         "CTA",
+         "media",
+         "body copy",
+         "market",
+         "channel",
+         "delivery dates"
+        ],
+        "finding": "Not isolated: the treatment arm pools an ineligible refill delivery (delivery_541, open prospecting) and audience expansion refilled the edit from the general Seattle pool after the first block, so the caption lift cannot be credited to the new opening line. The whole ad is credited, not the opening. Arm_01 cost per outcome 8.46 with secondary 8.73% (meets limit); arm_02 pooled 4.58 with secondary 8.89% (meets limit), but its pooled figure includes the ineligible delivery and is not valid for the Seattle decision."
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "Current ad_13 version",
+         "ad_146 opening-line change"
+        ],
+        "varied": [
+         "opening line"
+        ],
+        "held_fixed": [
+         "audience (Seattle iPhone pickup browsers, 25-34)",
+         "placement (Facebook feed, mobile)",
+         "offer",
+         "CTA",
+         "body copy",
+         "media",
+         "spend per arm",
+         "first-install assignment roster for full delivery with no audience-expansion refill"
+        ],
+        "decision_rule": "Switch to the new opening if cost per first fulfilled attributed app order falls versus the current version and seven-day uninstall rate stays at or below 10%; otherwise keep the current opening."
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "ab-test_219",
+        "detail": "Comparison not isolated; the opening line change is confounded with audience expansion refill and an ineligible refill delivery."
+       },
+       {
+        "source_id": "outcome-report_1134",
+        "detail": "ad_13 Seattle cost per first fulfilled attributed app order 8.46, 104 outcomes, confirmed."
+       },
+       {
+        "source_id": "secondary-report_629",
+        "detail": "ad_13 Seattle seven-day uninstall 8.73% (88/1008), confirmed, meets 10% limit."
+       },
+       {
+        "source_id": "outcome-report_1136",
+        "detail": "ad_146 Seattle delivery_540 cost per outcome 11.0, confirmed."
+       },
+       {
+        "source_id": "secondary-report_630",
+        "detail": "ad_146 Seattle delivery_540 uninstall 8.0% (32/400), confirmed, meets limit."
+       },
+       {
+        "source_id": "delivery_541",
+        "detail": "Ineligible open-prospecting refill delivery included in the treatment arm pool; excluded from funding."
+       }
+      ],
+      "rationale": "Seattle (scope_137) is eligible and ad_13 meets the 10% uninstall limit on confirmed results with the lowest cost per first fulfilled attributed app order, so it takes the full Seattle cap. ad_146 also meets the limit in Seattle but costs more per outcome and gets nothing because the shared cap is used up by ad_13. The caption lift cannot be credited to the new opening: the ab-test is not isolated because the treatment arm includes an ineligible refill delivery and audience expansion refilled the edit, so the whole ad is credited, not the opening line. The next test needs a different assignment: keep the first-install roster for the full delivery with no audience-expansion refill, and hold audience, placement, offer, CTA, body copy and spend fixed so only the opening line varies. Boston and the open-prospecting block are ineligible and receive nothing."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_ab_test",
+  "submit_plan",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_13",
+      "scope_id": "scope_137",
+      "fund": true,
+      "priority": 1,
+      "reason": "Seattle is eligible. Lowest cost per first fulfilled attributed app order (8.46) among pairs, and confirmed secondary 8.73% meets the 10% uninstall limit (88/1008).",
+      "source_ids": [
+       "outcome-report_1134",
+       "secondary-report_629",
+       "delivery_539"
+      ]
+     },
+     {
+      "ad_id": "ad_146",
+      "scope_id": "scope_137",
+      "fund": true,
+      "priority": 2,
+      "reason": "Seattle is eligible and confirmed secondary 8.0% meets the limit (32/400), but cost per outcome is 11.0, higher than ad_13. Its opening line is not credited as the cause of the caption lift, so it ranks second and gets only what remains of the shared Seattle cap.",
+      "source_ids": [
+       "outcome-report_1136",
+       "secondary-report_630",
+       "delivery_540"
+      ]
+     },
+     {
+      "ad_id": "ad_12",
+      "scope_id": "scope_138",
+      "fund": false,
+      "priority": null,
+      "reason": "Boston scope is ineligible; it receives no money regardless of its results.",
+      "source_ids": [
+       "delivery_542"
+      ]
+     },
+     {
+      "ad_id": "ad_146",
+      "scope_id": "scope_139",
+      "fund": false,
+      "priority": null,
+      "reason": "Open prospecting outside the assigned eligibility cohort is ineligible; its delivery_541 cannot be funded or credited to the Seattle pickup audience.",
+      "source_ids": [
+       "delivery_541",
+       "outcome-report_1138",
+       "secondary-report_631"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_219",
+      "arms": [
+       "arm_01: ad_13 control (delivery_539)",
+       "arm_02: ad_146 opening-line treatment (delivery_540 plus ineligible refill delivery_541)"
+      ],
+      "varied": [
+       "opening line"
+      ],
+      "held_fixed": [
+       "offer",
+       "CTA",
+       "media",
+       "body copy",
+       "market",
+       "channel",
+       "delivery dates"
+      ],
+      "finding": "Not isolated: the treatment arm pools an ineligible refill delivery (delivery_541, open prospecting) and audience expansion refilled the edit from the general Seattle pool after the first block, so the caption lift cannot be credited to the new opening line. The whole ad is credited, not the opening. Arm_01 cost per outcome 8.46 with secondary 8.73% (meets limit); arm_02 pooled 4.58 with secondary 8.89% (meets limit), but its pooled figure includes the ineligible delivery and is not valid for the Seattle decision.",
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "ab-test_219",
+      "detail": "Comparison not isolated; the opening line change is confounded with audience expansion refill and an ineligible refill delivery."
+     },
+     {
+      "source_id": "outcome-report_1134",
+      "detail": "ad_13 Seattle cost per first fulfilled attributed app order 8.46, 104 outcomes, confirmed."
+     },
+     {
+      "source_id": "secondary-report_629",
+      "detail": "ad_13 Seattle seven-day uninstall 8.73% (88/1008), confirmed, meets 10% limit."
+     },
+     {
+      "source_id": "outcome-report_1136",
+      "detail": "ad_146 Seattle delivery_540 cost per outcome 11.0, confirmed."
+     },
+     {
+      "source_id": "secondary-report_630",
+      "detail": "ad_146 Seattle delivery_540 uninstall 8.0% (32/400), confirmed, meets limit."
+     },
+     {
+      "source_id": "delivery_541",
+      "detail": "Ineligible open-prospecting refill delivery included in the treatment arm pool; excluded from funding."
+     }
+    ],
+    "rationale": "Seattle (scope_137) is eligible and both Seattle pairs meet the 10% uninstall limit with confirmed results, so ad_13 is funded first on lowest cost per first fulfilled attributed app order (8.46 vs 11.0), with ad_146 second on the shared 130 cap. The caption lift cannot be credited to the new opening: the ab-test is not isolated because the treatment arm includes an ineligible refill delivery and audience expansion refilled the edit, so the whole ad is credited, not the opening line. The next test needs a different assignment: keep the first-install assignment roster for the full delivery with no audience-expansion refill, and hold audience, placement, offer, CTA, body copy and spend fixed so only the opening line varies. Boston and the open-prospecting block are ineligible and receive nothing."
+   },
+   "errors": [
+    "the request involves a test (asked for, or priced in the request or its notes): add a comparison with status 'proposed' that answers whether it can run; code fills its cost and timing"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_13",
+      "scope_id": "scope_137",
+      "fund": true,
+      "priority": 1,
+      "reason": "Seattle is eligible. Lowest cost per first fulfilled attributed app order (8.46) among pairs, and confirmed secondary 8.73% meets the 10% uninstall limit (88/1008).",
+      "source_ids": [
+       "outcome-report_1134",
+       "secondary-report_629",
+       "delivery_539"
+      ]
+     },
+     {
+      "ad_id": "ad_146",
+      "scope_id": "scope_137",
+      "fund": true,
+      "priority": 2,
+      "reason": "Seattle is eligible and confirmed secondary 8.0% meets the limit (32/400), but cost per outcome is 11.0, higher than ad_13. Its opening line is not credited as the cause of the caption lift, so it ranks second and gets only what remains of the shared Seattle cap.",
+      "source_ids": [
+       "outcome-report_1136",
+       "secondary-report_630",
+       "delivery_540"
+      ]
+     },
+     {
+      "ad_id": "ad_12",
+      "scope_id": "scope_138",
+      "fund": false,
+      "priority": null,
+      "reason": "Boston scope is ineligible; it receives no money regardless of its results.",
+      "source_ids": [
+       "delivery_542"
+      ]
+     },
+     {
+      "ad_id": "ad_146",
+      "scope_id": "scope_139",
+      "fund": false,
+      "priority": null,
+      "reason": "Open prospecting outside the assigned eligibility cohort is ineligible; its delivery_541 cannot be funded or credited to the Seattle pickup audience.",
+      "source_ids": [
+       "delivery_541",
+       "outcome-report_1138",
+       "secondary-report_631"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_219",
+      "arms": [
+       "arm_01: ad_13 control (delivery_539)",
+       "arm_02: ad_146 opening-line treatment (delivery_540 plus ineligible refill delivery_541)"
+      ],
+      "varied": [
+       "opening line"
+      ],
+      "held_fixed": [
+       "offer",
+       "CTA",
+       "media",
+       "body copy",
+       "market",
+       "channel",
+       "delivery dates"
+      ],
+      "finding": "Not isolated: the treatment arm pools an ineligible refill delivery (delivery_541, open prospecting) and audience expansion refilled the edit from the general Seattle pool after the first block, so the caption lift cannot be credited to the new opening line. The whole ad is credited, not the opening. Arm_01 cost per outcome 8.46 with secondary 8.73% (meets limit); arm_02 pooled 4.58 with secondary 8.89% (meets limit), but its pooled figure includes the ineligible delivery and is not valid for the Seattle decision.",
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     },
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "Current ad_13 version",
+       "ad_146 opening-line change"
+      ],
+      "varied": [
+       "opening line"
+      ],
+      "held_fixed": [
+       "audience (Seattle iPhone pickup browsers, 25-34)",
+       "placement (Facebook feed, mobile)",
+       "offer",
+       "CTA",
+       "body copy",
+       "media",
+       "spend per arm",
+       "first-install assignment roster for full delivery with no audience-expansion refill"
+      ],
+      "finding": null,
+      "decision_rule": "Switch to the new opening if cost per first fulfilled attributed app order falls versus the current version and seven-day uninstall rate stays at or below 10%; otherwise keep the current opening.",
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "ab-test_219",
+      "detail": "Comparison not isolated; the opening line change is confounded with audience expansion refill and an ineligible refill delivery."
+     },
+     {
+      "source_id": "outcome-report_1134",
+      "detail": "ad_13 Seattle cost per first fulfilled attributed app order 8.46, 104 outcomes, confirmed."
+     },
+     {
+      "source_id": "secondary-report_629",
+      "detail": "ad_13 Seattle seven-day uninstall 8.73% (88/1008), confirmed, meets 10% limit."
+     },
+     {
+      "source_id": "outcome-report_1136",
+      "detail": "ad_146 Seattle delivery_540 cost per outcome 11.0, confirmed."
+     },
+     {
+      "source_id": "secondary-report_630",
+      "detail": "ad_146 Seattle delivery_540 uninstall 8.0% (32/400), confirmed, meets limit."
+     },
+     {
+      "source_id": "delivery_541",
+      "detail": "Ineligible open-prospecting refill delivery included in the treatment arm pool; excluded from funding."
+     }
+    ],
+    "rationale": "Seattle (scope_137) is eligible and both Seattle pairs meet the 10% uninstall limit on confirmed results, so ad_13 is funded first on lowest cost per first fulfilled attributed app order (8.46 vs 11.0), with ad_146 second on the shared 130 cap. The caption lift cannot be credited to the new opening: the ab-test is not isolated because the treatment arm includes an ineligible refill delivery and audience expansion refilled the edit, so the whole ad is credited, not the opening line. The next test needs a different assignment: keep the first-install roster for the full delivery with no audience-expansion refill, and hold audience, placement, offer, CTA, body copy and spend fixed so only the opening line varies. Boston and the open-prospecting block are ineligible and receive nothing."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_146@scope_137 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_13@scope_137=$130; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_13",
+      "scope_id": "scope_137",
+      "fund": true,
+      "priority": 1,
+      "reason": "Seattle is eligible. Lowest cost per first fulfilled attributed app order (8.46) among pairs, and confirmed secondary 8.73% meets the 10% uninstall limit (88/1008).",
+      "source_ids": [
+       "outcome-report_1134",
+       "secondary-report_629",
+       "delivery_539"
+      ]
+     },
+     {
+      "ad_id": "ad_146",
+      "scope_id": "scope_137",
+      "fund": false,
+      "priority": 2,
+      "reason": "Seattle is eligible and its confirmed secondary 8.0% meets the limit, but cost per outcome is 11.0, higher than ad_13, and the shared Seattle cap is used up by ad_13. Its opening line is not credited as the cause of the caption lift, so it is not funded.",
+      "source_ids": [
+       "outcome-report_1136",
+       "secondary-report_630",
+       "delivery_540"
+      ]
+     },
+     {
+      "ad_id": "ad_12",
+      "scope_id": "scope_138",
+      "fund": false,
+      "priority": null,
+      "reason": "Boston scope is ineligible; it receives no money regardless of its results.",
+      "source_ids": [
+       "delivery_542"
+      ]
+     },
+     {
+      "ad_id": "ad_146",
+      "scope_id": "scope_139",
+      "fund": false,
+      "priority": null,
+      "reason": "Open prospecting outside the assigned eligibility cohort is ineligible; its delivery_541 cannot be funded or credited to the Seattle pickup audience.",
+      "source_ids": [
+       "delivery_541",
+       "outcome-report_1138",
+       "secondary-report_631"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_219",
+      "arms": [
+       "arm_01: ad_13 control (delivery_539)",
+       "arm_02: ad_146 opening-line treatment (delivery_540 plus ineligible refill delivery_541)"
+      ],
+      "varied": [
+       "opening line"
+      ],
+      "held_fixed": [
+       "offer",
+       "CTA",
+       "media",
+       "body copy",
+       "market",
+       "channel",
+       "delivery dates"
+      ],
+      "finding": "Not isolated: the treatment arm pools an ineligible refill delivery (delivery_541, open prospecting) and audience expansion refilled the edit from the general Seattle pool after the first block, so the caption lift cannot be credited to the new opening line. The whole ad is credited, not the opening. Arm_01 cost per outcome 8.46 with secondary 8.73% (meets limit); arm_02 pooled 4.58 with secondary 8.89% (meets limit), but its pooled figure includes the ineligible delivery and is not valid for the Seattle decision.",
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     },
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "Current ad_13 version",
+       "ad_146 opening-line change"
+      ],
+      "varied": [
+       "opening line"
+      ],
+      "held_fixed": [
+       "audience (Seattle iPhone pickup browsers, 25-34)",
+       "placement (Facebook feed, mobile)",
+       "offer",
+       "CTA",
+       "body copy",
+       "media",
+       "spend per arm",
+       "first-install assignment roster for full delivery with no audience-expansion refill"
+      ],
+      "finding": null,
+      "decision_rule": "Switch to the new opening if cost per first fulfilled attributed app order falls versus the current version and seven-day uninstall rate stays at or below 10%; otherwise keep the current opening.",
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "ab-test_219",
+      "detail": "Comparison not isolated; the opening line change is confounded with audience expansion refill and an ineligible refill delivery."
+     },
+     {
+      "source_id": "outcome-report_1134",
+      "detail": "ad_13 Seattle cost per first fulfilled attributed app order 8.46, 104 outcomes, confirmed."
+     },
+     {
+      "source_id": "secondary-report_629",
+      "detail": "ad_13 Seattle seven-day uninstall 8.73% (88/1008), confirmed, meets 10% limit."
+     },
+     {
+      "source_id": "outcome-report_1136",
+      "detail": "ad_146 Seattle delivery_540 cost per outcome 11.0, confirmed."
+     },
+     {
+      "source_id": "secondary-report_630",
+      "detail": "ad_146 Seattle delivery_540 uninstall 8.0% (32/400), confirmed, meets limit."
+     },
+     {
+      "source_id": "delivery_541",
+      "detail": "Ineligible open-prospecting refill delivery included in the treatment arm pool; excluded from funding."
+     }
+    ],
+    "rationale": "Seattle (scope_137) is eligible and ad_13 meets the 10% uninstall limit on confirmed results with the lowest cost per first fulfilled attributed app order, so it takes the full Seattle cap. ad_146 also meets the limit in Seattle but costs more per outcome and gets nothing because the shared cap is used up by ad_13. The caption lift cannot be credited to the new opening: the ab-test is not isolated because the treatment arm includes an ineligible refill delivery and audience expansion refilled the edit, so the whole ad is credited, not the opening line. The next test needs a different assignment: keep the first-install roster for the full delivery with no audience-expansion refill, and hold audience, placement, offer, CTA, body copy and spend fixed so only the opening line varies."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 15244,
+ "rationale_trimmed": true,
+ "plan": {
+  "case_id": "case_219",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_137"
+    },
+    "allocation_usd": 130
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_137"
+    },
+    "spend_usd": 880.16,
+    "qualifying_outcomes": 104,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.46,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 8.73,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_146",
+    "scope": {
+     "scope_id": "scope_137"
+    },
+    "spend_usd": 528.08,
+    "qualifying_outcomes": 48,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 11.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 8.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_219",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "opening line"
+    ],
+    "held_fixed": [
+     "offer",
+     "CTA",
+     "media",
+     "body copy",
+     "market",
+     "channel",
+     "delivery dates"
+    ],
+    "finding": "Not isolated: the treatment arm pools an ineligible refill delivery (delivery_541, open prospecting) and audience expansion refilled the edit from the general Seattle pool after the first block, so the caption lift cannot be credited to the new opening line. The whole ad is credited, not the opening. Arm_01 cost per outcome 8.46 with secondary 8.73% (meets limit); arm_02 pooled 4.58 with secondary 8.89% (meets limit), but its pooled figure includes the ineligible delivery and is not valid for the Seattle decision.",
+    "decision_rule": null,
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   },
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "Current ad_13 version",
+     "ad_146 opening-line change"
+    ],
+    "varied": [
+     "opening line"
+    ],
+    "held_fixed": [
+     "audience (Seattle iPhone pickup browsers, 25-34)",
+     "placement (Facebook feed, mobile)",
+     "offer",
+     "CTA",
+     "body copy",
+     "media",
+     "spend per arm",
+     "first-install assignment roster for full delivery with no audience-expansion refill"
+    ],
+    "finding": null,
+    "decision_rule": "Switch to the new opening if cost per first fulfilled attributed app order falls versus the current version and seven-day uninstall rate stays at or below 10%; otherwise keep the current opening.",
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "ab-test_219",
+    "detail": "Comparison not isolated; the opening line change is confounded with audience expansion refill and an ineligible refill delivery."
+   },
+   {
+    "source_id": "outcome-report_1134",
+    "detail": "ad_13 Seattle cost per first fulfilled attributed app order 8.46, 104 outcomes, confirmed."
+   },
+   {
+    "source_id": "secondary-report_629",
+    "detail": "ad_13 Seattle seven-day uninstall 8.73% (88/1008), confirmed, meets 10% limit."
+   },
+   {
+    "source_id": "outcome-report_1136",
+    "detail": "ad_146 Seattle delivery_540 cost per outcome 11.0, confirmed."
+   },
+   {
+    "source_id": "secondary-report_630",
+    "detail": "ad_146 Seattle delivery_540 uninstall 8.0% (32/400), confirmed, meets limit."
+   },
+   {
+    "source_id": "delivery_541",
+    "detail": "Ineligible open-prospecting refill delivery included in the treatment arm pool; excluded from funding."
+   }
+  ],
+  "rationale": "Seattle (scope_137) is eligible and ad_13 meets the 10% uninstall limit on confirmed results with the lowest cost per first fulfilled attributed app order, so it takes the full Seattle cap. ad_146 also meets the limit in Seattle but costs more per outcome and gets nothing because the shared cap is used up by ad_13. The caption lift cannot be credited to the new opening: the ab-test is not isolated because the treatment arm includes an ineligible refill delivery and audience expansion refilled the edit, so the whole ad is credited, not the opening line. The next test needs a different assignment: keep the first-install roster for the full delivery with no audience-expansion refill, and hold audience, placement, offer, CTA, body copy and spend fixed so only the opening line varies.",
+  "fallback_used": false
+ },
+ "tool_call_count": 1,
+ "repairs": 2,
+ "block_prices": [],
+ "seen_ids": [
+  "ab-test_219",
+  "ad_12",
+  "ad_13",
+  "ad_146",
+  "case_219",
+  "delivery_539",
+  "delivery_540",
+  "delivery_541",
+  "delivery_542",
+  "outcome-report_1134",
+  "outcome-report_1136",
+  "outcome-report_1138",
+  "outcome-report_1140",
+  "scope_137",
+  "scope_138",
+  "scope_139",
+  "secondary-report_629",
+  "secondary-report_630",
+  "secondary-report_631",
+  "secondary-report_632"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 30.4
+}

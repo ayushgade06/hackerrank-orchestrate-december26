@@ -1,0 +1,580 @@
+{
+ "case_id": "case_70",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide whether to commit the last $125 today to fund Air Monarch IV orders",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $125 today?"
+    }
+   },
+   {
+    "kind": "booking_order",
+    "detail": "Produce a plan for the spend before the booking deadline",
+    "quote": {
+     "source_id": "question",
+     "text": "wants a plan before the booking deadline"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+  "min_confirmed_outcomes_unproven": 8,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_70",
+   "campaign_id": "campaign_20",
+   "question": "Can we commit the last $125 today? The client needs retained eligible Air Monarch IV orders and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+   "as_of": "2026-09-23",
+   "decision_deadline": "2026-09-26",
+   "budget_usd": 125.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_eligible_air_monarch_iv_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "eligible_air_monarch_iv_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_70",
+  "question": "Can we commit the last $125 today? The client needs retained eligible Air Monarch IV orders and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+  "request": {
+   "campaign_id": "campaign_20",
+   "as_of": "2026-09-23",
+   "decision_deadline": "2026-09-26",
+   "budget_usd": 125.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_eligible_air_monarch_iv_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "eligible_air_monarch_iv_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide whether to commit the last $125 today to fund Air Monarch IV orders"
+    },
+    {
+     "kind": "booking_order",
+     "detail": "Produce a plan for the spend before the booking deadline"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 8,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_92",
+    "scope_id": "scope_351",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "Air Monarch IV visitors who opened the size guide",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "55+"
+    },
+    "delivery_ids": [
+     "delivery_846"
+    ],
+    "spend_usd": 79.45,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "value": 4.18,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1703"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.89,
+     "numerator": 3,
+     "denominator": 38,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_915"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 3,
+      "steps": "floor(10% x 38) = floor(3.80) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "budget",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_93",
+    "scope_id": "scope_351",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "Air Monarch IV visitors who opened the size guide",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "55+"
+    },
+    "delivery_ids": [
+     "delivery_847"
+    ],
+    "spend_usd": 79.45,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "value": 7.95,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1701"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.69,
+     "numerator": 3,
+     "denominator": 39,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_916"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 3,
+      "steps": "floor(10% x 39) = floor(3.90) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 62.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": null,
+     "ad_limit_usd": 62.0,
+     "ad_limit_id": "ad-limit_73",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7668,
+   "output_tokens": 1549,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_92",
+        "scope_id": "scope_351",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per retained eligible order (primary 4.18) among pairs that qualify; 19 confirmed outcomes clear the 8-outcome minimum; secondary return rate 7.89% (3/38) is confirmed and within the 10% limit. Budget is the binding headroom, so it can absorb the full $125.",
+        "source_ids": [
+         "outcome-report_1703",
+         "secondary-report_915",
+         "delivery_846"
+        ]
+       },
+       {
+        "ad_id": "ad_93",
+        "scope_id": "scope_351",
+        "fund": true,
+        "priority": 2,
+        "reason": "Qualifies: 10 confirmed outcomes meet the 8 minimum and secondary return rate 7.69% (3/39) is confirmed and within the 10% limit. Its cost per outcome (7.95) is higher than ad_92's, so it is second in order and receives money only if budget remains after ad_92's headroom, which the $125 cannot cover; ad_limit_73 caps it at $62.",
+        "source_ids": [
+         "outcome-report_1701",
+         "secondary-report_916",
+         "ad-limit_73",
+         "delivery_847"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1703",
+        "detail": "ad_92 scope_351 primary cost per retained eligible order 4.18, status confirmed, 19 outcomes"
+       },
+       {
+        "source_id": "secondary-report_915",
+        "detail": "ad_92 return rate 7.89% (3/38), confirmed, meets <=10% limit"
+       },
+       {
+        "source_id": "outcome-report_1701",
+        "detail": "ad_93 scope_351 primary cost per retained eligible order 7.95, status confirmed, 10 outcomes"
+       },
+       {
+        "source_id": "secondary-report_916",
+        "detail": "ad_93 return rate 7.69% (3/39), confirmed, meets <=10% limit"
+       },
+       {
+        "source_id": "ad-limit_73",
+        "detail": "ad_93 ad limit of $62 caps its spend"
+       }
+      ],
+      "rationale": "Both ad x scope pairs in the only eligible scope (scope_351) have confirmed primary results, clear the 8-outcome minimum and meet the 10% return-rate limit, so both are fundable. Ranked by lowest cost per retained eligible order, ad_92 comes first and its headroom alone absorbs the full $125, so the commitment goes to ad_92 today. ad_93 stays listed as a qualifying second option that receives no money at this budget; its $62 ad limit is not reached. Recommend committing the $125 to ad_92 before the 2026-09-26 deadline."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9367,
+   "output_tokens": 981,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_92",
+        "scope_id": "scope_351",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per retained eligible order (primary 4.18) among pairs that qualify; 19 confirmed outcomes clear the 8-outcome minimum; secondary return rate 7.89% (3/38) is confirmed and within the 10% limit. Budget is the binding headroom, so it absorbs the full $125.",
+        "source_ids": [
+         "outcome-report_1703",
+         "secondary-report_915",
+         "delivery_846"
+        ]
+       },
+       {
+        "ad_id": "ad_93",
+        "scope_id": "scope_351",
+        "fund": false,
+        "priority": 2,
+        "reason": "Qualifies on evidence (10 confirmed outcomes, return rate 7.69% confirmed within 10% limit), but its cost per outcome (7.95) is higher than ad_92's and the $125 is fully used by ad_92, so it receives $0 today; ad_limit_73 caps it at $62 if budget is added later.",
+        "source_ids": [
+         "outcome-report_1701",
+         "secondary-report_916",
+         "ad-limit_73",
+         "delivery_847"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1703",
+        "detail": "ad_92 scope_351 primary cost per retained eligible order 4.18, status confirmed, 19 outcomes"
+       },
+       {
+        "source_id": "secondary-report_915",
+        "detail": "ad_92 return rate 7.89% (3/38), confirmed, meets <=10% limit"
+       },
+       {
+        "source_id": "outcome-report_1701",
+        "detail": "ad_93 scope_351 primary cost per retained eligible order 7.95, status confirmed, 10 outcomes"
+       },
+       {
+        "source_id": "secondary-report_916",
+        "detail": "ad_93 return rate 7.69% (3/39), confirmed, meets <=10% limit"
+       },
+       {
+        "source_id": "ad-limit_73",
+        "detail": "ad_93 ad limit of $62 caps its spend"
+       }
+      ],
+      "rationale": "Both ad x scope pairs in the only eligible scope (scope_351) have confirmed primary results, clear the 8-outcome minimum and meet the 10% return-rate limit. Ranked by lowest cost per retained eligible order, ad_92 comes first and takes the full $125 of budget today, so the entire commitment goes to ad_92 before the 2026-09-26 deadline. ad_93 qualifies but receives $0 at this budget and stays unfunded; the rest of the money is zero because the budget is fully used."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_92",
+      "scope_id": "scope_351",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per retained eligible order (primary 4.18) among pairs that qualify; 19 confirmed outcomes clear the 8-outcome minimum; secondary return rate 7.89% (3/38) is confirmed and within the 10% limit. Budget is the binding headroom, so it can absorb the full $125.",
+      "source_ids": [
+       "outcome-report_1703",
+       "secondary-report_915",
+       "delivery_846"
+      ]
+     },
+     {
+      "ad_id": "ad_93",
+      "scope_id": "scope_351",
+      "fund": true,
+      "priority": 2,
+      "reason": "Qualifies: 10 confirmed outcomes meet the 8 minimum and secondary return rate 7.69% (3/39) is confirmed and within the 10% limit. Its cost per outcome (7.95) is higher than ad_92's, so it is second in order and receives money only if budget remains after ad_92's headroom, which the $125 cannot cover; ad_limit_73 caps it at $62.",
+      "source_ids": [
+       "outcome-report_1701",
+       "secondary-report_916",
+       "ad-limit_73",
+       "delivery_847"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1703",
+      "detail": "ad_92 scope_351 primary cost per retained eligible order 4.18, status confirmed, 19 outcomes"
+     },
+     {
+      "source_id": "secondary-report_915",
+      "detail": "ad_92 return rate 7.89% (3/38), confirmed, meets <=10% limit"
+     },
+     {
+      "source_id": "outcome-report_1701",
+      "detail": "ad_93 scope_351 primary cost per retained eligible order 7.95, status confirmed, 10 outcomes"
+     },
+     {
+      "source_id": "secondary-report_916",
+      "detail": "ad_93 return rate 7.69% (3/39), confirmed, meets <=10% limit"
+     },
+     {
+      "source_id": "ad-limit_73",
+      "detail": "ad_93 ad limit of $62 caps its spend"
+     }
+    ],
+    "rationale": "Both ad x scope pairs in the only eligible scope (scope_351) have confirmed primary results, clear the 8-outcome minimum and meet the 10% return-rate limit, so both are fundable. Ranked by lowest cost per retained eligible order, ad_92 comes first and its headroom alone absorbs the full $125, so the commitment goes to ad_92 today. ad_93 stays listed as a qualifying second option that receives no money at this budget; its $62 ad limit is not reached. Recommend committing the $125 to ad_92 before the 2026-09-26 deadline."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_93@scope_351 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_92@scope_351=$125; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_92",
+      "scope_id": "scope_351",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per retained eligible order (primary 4.18) among pairs that qualify; 19 confirmed outcomes clear the 8-outcome minimum; secondary return rate 7.89% (3/38) is confirmed and within the 10% limit. Budget is the binding headroom, so it absorbs the full $125.",
+      "source_ids": [
+       "outcome-report_1703",
+       "secondary-report_915",
+       "delivery_846"
+      ]
+     },
+     {
+      "ad_id": "ad_93",
+      "scope_id": "scope_351",
+      "fund": false,
+      "priority": 2,
+      "reason": "Qualifies on evidence (10 confirmed outcomes, return rate 7.69% confirmed within 10% limit), but its cost per outcome (7.95) is higher than ad_92's and the $125 is fully used by ad_92, so it receives $0 today; ad_limit_73 caps it at $62 if budget is added later.",
+      "source_ids": [
+       "outcome-report_1701",
+       "secondary-report_916",
+       "ad-limit_73",
+       "delivery_847"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1703",
+      "detail": "ad_92 scope_351 primary cost per retained eligible order 4.18, status confirmed, 19 outcomes"
+     },
+     {
+      "source_id": "secondary-report_915",
+      "detail": "ad_92 return rate 7.89% (3/38), confirmed, meets <=10% limit"
+     },
+     {
+      "source_id": "outcome-report_1701",
+      "detail": "ad_93 scope_351 primary cost per retained eligible order 7.95, status confirmed, 10 outcomes"
+     },
+     {
+      "source_id": "secondary-report_916",
+      "detail": "ad_93 return rate 7.69% (3/39), confirmed, meets <=10% limit"
+     },
+     {
+      "source_id": "ad-limit_73",
+      "detail": "ad_93 ad limit of $62 caps its spend"
+     }
+    ],
+    "rationale": "Both ad x scope pairs in the only eligible scope (scope_351) have confirmed primary results, clear the 8-outcome minimum and meet the 10% return-rate limit. Ranked by lowest cost per retained eligible order, ad_92 comes first and takes the full $125 of budget today, so the entire commitment goes to ad_92 before the 2026-09-26 deadline. ad_93 qualifies but receives $0 at this budget and stays unfunded; the rest of the money is zero because the budget is fully used."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9367,
+ "plan": {
+  "case_id": "case_70",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_92",
+    "scope": {
+     "scope_id": "scope_351"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_92",
+    "scope": {
+     "scope_id": "scope_351"
+    },
+    "spend_usd": 79.45,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.18,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_air_monarch_iv_return_rate",
+     "value": 7.89,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_93",
+    "scope": {
+     "scope_id": "scope_351"
+    },
+    "spend_usd": 79.45,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.95,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_air_monarch_iv_return_rate",
+     "value": 7.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_1703",
+    "detail": "ad_92 scope_351 primary cost per retained eligible order 4.18, status confirmed, 19 outcomes"
+   },
+   {
+    "source_id": "secondary-report_915",
+    "detail": "ad_92 return rate 7.89% (3/38), confirmed, meets <=10% limit"
+   },
+   {
+    "source_id": "outcome-report_1701",
+    "detail": "ad_93 scope_351 primary cost per retained eligible order 7.95, status confirmed, 10 outcomes"
+   },
+   {
+    "source_id": "secondary-report_916",
+    "detail": "ad_93 return rate 7.69% (3/39), confirmed, meets <=10% limit"
+   },
+   {
+    "source_id": "ad-limit_73",
+    "detail": "ad_93 ad limit of $62 caps its spend"
+   }
+  ],
+  "rationale": "Both ad x scope pairs in the only eligible scope (scope_351) have confirmed primary results, clear the 8-outcome minimum and meet the 10% return-rate limit. Ranked by lowest cost per retained eligible order, ad_92 comes first and takes the full $125 of budget today, so the entire commitment goes to ad_92 before the 2026-09-26 deadline. ad_93 qualifies but receives $0 at this budget and stays unfunded; the rest of the money is zero because the budget is fully used.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_73",
+  "ad_92",
+  "ad_93",
+  "case_70",
+  "delivery_846",
+  "delivery_847",
+  "outcome-report_1701",
+  "outcome-report_1703",
+  "scope_351",
+  "secondary-report_915",
+  "secondary-report_916"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 17.9
+}

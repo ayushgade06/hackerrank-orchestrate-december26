@@ -1,0 +1,640 @@
+{
+ "case_id": "case_197",
+ "spec": {
+  "booking_mode": "at_most_one_full_budget",
+  "projection_rule": "floor_price_x_outcomes_per_dollar",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Use the settled historical secondary rate to check eligibility."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Choose the one paid media reservation for Greater London Renault dealers likely to bring in more eligible businesses for an attended E-Tech drive",
+    "quote": {
+     "source_id": "question",
+     "text": "Greater London Renault dealers have room for one paid media reservation. Use the signed booking windows to estimate which one is likely to bring more eligible businesses in for an attended E-Tech drive."
+    }
+   },
+   {
+    "kind": "booking_order",
+    "detail": "Book at most one complete block at its signed amount, with no partial blocks",
+    "quote": {
+     "source_id": "question",
+     "text": "Book at most one complete block at its signed amount. No partial blocks."
+    }
+   }
+  ],
+  "named_markets": [
+   "Greater London"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one attended drive in the featured Kangoo E-Tech electric trim per eligible business.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": "Use the settled historical secondary rate to check eligibility.",
+  "columns": {
+   "case_id": "case_197",
+   "campaign_id": "campaign_17",
+   "question": "Greater London Renault dealers have room for one paid media reservation. Use the signed booking windows to estimate which one is likely to bring more eligible businesses in for an attended E-Tech drive. Count one attended drive in the featured Kangoo E-Tech electric trim per eligible business. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+   "as_of": "2026-04-24",
+   "decision_deadline": "2026-04-28",
+   "budget_usd": 155.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "dealer_no_show_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 18.0
+  },
+  "grounding_errors": [],
+  "note_terms": [
+   {
+    "limit_id": "ad-limit_725",
+    "ad_id": "ad_75",
+    "term_type": "block_price",
+    "amount": 69.0,
+    "status": "not_approved",
+    "indivisible": true,
+    "quote": {
+     "source_id": "ad-limit_725",
+     "text": "$69 total"
+    },
+    "scope_id": "scope_417",
+    "reported_on": "2026-04-23",
+    "effective_on": "2026-04-23",
+    "grounding_errors": []
+   },
+   {
+    "limit_id": "ad-limit_727",
+    "ad_id": "ad_76",
+    "term_type": "block_price",
+    "amount": 142.0,
+    "status": "not_approved",
+    "indivisible": true,
+    "quote": {
+     "source_id": "ad-limit_727",
+     "text": "$142 total"
+    },
+    "scope_id": "scope_417",
+    "reported_on": "2026-04-23",
+    "effective_on": "2026-04-23",
+    "grounding_errors": []
+   }
+  ],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_197",
+  "question": "Greater London Renault dealers have room for one paid media reservation. Use the signed booking windows to estimate which one is likely to bring more eligible businesses in for an attended E-Tech drive. Count one attended drive in the featured Kangoo E-Tech electric trim per eligible business. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+  "request": {
+   "campaign_id": "campaign_17",
+   "as_of": "2026-04-24",
+   "decision_deadline": "2026-04-28",
+   "budget_usd": 155.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "dealer_no_show_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 18.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Choose the one paid media reservation for Greater London Renault dealers likely to bring in more eligible businesses for an attended E-Tech drive"
+    },
+    {
+     "kind": "booking_order",
+     "detail": "Book at most one complete block at its signed amount, with no partial blocks"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Greater London"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "at_most_one_full_budget",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Use the settled historical secondary rate to check eligibility."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": [
+   {
+    "option_id": "ad_75@scope_417",
+    "ad_id": "ad_75",
+    "scope_id": "scope_417",
+    "price_usd": 69.0,
+    "projected_outcomes": 20,
+    "contribution_per_outcome": null,
+    "net_usd": null,
+    "feasible": true,
+    "steps": [
+     "price = 69 (ad limit)",
+     "projected = floor(69 x 130 / 432.6) = 20"
+    ],
+    "legs": []
+   },
+   {
+    "option_id": "ad_76@scope_417",
+    "ad_id": "ad_76",
+    "scope_id": "scope_417",
+    "price_usd": 142.0,
+    "projected_outcomes": 32,
+    "contribution_per_outcome": null,
+    "net_usd": null,
+    "feasible": true,
+    "steps": [
+     "price = 142 (ad limit)",
+     "projected = floor(142 x 100 / 432.6) = 32"
+    ],
+    "legs": []
+   }
+  ],
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_75",
+    "scope_id": "scope_417",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "Small fleet buyers who opened a participating dealer page",
+     "platform": "Instagram",
+     "channel": "instagram_stories",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_949"
+    ],
+    "spend_usd": 432.6,
+    "qualifying_outcomes": 130,
+    "primary": {
+     "value": 130.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1938"
+     ]
+    },
+    "secondary": {
+     "value_pct": 15.66,
+     "numerator": 39,
+     "denominator": 249,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1018"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 44,
+      "current_numerator": 39,
+      "steps": "floor(18% x 249) = floor(44.82) = 44"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 69.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": null,
+     "ad_limit_usd": 69.0,
+     "ad_limit_id": "ad-limit_725",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_76",
+    "scope_id": "scope_417",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "Small fleet buyers who opened a participating dealer page",
+     "platform": "Instagram",
+     "channel": "instagram_stories",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_950"
+    ],
+    "spend_usd": 432.6,
+    "qualifying_outcomes": 100,
+    "primary": {
+     "value": 100.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1940"
+     ]
+    },
+    "secondary": {
+     "value_pct": 15.31,
+     "numerator": 30,
+     "denominator": 196,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1019"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 35,
+      "current_numerator": 30,
+      "steps": "floor(18% x 196) = floor(35.28) = 35"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 142.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": null,
+     "ad_limit_usd": 142.0,
+     "ad_limit_id": "ad-limit_727",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_75",
+    "scope_id": "scope_418",
+    "eligible": false,
+    "scope": {
+     "country": "FR",
+     "region": "Lyon",
+     "audience": "Small fleet buyers who opened a participating dealer page",
+     "platform": "Instagram",
+     "channel": "instagram_stories",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_951"
+    ],
+    "spend_usd": 432.6,
+    "qualifying_outcomes": 155,
+    "primary": {
+     "value": 155.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1943"
+     ]
+    },
+    "secondary": {
+     "value_pct": 15.38,
+     "numerator": 48,
+     "denominator": 312,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1020"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 56,
+      "current_numerator": 48,
+      "steps": "floor(18% x 312) = floor(56.16) = 56"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8588,
+   "output_tokens": 1764,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_76",
+        "scope_id": "scope_417",
+        "fund": true,
+        "priority": 1,
+        "reason": "Full-budget block at its signed $142 price. Projects 32 attended eligible drives, the most of the two blocks. Secondary dealer_no_show_rate is 15.31% (confirmed, under the 18% limit).",
+        "source_ids": [
+         "delivery_950",
+         "outcome-report_1940",
+         "secondary-report_1019",
+         "ad-limit_727"
+        ]
+       },
+       {
+        "ad_id": "ad_75",
+        "scope_id": "scope_417",
+        "fund": false,
+        "priority": null,
+        "reason": "Alternative full-budget block at $69 projects 20 drives, fewer than ad_76. Only one block can be booked, so it is not funded. Its secondary (15.66%, confirmed) does meet the limit.",
+        "source_ids": [
+         "delivery_949",
+         "outcome-report_1938",
+         "secondary-report_1018",
+         "ad-limit_725"
+        ]
+       },
+       {
+        "ad_id": "ad_75",
+        "scope_id": "scope_418",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (FR, Lyon, not Greater London). It gets no spend, whatever its results.",
+        "source_ids": [
+         "delivery_951",
+         "outcome-report_1943",
+         "secondary-report_1020"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_950",
+        "detail": "ad_76 at scope_417: $432.6 spend, 100 qualifying outcomes; basis for the 32 projected drives on the $142 block."
+       },
+       {
+        "source_id": "outcome-report_1940",
+        "detail": "Confirmed primary outcome count of 100 for ad_76 at scope_417."
+       },
+       {
+        "source_id": "secondary-report_1019",
+        "detail": "Settled dealer_no_show_rate 15.31% (30/196), under the 18% limit; the limit allows up to 35 no-shows."
+       },
+       {
+        "source_id": "ad-limit_727",
+        "detail": "Ad limit of $142 for ad_76, the signed block price."
+       },
+       {
+        "source_id": "delivery_949",
+        "detail": "ad_75 at scope_417: $432.6 spend, 130 qualifying outcomes; basis for the 20 projected drives on the $69 block."
+       },
+       {
+        "source_id": "secondary-report_1018",
+        "detail": "Settled dealer_no_show_rate 15.66% (39/249) for ad_75, under the limit; not chosen because it projects fewer drives."
+       },
+       {
+        "source_id": "delivery_951",
+        "detail": "ad_75 at scope_418 (FR Lyon) is ineligible; no funding."
+       }
+      ],
+      "rationale": "Greater London is the only eligible market here, and both scope_417 blocks meet the 18% dealer no-show limit on settled data (15.31% for ad_76 and 15.66% for ad_75). Booking is at most one full block, and the $142 ad_76 block projects 32 attended eligible drives against 20 for the $69 ad_75 block, so ad_76 is the one reservation to book. The ad_75 block and the ineligible Lyon scope get nothing, and the remaining $13 of the $155 budget stays unallocated because no partial block is permitted."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_76",
+      "scope_id": "scope_417",
+      "fund": true,
+      "priority": 1,
+      "reason": "Full-budget block at its signed $142 price. Projects 32 attended eligible drives, the most of the two blocks. Secondary dealer_no_show_rate is 15.31% (confirmed, under the 18% limit).",
+      "source_ids": [
+       "delivery_950",
+       "outcome-report_1940",
+       "secondary-report_1019",
+       "ad-limit_727"
+      ]
+     },
+     {
+      "ad_id": "ad_75",
+      "scope_id": "scope_417",
+      "fund": false,
+      "priority": null,
+      "reason": "Alternative full-budget block at $69 projects 20 drives, fewer than ad_76. Only one block can be booked, so it is not funded. Its secondary (15.66%, confirmed) does meet the limit.",
+      "source_ids": [
+       "delivery_949",
+       "outcome-report_1938",
+       "secondary-report_1018",
+       "ad-limit_725"
+      ]
+     },
+     {
+      "ad_id": "ad_75",
+      "scope_id": "scope_418",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (FR, Lyon, not Greater London). It gets no spend, whatever its results.",
+      "source_ids": [
+       "delivery_951",
+       "outcome-report_1943",
+       "secondary-report_1020"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_950",
+      "detail": "ad_76 at scope_417: $432.6 spend, 100 qualifying outcomes; basis for the 32 projected drives on the $142 block."
+     },
+     {
+      "source_id": "outcome-report_1940",
+      "detail": "Confirmed primary outcome count of 100 for ad_76 at scope_417."
+     },
+     {
+      "source_id": "secondary-report_1019",
+      "detail": "Settled dealer_no_show_rate 15.31% (30/196), under the 18% limit; the limit allows up to 35 no-shows."
+     },
+     {
+      "source_id": "ad-limit_727",
+      "detail": "Ad limit of $142 for ad_76, the signed block price."
+     },
+     {
+      "source_id": "delivery_949",
+      "detail": "ad_75 at scope_417: $432.6 spend, 130 qualifying outcomes; basis for the 20 projected drives on the $69 block."
+     },
+     {
+      "source_id": "secondary-report_1018",
+      "detail": "Settled dealer_no_show_rate 15.66% (39/249) for ad_75, under the limit; not chosen because it projects fewer drives."
+     },
+     {
+      "source_id": "delivery_951",
+      "detail": "ad_75 at scope_418 (FR Lyon) is ineligible; no funding."
+     }
+    ],
+    "rationale": "Greater London is the only eligible market here, and both scope_417 blocks meet the 18% dealer no-show limit on settled data (15.31% for ad_76 and 15.66% for ad_75). Booking is at most one full block, and the $142 ad_76 block projects 32 attended eligible drives against 20 for the $69 ad_75 block, so ad_76 is the one reservation to book. The ad_75 block and the ineligible Lyon scope get nothing, and the remaining $13 of the $155 budget stays unallocated because no partial block is permitted."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 8588,
+ "plan": {
+  "case_id": "case_197",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_76",
+    "scope": {
+     "scope_id": "scope_417"
+    },
+    "allocation_usd": 142
+   }
+  ],
+  "unallocated_budget_usd": 13.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_75",
+    "scope": {
+     "scope_id": "scope_417"
+    },
+    "spend_usd": 432.6,
+    "qualifying_outcomes": 130,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 130.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "dealer_no_show_rate",
+     "value": 15.66,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 18.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_76",
+    "scope": {
+     "scope_id": "scope_417"
+    },
+    "spend_usd": 432.6,
+    "qualifying_outcomes": 100,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 100.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "dealer_no_show_rate",
+     "value": 15.31,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 18.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_950",
+    "detail": "ad_76 at scope_417: $432.6 spend, 100 qualifying outcomes; basis for the 32 projected drives on the $142 block."
+   },
+   {
+    "source_id": "outcome-report_1940",
+    "detail": "Confirmed primary outcome count of 100 for ad_76 at scope_417."
+   },
+   {
+    "source_id": "secondary-report_1019",
+    "detail": "Settled dealer_no_show_rate 15.31% (30/196), under the 18% limit; the limit allows up to 35 no-shows."
+   },
+   {
+    "source_id": "ad-limit_727",
+    "detail": "Ad limit of $142 for ad_76, the signed block price."
+   },
+   {
+    "source_id": "delivery_949",
+    "detail": "ad_75 at scope_417: $432.6 spend, 130 qualifying outcomes; basis for the 20 projected drives on the $69 block."
+   },
+   {
+    "source_id": "secondary-report_1018",
+    "detail": "Settled dealer_no_show_rate 15.66% (39/249) for ad_75, under the limit; not chosen because it projects fewer drives."
+   },
+   {
+    "source_id": "delivery_951",
+    "detail": "ad_75 at scope_418 (FR Lyon) is ineligible; no funding."
+   }
+  ],
+  "rationale": "Greater London is the only eligible market here, and both scope_417 blocks meet the 18% dealer no-show limit on settled data (15.31% for ad_76 and 15.66% for ad_75). Booking is at most one full block, and the $142 ad_76 block projects 32 attended eligible drives against 20 for the $69 ad_75 block, so ad_76 is the one reservation to book. The ad_75 block and the ineligible Lyon scope get nothing, and the remaining $13 of the $155 budget stays unallocated because no partial block is permitted.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_725",
+  "ad-limit_727",
+  "ad_75",
+  "ad_76",
+  "case_197",
+  "delivery_949",
+  "delivery_950",
+  "delivery_951",
+  "outcome-report_1938",
+  "outcome-report_1940",
+  "outcome-report_1943",
+  "scope_417",
+  "scope_418",
+  "secondary-report_1018",
+  "secondary-report_1019",
+  "secondary-report_1020"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 12.3
+}

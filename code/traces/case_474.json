@@ -1,0 +1,944 @@
+{
+ "case_id": "case_474",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "analyze_comparison",
+    "detail": "Review the completed A/B report for net contribution from retained Coastal Collection orders",
+    "quote": {
+     "source_id": "question",
+     "text": "Review the A/B report for net contribution from retained Coastal Collection orders"
+    }
+   },
+   {
+    "kind": "placement_check",
+    "detail": "Check whether the proposed creative edit can be applied in New York before the next flight",
+    "quote": {
+     "source_id": "question",
+     "text": "Can the team apply the proposed creative edit in New York before the next flight?"
+    }
+   }
+  ],
+  "named_markets": [
+   "New York"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_474",
+   "campaign_id": "campaign_26",
+   "question": "Review the A/B report for net contribution from retained Coastal Collection orders. Can the team apply the proposed creative edit in New York before the next flight? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+   "as_of": "2026-06-20",
+   "decision_deadline": "2026-06-23",
+   "budget_usd": 155.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "outcome_value_usd": 42.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_474",
+  "question": "Review the A/B report for net contribution from retained Coastal Collection orders. Can the team apply the proposed creative edit in New York before the next flight? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "request": {
+   "campaign_id": "campaign_26",
+   "as_of": "2026-06-20",
+   "decision_deadline": "2026-06-23",
+   "budget_usd": 155.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "outcome_value_usd": 42.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "analyze_comparison",
+     "detail": "Review the completed A/B report for net contribution from retained Coastal Collection orders"
+    },
+    {
+     "kind": "placement_check",
+     "detail": "Check whether the proposed creative edit can be applied in New York before the next flight"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "New York"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "contribution_per_outcome": [
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_231",
+    "usd": 42.0,
+    "source": "outcome_value_usd"
+   },
+   {
+    "ad_id": "ad_182",
+    "scope_id": "scope_231",
+    "usd": 42.0,
+    "source": "outcome_value_usd"
+   },
+   {
+    "ad_id": "ad_124",
+    "scope_id": "scope_232",
+    "usd": 42.0,
+    "source": "outcome_value_usd"
+   }
+  ],
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [
+   "ab-test_474"
+  ],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_231",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Shoppers looking for Bose Coastal Collection stock",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_681"
+    ],
+    "spend_usd": 642.32,
+    "qualifying_outcomes": 104,
+    "primary": {
+     "value": 3725.68,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1418"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.61,
+     "numerator": 40,
+     "denominator": 605,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_777"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 48,
+      "current_numerator": 40,
+      "steps": "floor(8% x 605) = floor(48.40) = 48"
+     }
+    },
+    "value_per_dollar": 5.8,
+    "caps": {
+     "headroom_usd": 155.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 155.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_182",
+    "scope_id": "scope_231",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Shoppers looking for Bose Coastal Collection stock",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_682"
+    ],
+    "spend_usd": 642.32,
+    "qualifying_outcomes": 176,
+    "primary": {
+     "value": 6749.68,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1420"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.53,
+     "numerator": 56,
+     "denominator": 744,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_778"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 59,
+      "current_numerator": 56,
+      "steps": "floor(8% x 744) = floor(59.52) = 59"
+     }
+    },
+    "value_per_dollar": 10.51,
+    "caps": {
+     "headroom_usd": 155.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 155.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_124",
+    "scope_id": "scope_232",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Massachusetts",
+     "audience": "Shoppers looking for Bose Coastal Collection stock",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_683"
+    ],
+    "spend_usd": 546.0,
+    "qualifying_outcomes": 216,
+    "primary": {
+     "value": 8526.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1422"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.23,
+     "numerator": 48,
+     "denominator": 664,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_779"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 53,
+      "current_numerator": 48,
+      "steps": "floor(8% x 664) = floor(53.12) = 53"
+     }
+    },
+    "value_per_dollar": 15.62,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8306,
+   "output_tokens": 253,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_ab_test",
+     "input": {
+      "comparison_id": "ab-test_474"
+     }
+    },
+    {
+     "name": "get_brief",
+     "input": {}
+    },
+    {
+     "name": "get_ad",
+     "input": {
+      "ad_id": "ad_182"
+     }
+    },
+    {
+     "name": "get_ad",
+     "input": {
+      "ad_id": "ad_123"
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10139,
+   "output_tokens": 2929,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_182",
+        "scope_id": "scope_231",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible New York scope; primary net value 6749.68 is the highest per dollar (10.51) and the secondary return rate 7.53% is confirmed at or below the 8% limit.",
+        "source_ids": [
+         "outcome-report_1420",
+         "secondary-report_778",
+         "ab-test_474"
+        ]
+       },
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_231",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and meets the 8% return limit (6.61%), but its net value per dollar (5.80) is about half of ad_182's; the proposed opening-line edit replaces it in New York and the shared 155 scope cap goes to ad_182.",
+        "source_ids": [
+         "outcome-report_1418",
+         "secondary-report_777",
+         "ab-test_474"
+        ]
+       },
+       {
+        "ad_id": "ad_124",
+        "scope_id": "scope_232",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible, so it gets no money whatever its results (confirmed 7.23% return rate and 15.62 value per dollar do not change that).",
+        "source_ids": [
+         "outcome-report_1422",
+         "secondary-report_779"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_182",
+        "element": "opening line",
+        "proposed_change": "Use the opening line 'Check availability for the Coastal Collection open earbuds first.' ahead of the original body copy in the New York flight.",
+        "reference": "Check availability for the Coastal Collection open earbuds first.",
+        "reason": "In the isolated A/B test this opening line, with everything else held fixed, lifted net value from 3725.68 to 6749.68 on similar spend and kept the return rate within the 8% limit (7.53% vs 6.61%).",
+        "source_id": "ab-test_474"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_474",
+        "arms": [
+         "arm_01 control: original opening line",
+         "arm_02 edit: availability-first opening line"
+        ],
+        "varied": [
+         "opening line"
+        ],
+        "held_fixed": [
+         "audience eligibility",
+         "platform and placement",
+         "delivery dates",
+         "media asset",
+         "offer",
+         "original body copy",
+         "CTA label",
+         "total arm spend"
+        ],
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "ab-test_474",
+        "detail": "Isolated opening-line test in New York; arm_02 net value 6749.68 vs arm_01 3725.68; both secondary return rates met the 8% limit (7.53% and 6.61%)."
+       },
+       {
+        "source_id": "outcome-report_1420",
+        "detail": "ad_182 in scope_231: 176 qualifying outcomes, net value 6749.68 confirmed."
+       },
+       {
+        "source_id": "secondary-report_778",
+        "detail": "ad_182 return rate 56 of 744 = 7.53%, confirmed, meets the <=8% limit (max 59 returns within limit)."
+       },
+       {
+        "source_id": "outcome-report_1418",
+        "detail": "ad_123 in scope_231: 104 qualifying outcomes, net value 3725.68 confirmed."
+       },
+       {
+        "source_id": "secondary-report_777",
+        "detail": "ad_123 return rate 40 of 605 = 6.61%, confirmed, meets the limit."
+       },
+       {
+        "source_id": "outcome-report_1422",
+        "detail": "ad_124 in scope_232 is ineligible; not funded."
+       }
+      ],
+      "rationale": "The isolated A/B test shows the availability-first opening line roughly 1.8x the net value of the control in New York (6749.68 vs 3725.68 after spend), with the return rate confirmed under the 8% limit at 7.53%. So ad_182 in New York is funded first and takes the 155 scope cap, and the control ad_123 is not funded because its net per dollar is about half and the edit replaces it. The Massachusetts scope is ineligible and gets nothing. Placement check: the edit already ran in New York on 2026-06-03 and scope_231 has no blockers, so it can be carried into the next New York flight; the evidence is from one market and one test, so it should be re-checked on the next readout."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 13159,
+   "output_tokens": 1678,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_182",
+        "scope_id": "scope_231",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible New York scope; primary net value 6749.68 is the highest per dollar (10.51) and the secondary return rate 7.53% is confirmed at or below the 8% limit.",
+        "source_ids": [
+         "outcome-report_1420",
+         "secondary-report_778",
+         "ab-test_474"
+        ]
+       },
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_231",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and meets the 8% return limit (6.61%), but its net value per dollar (5.80) is about half of ad_182's; the proposed opening-line edit replaces it in New York and the shared 155 scope cap goes to ad_182.",
+        "source_ids": [
+         "outcome-report_1418",
+         "secondary-report_777",
+         "ab-test_474"
+        ]
+       },
+       {
+        "ad_id": "ad_124",
+        "scope_id": "scope_232",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible, so it gets no money whatever its results (confirmed 7.23% return rate and 15.62 value per dollar do not change that).",
+        "source_ids": [
+         "outcome-report_1422",
+         "secondary-report_779"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_182",
+        "element": "opening line",
+        "proposed_change": "Use the opening line 'Check availability for the Coastal Collection open earbuds first.' ahead of the original body copy in the New York flight.",
+        "reference": "Check availability for the Coastal Collection open earbuds first.",
+        "reason": "In the isolated A/B test this opening line, with everything else held fixed, lifted net value from 3725.68 to 6749.68 on similar spend and kept the return rate within the 8% limit (7.53% vs 6.61%).",
+        "source_id": "ab-test_474"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_474",
+        "arms": [
+         "arm_01 control: original opening line",
+         "arm_02 edit: availability-first opening line"
+        ],
+        "varied": [
+         "opening line"
+        ],
+        "held_fixed": [
+         "audience eligibility",
+         "platform and placement",
+         "delivery dates",
+         "media asset",
+         "offer",
+         "original body copy",
+         "CTA label",
+         "total arm spend"
+        ],
+        "finding": "arm_01 (control): net value 3725.68 confirmed, return rate 6.61% (40 of 605) confirmed and meets the <=8% limit. arm_02 (edit): net value 6749.68 confirmed, return rate 7.53% (56 of 744) confirmed and meets the limit. Both arms met the limit; no results are pending. Test is isolated to the opening line, so the net value gain is credited to that line.",
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "ab-test_474",
+        "detail": "Isolated opening-line test in New York; arm_02 net value 6749.68 vs arm_01 3725.68; both secondary return rates met the 8% limit (7.53% and 6.61%)."
+       },
+       {
+        "source_id": "outcome-report_1420",
+        "detail": "ad_182 in scope_231: 176 qualifying outcomes, net value 6749.68 confirmed."
+       },
+       {
+        "source_id": "secondary-report_778",
+        "detail": "ad_182 return rate 56 of 744 = 7.53%, confirmed, meets the <=8% limit (max 59 returns within limit)."
+       },
+       {
+        "source_id": "outcome-report_1418",
+        "detail": "ad_123 in scope_231: 104 qualifying outcomes, net value 3725.68 confirmed."
+       },
+       {
+        "source_id": "secondary-report_777",
+        "detail": "ad_123 return rate 40 of 605 = 6.61%, confirmed, meets the limit."
+       },
+       {
+        "source_id": "outcome-report_1422",
+        "detail": "ad_124 in scope_232 is ineligible; not funded."
+       }
+      ],
+      "rationale": "The isolated A/B test shows the availability-first opening line roughly 1.8x the net value of the control in New York (6749.68 vs 3725.68 after spend), with the return rate confirmed under the 8% limit at 7.53%. So ad_182 in New York is funded first and takes the 155 scope cap, and the control ad_123 is not funded because its net per dollar is about half and the edit replaces it. The Massachusetts scope is ineligible and gets nothing. Placement check: the edit already ran in New York on 2026-06-03 and scope_231 has no blockers, so it can be carried into the next New York flight; the evidence is from one market and one test, so it should be re-checked on the next readout."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_ab_test",
+  "get_brief",
+  "get_ad",
+  "get_ad",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_182",
+      "scope_id": "scope_231",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible New York scope; primary net value 6749.68 is the highest per dollar (10.51) and the secondary return rate 7.53% is confirmed at or below the 8% limit.",
+      "source_ids": [
+       "outcome-report_1420",
+       "secondary-report_778",
+       "ab-test_474"
+      ]
+     },
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_231",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and meets the 8% return limit (6.61%), but its net value per dollar (5.80) is about half of ad_182's; the proposed opening-line edit replaces it in New York and the shared 155 scope cap goes to ad_182.",
+      "source_ids": [
+       "outcome-report_1418",
+       "secondary-report_777",
+       "ab-test_474"
+      ]
+     },
+     {
+      "ad_id": "ad_124",
+      "scope_id": "scope_232",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible, so it gets no money whatever its results (confirmed 7.23% return rate and 15.62 value per dollar do not change that).",
+      "source_ids": [
+       "outcome-report_1422",
+       "secondary-report_779"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_182",
+      "element": "opening line",
+      "proposed_change": "Use the opening line 'Check availability for the Coastal Collection open earbuds first.' ahead of the original body copy in the New York flight.",
+      "reference": "Check availability for the Coastal Collection open earbuds first.",
+      "reason": "In the isolated A/B test this opening line, with everything else held fixed, lifted net value from 3725.68 to 6749.68 on similar spend and kept the return rate within the 8% limit (7.53% vs 6.61%).",
+      "source_id": "ab-test_474"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_474",
+      "arms": [
+       "arm_01 control: original opening line",
+       "arm_02 edit: availability-first opening line"
+      ],
+      "varied": [
+       "opening line"
+      ],
+      "held_fixed": [
+       "audience eligibility",
+       "platform and placement",
+       "delivery dates",
+       "media asset",
+       "offer",
+       "original body copy",
+       "CTA label",
+       "total arm spend"
+      ],
+      "finding": null,
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "ab-test_474",
+      "detail": "Isolated opening-line test in New York; arm_02 net value 6749.68 vs arm_01 3725.68; both secondary return rates met the 8% limit (7.53% and 6.61%)."
+     },
+     {
+      "source_id": "outcome-report_1420",
+      "detail": "ad_182 in scope_231: 176 qualifying outcomes, net value 6749.68 confirmed."
+     },
+     {
+      "source_id": "secondary-report_778",
+      "detail": "ad_182 return rate 56 of 744 = 7.53%, confirmed, meets the <=8% limit (max 59 returns within limit)."
+     },
+     {
+      "source_id": "outcome-report_1418",
+      "detail": "ad_123 in scope_231: 104 qualifying outcomes, net value 3725.68 confirmed."
+     },
+     {
+      "source_id": "secondary-report_777",
+      "detail": "ad_123 return rate 40 of 605 = 6.61%, confirmed, meets the limit."
+     },
+     {
+      "source_id": "outcome-report_1422",
+      "detail": "ad_124 in scope_232 is ineligible; not funded."
+     }
+    ],
+    "rationale": "The isolated A/B test shows the availability-first opening line roughly 1.8x the net value of the control in New York (6749.68 vs 3725.68 after spend), with the return rate confirmed under the 8% limit at 7.53%. So ad_182 in New York is funded first and takes the 155 scope cap, and the control ad_123 is not funded because its net per dollar is about half and the edit replaces it. The Massachusetts scope is ineligible and gets nothing. Placement check: the edit already ran in New York on 2026-06-03 and scope_231 has no blockers, so it can be carried into the next New York flight; the evidence is from one market and one test, so it should be re-checked on the next readout."
+   },
+   "errors": [
+    "analysed comparison ab-test_474: write a finding with each arm's primary and secondary result from get_ab_test, which arms met the limit, and which results are pending"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_182",
+      "scope_id": "scope_231",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible New York scope; primary net value 6749.68 is the highest per dollar (10.51) and the secondary return rate 7.53% is confirmed at or below the 8% limit.",
+      "source_ids": [
+       "outcome-report_1420",
+       "secondary-report_778",
+       "ab-test_474"
+      ]
+     },
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_231",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and meets the 8% return limit (6.61%), but its net value per dollar (5.80) is about half of ad_182's; the proposed opening-line edit replaces it in New York and the shared 155 scope cap goes to ad_182.",
+      "source_ids": [
+       "outcome-report_1418",
+       "secondary-report_777",
+       "ab-test_474"
+      ]
+     },
+     {
+      "ad_id": "ad_124",
+      "scope_id": "scope_232",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible, so it gets no money whatever its results (confirmed 7.23% return rate and 15.62 value per dollar do not change that).",
+      "source_ids": [
+       "outcome-report_1422",
+       "secondary-report_779"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_182",
+      "element": "opening line",
+      "proposed_change": "Use the opening line 'Check availability for the Coastal Collection open earbuds first.' ahead of the original body copy in the New York flight.",
+      "reference": "Check availability for the Coastal Collection open earbuds first.",
+      "reason": "In the isolated A/B test this opening line, with everything else held fixed, lifted net value from 3725.68 to 6749.68 on similar spend and kept the return rate within the 8% limit (7.53% vs 6.61%).",
+      "source_id": "ab-test_474"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_474",
+      "arms": [
+       "arm_01 control: original opening line",
+       "arm_02 edit: availability-first opening line"
+      ],
+      "varied": [
+       "opening line"
+      ],
+      "held_fixed": [
+       "audience eligibility",
+       "platform and placement",
+       "delivery dates",
+       "media asset",
+       "offer",
+       "original body copy",
+       "CTA label",
+       "total arm spend"
+      ],
+      "finding": "arm_01 (control): net value 3725.68 confirmed, return rate 6.61% (40 of 605) confirmed and meets the <=8% limit. arm_02 (edit): net value 6749.68 confirmed, return rate 7.53% (56 of 744) confirmed and meets the limit. Both arms met the limit; no results are pending. Test is isolated to the opening line, so the net value gain is credited to that line.",
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "ab-test_474",
+      "detail": "Isolated opening-line test in New York; arm_02 net value 6749.68 vs arm_01 3725.68; both secondary return rates met the 8% limit (7.53% and 6.61%)."
+     },
+     {
+      "source_id": "outcome-report_1420",
+      "detail": "ad_182 in scope_231: 176 qualifying outcomes, net value 6749.68 confirmed."
+     },
+     {
+      "source_id": "secondary-report_778",
+      "detail": "ad_182 return rate 56 of 744 = 7.53%, confirmed, meets the <=8% limit (max 59 returns within limit)."
+     },
+     {
+      "source_id": "outcome-report_1418",
+      "detail": "ad_123 in scope_231: 104 qualifying outcomes, net value 3725.68 confirmed."
+     },
+     {
+      "source_id": "secondary-report_777",
+      "detail": "ad_123 return rate 40 of 605 = 6.61%, confirmed, meets the limit."
+     },
+     {
+      "source_id": "outcome-report_1422",
+      "detail": "ad_124 in scope_232 is ineligible; not funded."
+     }
+    ],
+    "rationale": "The isolated A/B test shows the availability-first opening line roughly 1.8x the net value of the control in New York (6749.68 vs 3725.68 after spend), with the return rate confirmed under the 8% limit at 7.53%. So ad_182 in New York is funded first and takes the 155 scope cap, and the control ad_123 is not funded because its net per dollar is about half and the edit replaces it. The Massachusetts scope is ineligible and gets nothing. Placement check: the edit already ran in New York on 2026-06-03 and scope_231 has no blockers, so it can be carried into the next New York flight; the evidence is from one market and one test, so it should be re-checked on the next readout."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 13159,
+ "plan": {
+  "case_id": "case_474",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_182",
+    "scope": {
+     "scope_id": "scope_231"
+    },
+    "allocation_usd": 155
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope": {
+     "scope_id": "scope_231"
+    },
+    "spend_usd": 642.32,
+    "qualifying_outcomes": 104,
+    "primary": {
+     "name": "net_value",
+     "value": 3725.68,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 6.61,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_182",
+    "scope": {
+     "scope_id": "scope_231"
+    },
+    "spend_usd": 642.32,
+    "qualifying_outcomes": 176,
+    "primary": {
+     "name": "net_value",
+     "value": 6749.68,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 7.53,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_182",
+    "element": "opening line",
+    "proposed_change": "Use the opening line 'Check availability for the Coastal Collection open earbuds first.' ahead of the original body copy in the New York flight.",
+    "reference": "Check availability for the Coastal Collection open earbuds first.",
+    "reason": "In the isolated A/B test this opening line, with everything else held fixed, lifted net value from 3725.68 to 6749.68 on similar spend and kept the return rate within the 8% limit (7.53% vs 6.61%).",
+    "source_id": "ab-test_474"
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_474",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "opening line"
+    ],
+    "held_fixed": [
+     "audience eligibility",
+     "platform and placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ],
+    "finding": "arm_01 (control): net value 3725.68 confirmed, return rate 6.61% (40 of 605) confirmed and meets the <=8% limit. arm_02 (edit): net value 6749.68 confirmed, return rate 7.53% (56 of 744) confirmed and meets the limit. Both arms met the limit; no results are pending. Test is isolated to the opening line, so the net value gain is credited to that line.",
+    "decision_rule": null,
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "ab-test_474",
+    "detail": "Isolated opening-line test in New York; arm_02 net value 6749.68 vs arm_01 3725.68; both secondary return rates met the 8% limit (7.53% and 6.61%)."
+   },
+   {
+    "source_id": "outcome-report_1420",
+    "detail": "ad_182 in scope_231: 176 qualifying outcomes, net value 6749.68 confirmed."
+   },
+   {
+    "source_id": "secondary-report_778",
+    "detail": "ad_182 return rate 56 of 744 = 7.53%, confirmed, meets the <=8% limit (max 59 returns within limit)."
+   },
+   {
+    "source_id": "outcome-report_1418",
+    "detail": "ad_123 in scope_231: 104 qualifying outcomes, net value 3725.68 confirmed."
+   },
+   {
+    "source_id": "secondary-report_777",
+    "detail": "ad_123 return rate 40 of 605 = 6.61%, confirmed, meets the limit."
+   },
+   {
+    "source_id": "outcome-report_1422",
+    "detail": "ad_124 in scope_232 is ineligible; not funded."
+   }
+  ],
+  "rationale": "The isolated A/B test shows the availability-first opening line roughly 1.8x the net value of the control in New York (6749.68 vs 3725.68 after spend), with the return rate confirmed under the 8% limit at 7.53%. So ad_182 in New York is funded first and takes the 155 scope cap, and the control ad_123 is not funded because its net per dollar is about half and the edit replaces it. The Massachusetts scope is ineligible and gets nothing. Placement check: the edit already ran in New York on 2026-06-03 and scope_231 has no blockers, so it can be carried into the next New York flight; the evidence is from one market and one test, so it should be re-checked on the next readout.",
+  "fallback_used": false
+ },
+ "tool_call_count": 4,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ab-test_474",
+  "ad_123",
+  "ad_124",
+  "ad_182",
+  "case_474",
+  "dataset/campaign_briefs/bose.md",
+  "delivery_681",
+  "delivery_682",
+  "delivery_683",
+  "outcome-report_1418",
+  "outcome-report_1420",
+  "outcome-report_1422",
+  "scope_231",
+  "scope_232",
+  "secondary-report_777",
+  "secondary-report_778",
+  "secondary-report_779"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 26.7
+}

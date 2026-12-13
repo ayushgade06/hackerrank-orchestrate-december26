@@ -1,0 +1,873 @@
+{
+ "case_id": "case_465",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "The test is awaiting approval."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Split $155 across the two approved markets",
+    "quote": {
+     "source_id": "question",
+     "text": "How should we split $155 across the two approved markets for first completed eligible trade-in estimates?"
+    }
+   },
+   {
+    "kind": "analyze_comparison",
+    "detail": "Say whether the proposed creative comparison should affect today's spend",
+    "quote": {
+     "source_id": "question",
+     "text": "Say whether the proposed creative comparison should affect today’s spend."
+    }
+   },
+   {
+    "kind": "propose_test",
+    "detail": "Recommend a comparison if it addresses the draft creative question",
+    "quote": {
+     "source_id": "question",
+     "text": "recommend a comparison if it addresses the question"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Give the current rollout allocation",
+    "quote": {
+     "source_id": "question",
+     "text": "Give the current rollout allocation"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count the first completed trade-in estimate for a supported device and condition.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_465",
+   "campaign_id": "campaign_08",
+   "question": "How should we split $155 across the two approved markets for first completed eligible trade-in estimates? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘would a more explicit model check avoid low-quality starts?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count the first completed trade-in estimate for a supported device and condition.",
+   "as_of": "2026-11-04",
+   "decision_deadline": "2026-11-08",
+   "budget_usd": 155.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_completed_eligible_trade_in_estimate",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "invalid_estimate_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_465",
+  "question": "How should we split $155 across the two approved markets for first completed eligible trade-in estimates? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘would a more explicit model check avoid low-quality starts?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count the first completed trade-in estimate for a supported device and condition.",
+  "request": {
+   "campaign_id": "campaign_08",
+   "as_of": "2026-11-04",
+   "decision_deadline": "2026-11-08",
+   "budget_usd": 155.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_completed_eligible_trade_in_estimate",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "invalid_estimate_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Split $155 across the two approved markets"
+    },
+    {
+     "kind": "analyze_comparison",
+     "detail": "Say whether the proposed creative comparison should affect today's spend"
+    },
+    {
+     "kind": "propose_test",
+     "detail": "Recommend a comparison if it addresses the draft creative question"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Give the current rollout allocation"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "The test is awaiting approval."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_154",
+    "scope_id": "scope_1431",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "Phone owners checking an upgrade trade-in estimate",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_2440"
+    ],
+    "spend_usd": 1336.8,
+    "qualifying_outcomes": 270,
+    "primary": {
+     "value": 4.95,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_5116"
+     ]
+    },
+    "secondary": {
+     "value_pct": 13.4,
+     "numerator": 117,
+     "denominator": 873,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2451"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 69,
+      "current_numerator": 117,
+      "steps": "floor(8% x 873) = floor(69.84) = 69"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 155.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 155.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_37",
+    "scope_id": "scope_1431",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "Phone owners checking an upgrade trade-in estimate",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_2438"
+    ],
+    "spend_usd": 1336.8,
+    "qualifying_outcomes": 190,
+    "primary": {
+     "value": 7.04,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_5112"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.25,
+     "numerator": 40,
+     "denominator": 640,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2449"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 51,
+      "current_numerator": 40,
+      "steps": "floor(8% x 640) = floor(51.20) = 51"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 57.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 155.0,
+     "ad_limit_usd": 57.0,
+     "ad_limit_id": "ad-limit_586",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_38",
+    "scope_id": "scope_1432",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Phone owners checking an upgrade trade-in estimate",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_2439"
+    ],
+    "spend_usd": 1336.8,
+    "qualifying_outcomes": 120,
+    "primary": {
+     "value": 11.14,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_5114"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.59,
+     "numerator": 72,
+     "denominator": 1288,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2450"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 103,
+      "current_numerator": 72,
+      "steps": "floor(8% x 1288) = floor(103.04) = 103"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 88.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": null,
+     "ad_limit_usd": 88.0,
+     "ad_limit_id": "ad-limit_587",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8271,
+   "output_tokens": 2493,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_37",
+        "scope_id": "scope_1431",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per first completed trade-in estimate among fundable pairs ($7.04 confirmed); invalid_estimate_rate 6.25% confirmed and within the 8% limit. Funded up to its ad limit headroom of $57.",
+        "source_ids": [
+         "outcome-report_5112",
+         "secondary-report_2449",
+         "ad-limit_586",
+         "delivery_2438"
+        ]
+       },
+       {
+        "ad_id": "ad_38",
+        "scope_id": "scope_1432",
+        "fund": true,
+        "priority": 2,
+        "reason": "Fundable with confirmed invalid_estimate_rate 5.59% within the 8% limit, but higher cost per outcome ($11.14) than ad_37. Funded up to its ad limit headroom of $88, which uses the rest of the budget that is supported by evidence.",
+        "source_ids": [
+         "outcome-report_5114",
+         "secondary-report_2450",
+         "ad-limit_587",
+         "delivery_2439"
+        ]
+       },
+       {
+        "ad_id": "ad_154",
+        "scope_id": "scope_1431",
+        "fund": false,
+        "priority": null,
+        "reason": "Blocked: confirmed invalid_estimate_rate 13.4% (117 of 873) fails the 8% maximum; within the limit at most 69 invalid estimates were allowed. Cheap-looking $4.95 cost per outcome does not qualify.",
+        "source_ids": [
+         "secondary-report_2451",
+         "outcome-report_5116",
+         "delivery_2440"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current copy",
+         "explicit model-check copy"
+        ],
+        "varied": [
+         "explicit model-check line in the ad copy"
+        ],
+        "held_fixed": [
+         "audience",
+         "scope",
+         "placement",
+         "offer",
+         "spend per arm"
+        ],
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_2449",
+        "detail": "ad_37 in scope_1431: invalid_estimate_rate 6.25% (40/640), confirmed, meets the 8% limit."
+       },
+       {
+        "source_id": "secondary-report_2450",
+        "detail": "ad_38 in scope_1432: invalid_estimate_rate 5.59% (72/1288), confirmed, meets the 8% limit."
+       },
+       {
+        "source_id": "secondary-report_2451",
+        "detail": "ad_154 in scope_1431: invalid_estimate_rate 13.4% (117/873), confirmed, fails the 8% limit."
+       },
+       {
+        "source_id": "ad-limit_586",
+        "detail": "ad_37 ad limit leaves $57 of headroom, which is the binding constraint."
+       },
+       {
+        "source_id": "ad-limit_587",
+        "detail": "ad_38 ad limit leaves $88 of headroom, which is the binding constraint."
+       }
+      ],
+      "rationale": "Under cost_per_outcome, the two pairs that meet the 8% invalid_estimate_rate limit are funded: ad_37 in California at $7.04 per completed estimate (up to its $57 ad limit) and ad_38 in New York at $11.14 (up to its $88 ad limit), a $145 rollout. ad_154 in California is blocked because its 13.4% invalid rate fails the limit, despite its lower cost per outcome. The remaining $10 has no supported headroom and stays unallocated. The proposed explicit model-check comparison is awaiting approval, has no results, and should not change today's spend; if approved, it would test one copy line with the audience, placement, offer and spend held fixed, and switch only if cost per completed estimate falls while the invalid rate stays at or below 8%."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10866,
+   "output_tokens": 1352,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_37",
+        "scope_id": "scope_1431",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per first completed trade-in estimate among fundable pairs ($7.04 confirmed); invalid_estimate_rate 6.25% confirmed and within the 8% limit. Funded up to its ad limit headroom of $57.",
+        "source_ids": [
+         "outcome-report_5112",
+         "secondary-report_2449",
+         "ad-limit_586",
+         "delivery_2438"
+        ]
+       },
+       {
+        "ad_id": "ad_38",
+        "scope_id": "scope_1432",
+        "fund": true,
+        "priority": 2,
+        "reason": "Fundable with confirmed invalid_estimate_rate 5.59% within the 8% limit, but higher cost per outcome ($11.14) than ad_37. Funded up to its ad limit headroom of $88, which uses the rest of the budget that is supported by evidence.",
+        "source_ids": [
+         "outcome-report_5114",
+         "secondary-report_2450",
+         "ad-limit_587",
+         "delivery_2439"
+        ]
+       },
+       {
+        "ad_id": "ad_154",
+        "scope_id": "scope_1431",
+        "fund": false,
+        "priority": null,
+        "reason": "Blocked: confirmed invalid_estimate_rate 13.4% (117 of 873) fails the 8% maximum; within the limit at most 69 invalid estimates were allowed. Cheap-looking $4.95 cost per outcome does not qualify.",
+        "source_ids": [
+         "secondary-report_2451",
+         "outcome-report_5116",
+         "delivery_2440"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current copy",
+         "explicit model-check copy"
+        ],
+        "varied": [
+         "explicit model-check line in the ad copy"
+        ],
+        "held_fixed": [
+         "audience",
+         "scope",
+         "placement",
+         "offer",
+         "spend per arm"
+        ],
+        "decision_rule": "Switch if cost per first completed trade-in estimate falls and invalid_estimate_rate stays at or below 8%."
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_2449",
+        "detail": "ad_37 in scope_1431: invalid_estimate_rate 6.25% (40/640), confirmed, meets the 8% limit."
+       },
+       {
+        "source_id": "secondary-report_2450",
+        "detail": "ad_38 in scope_1432: invalid_estimate_rate 5.59% (72/1288), confirmed, meets the 8% limit."
+       },
+       {
+        "source_id": "secondary-report_2451",
+        "detail": "ad_154 in scope_1431: invalid_estimate_rate 13.4% (117/873), confirmed, fails the 8% limit."
+       },
+       {
+        "source_id": "ad-limit_586",
+        "detail": "ad_37 ad limit leaves $57 of headroom, which is the binding constraint."
+       },
+       {
+        "source_id": "ad-limit_587",
+        "detail": "ad_38 ad limit leaves $88 of headroom, which is the binding constraint."
+       }
+      ],
+      "rationale": "Under cost_per_outcome, the two pairs that meet the 8% invalid_estimate_rate limit are funded: ad_37 in California at $7.04 per completed estimate (up to its $57 ad limit) and ad_38 in New York at $11.14 (up to its $88 ad limit), a $145 rollout. ad_154 in California is blocked because its 13.4% invalid rate fails the limit, despite its lower cost per outcome. The remaining $10 has no supported headroom and stays unallocated. The proposed explicit model-check comparison is awaiting approval and has no results, so it should not change today's spend; if approved, it would test one copy line with audience, placement, offer and spend held fixed."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_37",
+      "scope_id": "scope_1431",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per first completed trade-in estimate among fundable pairs ($7.04 confirmed); invalid_estimate_rate 6.25% confirmed and within the 8% limit. Funded up to its ad limit headroom of $57.",
+      "source_ids": [
+       "outcome-report_5112",
+       "secondary-report_2449",
+       "ad-limit_586",
+       "delivery_2438"
+      ]
+     },
+     {
+      "ad_id": "ad_38",
+      "scope_id": "scope_1432",
+      "fund": true,
+      "priority": 2,
+      "reason": "Fundable with confirmed invalid_estimate_rate 5.59% within the 8% limit, but higher cost per outcome ($11.14) than ad_37. Funded up to its ad limit headroom of $88, which uses the rest of the budget that is supported by evidence.",
+      "source_ids": [
+       "outcome-report_5114",
+       "secondary-report_2450",
+       "ad-limit_587",
+       "delivery_2439"
+      ]
+     },
+     {
+      "ad_id": "ad_154",
+      "scope_id": "scope_1431",
+      "fund": false,
+      "priority": null,
+      "reason": "Blocked: confirmed invalid_estimate_rate 13.4% (117 of 873) fails the 8% maximum; within the limit at most 69 invalid estimates were allowed. Cheap-looking $4.95 cost per outcome does not qualify.",
+      "source_ids": [
+       "secondary-report_2451",
+       "outcome-report_5116",
+       "delivery_2440"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "current copy",
+       "explicit model-check copy"
+      ],
+      "varied": [
+       "explicit model-check line in the ad copy"
+      ],
+      "held_fixed": [
+       "audience",
+       "scope",
+       "placement",
+       "offer",
+       "spend per arm"
+      ],
+      "finding": null,
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_2449",
+      "detail": "ad_37 in scope_1431: invalid_estimate_rate 6.25% (40/640), confirmed, meets the 8% limit."
+     },
+     {
+      "source_id": "secondary-report_2450",
+      "detail": "ad_38 in scope_1432: invalid_estimate_rate 5.59% (72/1288), confirmed, meets the 8% limit."
+     },
+     {
+      "source_id": "secondary-report_2451",
+      "detail": "ad_154 in scope_1431: invalid_estimate_rate 13.4% (117/873), confirmed, fails the 8% limit."
+     },
+     {
+      "source_id": "ad-limit_586",
+      "detail": "ad_37 ad limit leaves $57 of headroom, which is the binding constraint."
+     },
+     {
+      "source_id": "ad-limit_587",
+      "detail": "ad_38 ad limit leaves $88 of headroom, which is the binding constraint."
+     }
+    ],
+    "rationale": "Under cost_per_outcome, the two pairs that meet the 8% invalid_estimate_rate limit are funded: ad_37 in California at $7.04 per completed estimate (up to its $57 ad limit) and ad_38 in New York at $11.14 (up to its $88 ad limit), a $145 rollout. ad_154 in California is blocked because its 13.4% invalid rate fails the limit, despite its lower cost per outcome. The remaining $10 has no supported headroom and stays unallocated. The proposed explicit model-check comparison is awaiting approval, has no results, and should not change today's spend; if approved, it would test one copy line with the audience, placement, offer and spend held fixed, and switch only if cost per completed estimate falls while the invalid rate stays at or below 8%."
+   },
+   "errors": [
+    "proposed test: decision_rule must name the primary condition and the secondary limit (<= 8%), e.g. 'Switch if <primary> improves and <secondary> stays at or below 8%'"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_37",
+      "scope_id": "scope_1431",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per first completed trade-in estimate among fundable pairs ($7.04 confirmed); invalid_estimate_rate 6.25% confirmed and within the 8% limit. Funded up to its ad limit headroom of $57.",
+      "source_ids": [
+       "outcome-report_5112",
+       "secondary-report_2449",
+       "ad-limit_586",
+       "delivery_2438"
+      ]
+     },
+     {
+      "ad_id": "ad_38",
+      "scope_id": "scope_1432",
+      "fund": true,
+      "priority": 2,
+      "reason": "Fundable with confirmed invalid_estimate_rate 5.59% within the 8% limit, but higher cost per outcome ($11.14) than ad_37. Funded up to its ad limit headroom of $88, which uses the rest of the budget that is supported by evidence.",
+      "source_ids": [
+       "outcome-report_5114",
+       "secondary-report_2450",
+       "ad-limit_587",
+       "delivery_2439"
+      ]
+     },
+     {
+      "ad_id": "ad_154",
+      "scope_id": "scope_1431",
+      "fund": false,
+      "priority": null,
+      "reason": "Blocked: confirmed invalid_estimate_rate 13.4% (117 of 873) fails the 8% maximum; within the limit at most 69 invalid estimates were allowed. Cheap-looking $4.95 cost per outcome does not qualify.",
+      "source_ids": [
+       "secondary-report_2451",
+       "outcome-report_5116",
+       "delivery_2440"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "current copy",
+       "explicit model-check copy"
+      ],
+      "varied": [
+       "explicit model-check line in the ad copy"
+      ],
+      "held_fixed": [
+       "audience",
+       "scope",
+       "placement",
+       "offer",
+       "spend per arm"
+      ],
+      "finding": null,
+      "decision_rule": "Switch if cost per first completed trade-in estimate falls and invalid_estimate_rate stays at or below 8%.",
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_2449",
+      "detail": "ad_37 in scope_1431: invalid_estimate_rate 6.25% (40/640), confirmed, meets the 8% limit."
+     },
+     {
+      "source_id": "secondary-report_2450",
+      "detail": "ad_38 in scope_1432: invalid_estimate_rate 5.59% (72/1288), confirmed, meets the 8% limit."
+     },
+     {
+      "source_id": "secondary-report_2451",
+      "detail": "ad_154 in scope_1431: invalid_estimate_rate 13.4% (117/873), confirmed, fails the 8% limit."
+     },
+     {
+      "source_id": "ad-limit_586",
+      "detail": "ad_37 ad limit leaves $57 of headroom, which is the binding constraint."
+     },
+     {
+      "source_id": "ad-limit_587",
+      "detail": "ad_38 ad limit leaves $88 of headroom, which is the binding constraint."
+     }
+    ],
+    "rationale": "Under cost_per_outcome, the two pairs that meet the 8% invalid_estimate_rate limit are funded: ad_37 in California at $7.04 per completed estimate (up to its $57 ad limit) and ad_38 in New York at $11.14 (up to its $88 ad limit), a $145 rollout. ad_154 in California is blocked because its 13.4% invalid rate fails the limit, despite its lower cost per outcome. The remaining $10 has no supported headroom and stays unallocated. The proposed explicit model-check comparison is awaiting approval and has no results, so it should not change today's spend; if approved, it would test one copy line with audience, placement, offer and spend held fixed."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10866,
+ "plan": {
+  "case_id": "case_465",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_37",
+    "scope": {
+     "scope_id": "scope_1431"
+    },
+    "allocation_usd": 57
+   },
+   {
+    "ad_variant_id": "ad_38",
+    "scope": {
+     "scope_id": "scope_1432"
+    },
+    "allocation_usd": 88
+   }
+  ],
+  "unallocated_budget_usd": 10.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_154",
+    "scope": {
+     "scope_id": "scope_1431"
+    },
+    "spend_usd": 1336.8,
+    "qualifying_outcomes": 270,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.95,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_estimate_rate",
+     "value": 13.4,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_37",
+    "scope": {
+     "scope_id": "scope_1431"
+    },
+    "spend_usd": 1336.8,
+    "qualifying_outcomes": 190,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.04,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_estimate_rate",
+     "value": 6.25,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_38",
+    "scope": {
+     "scope_id": "scope_1432"
+    },
+    "spend_usd": 1336.8,
+    "qualifying_outcomes": 120,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 11.14,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_estimate_rate",
+     "value": 5.59,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current copy",
+     "explicit model-check copy"
+    ],
+    "varied": [
+     "explicit model-check line in the ad copy"
+    ],
+    "held_fixed": [
+     "audience",
+     "scope",
+     "placement",
+     "offer",
+     "spend per arm"
+    ],
+    "finding": null,
+    "decision_rule": "Switch if cost per first completed trade-in estimate falls and invalid_estimate_rate stays at or below 8%.",
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "secondary-report_2449",
+    "detail": "ad_37 in scope_1431: invalid_estimate_rate 6.25% (40/640), confirmed, meets the 8% limit."
+   },
+   {
+    "source_id": "secondary-report_2450",
+    "detail": "ad_38 in scope_1432: invalid_estimate_rate 5.59% (72/1288), confirmed, meets the 8% limit."
+   },
+   {
+    "source_id": "secondary-report_2451",
+    "detail": "ad_154 in scope_1431: invalid_estimate_rate 13.4% (117/873), confirmed, fails the 8% limit."
+   },
+   {
+    "source_id": "ad-limit_586",
+    "detail": "ad_37 ad limit leaves $57 of headroom, which is the binding constraint."
+   },
+   {
+    "source_id": "ad-limit_587",
+    "detail": "ad_38 ad limit leaves $88 of headroom, which is the binding constraint."
+   }
+  ],
+  "rationale": "Under cost_per_outcome, the two pairs that meet the 8% invalid_estimate_rate limit are funded: ad_37 in California at $7.04 per completed estimate (up to its $57 ad limit) and ad_38 in New York at $11.14 (up to its $88 ad limit), a $145 rollout. ad_154 in California is blocked because its 13.4% invalid rate fails the limit, despite its lower cost per outcome. The remaining $10 has no supported headroom and stays unallocated. The proposed explicit model-check comparison is awaiting approval and has no results, so it should not change today's spend; if approved, it would test one copy line with audience, placement, offer and spend held fixed.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_586",
+  "ad-limit_587",
+  "ad_154",
+  "ad_37",
+  "ad_38",
+  "case_465",
+  "delivery_2438",
+  "delivery_2439",
+  "delivery_2440",
+  "outcome-report_5112",
+  "outcome-report_5114",
+  "outcome-report_5116",
+  "scope_1431",
+  "scope_1432",
+  "secondary-report_2449",
+  "secondary-report_2450",
+  "secondary-report_2451"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 16.1
+}

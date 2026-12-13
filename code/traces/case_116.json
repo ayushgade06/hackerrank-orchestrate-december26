@@ -1,0 +1,753 @@
+{
+ "case_id": "case_116",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Pick which creative should receive the next $150 for receipt-verified eligible in-store purchases",
+    "quote": {
+     "source_id": "question",
+     "text": "Which creative earns the next $150"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_116",
+   "campaign_id": "campaign_16",
+   "question": "Which creative earns the next $150 when the client is optimizing for receipt-verified eligible in-store purchases and caps the invalid campaign-code rate at 10%? Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+   "as_of": "2026-05-23",
+   "decision_deadline": "2026-05-25",
+   "budget_usd": 150.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_eligible_in_store_purchase",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "invalid_campaign_code_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_116",
+  "question": "Which creative earns the next $150 when the client is optimizing for receipt-verified eligible in-store purchases and caps the invalid campaign-code rate at 10%? Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+  "request": {
+   "campaign_id": "campaign_16",
+   "as_of": "2026-05-23",
+   "decision_deadline": "2026-05-25",
+   "budget_usd": 150.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_eligible_in_store_purchase",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "invalid_campaign_code_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Pick which creative should receive the next $150 for receipt-verified eligible in-store purchases"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_72",
+    "scope_id": "scope_373",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Parbhani",
+     "audience": "People searching for directions to a participating parlour",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "tablet",
+     "os": "iPadOS",
+     "language": "en-IN",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_882"
+    ],
+    "spend_usd": 586.98,
+    "qualifying_outcomes": 90,
+    "primary": {
+     "value": 6.52,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1785"
+     ]
+    },
+    "secondary": {
+     "value_pct": 10.0,
+     "numerator": 60,
+     "denominator": 600,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_951"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 60,
+      "current_numerator": 60,
+      "steps": "floor(10% x 600) = floor(60.00) = 60"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 150.0,
+     "binding": "budget",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_71",
+    "scope_id": "scope_374",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Nashik",
+     "audience": "People searching for directions to a participating parlour",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-IN",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_883"
+    ],
+    "spend_usd": 586.98,
+    "qualifying_outcomes": 60,
+    "primary": {
+     "value": 9.78,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1787"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.0,
+     "numerator": 48,
+     "denominator": 600,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_952"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 60,
+      "current_numerator": 48,
+      "steps": "floor(10% x 600) = floor(60.00) = 60"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 150.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 150.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_72",
+    "scope_id": "scope_375",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "Nashik",
+     "audience": "People searching for directions to a participating parlour",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-IN",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_884"
+    ],
+    "spend_usd": 733.68,
+    "qualifying_outcomes": 126,
+    "primary": {
+     "value": 5.82,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1789"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.0,
+     "numerator": 45,
+     "denominator": 500,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_953"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 50,
+      "current_numerator": 45,
+      "steps": "floor(10% x 500) = floor(50.00) = 50"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8068,
+   "output_tokens": 2037,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_72",
+        "scope_id": "scope_373",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per verified eligible in-store purchase among fundable pairs (primary 6.52, confirmed). Secondary invalid-code rate is 10.0% (60/600, confirmed), which meets the <=10% limit, but with zero margin at the boundary.",
+        "source_ids": [
+         "outcome-report_1785",
+         "secondary-report_951",
+         "delivery_882"
+        ]
+       },
+       {
+        "ad_id": "ad_71",
+        "scope_id": "scope_374",
+        "fund": true,
+        "priority": 2,
+        "reason": "Fundable (confirmed primary 9.78, invalid-code rate 8.0% within the 10% limit, confirmed) but ranks behind ad_72 on cost per outcome; the $150 budget is consumed by priority 1, so it receives no money from this request.",
+        "source_ids": [
+         "outcome-report_1787",
+         "secondary-report_952",
+         "delivery_883"
+        ]
+       },
+       {
+        "ad_id": "ad_72",
+        "scope_id": "scope_375",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible, so it cannot receive money regardless of its results (primary 5.82, invalid-code rate 9.0%).",
+        "source_ids": [
+         "outcome-report_1789",
+         "secondary-report_953",
+         "delivery_884"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1785",
+        "detail": "ad_72 in scope_373: 90 verified outcomes, cost per outcome 6.52, confirmed."
+       },
+       {
+        "source_id": "secondary-report_951",
+        "detail": "ad_72 in scope_373: invalid campaign-code rate 10.0% (60/600), confirmed, meets <=10% limit at the boundary."
+       },
+       {
+        "source_id": "outcome-report_1787",
+        "detail": "ad_71 in scope_374: 60 verified outcomes, cost per outcome 9.78, confirmed."
+       },
+       {
+        "source_id": "secondary-report_952",
+        "detail": "ad_71 in scope_374: invalid campaign-code rate 8.0% (48/600), confirmed, meets limit."
+       },
+       {
+        "source_id": "delivery_882",
+        "detail": "Delivery for ad_72 in scope_373 (spend 586.98)."
+       },
+       {
+        "source_id": "delivery_883",
+        "detail": "Delivery for ad_71 in scope_374 (spend 586.98)."
+       },
+       {
+        "source_id": "outcome-report_1789",
+        "detail": "ad_72 in scope_375 (ineligible): cost per outcome 5.82, not fundable."
+       },
+       {
+        "source_id": "secondary-report_953",
+        "detail": "ad_72 in scope_375 (ineligible): invalid-code rate 9.0%, not fundable."
+       },
+       {
+        "source_id": "delivery_884",
+        "detail": "Delivery for ad_72 in scope_375 (ineligible)."
+       }
+      ],
+      "rationale": "Ad_72 in scope_373 earns the next $150: it has the lowest confirmed cost per verified eligible in-store purchase (6.52) among fundable pairs, and its invalid-code rate of 10.0% (60/600) meets the <=10% limit with no margin. Ad_71 in scope_374 is also fundable (9.78 per outcome, 8.0% invalid codes) but ranks second, so it receives nothing once the $150 is used by priority 1. Ad_72 in scope_375 is ineligible and gets no money despite its better-looking results. Because the 10% limit is met exactly at the boundary, any additional invalid codes on ad_72 would breach it, so the spend should be watched closely."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10253,
+   "output_tokens": 1337,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_72",
+        "scope_id": "scope_373",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per verified eligible in-store purchase among fundable pairs (primary 6.52, confirmed). Secondary invalid-code rate is 10.0% (60/600, confirmed), which meets the <=10% limit, but with zero margin at the boundary.",
+        "source_ids": [
+         "outcome-report_1785",
+         "secondary-report_951",
+         "delivery_882"
+        ]
+       },
+       {
+        "ad_id": "ad_71",
+        "scope_id": "scope_374",
+        "fund": false,
+        "priority": 2,
+        "reason": "Fundable on evidence (confirmed primary 9.78, invalid-code rate 8.0% within the 10% limit), but ranks behind ad_72 on cost per outcome and the $150 budget is used up by priority 1, so it receives $0 from this request.",
+        "source_ids": [
+         "outcome-report_1787",
+         "secondary-report_952",
+         "delivery_883"
+        ]
+       },
+       {
+        "ad_id": "ad_72",
+        "scope_id": "scope_375",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible, so it cannot receive money regardless of its results (primary 5.82, invalid-code rate 9.0%).",
+        "source_ids": [
+         "outcome-report_1789",
+         "secondary-report_953",
+         "delivery_884"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1785",
+        "detail": "ad_72 in scope_373: 90 verified outcomes, cost per outcome 6.52, confirmed."
+       },
+       {
+        "source_id": "secondary-report_951",
+        "detail": "ad_72 in scope_373: invalid campaign-code rate 10.0% (60/600), confirmed, meets <=10% limit at the boundary."
+       },
+       {
+        "source_id": "outcome-report_1787",
+        "detail": "ad_71 in scope_374: 60 verified outcomes, cost per outcome 9.78, confirmed."
+       },
+       {
+        "source_id": "secondary-report_952",
+        "detail": "ad_71 in scope_374: invalid campaign-code rate 8.0% (48/600), confirmed, meets limit."
+       },
+       {
+        "source_id": "delivery_882",
+        "detail": "Delivery for ad_72 in scope_373 (spend 586.98)."
+       },
+       {
+        "source_id": "delivery_883",
+        "detail": "Delivery for ad_71 in scope_374 (spend 586.98)."
+       },
+       {
+        "source_id": "outcome-report_1789",
+        "detail": "ad_72 in scope_375 (ineligible): cost per outcome 5.82, not fundable."
+       },
+       {
+        "source_id": "secondary-report_953",
+        "detail": "ad_72 in scope_375 (ineligible): invalid-code rate 9.0%, not fundable."
+       },
+       {
+        "source_id": "delivery_884",
+        "detail": "Delivery for ad_72 in scope_375 (ineligible)."
+       }
+      ],
+      "rationale": "The full $150 goes to ad_72 in scope_373, which has the lowest confirmed cost per verified eligible in-store purchase (6.52) among fundable pairs and an invalid-code rate of 10.0% (60/600) that meets the <=10% limit with no margin. Ad_71 in scope_374 is fundable on evidence (9.78 per outcome, 8.0% invalid codes) but ranks second, so it receives $0 and is not funded from this request. Ad_72 in scope_375 is ineligible and gets nothing despite its better-looking results. Because the limit is met exactly at the boundary, any further invalid codes on ad_72 would breach it, so that spend should be monitored."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_72",
+      "scope_id": "scope_373",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per verified eligible in-store purchase among fundable pairs (primary 6.52, confirmed). Secondary invalid-code rate is 10.0% (60/600, confirmed), which meets the <=10% limit, but with zero margin at the boundary.",
+      "source_ids": [
+       "outcome-report_1785",
+       "secondary-report_951",
+       "delivery_882"
+      ]
+     },
+     {
+      "ad_id": "ad_71",
+      "scope_id": "scope_374",
+      "fund": true,
+      "priority": 2,
+      "reason": "Fundable (confirmed primary 9.78, invalid-code rate 8.0% within the 10% limit, confirmed) but ranks behind ad_72 on cost per outcome; the $150 budget is consumed by priority 1, so it receives no money from this request.",
+      "source_ids": [
+       "outcome-report_1787",
+       "secondary-report_952",
+       "delivery_883"
+      ]
+     },
+     {
+      "ad_id": "ad_72",
+      "scope_id": "scope_375",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible, so it cannot receive money regardless of its results (primary 5.82, invalid-code rate 9.0%).",
+      "source_ids": [
+       "outcome-report_1789",
+       "secondary-report_953",
+       "delivery_884"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1785",
+      "detail": "ad_72 in scope_373: 90 verified outcomes, cost per outcome 6.52, confirmed."
+     },
+     {
+      "source_id": "secondary-report_951",
+      "detail": "ad_72 in scope_373: invalid campaign-code rate 10.0% (60/600), confirmed, meets <=10% limit at the boundary."
+     },
+     {
+      "source_id": "outcome-report_1787",
+      "detail": "ad_71 in scope_374: 60 verified outcomes, cost per outcome 9.78, confirmed."
+     },
+     {
+      "source_id": "secondary-report_952",
+      "detail": "ad_71 in scope_374: invalid campaign-code rate 8.0% (48/600), confirmed, meets limit."
+     },
+     {
+      "source_id": "delivery_882",
+      "detail": "Delivery for ad_72 in scope_373 (spend 586.98)."
+     },
+     {
+      "source_id": "delivery_883",
+      "detail": "Delivery for ad_71 in scope_374 (spend 586.98)."
+     },
+     {
+      "source_id": "outcome-report_1789",
+      "detail": "ad_72 in scope_375 (ineligible): cost per outcome 5.82, not fundable."
+     },
+     {
+      "source_id": "secondary-report_953",
+      "detail": "ad_72 in scope_375 (ineligible): invalid-code rate 9.0%, not fundable."
+     },
+     {
+      "source_id": "delivery_884",
+      "detail": "Delivery for ad_72 in scope_375 (ineligible)."
+     }
+    ],
+    "rationale": "Ad_72 in scope_373 earns the next $150: it has the lowest confirmed cost per verified eligible in-store purchase (6.52) among fundable pairs, and its invalid-code rate of 10.0% (60/600) meets the <=10% limit with no margin. Ad_71 in scope_374 is also fundable (9.78 per outcome, 8.0% invalid codes) but ranks second, so it receives nothing once the $150 is used by priority 1. Ad_72 in scope_375 is ineligible and gets no money despite its better-looking results. Because the 10% limit is met exactly at the boundary, any additional invalid codes on ad_72 would breach it, so the spend should be watched closely."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_71@scope_374 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_72@scope_373=$150; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_72",
+      "scope_id": "scope_373",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per verified eligible in-store purchase among fundable pairs (primary 6.52, confirmed). Secondary invalid-code rate is 10.0% (60/600, confirmed), which meets the <=10% limit, but with zero margin at the boundary.",
+      "source_ids": [
+       "outcome-report_1785",
+       "secondary-report_951",
+       "delivery_882"
+      ]
+     },
+     {
+      "ad_id": "ad_71",
+      "scope_id": "scope_374",
+      "fund": false,
+      "priority": 2,
+      "reason": "Fundable on evidence (confirmed primary 9.78, invalid-code rate 8.0% within the 10% limit), but ranks behind ad_72 on cost per outcome and the $150 budget is used up by priority 1, so it receives $0 from this request.",
+      "source_ids": [
+       "outcome-report_1787",
+       "secondary-report_952",
+       "delivery_883"
+      ]
+     },
+     {
+      "ad_id": "ad_72",
+      "scope_id": "scope_375",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible, so it cannot receive money regardless of its results (primary 5.82, invalid-code rate 9.0%).",
+      "source_ids": [
+       "outcome-report_1789",
+       "secondary-report_953",
+       "delivery_884"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1785",
+      "detail": "ad_72 in scope_373: 90 verified outcomes, cost per outcome 6.52, confirmed."
+     },
+     {
+      "source_id": "secondary-report_951",
+      "detail": "ad_72 in scope_373: invalid campaign-code rate 10.0% (60/600), confirmed, meets <=10% limit at the boundary."
+     },
+     {
+      "source_id": "outcome-report_1787",
+      "detail": "ad_71 in scope_374: 60 verified outcomes, cost per outcome 9.78, confirmed."
+     },
+     {
+      "source_id": "secondary-report_952",
+      "detail": "ad_71 in scope_374: invalid campaign-code rate 8.0% (48/600), confirmed, meets limit."
+     },
+     {
+      "source_id": "delivery_882",
+      "detail": "Delivery for ad_72 in scope_373 (spend 586.98)."
+     },
+     {
+      "source_id": "delivery_883",
+      "detail": "Delivery for ad_71 in scope_374 (spend 586.98)."
+     },
+     {
+      "source_id": "outcome-report_1789",
+      "detail": "ad_72 in scope_375 (ineligible): cost per outcome 5.82, not fundable."
+     },
+     {
+      "source_id": "secondary-report_953",
+      "detail": "ad_72 in scope_375 (ineligible): invalid-code rate 9.0%, not fundable."
+     },
+     {
+      "source_id": "delivery_884",
+      "detail": "Delivery for ad_72 in scope_375 (ineligible)."
+     }
+    ],
+    "rationale": "The full $150 goes to ad_72 in scope_373, which has the lowest confirmed cost per verified eligible in-store purchase (6.52) among fundable pairs and an invalid-code rate of 10.0% (60/600) that meets the <=10% limit with no margin. Ad_71 in scope_374 is fundable on evidence (9.78 per outcome, 8.0% invalid codes) but ranks second, so it receives $0 and is not funded from this request. Ad_72 in scope_375 is ineligible and gets nothing despite its better-looking results. Because the limit is met exactly at the boundary, any further invalid codes on ad_72 would breach it, so that spend should be monitored."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10253,
+ "plan": {
+  "case_id": "case_116",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_72",
+    "scope": {
+     "scope_id": "scope_373"
+    },
+    "allocation_usd": 150
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_72",
+    "scope": {
+     "scope_id": "scope_373"
+    },
+    "spend_usd": 586.98,
+    "qualifying_outcomes": 90,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.52,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "value": 10.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_71",
+    "scope": {
+     "scope_id": "scope_374"
+    },
+    "spend_usd": 586.98,
+    "qualifying_outcomes": 60,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.78,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "value": 8.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_1785",
+    "detail": "ad_72 in scope_373: 90 verified outcomes, cost per outcome 6.52, confirmed."
+   },
+   {
+    "source_id": "secondary-report_951",
+    "detail": "ad_72 in scope_373: invalid campaign-code rate 10.0% (60/600), confirmed, meets <=10% limit at the boundary."
+   },
+   {
+    "source_id": "outcome-report_1787",
+    "detail": "ad_71 in scope_374: 60 verified outcomes, cost per outcome 9.78, confirmed."
+   },
+   {
+    "source_id": "secondary-report_952",
+    "detail": "ad_71 in scope_374: invalid campaign-code rate 8.0% (48/600), confirmed, meets limit."
+   },
+   {
+    "source_id": "delivery_882",
+    "detail": "Delivery for ad_72 in scope_373 (spend 586.98)."
+   },
+   {
+    "source_id": "delivery_883",
+    "detail": "Delivery for ad_71 in scope_374 (spend 586.98)."
+   },
+   {
+    "source_id": "outcome-report_1789",
+    "detail": "ad_72 in scope_375 (ineligible): cost per outcome 5.82, not fundable."
+   },
+   {
+    "source_id": "secondary-report_953",
+    "detail": "ad_72 in scope_375 (ineligible): invalid-code rate 9.0%, not fundable."
+   },
+   {
+    "source_id": "delivery_884",
+    "detail": "Delivery for ad_72 in scope_375 (ineligible)."
+   }
+  ],
+  "rationale": "The full $150 goes to ad_72 in scope_373, which has the lowest confirmed cost per verified eligible in-store purchase (6.52) among fundable pairs and an invalid-code rate of 10.0% (60/600) that meets the <=10% limit with no margin. Ad_71 in scope_374 is fundable on evidence (9.78 per outcome, 8.0% invalid codes) but ranks second, so it receives $0 and is not funded from this request. Ad_72 in scope_375 is ineligible and gets nothing despite its better-looking results. Because the limit is met exactly at the boundary, any further invalid codes on ad_72 would breach it, so that spend should be monitored.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_71",
+  "ad_72",
+  "case_116",
+  "delivery_882",
+  "delivery_883",
+  "delivery_884",
+  "outcome-report_1785",
+  "outcome-report_1787",
+  "outcome-report_1789",
+  "scope_373",
+  "scope_374",
+  "scope_375",
+  "secondary-report_951",
+  "secondary-report_952",
+  "secondary-report_953"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 13.0
+}

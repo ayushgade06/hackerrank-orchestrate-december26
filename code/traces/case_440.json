@@ -1,0 +1,670 @@
+{
+ "case_id": "case_440",
+ "spec": {
+  "booking_mode": "at_most_one_full_budget",
+  "projection_rule": "floor_price_x_outcomes_per_dollar",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Use the fixed quotes from the live account note"
+   },
+   {
+    "source_id": "question",
+    "text": "Use the settled historical secondary rate to check eligibility."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Choose between the competing activation windows, booking at most one complete block, for the higher completed-household count",
+    "quote": {
+     "source_id": "question",
+     "text": "wants the higher completed-household count for this booking"
+    }
+   }
+  ],
+  "named_markets": [
+   "Dallas–Fort Worth"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one eligible household after four lines are active and required number transfers settle within seven days of the ad click.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": "Use the settled historical secondary rate to check eligibility.",
+  "columns": {
+   "case_id": "case_440",
+   "campaign_id": "campaign_06",
+   "question": "The Dallas–Fort Worth AT&T team has competing activation windows and wants the higher completed-household count for this booking. Use the fixed quotes from the live account note and check the transfer failure rate. Count one eligible household after four lines are active and required number transfers settle within seven days of the ad click. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+   "as_of": "2026-03-13",
+   "decision_deadline": "2026-03-17",
+   "budget_usd": 145.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "four_distinct_lines_active_and_ports_complete",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "number_transfer_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [
+   {
+    "limit_id": "ad-limit_710",
+    "ad_id": "ad_28",
+    "term_type": "block_price",
+    "amount": 65.0,
+    "status": "signed",
+    "indivisible": true,
+    "quote": {
+     "source_id": "ad-limit_710",
+     "text": "$65 total"
+    },
+    "scope_id": "scope_556",
+    "reported_on": "2026-03-12",
+    "effective_on": "2026-03-12",
+    "grounding_errors": []
+   },
+   {
+    "limit_id": "ad-limit_712",
+    "ad_id": "ad_29",
+    "term_type": "block_price",
+    "amount": 138.0,
+    "status": "signed",
+    "indivisible": true,
+    "quote": {
+     "source_id": "ad-limit_712",
+     "text": "$138 total"
+    },
+    "scope_id": "scope_556",
+    "reported_on": "2026-03-12",
+    "effective_on": "2026-03-12",
+    "grounding_errors": []
+   }
+  ],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_440",
+  "question": "The Dallas–Fort Worth AT&T team has competing activation windows and wants the higher completed-household count for this booking. Use the fixed quotes from the live account note and check the transfer failure rate. Count one eligible household after four lines are active and required number transfers settle within seven days of the ad click. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+  "request": {
+   "campaign_id": "campaign_06",
+   "as_of": "2026-03-13",
+   "decision_deadline": "2026-03-17",
+   "budget_usd": 145.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "four_distinct_lines_active_and_ports_complete",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "number_transfer_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Choose between the competing activation windows, booking at most one complete block, for the higher completed-household count"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Dallas–Fort Worth"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "at_most_one_full_budget",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Use the fixed quotes from the live account note",
+    "Use the settled historical secondary rate to check eligibility."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [
+   {
+    "limit_id": "ad-limit_710",
+    "ad_id": "ad_28",
+    "scope_id": "scope_556",
+    "term": "block_price",
+    "amount": 65.0,
+    "indivisible": true,
+    "quote": "$65 total"
+   },
+   {
+    "limit_id": "ad-limit_712",
+    "ad_id": "ad_29",
+    "scope_id": "scope_556",
+    "term": "block_price",
+    "amount": 138.0,
+    "indivisible": true,
+    "quote": "$138 total"
+   }
+  ],
+  "test_schedules": [],
+  "booking_options": [
+   {
+    "option_id": "ad_28@scope_556",
+    "ad_id": "ad_28",
+    "scope_id": "scope_556",
+    "price_usd": 65.0,
+    "projected_outcomes": 12,
+    "contribution_per_outcome": null,
+    "net_usd": null,
+    "feasible": true,
+    "steps": [
+     "price = 65 (signed block)",
+     "projected = floor(65 x 88 / 447.08) = 12"
+    ],
+    "legs": []
+   },
+   {
+    "option_id": "ad_29@scope_556",
+    "ad_id": "ad_29",
+    "scope_id": "scope_556",
+    "price_usd": 138.0,
+    "projected_outcomes": 19,
+    "contribution_per_outcome": null,
+    "net_usd": null,
+    "feasible": true,
+    "steps": [
+     "price = 138 (signed block)",
+     "projected = floor(138 x 64 / 447.08) = 19"
+    ],
+    "legs": []
+   }
+  ],
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_28",
+    "scope_id": "scope_556",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Dallas–Fort Worth",
+     "audience": "Shoppers checking whether all four phones can switch together",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_1160"
+    ],
+    "spend_usd": 447.08,
+    "qualifying_outcomes": 88,
+    "primary": {
+     "value": 88.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2424"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.69,
+     "numerator": 36,
+     "denominator": 468,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1229"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 46,
+      "current_numerator": 36,
+      "steps": "floor(10% x 468) = floor(46.80) = 46"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 65.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": null,
+     "ad_limit_usd": 65.0,
+     "ad_limit_id": "ad-limit_710",
+     "block_usd": 65.0
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_29",
+    "scope_id": "scope_556",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Dallas–Fort Worth",
+     "audience": "Shoppers checking whether all four phones can switch together",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_1161"
+    ],
+    "spend_usd": 447.08,
+    "qualifying_outcomes": 64,
+    "primary": {
+     "value": 64.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2426"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.46,
+     "numerator": 20,
+     "denominator": 268,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1230"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 26,
+      "current_numerator": 20,
+      "steps": "floor(10% x 268) = floor(26.80) = 26"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 138.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": null,
+     "ad_limit_usd": 138.0,
+     "ad_limit_id": "ad-limit_712",
+     "block_usd": 138.0
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_28",
+    "scope_id": "scope_557",
+    "eligible": false,
+    "scope": {
+     "country": "MX",
+     "region": "Monterrey",
+     "audience": "Shoppers checking whether all four phones can switch together",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_1162"
+    ],
+    "spend_usd": 447.08,
+    "qualifying_outcomes": 108,
+    "primary": {
+     "value": 108.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2429"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.26,
+     "numerator": 27,
+     "denominator": 372,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1231"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 37,
+      "current_numerator": 27,
+      "steps": "floor(10% x 372) = floor(37.20) = 37"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8725,
+   "output_tokens": 390,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_brief",
+     "input": {}
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9542,
+   "output_tokens": 1331,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_556",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only complete block that is eligible and projects the higher completed-household count: 19 projected outcomes at $138 (138 x 64 / 447.08, rounded down). Transfer failure 7.46% (20/268, confirmed) is within the 10% limit; the block fits the $145 budget.",
+        "source_ids": [
+         "outcome-report_2426",
+         "secondary-report_1230",
+         "ad-limit_712"
+        ]
+       },
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_556",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and within limit (7.69%, confirmed), but its $65 block projects only 12 outcomes; booking is at most one block, so it loses to ad_29@scope_556 on completed-household count.",
+        "source_ids": [
+         "outcome-report_2424",
+         "secondary-report_1229",
+         "ad-limit_710"
+        ]
+       },
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_557",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Monterrey, MX), so it receives no money regardless of its 7.26% confirmed transfer failure rate.",
+        "source_ids": [
+         "secondary-report_1231"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "dataset/campaign_briefs/att.md",
+        "detail": "Qualifying outcome is four distinct lines active with number transfers complete within seven days; each household counted once."
+       },
+       {
+        "source_id": "outcome-report_2426",
+        "detail": "ad_29 in scope_556: 64 confirmed qualifying outcomes on $447.08 historical spend."
+       },
+       {
+        "source_id": "secondary-report_1230",
+        "detail": "ad_29 in scope_556: transfer failure 20/268 = 7.46%, confirmed, meets the <=10% limit (max within limit 26)."
+       },
+       {
+        "source_id": "ad-limit_712",
+        "detail": "ad_29 block price $138 total, indivisible."
+       },
+       {
+        "source_id": "outcome-report_2424",
+        "detail": "ad_28 in scope_556: 88 confirmed qualifying outcomes on $447.08 historical spend."
+       },
+       {
+        "source_id": "secondary-report_1229",
+        "detail": "ad_28 in scope_556: transfer failure 36/468 = 7.69%, confirmed, meets the limit."
+       },
+       {
+        "source_id": "ad-limit_710",
+        "detail": "ad_28 block price $65 total, indivisible."
+       }
+      ],
+      "rationale": "The request is to book at most one complete block for the highest completed-household count in Dallas–Fort Worth. ad_29 at $138 projects 19 completed households versus 12 for ad_28 at $65, and both pass the 10% transfer-failure limit on confirmed data, so ad_29@scope_556 is the one block booked. The remaining $7 cannot buy a partial block, so it stays unallocated. ad_28 is not funded because booking is exclusive, and the Monterrey scope is ineligible."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_brief",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_556",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only complete block that is eligible and projects the higher completed-household count: 19 projected outcomes at $138 (138 x 64 / 447.08, rounded down). Transfer failure 7.46% (20/268, confirmed) is within the 10% limit; the block fits the $145 budget.",
+      "source_ids": [
+       "outcome-report_2426",
+       "secondary-report_1230",
+       "ad-limit_712"
+      ]
+     },
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_556",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and within limit (7.69%, confirmed), but its $65 block projects only 12 outcomes; booking is at most one block, so it loses to ad_29@scope_556 on completed-household count.",
+      "source_ids": [
+       "outcome-report_2424",
+       "secondary-report_1229",
+       "ad-limit_710"
+      ]
+     },
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_557",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Monterrey, MX), so it receives no money regardless of its 7.26% confirmed transfer failure rate.",
+      "source_ids": [
+       "secondary-report_1231"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "dataset/campaign_briefs/att.md",
+      "detail": "Qualifying outcome is four distinct lines active with number transfers complete within seven days; each household counted once."
+     },
+     {
+      "source_id": "outcome-report_2426",
+      "detail": "ad_29 in scope_556: 64 confirmed qualifying outcomes on $447.08 historical spend."
+     },
+     {
+      "source_id": "secondary-report_1230",
+      "detail": "ad_29 in scope_556: transfer failure 20/268 = 7.46%, confirmed, meets the <=10% limit (max within limit 26)."
+     },
+     {
+      "source_id": "ad-limit_712",
+      "detail": "ad_29 block price $138 total, indivisible."
+     },
+     {
+      "source_id": "outcome-report_2424",
+      "detail": "ad_28 in scope_556: 88 confirmed qualifying outcomes on $447.08 historical spend."
+     },
+     {
+      "source_id": "secondary-report_1229",
+      "detail": "ad_28 in scope_556: transfer failure 36/468 = 7.69%, confirmed, meets the limit."
+     },
+     {
+      "source_id": "ad-limit_710",
+      "detail": "ad_28 block price $65 total, indivisible."
+     }
+    ],
+    "rationale": "The request is to book at most one complete block for the highest completed-household count in Dallas–Fort Worth. ad_29 at $138 projects 19 completed households versus 12 for ad_28 at $65, and both pass the 10% transfer-failure limit on confirmed data, so ad_29@scope_556 is the one block booked. The remaining $7 cannot buy a partial block, so it stays unallocated. ad_28 is not funded because booking is exclusive, and the Monterrey scope is ineligible."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9542,
+ "plan": {
+  "case_id": "case_440",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_556"
+    },
+    "allocation_usd": 138
+   }
+  ],
+  "unallocated_budget_usd": 7.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_556"
+    },
+    "spend_usd": 447.08,
+    "qualifying_outcomes": 88,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 88.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 7.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_556"
+    },
+    "spend_usd": 447.08,
+    "qualifying_outcomes": 64,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 64.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 7.46,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "dataset/campaign_briefs/att.md",
+    "detail": "Qualifying outcome is four distinct lines active with number transfers complete within seven days; each household counted once."
+   },
+   {
+    "source_id": "outcome-report_2426",
+    "detail": "ad_29 in scope_556: 64 confirmed qualifying outcomes on $447.08 historical spend."
+   },
+   {
+    "source_id": "secondary-report_1230",
+    "detail": "ad_29 in scope_556: transfer failure 20/268 = 7.46%, confirmed, meets the <=10% limit (max within limit 26)."
+   },
+   {
+    "source_id": "ad-limit_712",
+    "detail": "ad_29 block price $138 total, indivisible."
+   },
+   {
+    "source_id": "outcome-report_2424",
+    "detail": "ad_28 in scope_556: 88 confirmed qualifying outcomes on $447.08 historical spend."
+   },
+   {
+    "source_id": "secondary-report_1229",
+    "detail": "ad_28 in scope_556: transfer failure 36/468 = 7.69%, confirmed, meets the limit."
+   },
+   {
+    "source_id": "ad-limit_710",
+    "detail": "ad_28 block price $65 total, indivisible."
+   }
+  ],
+  "rationale": "The request is to book at most one complete block for the highest completed-household count in Dallas–Fort Worth. ad_29 at $138 projects 19 completed households versus 12 for ad_28 at $65, and both pass the 10% transfer-failure limit on confirmed data, so ad_29@scope_556 is the one block booked. The remaining $7 cannot buy a partial block, so it stays unallocated. ad_28 is not funded because booking is exclusive, and the Monterrey scope is ineligible.",
+  "fallback_used": false
+ },
+ "tool_call_count": 1,
+ "repairs": 0,
+ "block_prices": [
+  [
+   "scope_556",
+   "ad_28",
+   65.0
+  ],
+  [
+   "scope_556",
+   "ad_29",
+   138.0
+  ]
+ ],
+ "seen_ids": [
+  "ad-limit_710",
+  "ad-limit_712",
+  "ad_28",
+  "ad_29",
+  "case_440",
+  "dataset/campaign_briefs/att.md",
+  "delivery_1160",
+  "delivery_1161",
+  "delivery_1162",
+  "outcome-report_2424",
+  "outcome-report_2426",
+  "outcome-report_2429",
+  "scope_556",
+  "scope_557",
+  "secondary-report_1229",
+  "secondary-report_1230",
+  "secondary-report_1231"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 12.1
+}

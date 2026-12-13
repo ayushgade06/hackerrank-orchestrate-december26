@@ -1,0 +1,1115 @@
+{
+ "case_id": "case_342",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Recommend where the next spend should go, backed by the most efficient qualified delivery for fulfilled paid featured-drink orders",
+    "quote": {
+     "source_id": "question",
+     "text": "Where would the next spend be backed by the most efficient qualified delivery for fulfilled paid featured-drink orders?"
+    }
+   },
+   {
+    "kind": "analyze_comparison",
+    "detail": "Explain which breakdown matters for the comparison",
+    "quote": {
+     "source_id": "question",
+     "text": "Explain which breakdown matters."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_342",
+   "campaign_id": "campaign_22",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for fulfilled paid featured-drink orders? Explain which breakdown matters. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+   "as_of": "2026-07-25",
+   "decision_deadline": "2026-07-27",
+   "budget_usd": 135.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "paid_pickup_cancellation_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_342",
+  "question": "Where would the next spend be backed by the most efficient qualified delivery for fulfilled paid featured-drink orders? Explain which breakdown matters. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+  "request": {
+   "campaign_id": "campaign_22",
+   "as_of": "2026-07-25",
+   "decision_deadline": "2026-07-27",
+   "budget_usd": 135.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "paid_pickup_cancellation_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Recommend where the next spend should go, backed by the most efficient qualified delivery for fulfilled paid featured-drink orders"
+    },
+    {
+     "kind": "analyze_comparison",
+     "detail": "Explain which breakdown matters for the comparison"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_101",
+    "scope_id": "scope_859",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Los Angeles",
+     "audience": "Nearby tea shoppers who checked the pickup menu",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1631"
+    ],
+    "spend_usd": 1006.48,
+    "qualifying_outcomes": 56,
+    "primary": {
+     "value": 17.97,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3431"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.5,
+     "numerator": 66,
+     "denominator": 1200,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1700"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 96,
+      "current_numerator": 66,
+      "steps": "floor(8% x 1200) = floor(96.00) = 96"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero"
+    ]
+   },
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_859",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Los Angeles",
+     "audience": "Nearby tea shoppers who checked the pickup menu",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1630"
+    ],
+    "spend_usd": 1006.48,
+    "qualifying_outcomes": 120,
+    "primary": {
+     "value": 8.39,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3429"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.08,
+     "numerator": 24,
+     "denominator": 472,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1699"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 37,
+      "current_numerator": 24,
+      "steps": "floor(8% x 472) = floor(37.76) = 37"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero"
+    ]
+   },
+   {
+    "ad_id": "ad_101",
+    "scope_id": "scope_860",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Los Angeles",
+     "audience": "Nearby tea shoppers who checked the pickup menu",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1633"
+    ],
+    "spend_usd": 1006.48,
+    "qualifying_outcomes": 152,
+    "primary": {
+     "value": 6.62,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3435"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.58,
+     "numerator": 65,
+     "denominator": 1165,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1702"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 93,
+      "current_numerator": 65,
+      "steps": "floor(8% x 1165) = floor(93.20) = 93"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 135.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 135.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_860",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Los Angeles",
+     "audience": "Nearby tea shoppers who checked the pickup menu",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1632"
+    ],
+    "spend_usd": 1006.48,
+    "qualifying_outcomes": 48,
+    "primary": {
+     "value": 20.97,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3433"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.17,
+     "numerator": 24,
+     "denominator": 464,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1701"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 37,
+      "current_numerator": 24,
+      "steps": "floor(8% x 464) = floor(37.12) = 37"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 135.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 135.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_101",
+    "scope_id": "scope_861",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Orange County",
+     "audience": "Nearby tea shoppers who checked the pickup menu",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1635"
+    ],
+    "spend_usd": 1901.04,
+    "qualifying_outcomes": 216,
+    "primary": {
+     "value": 8.8,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3439"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.92,
+     "numerator": 16,
+     "denominator": 408,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1704"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 32,
+      "current_numerator": 16,
+      "steps": "floor(8% x 408) = floor(32.64) = 32"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_861",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Orange County",
+     "audience": "Nearby tea shoppers who checked the pickup menu",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1634"
+    ],
+    "spend_usd": 2683.84,
+    "qualifying_outcomes": 144,
+    "primary": {
+     "value": 18.64,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3437"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.76,
+     "numerator": 24,
+     "denominator": 504,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1703"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 40,
+      "current_numerator": 24,
+      "steps": "floor(8% x 504) = floor(40.32) = 40"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 9583,
+   "output_tokens": 2317,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_101",
+        "scope_id": "scope_860",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible desktop/web scope; primary cost per outcome is the lowest of the fundable pairs (confirmed), secondary cancellation rate confirmed within the 8% limit, and 135 headroom covers the full budget.",
+        "source_ids": [
+         "delivery_1633",
+         "outcome-report_3435",
+         "secondary-report_1702"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_860",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible and confirmed within the cancellation limit, but its cost per outcome is higher than ad_101 in the same scope, so it only ranks second; the budget is expected to be used up by priority 1.",
+        "source_ids": [
+         "delivery_1632",
+         "outcome-report_3433",
+         "secondary-report_1701"
+        ]
+       },
+       {
+        "ad_id": "ad_101",
+        "scope_id": "scope_859",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope cap is zero (closed), so no headroom despite confirmed results within the limit.",
+        "source_ids": [
+         "delivery_1631",
+         "outcome-report_3431",
+         "secondary-report_1700"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_859",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope cap is zero (closed), so no headroom despite confirmed results within the limit.",
+        "source_ids": [
+         "delivery_1630",
+         "outcome-report_3429",
+         "secondary-report_1699"
+        ]
+       },
+       {
+        "ad_id": "ad_101",
+        "scope_id": "scope_861",
+        "fund": false,
+        "priority": null,
+        "reason": "Orange County scope is ineligible; it gets no money regardless of its results.",
+        "source_ids": [
+         "delivery_1635",
+         "outcome-report_3439",
+         "secondary-report_1704"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_861",
+        "fund": false,
+        "priority": null,
+        "reason": "Orange County scope is ineligible; it gets no money regardless of its results.",
+        "source_ids": [
+         "delivery_1634",
+         "outcome-report_3437",
+         "secondary-report_1703"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3435",
+        "detail": "ad_101 in scope_860: confirmed primary cost per outcome, lowest among fundable pairs"
+       },
+       {
+        "source_id": "secondary-report_1702",
+        "detail": "ad_101 in scope_860: cancellation rate confirmed within the 8% limit"
+       },
+       {
+        "source_id": "outcome-report_3433",
+        "detail": "ad_102 in scope_860: confirmed primary, higher cost per outcome than ad_101"
+       },
+       {
+        "source_id": "secondary-report_1701",
+        "detail": "ad_102 in scope_860: cancellation rate confirmed within the limit"
+       },
+       {
+        "source_id": "outcome-report_3429",
+        "detail": "ad_102 in scope_859: primary confirmed but scope cap is zero"
+       },
+       {
+        "source_id": "outcome-report_3431",
+        "detail": "ad_101 in scope_859: primary confirmed but scope cap is zero"
+       },
+       {
+        "source_id": "outcome-report_3439",
+        "detail": "Orange County (scope_861) ineligible for ad_101"
+       },
+       {
+        "source_id": "outcome-report_3437",
+        "detail": "Orange County (scope_861) ineligible for ad_102"
+       }
+      ],
+      "rationale": "The full 135 budget goes to ad_101 in scope_860 (desktop web, Los Angeles), which has the lowest confirmed cost per fulfilled paid featured-drink order among pairs that can still receive money and stays within the 8% cancellation limit. The breakdown that matters is device and scope: the Los Angeles mobile iOS scope_859 has zero cap and the Orange County scope_861 is ineligible, so only the desktop scope_860 has usable headroom. ad_102 in scope_860 is fundable but ranks second on cost per outcome, so it gets no money once the budget is used by priority 1. No comparison test was run, so the result is credited to the whole ad rather than to any single creative element."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 12106,
+   "output_tokens": 1510,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_101",
+        "scope_id": "scope_860",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible desktop/web scope; primary cost per outcome is the lowest of the fundable pairs (confirmed), secondary cancellation rate confirmed within the 8% limit, and 135 headroom covers the full budget.",
+        "source_ids": [
+         "delivery_1633",
+         "outcome-report_3435",
+         "secondary-report_1702"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_860",
+        "fund": false,
+        "priority": null,
+        "reason": "Fundable on the limit (confirmed, within 8%) but ranks below ad_101 in the same scope on cost per outcome; the full 135 budget is used by priority 1, so it receives $0.",
+        "source_ids": [
+         "delivery_1632",
+         "outcome-report_3433",
+         "secondary-report_1701"
+        ]
+       },
+       {
+        "ad_id": "ad_101",
+        "scope_id": "scope_859",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope cap is zero (closed), so no headroom despite confirmed results within the limit.",
+        "source_ids": [
+         "delivery_1631",
+         "outcome-report_3431",
+         "secondary-report_1700"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_859",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope cap is zero (closed), so no headroom despite confirmed results within the limit.",
+        "source_ids": [
+         "delivery_1630",
+         "outcome-report_3429",
+         "secondary-report_1699"
+        ]
+       },
+       {
+        "ad_id": "ad_101",
+        "scope_id": "scope_861",
+        "fund": false,
+        "priority": null,
+        "reason": "Orange County scope is ineligible; it gets no money regardless of its results.",
+        "source_ids": [
+         "delivery_1635",
+         "outcome-report_3439",
+         "secondary-report_1704"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_861",
+        "fund": false,
+        "priority": null,
+        "reason": "Orange County scope is ineligible; it gets no money regardless of its results.",
+        "source_ids": [
+         "delivery_1634",
+         "outcome-report_3437",
+         "secondary-report_1703"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3435",
+        "detail": "ad_101 in scope_860: confirmed primary cost per outcome, lowest among fundable pairs"
+       },
+       {
+        "source_id": "secondary-report_1702",
+        "detail": "ad_101 in scope_860: cancellation rate confirmed within the 8% limit"
+       },
+       {
+        "source_id": "outcome-report_3433",
+        "detail": "ad_102 in scope_860: confirmed primary, higher cost per outcome than ad_101"
+       },
+       {
+        "source_id": "secondary-report_1701",
+        "detail": "ad_102 in scope_860: cancellation rate confirmed within the limit"
+       },
+       {
+        "source_id": "outcome-report_3429",
+        "detail": "ad_102 in scope_859: primary confirmed but scope cap is zero"
+       },
+       {
+        "source_id": "outcome-report_3431",
+        "detail": "ad_101 in scope_859: primary confirmed but scope cap is zero"
+       },
+       {
+        "source_id": "outcome-report_3439",
+        "detail": "Orange County (scope_861) ineligible for ad_101"
+       },
+       {
+        "source_id": "outcome-report_3437",
+        "detail": "Orange County (scope_861) ineligible for ad_102"
+       }
+      ],
+      "rationale": "The full 135 budget goes to ad_101 in scope_860 (desktop web, Los Angeles), the lowest confirmed cost per fulfilled paid featured-drink order among pairs with headroom, and it stays within the 8% cancellation limit. The breakdown that matters is device and scope: the Los Angeles mobile iOS scope_859 has a zero cap and the Orange County scope_861 is ineligible, so only desktop scope_860 has usable headroom. ad_102 in scope_860 is also fundable but ranks second on cost per outcome, so it receives $0 and nothing else is funded. No comparison test was run, so the result is credited to the whole ad rather than to a single creative element."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_101",
+      "scope_id": "scope_860",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible desktop/web scope; primary cost per outcome is the lowest of the fundable pairs (confirmed), secondary cancellation rate confirmed within the 8% limit, and 135 headroom covers the full budget.",
+      "source_ids": [
+       "delivery_1633",
+       "outcome-report_3435",
+       "secondary-report_1702"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_860",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible and confirmed within the cancellation limit, but its cost per outcome is higher than ad_101 in the same scope, so it only ranks second; the budget is expected to be used up by priority 1.",
+      "source_ids": [
+       "delivery_1632",
+       "outcome-report_3433",
+       "secondary-report_1701"
+      ]
+     },
+     {
+      "ad_id": "ad_101",
+      "scope_id": "scope_859",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope cap is zero (closed), so no headroom despite confirmed results within the limit.",
+      "source_ids": [
+       "delivery_1631",
+       "outcome-report_3431",
+       "secondary-report_1700"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_859",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope cap is zero (closed), so no headroom despite confirmed results within the limit.",
+      "source_ids": [
+       "delivery_1630",
+       "outcome-report_3429",
+       "secondary-report_1699"
+      ]
+     },
+     {
+      "ad_id": "ad_101",
+      "scope_id": "scope_861",
+      "fund": false,
+      "priority": null,
+      "reason": "Orange County scope is ineligible; it gets no money regardless of its results.",
+      "source_ids": [
+       "delivery_1635",
+       "outcome-report_3439",
+       "secondary-report_1704"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_861",
+      "fund": false,
+      "priority": null,
+      "reason": "Orange County scope is ineligible; it gets no money regardless of its results.",
+      "source_ids": [
+       "delivery_1634",
+       "outcome-report_3437",
+       "secondary-report_1703"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3435",
+      "detail": "ad_101 in scope_860: confirmed primary cost per outcome, lowest among fundable pairs"
+     },
+     {
+      "source_id": "secondary-report_1702",
+      "detail": "ad_101 in scope_860: cancellation rate confirmed within the 8% limit"
+     },
+     {
+      "source_id": "outcome-report_3433",
+      "detail": "ad_102 in scope_860: confirmed primary, higher cost per outcome than ad_101"
+     },
+     {
+      "source_id": "secondary-report_1701",
+      "detail": "ad_102 in scope_860: cancellation rate confirmed within the limit"
+     },
+     {
+      "source_id": "outcome-report_3429",
+      "detail": "ad_102 in scope_859: primary confirmed but scope cap is zero"
+     },
+     {
+      "source_id": "outcome-report_3431",
+      "detail": "ad_101 in scope_859: primary confirmed but scope cap is zero"
+     },
+     {
+      "source_id": "outcome-report_3439",
+      "detail": "Orange County (scope_861) ineligible for ad_101"
+     },
+     {
+      "source_id": "outcome-report_3437",
+      "detail": "Orange County (scope_861) ineligible for ad_102"
+     }
+    ],
+    "rationale": "The full 135 budget goes to ad_101 in scope_860 (desktop web, Los Angeles), which has the lowest confirmed cost per fulfilled paid featured-drink order among pairs that can still receive money and stays within the 8% cancellation limit. The breakdown that matters is device and scope: the Los Angeles mobile iOS scope_859 has zero cap and the Orange County scope_861 is ineligible, so only the desktop scope_860 has usable headroom. ad_102 in scope_860 is fundable but ranks second on cost per outcome, so it gets no money once the budget is used by priority 1. No comparison test was run, so the result is credited to the whole ad rather than to any single creative element."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_102@scope_860 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_101@scope_860=$135; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_101",
+      "scope_id": "scope_860",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible desktop/web scope; primary cost per outcome is the lowest of the fundable pairs (confirmed), secondary cancellation rate confirmed within the 8% limit, and 135 headroom covers the full budget.",
+      "source_ids": [
+       "delivery_1633",
+       "outcome-report_3435",
+       "secondary-report_1702"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_860",
+      "fund": false,
+      "priority": null,
+      "reason": "Fundable on the limit (confirmed, within 8%) but ranks below ad_101 in the same scope on cost per outcome; the full 135 budget is used by priority 1, so it receives $0.",
+      "source_ids": [
+       "delivery_1632",
+       "outcome-report_3433",
+       "secondary-report_1701"
+      ]
+     },
+     {
+      "ad_id": "ad_101",
+      "scope_id": "scope_859",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope cap is zero (closed), so no headroom despite confirmed results within the limit.",
+      "source_ids": [
+       "delivery_1631",
+       "outcome-report_3431",
+       "secondary-report_1700"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_859",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope cap is zero (closed), so no headroom despite confirmed results within the limit.",
+      "source_ids": [
+       "delivery_1630",
+       "outcome-report_3429",
+       "secondary-report_1699"
+      ]
+     },
+     {
+      "ad_id": "ad_101",
+      "scope_id": "scope_861",
+      "fund": false,
+      "priority": null,
+      "reason": "Orange County scope is ineligible; it gets no money regardless of its results.",
+      "source_ids": [
+       "delivery_1635",
+       "outcome-report_3439",
+       "secondary-report_1704"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_861",
+      "fund": false,
+      "priority": null,
+      "reason": "Orange County scope is ineligible; it gets no money regardless of its results.",
+      "source_ids": [
+       "delivery_1634",
+       "outcome-report_3437",
+       "secondary-report_1703"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3435",
+      "detail": "ad_101 in scope_860: confirmed primary cost per outcome, lowest among fundable pairs"
+     },
+     {
+      "source_id": "secondary-report_1702",
+      "detail": "ad_101 in scope_860: cancellation rate confirmed within the 8% limit"
+     },
+     {
+      "source_id": "outcome-report_3433",
+      "detail": "ad_102 in scope_860: confirmed primary, higher cost per outcome than ad_101"
+     },
+     {
+      "source_id": "secondary-report_1701",
+      "detail": "ad_102 in scope_860: cancellation rate confirmed within the limit"
+     },
+     {
+      "source_id": "outcome-report_3429",
+      "detail": "ad_102 in scope_859: primary confirmed but scope cap is zero"
+     },
+     {
+      "source_id": "outcome-report_3431",
+      "detail": "ad_101 in scope_859: primary confirmed but scope cap is zero"
+     },
+     {
+      "source_id": "outcome-report_3439",
+      "detail": "Orange County (scope_861) ineligible for ad_101"
+     },
+     {
+      "source_id": "outcome-report_3437",
+      "detail": "Orange County (scope_861) ineligible for ad_102"
+     }
+    ],
+    "rationale": "The full 135 budget goes to ad_101 in scope_860 (desktop web, Los Angeles), the lowest confirmed cost per fulfilled paid featured-drink order among pairs with headroom, and it stays within the 8% cancellation limit. The breakdown that matters is device and scope: the Los Angeles mobile iOS scope_859 has a zero cap and the Orange County scope_861 is ineligible, so only desktop scope_860 has usable headroom. ad_102 in scope_860 is also fundable but ranks second on cost per outcome, so it receives $0 and nothing else is funded. No comparison test was run, so the result is credited to the whole ad rather than to a single creative element."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 12106,
+ "plan": {
+  "case_id": "case_342",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_860"
+    },
+    "allocation_usd": 135
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_859"
+    },
+    "spend_usd": 1006.48,
+    "qualifying_outcomes": 56,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 17.97,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.5,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_859"
+    },
+    "spend_usd": 1006.48,
+    "qualifying_outcomes": 120,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.39,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.08,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_860"
+    },
+    "spend_usd": 1006.48,
+    "qualifying_outcomes": 152,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.62,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.58,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_860"
+    },
+    "spend_usd": 1006.48,
+    "qualifying_outcomes": 48,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 20.97,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.17,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_3435",
+    "detail": "ad_101 in scope_860: confirmed primary cost per outcome, lowest among fundable pairs"
+   },
+   {
+    "source_id": "secondary-report_1702",
+    "detail": "ad_101 in scope_860: cancellation rate confirmed within the 8% limit"
+   },
+   {
+    "source_id": "outcome-report_3433",
+    "detail": "ad_102 in scope_860: confirmed primary, higher cost per outcome than ad_101"
+   },
+   {
+    "source_id": "secondary-report_1701",
+    "detail": "ad_102 in scope_860: cancellation rate confirmed within the limit"
+   },
+   {
+    "source_id": "outcome-report_3429",
+    "detail": "ad_102 in scope_859: primary confirmed but scope cap is zero"
+   },
+   {
+    "source_id": "outcome-report_3431",
+    "detail": "ad_101 in scope_859: primary confirmed but scope cap is zero"
+   },
+   {
+    "source_id": "outcome-report_3439",
+    "detail": "Orange County (scope_861) ineligible for ad_101"
+   },
+   {
+    "source_id": "outcome-report_3437",
+    "detail": "Orange County (scope_861) ineligible for ad_102"
+   }
+  ],
+  "rationale": "The full 135 budget goes to ad_101 in scope_860 (desktop web, Los Angeles), the lowest confirmed cost per fulfilled paid featured-drink order among pairs with headroom, and it stays within the 8% cancellation limit. The breakdown that matters is device and scope: the Los Angeles mobile iOS scope_859 has a zero cap and the Orange County scope_861 is ineligible, so only desktop scope_860 has usable headroom. ad_102 in scope_860 is also fundable but ranks second on cost per outcome, so it receives $0 and nothing else is funded. No comparison test was run, so the result is credited to the whole ad rather than to a single creative element.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_101",
+  "ad_102",
+  "case_342",
+  "delivery_1630",
+  "delivery_1631",
+  "delivery_1632",
+  "delivery_1633",
+  "delivery_1634",
+  "delivery_1635",
+  "outcome-report_3429",
+  "outcome-report_3431",
+  "outcome-report_3433",
+  "outcome-report_3435",
+  "outcome-report_3437",
+  "outcome-report_3439",
+  "scope_859",
+  "scope_860",
+  "scope_861",
+  "secondary-report_1699",
+  "secondary-report_1700",
+  "secondary-report_1701",
+  "secondary-report_1702",
+  "secondary-report_1703",
+  "secondary-report_1704"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 16.4
+}

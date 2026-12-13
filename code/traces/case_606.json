@@ -1,0 +1,876 @@
+{
+ "case_id": "case_606",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "benchmark_check",
+    "detail": "Say whether the past campaign report is a usable benchmark for this client",
+    "quote": {
+     "source_id": "question",
+     "text": "Does it give us a usable benchmark for this client"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Allocate spend for net contribution from retained eligible playsets",
+    "quote": {
+     "source_id": "question",
+     "text": "where should we spend for net contribution from retained eligible playsets"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [
+   "delivery_2352"
+  ],
+  "qualifying_outcome_text": "Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_606",
+   "campaign_id": "campaign_11",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for net contribution from retained eligible playsets? Use delivery_2352 as the reference extract for this review. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+   "as_of": "2026-12-20",
+   "decision_deadline": "2026-12-23",
+   "budget_usd": 125.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_playset_order",
+   "outcome_value_usd": 26.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_delivery_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_606",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for net contribution from retained eligible playsets? Use delivery_2352 as the reference extract for this review. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+  "request": {
+   "campaign_id": "campaign_11",
+   "as_of": "2026-12-20",
+   "decision_deadline": "2026-12-23",
+   "budget_usd": 125.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_playset_order",
+   "outcome_value_usd": 26.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_delivery_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "benchmark_check",
+     "detail": "Say whether the past campaign report is a usable benchmark for this client"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Allocate spend for net contribution from retained eligible playsets"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [
+    "delivery_2352"
+   ],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [
+   {
+    "delivery_id": "delivery_2352",
+    "ad_id": "ad_50",
+    "scope_id": "scope_1363",
+    "usable": false,
+    "reasons": [
+     "counts no outcome event, not the client's retained_eligible_playset_order",
+     "window unknown days vs the client's [3]"
+    ],
+    "outcome_report_ids": [
+     "outcome-report_4939"
+    ]
+   }
+  ],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_1363",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Playset shoppers checking delivery before the holiday",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2352"
+    ],
+    "spend_usd": 1247.2,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": []
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": null,
+     "status": "unavailable",
+     "meets_limit": null,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "primary_unavailable",
+     "secondary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_1364",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Playset shoppers checking delivery before the holiday",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2349"
+    ],
+    "spend_usd": 1320.5,
+    "qualifying_outcomes": 180,
+    "primary": {
+     "value": 3359.5,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4933"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.44,
+     "numerator": 12,
+     "denominator": 270,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2362"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 21,
+      "current_numerator": 12,
+      "steps": "floor(8% x 270) = floor(21.60) = 21"
+     }
+    },
+    "value_per_dollar": 2.54,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_51",
+    "scope_id": "scope_1364",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Playset shoppers checking delivery before the holiday",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2350"
+    ],
+    "spend_usd": 1320.5,
+    "qualifying_outcomes": 140,
+    "primary": {
+     "value": 2319.5,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4935"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.52,
+     "numerator": 27,
+     "denominator": 414,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2363"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 33,
+      "current_numerator": 27,
+      "steps": "floor(8% x 414) = floor(33.12) = 33"
+     }
+    },
+    "value_per_dollar": 1.76,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_51",
+    "scope_id": "scope_1365",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Midwest",
+     "audience": "Playset shoppers checking delivery before the holiday",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2351"
+    ],
+    "spend_usd": 1555.2,
+    "qualifying_outcomes": 280,
+    "primary": {
+     "value": 5724.8,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4937"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.51,
+     "numerator": 49,
+     "denominator": 889,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2364"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 71,
+      "current_numerator": 49,
+      "steps": "floor(8% x 889) = floor(71.12) = 71"
+     }
+    },
+    "value_per_dollar": 3.68,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8671,
+   "output_tokens": 2492,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_50",
+        "scope_id": "scope_1364",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; primary confirmed (180 outcomes) and secondary late-gift rate 4.44% meets the <=8% limit (confirmed). Highest value per dollar (2.54) of the fundable pairs, so it fills first up to the scope cap.",
+        "source_ids": [
+         "delivery_2349",
+         "outcome-report_4933",
+         "secondary-report_2362"
+        ]
+       },
+       {
+        "ad_id": "ad_51",
+        "scope_id": "scope_1364",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible scope; primary confirmed (140 outcomes) and secondary 6.52% meets the <=8% limit (confirmed). Lower value per dollar (1.76) than ad_50, so it takes only what remains of the shared scope cap after ad_50.",
+        "source_ids": [
+         "delivery_2350",
+         "outcome-report_4935",
+         "secondary-report_2363"
+        ]
+       },
+       {
+        "ad_id": "ad_50",
+        "scope_id": "scope_1363",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; receives no funding regardless of results. The reference delivery_2352 sits here and cannot be used as a benchmark.",
+        "source_ids": [
+         "delivery_2352",
+         "outcome-report_4939"
+        ]
+       },
+       {
+        "ad_id": "ad_51",
+        "scope_id": "scope_1365",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Midwest, Android) despite strong value per dollar (3.68); no money allowed.",
+        "source_ids": [
+         "delivery_2351",
+         "outcome-report_4937"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2352",
+        "detail": "Reference extract for the past campaign report (ad_50, scope_1363). Not usable as a benchmark: it counts no outcome event matching retained_eligible_playset_order and its window is unknown versus the client's 3 days."
+       },
+       {
+        "source_id": "outcome-report_4939",
+        "detail": "Outcome report behind the reference extract; does not count the client's success event."
+       },
+       {
+        "source_id": "delivery_2349",
+        "detail": "ad_50 in scope_1364: 180 qualifying outcomes, value 3359.5, value per dollar 2.54."
+       },
+       {
+        "source_id": "outcome-report_4933",
+        "detail": "Confirmed primary for ad_50 in scope_1364."
+       },
+       {
+        "source_id": "secondary-report_2362",
+        "detail": "Confirmed late-gift rate 4.44% (12/270) for ad_50 in scope_1364, within the 8% limit."
+       },
+       {
+        "source_id": "delivery_2350",
+        "detail": "ad_51 in scope_1364: 140 qualifying outcomes, value 2319.5, value per dollar 1.76."
+       },
+       {
+        "source_id": "outcome-report_4935",
+        "detail": "Confirmed primary for ad_51 in scope_1364."
+       },
+       {
+        "source_id": "secondary-report_2363",
+        "detail": "Confirmed late-gift rate 6.52% (27/414) for ad_51 in scope_1364, within the 8% limit."
+       },
+       {
+        "source_id": "delivery_2351",
+        "detail": "ad_51 in scope_1365 (Midwest, Android): ineligible, excluded."
+       }
+      ],
+      "rationale": "The past report is not a usable benchmark: delivery_2352 counts no retained_eligible_playset_order events and its window does not match the client's 3-day window, so I did not use its numbers. Two eligible pairs in scope_1364 meet the 8% late-gift limit on confirmed data; ad_50 has the higher value per dollar (2.54 vs 1.76), so it fills first up to the 125 USD scope cap and ad_51 takes only what remains of that shared cap. The ineligible pairs (ad_50 in scope_1363 and ad_51 in scope_1365) get nothing, and any budget not covered by the eligible headroom is left unallocated."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 11357,
+   "output_tokens": 1473,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_50",
+        "scope_id": "scope_1364",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; primary confirmed (180 outcomes) and secondary late-gift rate 4.44% meets the <=8% limit (confirmed). Highest value per dollar (2.54) of the fundable pairs, so it takes the full scope cap.",
+        "source_ids": [
+         "delivery_2349",
+         "outcome-report_4933",
+         "secondary-report_2362"
+        ]
+       },
+       {
+        "ad_id": "ad_51",
+        "scope_id": "scope_1364",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and meets the 8% limit (confirmed), but it shares the scope_1364 cap of 125 USD with ad_50, which has higher value per dollar (2.54 vs 1.76) and absorbs the full cap. No money left for it.",
+        "source_ids": [
+         "delivery_2350",
+         "outcome-report_4935",
+         "secondary-report_2363"
+        ]
+       },
+       {
+        "ad_id": "ad_50",
+        "scope_id": "scope_1363",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; receives no funding regardless of results. The reference delivery_2352 sits here and cannot be used as a benchmark.",
+        "source_ids": [
+         "delivery_2352",
+         "outcome-report_4939"
+        ]
+       },
+       {
+        "ad_id": "ad_51",
+        "scope_id": "scope_1365",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Midwest, Android) despite strong value per dollar (3.68); no money allowed.",
+        "source_ids": [
+         "delivery_2351",
+         "outcome-report_4937"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2352",
+        "detail": "Reference extract for the past campaign report (ad_50, scope_1363). Not usable as a benchmark: it counts no outcome event matching retained_eligible_playset_order and its window is unknown versus the client's 3 days."
+       },
+       {
+        "source_id": "outcome-report_4939",
+        "detail": "Outcome report behind the reference extract; does not count the client's success event."
+       },
+       {
+        "source_id": "delivery_2349",
+        "detail": "ad_50 in scope_1364: 180 qualifying outcomes, value 3359.5, value per dollar 2.54."
+       },
+       {
+        "source_id": "outcome-report_4933",
+        "detail": "Confirmed primary for ad_50 in scope_1364."
+       },
+       {
+        "source_id": "secondary-report_2362",
+        "detail": "Confirmed late-gift rate 4.44% (12/270) for ad_50 in scope_1364, within the 8% limit."
+       },
+       {
+        "source_id": "delivery_2350",
+        "detail": "ad_51 in scope_1364: 140 qualifying outcomes, value 2319.5, value per dollar 1.76."
+       },
+       {
+        "source_id": "outcome-report_4935",
+        "detail": "Confirmed primary for ad_51 in scope_1364."
+       },
+       {
+        "source_id": "secondary-report_2363",
+        "detail": "Confirmed late-gift rate 6.52% (27/414) for ad_51 in scope_1364, within the 8% limit."
+       },
+       {
+        "source_id": "delivery_2351",
+        "detail": "ad_51 in scope_1365 (Midwest, Android): ineligible, excluded."
+       }
+      ],
+      "rationale": "The past report is not a usable benchmark: delivery_2352 counts no retained_eligible_playset_order events and its window does not match the client's 3-day window, so its numbers are not used. The only fundable scope is scope_1364, where ad_50 has the higher value per dollar (2.54 vs 1.76) and takes the full 125 USD scope cap, which is the whole budget. ad_51 in that scope also meets the limit but gets nothing because the shared cap is used up; the ineligible pairs get nothing, and no budget is left unallocated beyond the 125 USD on ad_50."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_50",
+      "scope_id": "scope_1364",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; primary confirmed (180 outcomes) and secondary late-gift rate 4.44% meets the <=8% limit (confirmed). Highest value per dollar (2.54) of the fundable pairs, so it fills first up to the scope cap.",
+      "source_ids": [
+       "delivery_2349",
+       "outcome-report_4933",
+       "secondary-report_2362"
+      ]
+     },
+     {
+      "ad_id": "ad_51",
+      "scope_id": "scope_1364",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible scope; primary confirmed (140 outcomes) and secondary 6.52% meets the <=8% limit (confirmed). Lower value per dollar (1.76) than ad_50, so it takes only what remains of the shared scope cap after ad_50.",
+      "source_ids": [
+       "delivery_2350",
+       "outcome-report_4935",
+       "secondary-report_2363"
+      ]
+     },
+     {
+      "ad_id": "ad_50",
+      "scope_id": "scope_1363",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; receives no funding regardless of results. The reference delivery_2352 sits here and cannot be used as a benchmark.",
+      "source_ids": [
+       "delivery_2352",
+       "outcome-report_4939"
+      ]
+     },
+     {
+      "ad_id": "ad_51",
+      "scope_id": "scope_1365",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Midwest, Android) despite strong value per dollar (3.68); no money allowed.",
+      "source_ids": [
+       "delivery_2351",
+       "outcome-report_4937"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2352",
+      "detail": "Reference extract for the past campaign report (ad_50, scope_1363). Not usable as a benchmark: it counts no outcome event matching retained_eligible_playset_order and its window is unknown versus the client's 3 days."
+     },
+     {
+      "source_id": "outcome-report_4939",
+      "detail": "Outcome report behind the reference extract; does not count the client's success event."
+     },
+     {
+      "source_id": "delivery_2349",
+      "detail": "ad_50 in scope_1364: 180 qualifying outcomes, value 3359.5, value per dollar 2.54."
+     },
+     {
+      "source_id": "outcome-report_4933",
+      "detail": "Confirmed primary for ad_50 in scope_1364."
+     },
+     {
+      "source_id": "secondary-report_2362",
+      "detail": "Confirmed late-gift rate 4.44% (12/270) for ad_50 in scope_1364, within the 8% limit."
+     },
+     {
+      "source_id": "delivery_2350",
+      "detail": "ad_51 in scope_1364: 140 qualifying outcomes, value 2319.5, value per dollar 1.76."
+     },
+     {
+      "source_id": "outcome-report_4935",
+      "detail": "Confirmed primary for ad_51 in scope_1364."
+     },
+     {
+      "source_id": "secondary-report_2363",
+      "detail": "Confirmed late-gift rate 6.52% (27/414) for ad_51 in scope_1364, within the 8% limit."
+     },
+     {
+      "source_id": "delivery_2351",
+      "detail": "ad_51 in scope_1365 (Midwest, Android): ineligible, excluded."
+     }
+    ],
+    "rationale": "The past report is not a usable benchmark: delivery_2352 counts no retained_eligible_playset_order events and its window does not match the client's 3-day window, so I did not use its numbers. Two eligible pairs in scope_1364 meet the 8% late-gift limit on confirmed data; ad_50 has the higher value per dollar (2.54 vs 1.76), so it fills first up to the 125 USD scope cap and ad_51 takes only what remains of that shared cap. The ineligible pairs (ad_50 in scope_1363 and ad_51 in scope_1365) get nothing, and any budget not covered by the eligible headroom is left unallocated."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_51@scope_1364 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_50@scope_1364=$125; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_50",
+      "scope_id": "scope_1364",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; primary confirmed (180 outcomes) and secondary late-gift rate 4.44% meets the <=8% limit (confirmed). Highest value per dollar (2.54) of the fundable pairs, so it takes the full scope cap.",
+      "source_ids": [
+       "delivery_2349",
+       "outcome-report_4933",
+       "secondary-report_2362"
+      ]
+     },
+     {
+      "ad_id": "ad_51",
+      "scope_id": "scope_1364",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and meets the 8% limit (confirmed), but it shares the scope_1364 cap of 125 USD with ad_50, which has higher value per dollar (2.54 vs 1.76) and absorbs the full cap. No money left for it.",
+      "source_ids": [
+       "delivery_2350",
+       "outcome-report_4935",
+       "secondary-report_2363"
+      ]
+     },
+     {
+      "ad_id": "ad_50",
+      "scope_id": "scope_1363",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; receives no funding regardless of results. The reference delivery_2352 sits here and cannot be used as a benchmark.",
+      "source_ids": [
+       "delivery_2352",
+       "outcome-report_4939"
+      ]
+     },
+     {
+      "ad_id": "ad_51",
+      "scope_id": "scope_1365",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Midwest, Android) despite strong value per dollar (3.68); no money allowed.",
+      "source_ids": [
+       "delivery_2351",
+       "outcome-report_4937"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2352",
+      "detail": "Reference extract for the past campaign report (ad_50, scope_1363). Not usable as a benchmark: it counts no outcome event matching retained_eligible_playset_order and its window is unknown versus the client's 3 days."
+     },
+     {
+      "source_id": "outcome-report_4939",
+      "detail": "Outcome report behind the reference extract; does not count the client's success event."
+     },
+     {
+      "source_id": "delivery_2349",
+      "detail": "ad_50 in scope_1364: 180 qualifying outcomes, value 3359.5, value per dollar 2.54."
+     },
+     {
+      "source_id": "outcome-report_4933",
+      "detail": "Confirmed primary for ad_50 in scope_1364."
+     },
+     {
+      "source_id": "secondary-report_2362",
+      "detail": "Confirmed late-gift rate 4.44% (12/270) for ad_50 in scope_1364, within the 8% limit."
+     },
+     {
+      "source_id": "delivery_2350",
+      "detail": "ad_51 in scope_1364: 140 qualifying outcomes, value 2319.5, value per dollar 1.76."
+     },
+     {
+      "source_id": "outcome-report_4935",
+      "detail": "Confirmed primary for ad_51 in scope_1364."
+     },
+     {
+      "source_id": "secondary-report_2363",
+      "detail": "Confirmed late-gift rate 6.52% (27/414) for ad_51 in scope_1364, within the 8% limit."
+     },
+     {
+      "source_id": "delivery_2351",
+      "detail": "ad_51 in scope_1365 (Midwest, Android): ineligible, excluded."
+     }
+    ],
+    "rationale": "The past report is not a usable benchmark: delivery_2352 counts no retained_eligible_playset_order events and its window does not match the client's 3-day window, so its numbers are not used. The only fundable scope is scope_1364, where ad_50 has the higher value per dollar (2.54 vs 1.76) and takes the full 125 USD scope cap, which is the whole budget. ad_51 in that scope also meets the limit but gets nothing because the shared cap is used up; the ineligible pairs get nothing, and no budget is left unallocated beyond the 125 USD on ad_50."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 11357,
+ "plan": {
+  "case_id": "case_606",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope": {
+     "scope_id": "scope_1364"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope": {
+     "scope_id": "scope_1364"
+    },
+    "spend_usd": 1320.5,
+    "qualifying_outcomes": 180,
+    "primary": {
+     "name": "net_value",
+     "value": 3359.5,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 4.44,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_51",
+    "scope": {
+     "scope_id": "scope_1364"
+    },
+    "spend_usd": 1320.5,
+    "qualifying_outcomes": 140,
+    "primary": {
+     "name": "net_value",
+     "value": 2319.5,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 6.52,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_2352",
+    "detail": "Reference extract for the past campaign report (ad_50, scope_1363). Not usable as a benchmark: it counts no outcome event matching retained_eligible_playset_order and its window is unknown versus the client's 3 days."
+   },
+   {
+    "source_id": "outcome-report_4939",
+    "detail": "Outcome report behind the reference extract; does not count the client's success event."
+   },
+   {
+    "source_id": "delivery_2349",
+    "detail": "ad_50 in scope_1364: 180 qualifying outcomes, value 3359.5, value per dollar 2.54."
+   },
+   {
+    "source_id": "outcome-report_4933",
+    "detail": "Confirmed primary for ad_50 in scope_1364."
+   },
+   {
+    "source_id": "secondary-report_2362",
+    "detail": "Confirmed late-gift rate 4.44% (12/270) for ad_50 in scope_1364, within the 8% limit."
+   },
+   {
+    "source_id": "delivery_2350",
+    "detail": "ad_51 in scope_1364: 140 qualifying outcomes, value 2319.5, value per dollar 1.76."
+   },
+   {
+    "source_id": "outcome-report_4935",
+    "detail": "Confirmed primary for ad_51 in scope_1364."
+   },
+   {
+    "source_id": "secondary-report_2363",
+    "detail": "Confirmed late-gift rate 6.52% (27/414) for ad_51 in scope_1364, within the 8% limit."
+   },
+   {
+    "source_id": "delivery_2351",
+    "detail": "ad_51 in scope_1365 (Midwest, Android): ineligible, excluded."
+   }
+  ],
+  "rationale": "The past report is not a usable benchmark: delivery_2352 counts no retained_eligible_playset_order events and its window does not match the client's 3-day window, so its numbers are not used. The only fundable scope is scope_1364, where ad_50 has the higher value per dollar (2.54 vs 1.76) and takes the full 125 USD scope cap, which is the whole budget. ad_51 in that scope also meets the limit but gets nothing because the shared cap is used up; the ineligible pairs get nothing, and no budget is left unallocated beyond the 125 USD on ad_50.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_50",
+  "ad_51",
+  "case_606",
+  "delivery_2349",
+  "delivery_2350",
+  "delivery_2351",
+  "delivery_2352",
+  "outcome-report_4933",
+  "outcome-report_4935",
+  "outcome-report_4937",
+  "outcome-report_4939",
+  "scope_1363",
+  "scope_1364",
+  "scope_1365",
+  "secondary-report_2362",
+  "secondary-report_2363",
+  "secondary-report_2364"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 20.3
+}

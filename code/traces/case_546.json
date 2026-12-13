@@ -1,0 +1,838 @@
+{
+ "case_id": "case_546",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Use the available room in each approved market where the delivery-level results support it."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "credit_single_element",
+    "detail": "Assess the deck's claim that one creative drove households with four active lines and completed ports",
+    "quote": {
+     "source_id": "question",
+     "text": "The latest performance deck credits one creative for households with four active lines and completed ports."
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Choose which creative version to fund, where, and how much",
+    "quote": {
+     "source_id": "question",
+     "text": "Which version should we fund, where, and how much?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_546",
+   "campaign_id": "campaign_06",
+   "question": "The latest performance deck credits one creative for households with four active lines and completed ports. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+   "as_of": "2026-03-12",
+   "decision_deadline": "2026-03-16",
+   "budget_usd": 145.0,
+   "objective": "cost_per_outcome",
+   "success_event": "four_distinct_lines_active_and_ports_complete",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "number_transfer_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_546",
+  "question": "The latest performance deck credits one creative for households with four active lines and completed ports. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+  "request": {
+   "campaign_id": "campaign_06",
+   "as_of": "2026-03-12",
+   "decision_deadline": "2026-03-16",
+   "budget_usd": 145.0,
+   "objective": "cost_per_outcome",
+   "success_event": "four_distinct_lines_active_and_ports_complete",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "number_transfer_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "credit_single_element",
+     "detail": "Assess the deck's claim that one creative drove households with four active lines and completed ports"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Choose which creative version to fund, where, and how much"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Use the available room in each approved market where the delivery-level results support it."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_28",
+    "scope_id": "scope_1008",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Dallas–Fort Worth",
+     "audience": "Households that priced four lines on the plan calculator",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1849"
+    ],
+    "spend_usd": 362.88,
+    "qualifying_outcomes": 64,
+    "primary": {
+     "value": 5.67,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3886"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.06,
+     "numerator": 40,
+     "denominator": 496,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1918"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 49,
+      "current_numerator": 40,
+      "steps": "floor(10% x 496) = floor(49.60) = 49"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 72.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 72.0,
+     "ad_limit_usd": 72.0,
+     "ad_limit_id": "ad-limit_422",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_29",
+    "scope_id": "scope_1008",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Dallas–Fort Worth",
+     "audience": "Households that priced four lines on the plan calculator",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1850"
+    ],
+    "spend_usd": 362.88,
+    "qualifying_outcomes": 88,
+    "primary": {
+     "value": 4.12,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3888"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.51,
+     "numerator": 16,
+     "denominator": 188,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1919"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 18,
+      "current_numerator": 16,
+      "steps": "floor(10% x 188) = floor(18.80) = 18"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 72.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 72.0,
+     "ad_limit_usd": 72.0,
+     "ad_limit_id": "ad-limit_423",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_29",
+    "scope_id": "scope_1009",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Houston",
+     "audience": "Households that priced four lines on the plan calculator",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1851"
+    ],
+    "spend_usd": 385.6,
+    "qualifying_outcomes": 52,
+    "primary": {
+     "value": 7.42,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3890"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.88,
+     "numerator": 12,
+     "denominator": 204,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1920"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 20,
+      "current_numerator": 12,
+      "steps": "floor(10% x 204) = floor(20.40) = 20"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 35.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 35.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8186,
+   "output_tokens": 792,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_scope_performance",
+     "input": {
+      "scope_id": "scope_1008"
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10270,
+   "output_tokens": 2103,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_1008",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per outcome in the ledger (4.12 USD, 88 qualifying outcomes); secondary transfer failure 8.51% confirmed and within the 10% limit.",
+        "source_ids": [
+         "outcome-report_3888",
+         "secondary-report_1919",
+         "ad-limit_423"
+        ]
+       },
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_1008",
+        "fund": true,
+        "priority": 2,
+        "reason": "Second-lowest cost per outcome (5.67 USD, 64 qualifying outcomes); transfer failure 8.06% confirmed and within the limit. Funded from remaining budget after ad_29 in the same scope.",
+        "source_ids": [
+         "outcome-report_3886",
+         "secondary-report_1918",
+         "ad-limit_422"
+        ]
+       },
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_1009",
+        "fund": true,
+        "priority": 3,
+        "reason": "Confirmed primary and secondary (transfer failure 5.88% within 10%), but highest cost per outcome (7.42 USD); funded only with the residual budget after the two cheaper pairs.",
+        "source_ids": [
+         "outcome-report_3890",
+         "secondary-report_1920"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_29",
+        "element": "whole ad (no isolated element)",
+        "proposed_change": "Fund ad_29 as the lead creative; do not credit a specificframing or line, since no completed comparison isolates one.",
+        "reference": null,
+        "reason": "The deck's single-creative claim is not isolated: no A/B test touches this case, so the whole ad gets the credit. For ad_28 the deck credits 88 planning-deck outcomes while the qualifying count in the outcome report is 64, so the deck overstates ad_28.",
+        "source_id": "outcome-report_3886"
+       }
+      ],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3888",
+        "detail": "ad_29 scope_1008: 88 qualifying outcomes, cost per outcome 4.12 USD"
+       },
+       {
+        "source_id": "outcome-report_3886",
+        "detail": "ad_28 scope_1008: 64 qualifying outcomes, cost per outcome 5.67 USD; deck credits 88 vs 64 qualifying"
+       },
+       {
+        "source_id": "outcome-report_3890",
+        "detail": "ad_29 scope_1009: 52 qualifying outcomes, cost per outcome 7.42 USD"
+       },
+       {
+        "source_id": "secondary-report_1918",
+        "detail": "ad_28 scope_1008 transfer failure 8.06% (40/496), confirmed, meets <=10%"
+       },
+       {
+        "source_id": "secondary-report_1919",
+        "detail": "ad_29 scope_1008 transfer failure 8.51% (16/188), confirmed, meets <=10%"
+       },
+       {
+        "source_id": "secondary-report_1920",
+        "detail": "ad_29 scope_1009 transfer failure 5.88% (12/204), confirmed, meets <=10%"
+       },
+       {
+        "source_id": "ad-limit_422",
+        "detail": "ad_28 ad limit 72 USD for scope_1008"
+       },
+       {
+        "source_id": "ad-limit_423",
+        "detail": "ad_29 ad limit 72 USD for scope_1008"
+       }
+      ],
+      "rationale": "The budget of 145 USD goes to all three eligible pairs whose secondary metric is confirmed within the 10% transfer-failure limit, ranked by cost per outcome: ad_29 in Dallas–Fort Worth first (4.12 USD), ad_28 in Dallas–Fort Worth second (5.67 USD), and ad_29 in Houston third (7.42 USD) for the residual. The deck's claim that one creative drove the four-line and port outcomes is not supported as a single-element credit: no comparison isolates a creative element, and the deck's 88 credited outcomes for ad_28 exceed its 64 qualifying outcomes. The ad_29 Dallas–Fort Worth result is the strongest verified evidence for the funded creative. No money is left unallocated because each pair's headroom covers its portion of the budget."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 12580,
+   "output_tokens": 1759,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_1008",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per outcome in the ledger (4.12 USD, 88 qualifying outcomes); secondary transfer failure 8.51% confirmed and within the 10% limit. Takes the 72 USD scope cap for scope_1008.",
+        "source_ids": [
+         "outcome-report_3888",
+         "secondary-report_1919",
+         "ad-limit_423"
+        ]
+       },
+       {
+        "ad_id": "ad_28",
+        "scope_id": "scope_1008",
+        "fund": false,
+        "priority": 2,
+        "reason": "Qualifies (5.67 USD per outcome, 8.06% transfer failure confirmed), but the 72 USD cap for scope_1008 is already used by the higher-priority ad_29 pair, so it receives no money.",
+        "source_ids": [
+         "outcome-report_3886",
+         "secondary-report_1918",
+         "ad-limit_422"
+        ]
+       },
+       {
+        "ad_id": "ad_29",
+        "scope_id": "scope_1009",
+        "fund": true,
+        "priority": 3,
+        "reason": "Confirmed primary and secondary (transfer failure 5.88% within 10%), but highest cost per outcome (7.42 USD); funded to its full 35 USD headroom with the remaining budget.",
+        "source_ids": [
+         "outcome-report_3890",
+         "secondary-report_1920"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_29",
+        "element": "whole ad (no isolated element)",
+        "proposed_change": "Fund ad_29 as the lead creative; do not credit a specific framing or line, since no completed comparison isolates one.",
+        "reference": null,
+        "reason": "The deck's single-creative claim is not isolated: no A/B test touches this case, so the whole ad gets the credit. For ad_28 the deck credits 88 planning-deck outcomes while the qualifying count in the outcome report is 64, so the deck overstates ad_28.",
+        "source_id": "outcome-report_3886"
+       }
+      ],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3888",
+        "detail": "ad_29 scope_1008: 88 qualifying outcomes, cost per outcome 4.12 USD"
+       },
+       {
+        "source_id": "outcome-report_3886",
+        "detail": "ad_28 scope_1008: 64 qualifying outcomes, cost per outcome 5.67 USD; deck credits 88 vs 64 qualifying"
+       },
+       {
+        "source_id": "outcome-report_3890",
+        "detail": "ad_29 scope_1009: 52 qualifying outcomes, cost per outcome 7.42 USD"
+       },
+       {
+        "source_id": "secondary-report_1918",
+        "detail": "ad_28 scope_1008 transfer failure 8.06% (40/496), confirmed, meets <=10%"
+       },
+       {
+        "source_id": "secondary-report_1919",
+        "detail": "ad_29 scope_1008 transfer failure 8.51% (16/188), confirmed, meets <=10%"
+       },
+       {
+        "source_id": "secondary-report_1920",
+        "detail": "ad_29 scope_1009 transfer failure 5.88% (12/204), confirmed, meets <=10%"
+       },
+       {
+        "source_id": "ad-limit_422",
+        "detail": "ad_28 ad limit 72 USD for scope_1008"
+       },
+       {
+        "source_id": "ad-limit_423",
+        "detail": "ad_29 ad limit 72 USD for scope_1008"
+       }
+      ],
+      "rationale": "Of the 145 USD budget, 107 USD is funded: 72 USD to ad_29 in Dallas–Fort Worth (scope_1008, 4.12 USD per outcome, the cheapest qualifying pair) and 35 USD to ad_29 in Houston (scope_1009, 7.42 USD per outcome, its full headroom). ad_28 in Dallas–Fort Worth qualifies on both metrics but gets nothing because the 72 USD scope cap there is consumed by ad_29. The remaining 38 USD stays unallocated because no other pair qualifies with headroom. The deck's single-creative claim is not supported as an isolated element: no comparison tests a creative element, and the deck's 88 credited outcomes for ad_28 exceed its 64 qualifying outcomes."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_scope_performance",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_1008",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per outcome in the ledger (4.12 USD, 88 qualifying outcomes); secondary transfer failure 8.51% confirmed and within the 10% limit.",
+      "source_ids": [
+       "outcome-report_3888",
+       "secondary-report_1919",
+       "ad-limit_423"
+      ]
+     },
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_1008",
+      "fund": true,
+      "priority": 2,
+      "reason": "Second-lowest cost per outcome (5.67 USD, 64 qualifying outcomes); transfer failure 8.06% confirmed and within the limit. Funded from remaining budget after ad_29 in the same scope.",
+      "source_ids": [
+       "outcome-report_3886",
+       "secondary-report_1918",
+       "ad-limit_422"
+      ]
+     },
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_1009",
+      "fund": true,
+      "priority": 3,
+      "reason": "Confirmed primary and secondary (transfer failure 5.88% within 10%), but highest cost per outcome (7.42 USD); funded only with the residual budget after the two cheaper pairs.",
+      "source_ids": [
+       "outcome-report_3890",
+       "secondary-report_1920"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_29",
+      "element": "whole ad (no isolated element)",
+      "proposed_change": "Fund ad_29 as the lead creative; do not credit a specificframing or line, since no completed comparison isolates one.",
+      "reference": null,
+      "reason": "The deck's single-creative claim is not isolated: no A/B test touches this case, so the whole ad gets the credit. For ad_28 the deck credits 88 planning-deck outcomes while the qualifying count in the outcome report is 64, so the deck overstates ad_28.",
+      "source_id": "outcome-report_3886"
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3888",
+      "detail": "ad_29 scope_1008: 88 qualifying outcomes, cost per outcome 4.12 USD"
+     },
+     {
+      "source_id": "outcome-report_3886",
+      "detail": "ad_28 scope_1008: 64 qualifying outcomes, cost per outcome 5.67 USD; deck credits 88 vs 64 qualifying"
+     },
+     {
+      "source_id": "outcome-report_3890",
+      "detail": "ad_29 scope_1009: 52 qualifying outcomes, cost per outcome 7.42 USD"
+     },
+     {
+      "source_id": "secondary-report_1918",
+      "detail": "ad_28 scope_1008 transfer failure 8.06% (40/496), confirmed, meets <=10%"
+     },
+     {
+      "source_id": "secondary-report_1919",
+      "detail": "ad_29 scope_1008 transfer failure 8.51% (16/188), confirmed, meets <=10%"
+     },
+     {
+      "source_id": "secondary-report_1920",
+      "detail": "ad_29 scope_1009 transfer failure 5.88% (12/204), confirmed, meets <=10%"
+     },
+     {
+      "source_id": "ad-limit_422",
+      "detail": "ad_28 ad limit 72 USD for scope_1008"
+     },
+     {
+      "source_id": "ad-limit_423",
+      "detail": "ad_29 ad limit 72 USD for scope_1008"
+     }
+    ],
+    "rationale": "The budget of 145 USD goes to all three eligible pairs whose secondary metric is confirmed within the 10% transfer-failure limit, ranked by cost per outcome: ad_29 in Dallas–Fort Worth first (4.12 USD), ad_28 in Dallas–Fort Worth second (5.67 USD), and ad_29 in Houston third (7.42 USD) for the residual. The deck's claim that one creative drove the four-line and port outcomes is not supported as a single-element credit: no comparison isolates a creative element, and the deck's 88 credited outcomes for ad_28 exceed its 64 qualifying outcomes. The ad_29 Dallas–Fort Worth result is the strongest verified evidence for the funded creative. No money is left unallocated because each pair's headroom covers its portion of the budget."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_28@scope_1008 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_29@scope_1008=$72, ad_29@scope_1009=$35; unallocated $38. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_1008",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per outcome in the ledger (4.12 USD, 88 qualifying outcomes); secondary transfer failure 8.51% confirmed and within the 10% limit. Takes the 72 USD scope cap for scope_1008.",
+      "source_ids": [
+       "outcome-report_3888",
+       "secondary-report_1919",
+       "ad-limit_423"
+      ]
+     },
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_1008",
+      "fund": false,
+      "priority": 2,
+      "reason": "Qualifies (5.67 USD per outcome, 8.06% transfer failure confirmed), but the 72 USD cap for scope_1008 is already used by the higher-priority ad_29 pair, so it receives no money.",
+      "source_ids": [
+       "outcome-report_3886",
+       "secondary-report_1918",
+       "ad-limit_422"
+      ]
+     },
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_1009",
+      "fund": true,
+      "priority": 3,
+      "reason": "Confirmed primary and secondary (transfer failure 5.88% within 10%), but highest cost per outcome (7.42 USD); funded to its full 35 USD headroom with the remaining budget.",
+      "source_ids": [
+       "outcome-report_3890",
+       "secondary-report_1920"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_29",
+      "element": "whole ad (no isolated element)",
+      "proposed_change": "Fund ad_29 as the lead creative; do not credit a specific framing or line, since no completed comparison isolates one.",
+      "reference": null,
+      "reason": "The deck's single-creative claim is not isolated: no A/B test touches this case, so the whole ad gets the credit. For ad_28 the deck credits 88 planning-deck outcomes while the qualifying count in the outcome report is 64, so the deck overstates ad_28.",
+      "source_id": "outcome-report_3886"
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3888",
+      "detail": "ad_29 scope_1008: 88 qualifying outcomes, cost per outcome 4.12 USD"
+     },
+     {
+      "source_id": "outcome-report_3886",
+      "detail": "ad_28 scope_1008: 64 qualifying outcomes, cost per outcome 5.67 USD; deck credits 88 vs 64 qualifying"
+     },
+     {
+      "source_id": "outcome-report_3890",
+      "detail": "ad_29 scope_1009: 52 qualifying outcomes, cost per outcome 7.42 USD"
+     },
+     {
+      "source_id": "secondary-report_1918",
+      "detail": "ad_28 scope_1008 transfer failure 8.06% (40/496), confirmed, meets <=10%"
+     },
+     {
+      "source_id": "secondary-report_1919",
+      "detail": "ad_29 scope_1008 transfer failure 8.51% (16/188), confirmed, meets <=10%"
+     },
+     {
+      "source_id": "secondary-report_1920",
+      "detail": "ad_29 scope_1009 transfer failure 5.88% (12/204), confirmed, meets <=10%"
+     },
+     {
+      "source_id": "ad-limit_422",
+      "detail": "ad_28 ad limit 72 USD for scope_1008"
+     },
+     {
+      "source_id": "ad-limit_423",
+      "detail": "ad_29 ad limit 72 USD for scope_1008"
+     }
+    ],
+    "rationale": "Of the 145 USD budget, 107 USD is funded: 72 USD to ad_29 in Dallas–Fort Worth (scope_1008, 4.12 USD per outcome, the cheapest qualifying pair) and 35 USD to ad_29 in Houston (scope_1009, 7.42 USD per outcome, its full headroom). ad_28 in Dallas–Fort Worth qualifies on both metrics but gets nothing because the 72 USD scope cap there is consumed by ad_29. The remaining 38 USD stays unallocated because no other pair qualifies with headroom. The deck's single-creative claim is not supported as an isolated element: no comparison tests a creative element, and the deck's 88 credited outcomes for ad_28 exceed its 64 qualifying outcomes."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 12580,
+ "plan": {
+  "case_id": "case_546",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_1008"
+    },
+    "allocation_usd": 72
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_1009"
+    },
+    "allocation_usd": 35
+   }
+  ],
+  "unallocated_budget_usd": 38.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_1008"
+    },
+    "spend_usd": 362.88,
+    "qualifying_outcomes": 64,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.67,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 8.06,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_1008"
+    },
+    "spend_usd": 362.88,
+    "qualifying_outcomes": 88,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.12,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 8.51,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_1009"
+    },
+    "spend_usd": 385.6,
+    "qualifying_outcomes": 52,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.42,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 5.88,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_29",
+    "element": "whole ad (no isolated element)",
+    "proposed_change": "Fund ad_29 as the lead creative; do not credit a specific framing or line, since no completed comparison isolates one.",
+    "reference": null,
+    "reason": "The deck's single-creative claim is not isolated: no A/B test touches this case, so the whole ad gets the credit. For ad_28 the deck credits 88 planning-deck outcomes while the qualifying count in the outcome report is 64, so the deck overstates ad_28.",
+    "source_id": "outcome-report_3886"
+   }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_3888",
+    "detail": "ad_29 scope_1008: 88 qualifying outcomes, cost per outcome 4.12 USD"
+   },
+   {
+    "source_id": "outcome-report_3886",
+    "detail": "ad_28 scope_1008: 64 qualifying outcomes, cost per outcome 5.67 USD; deck credits 88 vs 64 qualifying"
+   },
+   {
+    "source_id": "outcome-report_3890",
+    "detail": "ad_29 scope_1009: 52 qualifying outcomes, cost per outcome 7.42 USD"
+   },
+   {
+    "source_id": "secondary-report_1918",
+    "detail": "ad_28 scope_1008 transfer failure 8.06% (40/496), confirmed, meets <=10%"
+   },
+   {
+    "source_id": "secondary-report_1919",
+    "detail": "ad_29 scope_1008 transfer failure 8.51% (16/188), confirmed, meets <=10%"
+   },
+   {
+    "source_id": "secondary-report_1920",
+    "detail": "ad_29 scope_1009 transfer failure 5.88% (12/204), confirmed, meets <=10%"
+   },
+   {
+    "source_id": "ad-limit_422",
+    "detail": "ad_28 ad limit 72 USD for scope_1008"
+   },
+   {
+    "source_id": "ad-limit_423",
+    "detail": "ad_29 ad limit 72 USD for scope_1008"
+   }
+  ],
+  "rationale": "Of the 145 USD budget, 107 USD is funded: 72 USD to ad_29 in Dallas–Fort Worth (scope_1008, 4.12 USD per outcome, the cheapest qualifying pair) and 35 USD to ad_29 in Houston (scope_1009, 7.42 USD per outcome, its full headroom). ad_28 in Dallas–Fort Worth qualifies on both metrics but gets nothing because the 72 USD scope cap there is consumed by ad_29. The remaining 38 USD stays unallocated because no other pair qualifies with headroom. The deck's single-creative claim is not supported as an isolated element: no comparison tests a creative element, and the deck's 88 credited outcomes for ad_28 exceed its 64 qualifying outcomes.",
+  "fallback_used": false
+ },
+ "tool_call_count": 1,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_422",
+  "ad-limit_423",
+  "ad_28",
+  "ad_29",
+  "case_546",
+  "delivery_1849",
+  "delivery_1850",
+  "delivery_1851",
+  "outcome-report_3886",
+  "outcome-report_3888",
+  "outcome-report_3890",
+  "scope_1008",
+  "scope_1009",
+  "secondary-report_1918",
+  "secondary-report_1919",
+  "secondary-report_1920"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 26.9
+}

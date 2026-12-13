@@ -1,0 +1,749 @@
+{
+ "case_id": "case_419",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Use the available room in each approved market where the delivery-level results support it."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Choose which creative version to fund, where, and how much",
+    "quote": {
+     "source_id": "question",
+     "text": "Which version should we fund, where, and how much?"
+    }
+   },
+   {
+    "kind": "credit_single_element",
+    "detail": "Verdict on the deck's claim that one creative drove verified eligible kit requests",
+    "quote": {
+     "source_id": "question",
+     "text": "The latest performance deck credits one creative for verified eligible kit requests."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_419",
+   "campaign_id": "campaign_01",
+   "question": "The latest performance deck credits one creative for verified eligible kit requests. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+   "as_of": "2026-01-28",
+   "decision_deadline": "2026-01-31",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "confirmed_eligible_kit_request",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "kit_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_419",
+  "question": "The latest performance deck credits one creative for verified eligible kit requests. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+  "request": {
+   "campaign_id": "campaign_01",
+   "as_of": "2026-01-28",
+   "decision_deadline": "2026-01-31",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "confirmed_eligible_kit_request",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "kit_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Choose which creative version to fund, where, and how much"
+    },
+    {
+     "kind": "credit_single_element",
+     "detail": "Verdict on the deck's claim that one creative drove verified eligible kit requests"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Use the available room in each approved market where the delivery-level results support it."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_01",
+    "scope_id": "scope_906",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York City",
+     "audience": "Dresser owners who opened the model checker",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1702"
+    ],
+    "spend_usd": 224.19,
+    "qualifying_outcomes": 63,
+    "primary": {
+     "value": 3.56,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3577"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.46,
+     "numerator": 35,
+     "denominator": 370,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1771"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 44,
+      "current_numerator": 35,
+      "steps": "floor(12% x 370) = floor(44.40) = 44"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 60.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 60.0,
+     "ad_limit_usd": 60.0,
+     "ad_limit_id": "ad-limit_332",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_05",
+    "scope_id": "scope_906",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York City",
+     "audience": "Dresser owners who opened the model checker",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1703"
+    ],
+    "spend_usd": 224.19,
+    "qualifying_outcomes": 45,
+    "primary": {
+     "value": 4.98,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3579"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.38,
+     "numerator": 21,
+     "denominator": 224,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1772"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 26,
+      "current_numerator": 21,
+      "steps": "floor(12% x 224) = floor(26.88) = 26"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 60.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 60.0,
+     "ad_limit_usd": 60.0,
+     "ad_limit_id": "ad-limit_333",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_05",
+    "scope_id": "scope_907",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "Dresser owners who opened the model checker",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1704"
+    ],
+    "spend_usd": 238.2,
+    "qualifying_outcomes": 36,
+    "primary": {
+     "value": 6.62,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3581"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.73,
+     "numerator": 22,
+     "denominator": 226,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1773"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 27,
+      "current_numerator": 22,
+      "steps": "floor(12% x 226) = floor(27.12) = 27"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 35.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 35.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8145,
+   "output_tokens": 2305,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_906",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per confirmed eligible kit request in the ledger (3.56 per outcome, 63 outcomes). Secondary rejection rate 9.46% is confirmed and within the 12% limit. Headroom is 60 USD (scope cap and ad limit).",
+        "source_ids": [
+         "outcome-report_3577",
+         "secondary-report_1771",
+         "delivery_1702",
+         "ad-limit_332"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_906",
+        "fund": true,
+        "priority": 2,
+        "reason": "Second-lowest cost per confirmed outcome (4.98, 45 outcomes). Secondary 9.38% is confirmed and within the 12% limit. Headroom is 60 USD. Funded after ad_01/scope_906 in ranking order.",
+        "source_ids": [
+         "outcome-report_3579",
+         "secondary-report_1772",
+         "delivery_1703",
+         "ad-limit_333"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_907",
+        "fund": true,
+        "priority": 3,
+        "reason": "Eligible and confirmed within the secondary limit (9.73% vs 12%), but highest cost per outcome (6.62, 36 outcomes). It ranks last, so it receives only what remains after the two higher-ranked pairs fill the 120 USD budget, which may be nothing.",
+        "source_ids": [
+         "outcome-report_3581",
+         "secondary-report_1773",
+         "delivery_1704"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3577",
+        "detail": "ad_01 scope_906: 63 confirmed outcomes on 224.19 USD, cost per outcome 3.56."
+       },
+       {
+        "source_id": "outcome-report_3579",
+        "detail": "ad_05 scope_906: 45 confirmed outcomes on 224.19 USD, cost per outcome 4.98."
+       },
+       {
+        "source_id": "outcome-report_3581",
+        "detail": "ad_05 scope_907: 36 confirmed outcomes on 238.20 USD, cost per outcome 6.62."
+       },
+       {
+        "source_id": "secondary-report_1771",
+        "detail": "ad_01 scope_906 rejection rate 9.46% (35/370), confirmed, meets the 12% limit."
+       },
+       {
+        "source_id": "secondary-report_1772",
+        "detail": "ad_05 scope_906 rejection rate 9.38% (21/224), confirmed, meets the 12% limit."
+       },
+       {
+        "source_id": "secondary-report_1773",
+        "detail": "ad_05 scope_907 rejection rate 9.73% (22/226), confirmed, meets the 12% limit."
+       }
+      ],
+      "rationale": "Ranked by cost per confirmed eligible kit request, all three ad x scope pairs pass the confirmed 12% rejection limit, so the ranking decides the order. ad_01 in NYC (scope_906) is first at 3.56 per outcome and ad_05 in NYC is second at 4.98; together their 60 USD headrooms use the full 120 USD budget. ad_05 in Chicago (scope_907) is last at 6.62 and gets only leftover money, which is likely zero, so its unused room stays unallocated. The deck's claim that one creative drove verified requests cannot be credited: the three pairs differ in creative and in market/device/OS, and no comparison in the case isolates a creative element, so the whole ad is credited, not a single element."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10613,
+   "output_tokens": 1415,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_906",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per confirmed eligible kit request (3.56 per outcome, 63 outcomes). Secondary rejection rate 9.46% is confirmed and within the 12% limit. Receives its full 60 USD headroom.",
+        "source_ids": [
+         "outcome-report_3577",
+         "secondary-report_1771",
+         "delivery_1702",
+         "ad-limit_332"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_906",
+        "fund": false,
+        "priority": 2,
+        "reason": "Passes the secondary limit (9.38% confirmed) with 4.98 per outcome, but the allocation rule gives it 0 USD after ad_01 in this plan's caps and priority order, so it is not funded.",
+        "source_ids": [
+         "outcome-report_3579",
+         "secondary-report_1772",
+         "delivery_1703",
+         "ad-limit_333"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_907",
+        "fund": true,
+        "priority": 3,
+        "reason": "Eligible and confirmed within the secondary limit (9.73% vs 12%). Its cost per outcome (6.62, 36 outcomes) is the highest, but it receives the 35 USD room left in Chicago under the validator's allocation.",
+        "source_ids": [
+         "outcome-report_3581",
+         "secondary-report_1773",
+         "delivery_1704"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3577",
+        "detail": "ad_01 scope_906: 63 confirmed outcomes on 224.19 USD, cost per outcome 3.56."
+       },
+       {
+        "source_id": "outcome-report_3579",
+        "detail": "ad_05 scope_906: 45 confirmed outcomes on 224.19 USD, cost per outcome 4.98."
+       },
+       {
+        "source_id": "outcome-report_3581",
+        "detail": "ad_05 scope_907: 36 confirmed outcomes on 238.20 USD, cost per outcome 6.62."
+       },
+       {
+        "source_id": "secondary-report_1771",
+        "detail": "ad_01 scope_906 rejection rate 9.46% (35/370), confirmed, meets the 12% limit."
+       },
+       {
+        "source_id": "secondary-report_1772",
+        "detail": "ad_05 scope_906 rejection rate 9.38% (21/224), confirmed, meets the 12% limit."
+       },
+       {
+        "source_id": "secondary-report_1773",
+        "detail": "ad_05 scope_907 rejection rate 9.73% (22/226), confirmed, meets the 12% limit."
+       }
+      ],
+      "rationale": "All three ad x scope pairs are eligible and confirmed within the 12% rejection limit, so cost per confirmed eligible kit request decides the order. The plan funds ad_01 in NYC (scope_906) for 60 USD, and ad_05 in Chicago (scope_907) for 35 USD, which is its full room; the validator gives ad_05 in NYC 0 USD, so that pair is not funded. This leaves 25 USD of the 120 USD budget unallocated, because no other pair has eligible room. The deck's single-creative claim is not verified: the pairs differ in creative, market, device and OS, and no completed comparison isolates a creative element, so credit goes to whole ads, not one element."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_906",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per confirmed eligible kit request in the ledger (3.56 per outcome, 63 outcomes). Secondary rejection rate 9.46% is confirmed and within the 12% limit. Headroom is 60 USD (scope cap and ad limit).",
+      "source_ids": [
+       "outcome-report_3577",
+       "secondary-report_1771",
+       "delivery_1702",
+       "ad-limit_332"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_906",
+      "fund": true,
+      "priority": 2,
+      "reason": "Second-lowest cost per confirmed outcome (4.98, 45 outcomes). Secondary 9.38% is confirmed and within the 12% limit. Headroom is 60 USD. Funded after ad_01/scope_906 in ranking order.",
+      "source_ids": [
+       "outcome-report_3579",
+       "secondary-report_1772",
+       "delivery_1703",
+       "ad-limit_333"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_907",
+      "fund": true,
+      "priority": 3,
+      "reason": "Eligible and confirmed within the secondary limit (9.73% vs 12%), but highest cost per outcome (6.62, 36 outcomes). It ranks last, so it receives only what remains after the two higher-ranked pairs fill the 120 USD budget, which may be nothing.",
+      "source_ids": [
+       "outcome-report_3581",
+       "secondary-report_1773",
+       "delivery_1704"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3577",
+      "detail": "ad_01 scope_906: 63 confirmed outcomes on 224.19 USD, cost per outcome 3.56."
+     },
+     {
+      "source_id": "outcome-report_3579",
+      "detail": "ad_05 scope_906: 45 confirmed outcomes on 224.19 USD, cost per outcome 4.98."
+     },
+     {
+      "source_id": "outcome-report_3581",
+      "detail": "ad_05 scope_907: 36 confirmed outcomes on 238.20 USD, cost per outcome 6.62."
+     },
+     {
+      "source_id": "secondary-report_1771",
+      "detail": "ad_01 scope_906 rejection rate 9.46% (35/370), confirmed, meets the 12% limit."
+     },
+     {
+      "source_id": "secondary-report_1772",
+      "detail": "ad_05 scope_906 rejection rate 9.38% (21/224), confirmed, meets the 12% limit."
+     },
+     {
+      "source_id": "secondary-report_1773",
+      "detail": "ad_05 scope_907 rejection rate 9.73% (22/226), confirmed, meets the 12% limit."
+     }
+    ],
+    "rationale": "Ranked by cost per confirmed eligible kit request, all three ad x scope pairs pass the confirmed 12% rejection limit, so the ranking decides the order. ad_01 in NYC (scope_906) is first at 3.56 per outcome and ad_05 in NYC is second at 4.98; together their 60 USD headrooms use the full 120 USD budget. ad_05 in Chicago (scope_907) is last at 6.62 and gets only leftover money, which is likely zero, so its unused room stays unallocated. The deck's claim that one creative drove verified requests cannot be credited: the three pairs differ in creative and in market/device/OS, and no comparison in the case isolates a creative element, so the whole ad is credited, not a single element."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_05@scope_906 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_01@scope_906=$60, ad_05@scope_907=$35; unallocated $25. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_906",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per confirmed eligible kit request (3.56 per outcome, 63 outcomes). Secondary rejection rate 9.46% is confirmed and within the 12% limit. Receives its full 60 USD headroom.",
+      "source_ids": [
+       "outcome-report_3577",
+       "secondary-report_1771",
+       "delivery_1702",
+       "ad-limit_332"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_906",
+      "fund": false,
+      "priority": 2,
+      "reason": "Passes the secondary limit (9.38% confirmed) with 4.98 per outcome, but the allocation rule gives it 0 USD after ad_01 in this plan's caps and priority order, so it is not funded.",
+      "source_ids": [
+       "outcome-report_3579",
+       "secondary-report_1772",
+       "delivery_1703",
+       "ad-limit_333"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_907",
+      "fund": true,
+      "priority": 3,
+      "reason": "Eligible and confirmed within the secondary limit (9.73% vs 12%). Its cost per outcome (6.62, 36 outcomes) is the highest, but it receives the 35 USD room left in Chicago under the validator's allocation.",
+      "source_ids": [
+       "outcome-report_3581",
+       "secondary-report_1773",
+       "delivery_1704"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3577",
+      "detail": "ad_01 scope_906: 63 confirmed outcomes on 224.19 USD, cost per outcome 3.56."
+     },
+     {
+      "source_id": "outcome-report_3579",
+      "detail": "ad_05 scope_906: 45 confirmed outcomes on 224.19 USD, cost per outcome 4.98."
+     },
+     {
+      "source_id": "outcome-report_3581",
+      "detail": "ad_05 scope_907: 36 confirmed outcomes on 238.20 USD, cost per outcome 6.62."
+     },
+     {
+      "source_id": "secondary-report_1771",
+      "detail": "ad_01 scope_906 rejection rate 9.46% (35/370), confirmed, meets the 12% limit."
+     },
+     {
+      "source_id": "secondary-report_1772",
+      "detail": "ad_05 scope_906 rejection rate 9.38% (21/224), confirmed, meets the 12% limit."
+     },
+     {
+      "source_id": "secondary-report_1773",
+      "detail": "ad_05 scope_907 rejection rate 9.73% (22/226), confirmed, meets the 12% limit."
+     }
+    ],
+    "rationale": "All three ad x scope pairs are eligible and confirmed within the 12% rejection limit, so cost per confirmed eligible kit request decides the order. The plan funds ad_01 in NYC (scope_906) for 60 USD, and ad_05 in Chicago (scope_907) for 35 USD, which is its full room; the validator gives ad_05 in NYC 0 USD, so that pair is not funded. This leaves 25 USD of the 120 USD budget unallocated, because no other pair has eligible room. The deck's single-creative claim is not verified: the pairs differ in creative, market, device and OS, and no completed comparison isolates a creative element, so credit goes to whole ads, not one element."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10613,
+ "plan": {
+  "case_id": "case_419",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_01",
+    "scope": {
+     "scope_id": "scope_906"
+    },
+    "allocation_usd": 60
+   },
+   {
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_907"
+    },
+    "allocation_usd": 35
+   }
+  ],
+  "unallocated_budget_usd": 25.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_01",
+    "scope": {
+     "scope_id": "scope_906"
+    },
+    "spend_usd": 224.19,
+    "qualifying_outcomes": 63,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.56,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 9.46,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_906"
+    },
+    "spend_usd": 224.19,
+    "qualifying_outcomes": 45,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.98,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 9.38,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_907"
+    },
+    "spend_usd": 238.2,
+    "qualifying_outcomes": 36,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.62,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 9.73,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_3577",
+    "detail": "ad_01 scope_906: 63 confirmed outcomes on 224.19 USD, cost per outcome 3.56."
+   },
+   {
+    "source_id": "outcome-report_3579",
+    "detail": "ad_05 scope_906: 45 confirmed outcomes on 224.19 USD, cost per outcome 4.98."
+   },
+   {
+    "source_id": "outcome-report_3581",
+    "detail": "ad_05 scope_907: 36 confirmed outcomes on 238.20 USD, cost per outcome 6.62."
+   },
+   {
+    "source_id": "secondary-report_1771",
+    "detail": "ad_01 scope_906 rejection rate 9.46% (35/370), confirmed, meets the 12% limit."
+   },
+   {
+    "source_id": "secondary-report_1772",
+    "detail": "ad_05 scope_906 rejection rate 9.38% (21/224), confirmed, meets the 12% limit."
+   },
+   {
+    "source_id": "secondary-report_1773",
+    "detail": "ad_05 scope_907 rejection rate 9.73% (22/226), confirmed, meets the 12% limit."
+   }
+  ],
+  "rationale": "All three ad x scope pairs are eligible and confirmed within the 12% rejection limit, so cost per confirmed eligible kit request decides the order. The plan funds ad_01 in NYC (scope_906) for 60 USD, and ad_05 in Chicago (scope_907) for 35 USD, which is its full room; the validator gives ad_05 in NYC 0 USD, so that pair is not funded. This leaves 25 USD of the 120 USD budget unallocated, because no other pair has eligible room. The deck's single-creative claim is not verified: the pairs differ in creative, market, device and OS, and no completed comparison isolates a creative element, so credit goes to whole ads, not one element.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_332",
+  "ad-limit_333",
+  "ad_01",
+  "ad_05",
+  "case_419",
+  "delivery_1702",
+  "delivery_1703",
+  "delivery_1704",
+  "outcome-report_3577",
+  "outcome-report_3579",
+  "outcome-report_3581",
+  "scope_906",
+  "scope_907",
+  "secondary-report_1771",
+  "secondary-report_1772",
+  "secondary-report_1773"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 15.7
+}

@@ -1,0 +1,532 @@
+{
+ "case_id": "case_33",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "benchmark_check",
+    "detail": "Read the peer creative, identify one bundled incentive, and explain why the peer performance cannot set a fair benchmark",
+    "quote": {
+     "source_id": "question",
+     "text": "explain why the peer performance cannot set a fair benchmark"
+    }
+   },
+   {
+    "kind": "propose_test",
+    "detail": "Propose an approved delivery-message test alongside the client-funded booking",
+    "quote": {
+     "source_id": "question",
+     "text": "Propose an approved delivery-message test alongside the client-funded booking."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_33",
+   "campaign_id": "campaign_19",
+   "question": "Meesho's first-order ad mentions free delivery alongside several incentives. The Hyderabad Flipkart buyer wants to borrow that angle for the $50 decision. Read the actual peer creative, identify one bundled incentive and explain why the peer performance cannot set a fair benchmark. Propose an approved delivery-message test alongside the client-funded booking. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+   "as_of": "2026-11-18",
+   "decision_deadline": "2026-11-21",
+   "budget_usd": 50.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_paid_delivered_eligible_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_order_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_33",
+  "question": "Meesho's first-order ad mentions free delivery alongside several incentives. The Hyderabad Flipkart buyer wants to borrow that angle for the $50 decision. Read the actual peer creative, identify one bundled incentive and explain why the peer performance cannot set a fair benchmark. Propose an approved delivery-message test alongside the client-funded booking. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+  "request": {
+   "campaign_id": "campaign_19",
+   "as_of": "2026-11-18",
+   "decision_deadline": "2026-11-21",
+   "budget_usd": 50.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_paid_delivered_eligible_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_order_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "benchmark_check",
+     "detail": "Read the peer creative, identify one bundled incentive, and explain why the peer performance cannot set a fair benchmark"
+    },
+    {
+     "kind": "propose_test",
+     "detail": "Propose an approved delivery-message test alongside the client-funded booking"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_85",
+    "scope_id": "scope_124",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Hyderabad",
+     "audience": "eligible first-time app shoppers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_519"
+    ],
+    "spend_usd": 40.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "value": 4.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1038"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.0,
+     "numerator": 2,
+     "denominator": 50,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_580"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 5,
+      "current_numerator": 2,
+      "steps": "floor(10% x 50) = floor(5.00) = 5"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 50.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 50.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7131,
+   "output_tokens": 203,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_brief",
+     "input": {}
+    },
+    {
+     "name": "lookup_peer_benchmark",
+     "input": {}
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 11076,
+   "output_tokens": 227,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "inspect_creative",
+     "input": {
+      "ad_id": "ad_91"
+     }
+    },
+    {
+     "name": "get_ad",
+     "input": {
+      "ad_id": "ad_91"
+     }
+    },
+    {
+     "name": "get_ad",
+     "input": {
+      "ad_id": "ad_85"
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 11746,
+   "output_tokens": 2847,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_85",
+        "scope_id": "scope_124",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only eligible pair in the ledger. Secondary first_order_delivery_failure_rate is 4.0% (2 of 50), confirmed and within the 10% maximum; primary cost per first paid delivered eligible app order is confirmed at 4.0 with 10 outcomes. Headroom is the $50 scope cap.",
+        "source_ids": [
+         "delivery_519",
+         "outcome-report_1038",
+         "secondary-report_580"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_85",
+        "element": "Ad copy delivery message",
+        "proposed_change": "Test a variant that moves the PIN-code delivery message into the first line, keeping the first-order offer wording unchanged. Do not add a free-delivery claim, because the brief does not list one as an approved offer.",
+        "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "reason": "The peer Meesho ad bundles several incentives (up to 35% off, Free Delivery, cash-on-delivery, easy returns), but the client's brief names only the first-order offer in serviceable PIN codes, so a delivery-message test should stay within that approved claim. The peer's Free Delivery line cannot be verified from our records and the peer ad's image could not be inspected (no observation cached).",
+        "source_id": "ad_85"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "Current copy (first-order offer, PIN-code delivery line at end)",
+         "Variant copy (PIN-code delivery message in the first line)"
+        ],
+        "varied": [
+         "Position and wording of the delivery message in ad copy"
+        ],
+        "held_fixed": [
+         "Audience (eligible first-time app shoppers, Hyderabad)",
+         "Placement (Facebook feed, mobile iOS)",
+         "Image",
+         "CTA Shop Now",
+         "First-order offer",
+         "Spend per arm"
+        ],
+        "decision_rule": "Switch to the variant if cost per first paid delivered eligible app order falls and first_order_delivery_failure_rate stays at or below 10%.",
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_519",
+        "detail": "ad_85 in scope_124 (Hyderabad, eligible first-time app shoppers, Facebook feed): $40 spend, 10 qualifying outcomes."
+       },
+       {
+        "source_id": "outcome-report_1038",
+        "detail": "Primary cost per first paid delivered eligible app order: 4.0, confirmed."
+       },
+       {
+        "source_id": "secondary-report_580",
+        "detail": "Delivery failure 2 of 50 = 4.0%, confirmed, meets the <=10% limit; limit boundary allows up to 5 failures."
+       },
+       {
+        "source_id": "ad_91",
+        "detail": "Peer Meesho copy bundles up to 35% off first order, Free Delivery, cash-on-delivery and easy returns."
+       },
+       {
+        "source_id": "delivery_736",
+        "detail": "Peer Meesho delivery in Hyderabad to eligible first-time shoppers, not usable as benchmark: 3-day window vs client's 4 days; counts a next_step_started funnel plus first order."
+       },
+       {
+        "source_id": "delivery_2187",
+        "detail": "Peer Meesho delivery in Hyderabad to a welcome-offer clothing browsing audience, not usable: different audience and unknown window."
+       }
+      ],
+      "rationale": "Fund only ad_85 in scope_124, the single eligible pair, because its confirmed delivery failure rate of 4.0% meets the 10% maximum and its primary result is confirmed; the $50 headroom is the scope cap. The peer Meesho ad (ad_91) bundles several incentives, and I'd pick Free Delivery as the one to read, but the peer cannot set a fair benchmark: its audience (\"browsing clothes with the welcome offer\" or \"returning shoppers\"), 3-to-unknown-day windows and funnel-engagement definitions differ from the client's 4-day first-order event, and its outcomes are Meesho's own. Propose a copy test that moves the PIN-code delivery message to the top with the offer unchanged, to be judged on cost per first paid delivered eligible app order while holding delivery failure at or below 10%; no test schedule was given, so no result date is set. Money not covered by the single funded pair stays unallocated."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_brief",
+  "lookup_peer_benchmark",
+  "inspect_creative",
+  "get_ad",
+  "get_ad",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_85",
+      "scope_id": "scope_124",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only eligible pair in the ledger. Secondary first_order_delivery_failure_rate is 4.0% (2 of 50), confirmed and within the 10% maximum; primary cost per first paid delivered eligible app order is confirmed at 4.0 with 10 outcomes. Headroom is the $50 scope cap.",
+      "source_ids": [
+       "delivery_519",
+       "outcome-report_1038",
+       "secondary-report_580"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_85",
+      "element": "Ad copy delivery message",
+      "proposed_change": "Test a variant that moves the PIN-code delivery message into the first line, keeping the first-order offer wording unchanged. Do not add a free-delivery claim, because the brief does not list one as an approved offer.",
+      "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+      "reason": "The peer Meesho ad bundles several incentives (up to 35% off, Free Delivery, cash-on-delivery, easy returns), but the client's brief names only the first-order offer in serviceable PIN codes, so a delivery-message test should stay within that approved claim. The peer's Free Delivery line cannot be verified from our records and the peer ad's image could not be inspected (no observation cached).",
+      "source_id": "ad_85"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "Current copy (first-order offer, PIN-code delivery line at end)",
+       "Variant copy (PIN-code delivery message in the first line)"
+      ],
+      "varied": [
+       "Position and wording of the delivery message in ad copy"
+      ],
+      "held_fixed": [
+       "Audience (eligible first-time app shoppers, Hyderabad)",
+       "Placement (Facebook feed, mobile iOS)",
+       "Image",
+       "CTA Shop Now",
+       "First-order offer",
+       "Spend per arm"
+      ],
+      "finding": null,
+      "decision_rule": "Switch to the variant if cost per first paid delivered eligible app order falls and first_order_delivery_failure_rate stays at or below 10%.",
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_519",
+      "detail": "ad_85 in scope_124 (Hyderabad, eligible first-time app shoppers, Facebook feed): $40 spend, 10 qualifying outcomes."
+     },
+     {
+      "source_id": "outcome-report_1038",
+      "detail": "Primary cost per first paid delivered eligible app order: 4.0, confirmed."
+     },
+     {
+      "source_id": "secondary-report_580",
+      "detail": "Delivery failure 2 of 50 = 4.0%, confirmed, meets the <=10% limit; limit boundary allows up to 5 failures."
+     },
+     {
+      "source_id": "ad_91",
+      "detail": "Peer Meesho copy bundles up to 35% off first order, Free Delivery, cash-on-delivery and easy returns."
+     },
+     {
+      "source_id": "delivery_736",
+      "detail": "Peer Meesho delivery in Hyderabad to eligible first-time shoppers, not usable as benchmark: 3-day window vs client's 4 days; counts a next_step_started funnel plus first order."
+     },
+     {
+      "source_id": "delivery_2187",
+      "detail": "Peer Meesho delivery in Hyderabad to a welcome-offer clothing browsing audience, not usable: different audience and unknown window."
+     }
+    ],
+    "rationale": "Fund only ad_85 in scope_124, the single eligible pair, because its confirmed delivery failure rate of 4.0% meets the 10% maximum and its primary result is confirmed; the $50 headroom is the scope cap. The peer Meesho ad (ad_91) bundles several incentives, and I'd pick Free Delivery as the one to read, but the peer cannot set a fair benchmark: its audience (\"browsing clothes with the welcome offer\" or \"returning shoppers\"), 3-to-unknown-day windows and funnel-engagement definitions differ from the client's 4-day first-order event, and its outcomes are Meesho's own. Propose a copy test that moves the PIN-code delivery message to the top with the offer unchanged, to be judged on cost per first paid delivered eligible app order while holding delivery failure at or below 10%; no test schedule was given, so no result date is set. Money not covered by the single funded pair stays unallocated."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 11746,
+ "plan": {
+  "case_id": "case_33",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope": {
+     "scope_id": "scope_124"
+    },
+    "allocation_usd": 50
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope": {
+     "scope_id": "scope_124"
+    },
+    "spend_usd": 40.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 4.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_85",
+    "element": "Ad copy delivery message",
+    "proposed_change": "Test a variant that moves the PIN-code delivery message into the first line, keeping the first-order offer wording unchanged. Do not add a free-delivery claim, because the brief does not list one as an approved offer.",
+    "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+    "reason": "The peer Meesho ad bundles several incentives (up to 35% off, Free Delivery, cash-on-delivery, easy returns), but the client's brief names only the first-order offer in serviceable PIN codes, so a delivery-message test should stay within that approved claim. The peer's Free Delivery line cannot be verified from our records and the peer ad's image could not be inspected (no observation cached).",
+    "source_id": "ad_85"
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "Current copy (first-order offer, PIN-code delivery line at end)",
+     "Variant copy (PIN-code delivery message in the first line)"
+    ],
+    "varied": [
+     "Position and wording of the delivery message in ad copy"
+    ],
+    "held_fixed": [
+     "Audience (eligible first-time app shoppers, Hyderabad)",
+     "Placement (Facebook feed, mobile iOS)",
+     "Image",
+     "CTA Shop Now",
+     "First-order offer",
+     "Spend per arm"
+    ],
+    "finding": null,
+    "decision_rule": "Switch to the variant if cost per first paid delivered eligible app order falls and first_order_delivery_failure_rate stays at or below 10%.",
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_519",
+    "detail": "ad_85 in scope_124 (Hyderabad, eligible first-time app shoppers, Facebook feed): $40 spend, 10 qualifying outcomes."
+   },
+   {
+    "source_id": "outcome-report_1038",
+    "detail": "Primary cost per first paid delivered eligible app order: 4.0, confirmed."
+   },
+   {
+    "source_id": "secondary-report_580",
+    "detail": "Delivery failure 2 of 50 = 4.0%, confirmed, meets the <=10% limit; limit boundary allows up to 5 failures."
+   },
+   {
+    "source_id": "ad_91",
+    "detail": "Peer Meesho copy bundles up to 35% off first order, Free Delivery, cash-on-delivery and easy returns."
+   },
+   {
+    "source_id": "delivery_736",
+    "detail": "Peer Meesho delivery in Hyderabad to eligible first-time shoppers, not usable as benchmark: 3-day window vs client's 4 days; counts a next_step_started funnel plus first order."
+   },
+   {
+    "source_id": "delivery_2187",
+    "detail": "Peer Meesho delivery in Hyderabad to a welcome-offer clothing browsing audience, not usable: different audience and unknown window."
+   }
+  ],
+  "rationale": "Fund only ad_85 in scope_124, the single eligible pair, because its confirmed delivery failure rate of 4.0% meets the 10% maximum and its primary result is confirmed; the $50 headroom is the scope cap. The peer Meesho ad (ad_91) bundles several incentives, and I'd pick Free Delivery as the one to read, but the peer cannot set a fair benchmark: its audience (\"browsing clothes with the welcome offer\" or \"returning shoppers\"), 3-to-unknown-day windows and funnel-engagement definitions differ from the client's 4-day first-order event, and its outcomes are Meesho's own. Propose a copy test that moves the PIN-code delivery message to the top with the offer unchanged, to be judged on cost per first paid delivered eligible app order while holding delivery failure at or below 10%; no test schedule was given, so no result date is set. Money not covered by the single funded pair stays unallocated.",
+  "fallback_used": false
+ },
+ "tool_call_count": 5,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_85",
+  "ad_88",
+  "ad_91",
+  "case_33",
+  "dataset/campaign_briefs/flipkart.md",
+  "delivery_1984",
+  "delivery_2187",
+  "delivery_519",
+  "delivery_734",
+  "delivery_735",
+  "delivery_736",
+  "delivery_737",
+  "outcome-report_1038",
+  "outcome-report_1069",
+  "outcome-report_1070",
+  "outcome-report_1071",
+  "outcome-report_1072",
+  "outcome-report_1073",
+  "outcome-report_1074",
+  "outcome-report_1075",
+  "outcome-report_1076",
+  "outcome-report_4169",
+  "outcome-report_4170",
+  "outcome-report_4594",
+  "outcome-report_4595",
+  "scope_1096",
+  "scope_124",
+  "scope_1242",
+  "scope_271",
+  "scope_272",
+  "scope_273",
+  "scope_274",
+  "secondary-report_580"
+ ],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 25.1
+}

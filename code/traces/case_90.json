@@ -1,0 +1,993 @@
+{
+ "case_id": "case_90",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Say where the next spend should go, backed by the most efficient qualified delivery for net fulfilled featured Apple units",
+    "quote": {
+     "source_id": "question",
+     "text": "Where would the next spend be backed by the most efficient qualified delivery for net fulfilled featured Apple units?"
+    }
+   },
+   {
+    "kind": "explain_blocker",
+    "detail": "Explain which breakdown matters for the allocation",
+    "quote": {
+     "source_id": "question",
+     "text": "Explain which breakdown matters."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_90",
+   "campaign_id": "campaign_02",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for net fulfilled featured Apple units? Explain which breakdown matters. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+   "as_of": "2026-12-19",
+   "decision_deadline": "2026-12-22",
+   "budget_usd": 125.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "net_fulfilled_featured_apple_unit",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_fulfillment_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 6.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_90",
+  "question": "Where would the next spend be backed by the most efficient qualified delivery for net fulfilled featured Apple units? Explain which breakdown matters. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+  "request": {
+   "campaign_id": "campaign_02",
+   "as_of": "2026-12-19",
+   "decision_deadline": "2026-12-22",
+   "budget_usd": 125.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "net_fulfilled_featured_apple_unit",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_fulfillment_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 6.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Say where the next spend should go, backed by the most efficient qualified delivery for net fulfilled featured Apple units"
+    },
+    {
+     "kind": "explain_blocker",
+     "detail": "Explain which breakdown matters for the allocation"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_683",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Twin Cities",
+     "audience": "Target Circle members who saved an Apple item for later",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1358"
+    ],
+    "spend_usd": 188.62,
+    "qualifying_outcomes": 38,
+    "primary": {
+     "value": 38.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2861"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.28,
+     "numerator": 8,
+     "denominator": 244,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1427"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 14,
+      "current_numerator": 8,
+      "steps": "floor(6% x 244) = floor(14.64) = 14"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_11",
+    "scope_id": "scope_683",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Twin Cities",
+     "audience": "Target Circle members who saved an Apple item for later",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1359"
+    ],
+    "spend_usd": 188.62,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "value": 22.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2863"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.36,
+     "numerator": 8,
+     "denominator": 238,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1428"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 14,
+      "current_numerator": 8,
+      "steps": "floor(6% x 238) = floor(14.28) = 14"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_684",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Twin Cities",
+     "audience": "Target Circle members who saved an Apple item for later",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1360"
+    ],
+    "spend_usd": 188.62,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "value": 20.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2865"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.47,
+     "numerator": 10,
+     "denominator": 288,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1429"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 17,
+      "current_numerator": 10,
+      "steps": "floor(6% x 288) = floor(17.28) = 17"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_11",
+    "scope_id": "scope_684",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Twin Cities",
+     "audience": "Target Circle members who saved an Apple item for later",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1361"
+    ],
+    "spend_usd": 188.62,
+    "qualifying_outcomes": 46,
+    "primary": {
+     "value": 46.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2867"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.33,
+     "numerator": 8,
+     "denominator": 240,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1430"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 14,
+      "current_numerator": 8,
+      "steps": "floor(6% x 240) = floor(14.40) = 14"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_685",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "Target Circle members who saved an Apple item for later",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1362"
+    ],
+    "spend_usd": 502.98,
+    "qualifying_outcomes": 44,
+    "primary": {
+     "value": 44.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2869"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.26,
+     "numerator": 6,
+     "denominator": 184,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1431"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 11,
+      "current_numerator": 6,
+      "steps": "floor(6% x 184) = floor(11.04) = 11"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_11",
+    "scope_id": "scope_685",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "Target Circle members who saved an Apple item for later",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1363"
+    ],
+    "spend_usd": 356.26,
+    "qualifying_outcomes": 62,
+    "primary": {
+     "value": 62.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2871"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.45,
+     "numerator": 4,
+     "denominator": 116,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1432"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 6,
+      "current_numerator": 4,
+      "steps": "floor(6% x 116) = floor(6.96) = 6"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 9535,
+   "output_tokens": 2097,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_09",
+        "scope_id": "scope_683",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible US Twin Cities iOS mobile scope; 38 confirmed outcomes on 188.62 spend (highest outcomes per dollar of the eligible pairs), and late-gift rate 3.28% is confirmed at or below the 6% limit (limit allows up to 14 of 244).",
+        "source_ids": [
+         "outcome-report_2861",
+         "secondary-report_1427",
+         "delivery_1358"
+        ]
+       },
+       {
+        "ad_id": "ad_11",
+        "scope_id": "scope_683",
+        "fund": true,
+        "priority": 2,
+        "reason": "Same eligible scope; 22 confirmed outcomes on 188.62 spend, fewer outcomes per dollar than ad_09, and late-gift rate 3.36% confirmed within the 6% limit. Funded only with budget left after ad_09 fills the shared scope headroom.",
+        "source_ids": [
+         "outcome-report_2863",
+         "secondary-report_1428",
+         "delivery_1359"
+        ]
+       },
+       {
+        "ad_id": "ad_09",
+        "scope_id": "scope_684",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible desktop/web scope; receives no spend despite 20 confirmed outcomes and a passing secondary.",
+        "source_ids": [
+         "outcome-report_2865",
+         "secondary-report_1429"
+        ]
+       },
+       {
+        "ad_id": "ad_11",
+        "scope_id": "scope_684",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible desktop/web scope; receives no spend despite 46 confirmed outcomes and a passing secondary.",
+        "source_ids": [
+         "outcome-report_2867",
+         "secondary-report_1430"
+        ]
+       },
+       {
+        "ad_id": "ad_09",
+        "scope_id": "scope_685",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible Chicago Android scope; receives no spend despite 44 confirmed outcomes.",
+        "source_ids": [
+         "outcome-report_2869",
+         "secondary-report_1431"
+        ]
+       },
+       {
+        "ad_id": "ad_11",
+        "scope_id": "scope_685",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible Chicago Android scope; receives no spend despite 62 confirmed outcomes, the highest raw count in the table.",
+        "source_ids": [
+         "outcome-report_2871",
+         "secondary-report_1432"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2861",
+        "detail": "ad_09 in scope_683: 38 confirmed net fulfilled featured Apple units on 188.62 spend"
+       },
+       {
+        "source_id": "secondary-report_1427",
+        "detail": "ad_09 scope_683 late-gift fulfillment 3.28% (8/244), confirmed, meets <=6%"
+       },
+       {
+        "source_id": "outcome-report_2863",
+        "detail": "ad_11 in scope_683: 22 confirmed outcomes on 188.62 spend"
+       },
+       {
+        "source_id": "secondary-report_1428",
+        "detail": "ad_11 scope_683 late-gift fulfillment 3.36% (8/238), confirmed, meets <=6%"
+       },
+       {
+        "source_id": "outcome-report_2871",
+        "detail": "ad_11 scope_685 (ineligible Chicago Android): 62 confirmed outcomes, excluded"
+       }
+      ],
+      "rationale": "The breakdown that matters is eligibility by scope (market, device and OS): only scope_683 (US Twin Cities, Facebook feed, mobile iOS) is eligible, so the high raw counts in the desktop and Chicago Android scopes cannot receive money. Within scope_683, ad_09 delivers the most confirmed net fulfilled featured Apple units per dollar (38 vs 22 on the same spend) and both pass the late-gift limit of 6%. Fund ad_09 first and ad_11 second, both within the scope's shared headroom and the 125 budget; any money beyond what that scope can absorb stays unallocated rather than going to ineligible scopes."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 11830,
+   "output_tokens": 1474,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_09",
+        "scope_id": "scope_683",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible US Twin Cities iOS mobile scope; 38 confirmed outcomes on 188.62 spend (highest outcomes per dollar of the eligible pairs), and late-gift rate 3.28% is confirmed at or below the 6% limit (limit allows up to 14 of 244).",
+        "source_ids": [
+         "outcome-report_2861",
+         "secondary-report_1427",
+         "delivery_1358"
+        ]
+       },
+       {
+        "ad_id": "ad_11",
+        "scope_id": "scope_683",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and passing (22 confirmed outcomes, 3.36% late-gift rate), but it ranks below ad_09 on outcomes per dollar and the shared scope headroom is used up by ad_09, so it receives no money.",
+        "source_ids": [
+         "outcome-report_2863",
+         "secondary-report_1428",
+         "delivery_1359"
+        ]
+       },
+       {
+        "ad_id": "ad_09",
+        "scope_id": "scope_684",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible desktop/web scope; receives no spend despite 20 confirmed outcomes and a passing secondary.",
+        "source_ids": [
+         "outcome-report_2865",
+         "secondary-report_1429"
+        ]
+       },
+       {
+        "ad_id": "ad_11",
+        "scope_id": "scope_684",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible desktop/web scope; receives no spend despite 46 confirmed outcomes and a passing secondary.",
+        "source_ids": [
+         "outcome-report_2867",
+         "secondary-report_1430"
+        ]
+       },
+       {
+        "ad_id": "ad_09",
+        "scope_id": "scope_685",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible Chicago Android scope; receives no spend despite 44 confirmed outcomes.",
+        "source_ids": [
+         "outcome-report_2869",
+         "secondary-report_1431"
+        ]
+       },
+       {
+        "ad_id": "ad_11",
+        "scope_id": "scope_685",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible Chicago Android scope; receives no spend despite 62 confirmed outcomes, the highest raw count in the table.",
+        "source_ids": [
+         "outcome-report_2871",
+         "secondary-report_1432"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2861",
+        "detail": "ad_09 in scope_683: 38 confirmed net fulfilled featured Apple units on 188.62 spend"
+       },
+       {
+        "source_id": "secondary-report_1427",
+        "detail": "ad_09 scope_683 late-gift fulfillment 3.28% (8/244), confirmed, meets <=6%"
+       },
+       {
+        "source_id": "outcome-report_2863",
+        "detail": "ad_11 in scope_683: 22 confirmed outcomes on 188.62 spend"
+       },
+       {
+        "source_id": "secondary-report_1428",
+        "detail": "ad_11 scope_683 late-gift fulfillment 3.36% (8/238), confirmed, meets <=6%"
+       },
+       {
+        "source_id": "outcome-report_2871",
+        "detail": "ad_11 scope_685 (ineligible Chicago Android): 62 confirmed outcomes, excluded"
+       }
+      ],
+      "rationale": "The breakdown that matters is eligibility by scope (market, device and OS): only scope_683 (US Twin Cities, Facebook feed, mobile iOS) is eligible, so the high raw counts in the desktop and Chicago Android scopes cannot receive money. Within scope_683, ad_09 delivers the most confirmed net fulfilled featured Apple units per dollar (38 vs 22 on the same spend), and both pass the 6% late-gift limit. The full 125 budget goes to ad_09 in scope_683 (its scope cap), and ad_11 in that scope gets nothing because the shared headroom is consumed; the remaining budget is left unallocated rather than spent on ineligible scopes."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_09",
+      "scope_id": "scope_683",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible US Twin Cities iOS mobile scope; 38 confirmed outcomes on 188.62 spend (highest outcomes per dollar of the eligible pairs), and late-gift rate 3.28% is confirmed at or below the 6% limit (limit allows up to 14 of 244).",
+      "source_ids": [
+       "outcome-report_2861",
+       "secondary-report_1427",
+       "delivery_1358"
+      ]
+     },
+     {
+      "ad_id": "ad_11",
+      "scope_id": "scope_683",
+      "fund": true,
+      "priority": 2,
+      "reason": "Same eligible scope; 22 confirmed outcomes on 188.62 spend, fewer outcomes per dollar than ad_09, and late-gift rate 3.36% confirmed within the 6% limit. Funded only with budget left after ad_09 fills the shared scope headroom.",
+      "source_ids": [
+       "outcome-report_2863",
+       "secondary-report_1428",
+       "delivery_1359"
+      ]
+     },
+     {
+      "ad_id": "ad_09",
+      "scope_id": "scope_684",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible desktop/web scope; receives no spend despite 20 confirmed outcomes and a passing secondary.",
+      "source_ids": [
+       "outcome-report_2865",
+       "secondary-report_1429"
+      ]
+     },
+     {
+      "ad_id": "ad_11",
+      "scope_id": "scope_684",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible desktop/web scope; receives no spend despite 46 confirmed outcomes and a passing secondary.",
+      "source_ids": [
+       "outcome-report_2867",
+       "secondary-report_1430"
+      ]
+     },
+     {
+      "ad_id": "ad_09",
+      "scope_id": "scope_685",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible Chicago Android scope; receives no spend despite 44 confirmed outcomes.",
+      "source_ids": [
+       "outcome-report_2869",
+       "secondary-report_1431"
+      ]
+     },
+     {
+      "ad_id": "ad_11",
+      "scope_id": "scope_685",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible Chicago Android scope; receives no spend despite 62 confirmed outcomes, the highest raw count in the table.",
+      "source_ids": [
+       "outcome-report_2871",
+       "secondary-report_1432"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2861",
+      "detail": "ad_09 in scope_683: 38 confirmed net fulfilled featured Apple units on 188.62 spend"
+     },
+     {
+      "source_id": "secondary-report_1427",
+      "detail": "ad_09 scope_683 late-gift fulfillment 3.28% (8/244), confirmed, meets <=6%"
+     },
+     {
+      "source_id": "outcome-report_2863",
+      "detail": "ad_11 in scope_683: 22 confirmed outcomes on 188.62 spend"
+     },
+     {
+      "source_id": "secondary-report_1428",
+      "detail": "ad_11 scope_683 late-gift fulfillment 3.36% (8/238), confirmed, meets <=6%"
+     },
+     {
+      "source_id": "outcome-report_2871",
+      "detail": "ad_11 scope_685 (ineligible Chicago Android): 62 confirmed outcomes, excluded"
+     }
+    ],
+    "rationale": "The breakdown that matters is eligibility by scope (market, device and OS): only scope_683 (US Twin Cities, Facebook feed, mobile iOS) is eligible, so the high raw counts in the desktop and Chicago Android scopes cannot receive money. Within scope_683, ad_09 delivers the most confirmed net fulfilled featured Apple units per dollar (38 vs 22 on the same spend) and both pass the late-gift limit of 6%. Fund ad_09 first and ad_11 second, both within the scope's shared headroom and the 125 budget; any money beyond what that scope can absorb stays unallocated rather than going to ineligible scopes."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_11@scope_683 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_09@scope_683=$125; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_09",
+      "scope_id": "scope_683",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible US Twin Cities iOS mobile scope; 38 confirmed outcomes on 188.62 spend (highest outcomes per dollar of the eligible pairs), and late-gift rate 3.28% is confirmed at or below the 6% limit (limit allows up to 14 of 244).",
+      "source_ids": [
+       "outcome-report_2861",
+       "secondary-report_1427",
+       "delivery_1358"
+      ]
+     },
+     {
+      "ad_id": "ad_11",
+      "scope_id": "scope_683",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and passing (22 confirmed outcomes, 3.36% late-gift rate), but it ranks below ad_09 on outcomes per dollar and the shared scope headroom is used up by ad_09, so it receives no money.",
+      "source_ids": [
+       "outcome-report_2863",
+       "secondary-report_1428",
+       "delivery_1359"
+      ]
+     },
+     {
+      "ad_id": "ad_09",
+      "scope_id": "scope_684",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible desktop/web scope; receives no spend despite 20 confirmed outcomes and a passing secondary.",
+      "source_ids": [
+       "outcome-report_2865",
+       "secondary-report_1429"
+      ]
+     },
+     {
+      "ad_id": "ad_11",
+      "scope_id": "scope_684",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible desktop/web scope; receives no spend despite 46 confirmed outcomes and a passing secondary.",
+      "source_ids": [
+       "outcome-report_2867",
+       "secondary-report_1430"
+      ]
+     },
+     {
+      "ad_id": "ad_09",
+      "scope_id": "scope_685",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible Chicago Android scope; receives no spend despite 44 confirmed outcomes.",
+      "source_ids": [
+       "outcome-report_2869",
+       "secondary-report_1431"
+      ]
+     },
+     {
+      "ad_id": "ad_11",
+      "scope_id": "scope_685",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible Chicago Android scope; receives no spend despite 62 confirmed outcomes, the highest raw count in the table.",
+      "source_ids": [
+       "outcome-report_2871",
+       "secondary-report_1432"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2861",
+      "detail": "ad_09 in scope_683: 38 confirmed net fulfilled featured Apple units on 188.62 spend"
+     },
+     {
+      "source_id": "secondary-report_1427",
+      "detail": "ad_09 scope_683 late-gift fulfillment 3.28% (8/244), confirmed, meets <=6%"
+     },
+     {
+      "source_id": "outcome-report_2863",
+      "detail": "ad_11 in scope_683: 22 confirmed outcomes on 188.62 spend"
+     },
+     {
+      "source_id": "secondary-report_1428",
+      "detail": "ad_11 scope_683 late-gift fulfillment 3.36% (8/238), confirmed, meets <=6%"
+     },
+     {
+      "source_id": "outcome-report_2871",
+      "detail": "ad_11 scope_685 (ineligible Chicago Android): 62 confirmed outcomes, excluded"
+     }
+    ],
+    "rationale": "The breakdown that matters is eligibility by scope (market, device and OS): only scope_683 (US Twin Cities, Facebook feed, mobile iOS) is eligible, so the high raw counts in the desktop and Chicago Android scopes cannot receive money. Within scope_683, ad_09 delivers the most confirmed net fulfilled featured Apple units per dollar (38 vs 22 on the same spend), and both pass the 6% late-gift limit. The full 125 budget goes to ad_09 in scope_683 (its scope cap), and ad_11 in that scope gets nothing because the shared headroom is consumed; the remaining budget is left unallocated rather than spent on ineligible scopes."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 11830,
+ "plan": {
+  "case_id": "case_90",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_683"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_683"
+    },
+    "spend_usd": 188.62,
+    "qualifying_outcomes": 38,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 38.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 3.28,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_11",
+    "scope": {
+     "scope_id": "scope_683"
+    },
+    "spend_usd": 188.62,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 22.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 3.36,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2861",
+    "detail": "ad_09 in scope_683: 38 confirmed net fulfilled featured Apple units on 188.62 spend"
+   },
+   {
+    "source_id": "secondary-report_1427",
+    "detail": "ad_09 scope_683 late-gift fulfillment 3.28% (8/244), confirmed, meets <=6%"
+   },
+   {
+    "source_id": "outcome-report_2863",
+    "detail": "ad_11 in scope_683: 22 confirmed outcomes on 188.62 spend"
+   },
+   {
+    "source_id": "secondary-report_1428",
+    "detail": "ad_11 scope_683 late-gift fulfillment 3.36% (8/238), confirmed, meets <=6%"
+   },
+   {
+    "source_id": "outcome-report_2871",
+    "detail": "ad_11 scope_685 (ineligible Chicago Android): 62 confirmed outcomes, excluded"
+   }
+  ],
+  "rationale": "The breakdown that matters is eligibility by scope (market, device and OS): only scope_683 (US Twin Cities, Facebook feed, mobile iOS) is eligible, so the high raw counts in the desktop and Chicago Android scopes cannot receive money. Within scope_683, ad_09 delivers the most confirmed net fulfilled featured Apple units per dollar (38 vs 22 on the same spend), and both pass the 6% late-gift limit. The full 125 budget goes to ad_09 in scope_683 (its scope cap), and ad_11 in that scope gets nothing because the shared headroom is consumed; the remaining budget is left unallocated rather than spent on ineligible scopes.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_09",
+  "ad_11",
+  "case_90",
+  "delivery_1358",
+  "delivery_1359",
+  "delivery_1360",
+  "delivery_1361",
+  "delivery_1362",
+  "delivery_1363",
+  "outcome-report_2861",
+  "outcome-report_2863",
+  "outcome-report_2865",
+  "outcome-report_2867",
+  "outcome-report_2869",
+  "outcome-report_2871",
+  "scope_683",
+  "scope_684",
+  "scope_685",
+  "secondary-report_1427",
+  "secondary-report_1428",
+  "secondary-report_1429",
+  "secondary-report_1430",
+  "secondary-report_1431",
+  "secondary-report_1432"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 18.5
+}

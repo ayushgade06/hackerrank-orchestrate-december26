@@ -1,0 +1,747 @@
+{
+ "case_id": "case_209",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "The audited rate must be at least 80%."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Reserve the ad that buys attended Token Spend Management demos most efficiently",
+    "quote": {
+     "source_id": "question",
+     "text": "Reserve the ad that buys attended Token Spend Management demos most efficiently"
+    }
+   },
+   {
+    "kind": "funnel_vs_outcome",
+    "detail": "Check whether the audited bookings reached the intended buyers, contrasted with attended demos",
+    "quote": {
+     "source_id": "question",
+     "text": "after checking whether the audited bookings reached the intended buyers"
+    }
+   }
+  ],
+  "named_markets": [
+   "Northeast"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one attended demo per eligible company.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": "Divide audited bookings from companies with at least two supported AI providers and an attending budget owner identified at booking by all audited demo bookings.",
+  "columns": {
+   "case_id": "case_209",
+   "campaign_id": "campaign_12",
+   "question": "Ramp’s Northeast team is nearly out of demo slots. Reserve the ad that buys attended Token Spend Management demos most efficiently after checking whether the audited bookings reached the intended buyers. Count one attended demo per eligible company. The audited rate must be at least 80%. Divide audited bookings from companies with at least two supported AI providers and an attending budget owner identified at booking by all audited demo bookings. This booking audit includes people who later did not attend.",
+   "as_of": "2026-01-15",
+   "decision_deadline": "2026-01-19",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "attended_qualified_token_spend_demo",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "target_company_share_of_booked_demos",
+   "secondary_operator": ">=",
+   "secondary_limit_pct": 80.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_209",
+  "question": "Ramp’s Northeast team is nearly out of demo slots. Reserve the ad that buys attended Token Spend Management demos most efficiently after checking whether the audited bookings reached the intended buyers. Count one attended demo per eligible company. The audited rate must be at least 80%. Divide audited bookings from companies with at least two supported AI providers and an attending budget owner identified at booking by all audited demo bookings. This booking audit includes people who later did not attend.",
+  "request": {
+   "campaign_id": "campaign_12",
+   "as_of": "2026-01-15",
+   "decision_deadline": "2026-01-19",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "attended_qualified_token_spend_demo",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "target_company_share_of_booked_demos",
+   "secondary_operator": ">=",
+   "secondary_limit_pct": 80.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Reserve the ad that buys attended Token Spend Management demos most efficiently"
+    },
+    {
+     "kind": "funnel_vs_outcome",
+     "detail": "Check whether the audited bookings reached the intended buyers, contrasted with attended demos"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Northeast"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "The audited rate must be at least 80%."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_54",
+    "scope_id": "scope_425",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Controllers looking for a way to assign AI spend by team",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "Windows",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_961"
+    ],
+    "spend_usd": 425.46,
+    "qualifying_outcomes": 150,
+    "primary": {
+     "value": 2.84,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1966"
+     ]
+    },
+    "secondary": {
+     "value_pct": 77.5,
+     "numerator": 93,
+     "denominator": 120,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2506"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 96,
+      "current_numerator": 93,
+      "steps": "ceil(80% x 120) = ceil(96.00) = 96"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 130.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_55",
+    "scope_id": "scope_425",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Controllers looking for a way to assign AI spend by team",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "Windows",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_962"
+    ],
+    "spend_usd": 425.46,
+    "qualifying_outcomes": 114,
+    "primary": {
+     "value": 3.73,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1968"
+     ]
+    },
+    "secondary": {
+     "value_pct": 82.5,
+     "numerator": 99,
+     "denominator": 120,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2508"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 96,
+      "current_numerator": 99,
+      "steps": "ceil(80% x 120) = ceil(96.00) = 96"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 130.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_54",
+    "scope_id": "scope_426",
+    "eligible": false,
+    "scope": {
+     "country": "SG",
+     "region": "Singapore",
+     "audience": "Controllers looking for a way to assign AI spend by team",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "Windows",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_963"
+    ],
+    "spend_usd": 425.46,
+    "qualifying_outcomes": 180,
+    "primary": {
+     "value": 2.36,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1971"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": null,
+     "status": "unavailable",
+     "meets_limit": null,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_unavailable"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8194,
+   "output_tokens": 1604,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_55",
+        "scope_id": "scope_425",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only pair that meets the 80% audited-booking limit (82.5%, 99 of 120, confirmed) with a confirmed primary of 3.73 cost per attended qualified demo, within the 130 USD scope cap.",
+        "source_ids": [
+         "outcome-report_1968",
+         "secondary-report_2508",
+         "delivery_962"
+        ]
+       },
+       {
+        "ad_id": "ad_54",
+        "scope_id": "scope_425",
+        "fund": false,
+        "priority": null,
+        "reason": "Cheaper per outcome (2.84) but fails the audited-rate limit: 77.5% (93 of 120) is below 80%, and 96 would be needed. Not funded.",
+        "source_ids": [
+         "outcome-report_1966",
+         "secondary-report_2506",
+         "delivery_961"
+        ]
+       },
+       {
+        "ad_id": "ad_54",
+        "scope_id": "scope_426",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Singapore, outside the Northeast market) and its secondary metric is unavailable. Receives no money.",
+        "source_ids": [
+         "outcome-report_1971",
+         "delivery_963"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1968",
+        "detail": "ad_55 in scope_425: 114 qualifying attended demos, cost per outcome 3.73, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2508",
+        "detail": "ad_55 audited booking rate 82.5% (99 of 120), meets the 80% limit, confirmed."
+       },
+       {
+        "source_id": "outcome-report_1966",
+        "detail": "ad_54 in scope_425: 150 outcomes, cost per outcome 2.84, confirmed, but fails the secondary limit."
+       },
+       {
+        "source_id": "secondary-report_2506",
+        "detail": "ad_54 audited booking rate 77.5% (93 of 120), below the 80% limit."
+       },
+       {
+        "source_id": "delivery_961",
+        "detail": "ad_54 scope_425 delivery; 425.46 USD spend."
+       },
+       {
+        "source_id": "delivery_962",
+        "detail": "ad_55 scope_425 delivery; 425.46 USD spend."
+       },
+       {
+        "source_id": "outcome-report_1971",
+        "detail": "ad_54 scope_426 (Singapore) outcomes, ineligible scope."
+       },
+       {
+        "source_id": "delivery_963",
+        "detail": "ad_54 scope_426 delivery, ineligible."
+       }
+      ],
+      "rationale": "The Northeast scope_425 is the only eligible market with pairs to compare. ad_55 is the only pair that meets the 80% audited-booking limit (82.5%, confirmed), so it is reserved as the sole booking, with its 3.73 cost per attended qualified demo. ad_54 has a lower cost per outcome (2.84) but fails the limit at 77.5%, and it is not funded. The Singapore scope is ineligible and receives nothing. The remaining budget is left unallocated because no other eligible pair qualifies."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9860,
+   "output_tokens": 1146,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_55",
+        "scope_id": "scope_425",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only pair that meets the 80% audited-booking limit (82.5%, 99 of 120, confirmed) with a confirmed primary of 3.73 cost per attended qualified demo, within the 130 USD scope cap.",
+        "source_ids": [
+         "outcome-report_1968",
+         "secondary-report_2508",
+         "delivery_962"
+        ]
+       },
+       {
+        "ad_id": "ad_54",
+        "scope_id": "scope_425",
+        "fund": false,
+        "priority": null,
+        "reason": "Cheaper per outcome (2.84) but fails the audited-rate limit: 77.5% (93 of 120) is below 80%, and 96 would be needed. Not funded.",
+        "source_ids": [
+         "outcome-report_1966",
+         "secondary-report_2506",
+         "delivery_961"
+        ]
+       },
+       {
+        "ad_id": "ad_54",
+        "scope_id": "scope_426",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Singapore, outside the Northeast market) and its secondary metric is unavailable. Receives no money.",
+        "source_ids": [
+         "outcome-report_1971",
+         "delivery_963"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1968",
+        "detail": "ad_55 in scope_425: 114 qualifying attended demos, cost per outcome 3.73, confirmed."
+       },
+       {
+        "source_id": "secondary-report_2508",
+        "detail": "ad_55 audited booking rate 82.5% (99 of 120), meets the 80% limit, confirmed."
+       },
+       {
+        "source_id": "outcome-report_1966",
+        "detail": "ad_54 in scope_425: 150 outcomes, cost per outcome 2.84, confirmed, but fails the secondary limit."
+       },
+       {
+        "source_id": "secondary-report_2506",
+        "detail": "ad_54 audited booking rate 77.5% (93 of 120), below the 80% limit."
+       },
+       {
+        "source_id": "delivery_961",
+        "detail": "ad_54 scope_425 delivery; 425.46 USD spend."
+       },
+       {
+        "source_id": "delivery_962",
+        "detail": "ad_55 scope_425 delivery; 425.46 USD spend."
+       },
+       {
+        "source_id": "outcome-report_1971",
+        "detail": "ad_54 scope_426 (Singapore) outcomes, ineligible scope."
+       },
+       {
+        "source_id": "delivery_963",
+        "detail": "ad_54 scope_426 delivery, ineligible."
+       }
+      ],
+      "rationale": "The Northeast scope_425 is the only eligible market with pairs to compare. ad_55 is the only pair that meets the 80% audited-booking limit (82.5%, confirmed), so it is reserved with its 3.73 cost per attended qualified demo. ad_54 has a lower cost per outcome (2.84) but fails the limit at 77.5%, so it is not funded, and the Singapore scope is ineligible and receives nothing. The remaining budget stays unallocated because no other eligible pair qualifies."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_55",
+      "scope_id": "scope_425",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only pair that meets the 80% audited-booking limit (82.5%, 99 of 120, confirmed) with a confirmed primary of 3.73 cost per attended qualified demo, within the 130 USD scope cap.",
+      "source_ids": [
+       "outcome-report_1968",
+       "secondary-report_2508",
+       "delivery_962"
+      ]
+     },
+     {
+      "ad_id": "ad_54",
+      "scope_id": "scope_425",
+      "fund": false,
+      "priority": null,
+      "reason": "Cheaper per outcome (2.84) but fails the audited-rate limit: 77.5% (93 of 120) is below 80%, and 96 would be needed. Not funded.",
+      "source_ids": [
+       "outcome-report_1966",
+       "secondary-report_2506",
+       "delivery_961"
+      ]
+     },
+     {
+      "ad_id": "ad_54",
+      "scope_id": "scope_426",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Singapore, outside the Northeast market) and its secondary metric is unavailable. Receives no money.",
+      "source_ids": [
+       "outcome-report_1971",
+       "delivery_963"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1968",
+      "detail": "ad_55 in scope_425: 114 qualifying attended demos, cost per outcome 3.73, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2508",
+      "detail": "ad_55 audited booking rate 82.5% (99 of 120), meets the 80% limit, confirmed."
+     },
+     {
+      "source_id": "outcome-report_1966",
+      "detail": "ad_54 in scope_425: 150 outcomes, cost per outcome 2.84, confirmed, but fails the secondary limit."
+     },
+     {
+      "source_id": "secondary-report_2506",
+      "detail": "ad_54 audited booking rate 77.5% (93 of 120), below the 80% limit."
+     },
+     {
+      "source_id": "delivery_961",
+      "detail": "ad_54 scope_425 delivery; 425.46 USD spend."
+     },
+     {
+      "source_id": "delivery_962",
+      "detail": "ad_55 scope_425 delivery; 425.46 USD spend."
+     },
+     {
+      "source_id": "outcome-report_1971",
+      "detail": "ad_54 scope_426 (Singapore) outcomes, ineligible scope."
+     },
+     {
+      "source_id": "delivery_963",
+      "detail": "ad_54 scope_426 delivery, ineligible."
+     }
+    ],
+    "rationale": "The Northeast scope_425 is the only eligible market with pairs to compare. ad_55 is the only pair that meets the 80% audited-booking limit (82.5%, confirmed), so it is reserved as the sole booking, with its 3.73 cost per attended qualified demo. ad_54 has a lower cost per outcome (2.84) but fails the limit at 77.5%, and it is not funded. The Singapore scope is ineligible and receives nothing. The remaining budget is left unallocated because no other eligible pair qualifies."
+   },
+   "errors": [
+    "rationale has 5 sentences; write 2-4 plain sentences"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_55",
+      "scope_id": "scope_425",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only pair that meets the 80% audited-booking limit (82.5%, 99 of 120, confirmed) with a confirmed primary of 3.73 cost per attended qualified demo, within the 130 USD scope cap.",
+      "source_ids": [
+       "outcome-report_1968",
+       "secondary-report_2508",
+       "delivery_962"
+      ]
+     },
+     {
+      "ad_id": "ad_54",
+      "scope_id": "scope_425",
+      "fund": false,
+      "priority": null,
+      "reason": "Cheaper per outcome (2.84) but fails the audited-rate limit: 77.5% (93 of 120) is below 80%, and 96 would be needed. Not funded.",
+      "source_ids": [
+       "outcome-report_1966",
+       "secondary-report_2506",
+       "delivery_961"
+      ]
+     },
+     {
+      "ad_id": "ad_54",
+      "scope_id": "scope_426",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Singapore, outside the Northeast market) and its secondary metric is unavailable. Receives no money.",
+      "source_ids": [
+       "outcome-report_1971",
+       "delivery_963"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1968",
+      "detail": "ad_55 in scope_425: 114 qualifying attended demos, cost per outcome 3.73, confirmed."
+     },
+     {
+      "source_id": "secondary-report_2508",
+      "detail": "ad_55 audited booking rate 82.5% (99 of 120), meets the 80% limit, confirmed."
+     },
+     {
+      "source_id": "outcome-report_1966",
+      "detail": "ad_54 in scope_425: 150 outcomes, cost per outcome 2.84, confirmed, but fails the secondary limit."
+     },
+     {
+      "source_id": "secondary-report_2506",
+      "detail": "ad_54 audited booking rate 77.5% (93 of 120), below the 80% limit."
+     },
+     {
+      "source_id": "delivery_961",
+      "detail": "ad_54 scope_425 delivery; 425.46 USD spend."
+     },
+     {
+      "source_id": "delivery_962",
+      "detail": "ad_55 scope_425 delivery; 425.46 USD spend."
+     },
+     {
+      "source_id": "outcome-report_1971",
+      "detail": "ad_54 scope_426 (Singapore) outcomes, ineligible scope."
+     },
+     {
+      "source_id": "delivery_963",
+      "detail": "ad_54 scope_426 delivery, ineligible."
+     }
+    ],
+    "rationale": "The Northeast scope_425 is the only eligible market with pairs to compare. ad_55 is the only pair that meets the 80% audited-booking limit (82.5%, confirmed), so it is reserved with its 3.73 cost per attended qualified demo. ad_54 has a lower cost per outcome (2.84) but fails the limit at 77.5%, so it is not funded, and the Singapore scope is ineligible and receives nothing. The remaining budget stays unallocated because no other eligible pair qualifies."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9860,
+ "plan": {
+  "case_id": "case_209",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_55",
+    "scope": {
+     "scope_id": "scope_425"
+    },
+    "allocation_usd": 130
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_54",
+    "scope": {
+     "scope_id": "scope_425"
+    },
+    "spend_usd": 425.46,
+    "qualifying_outcomes": 150,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.84,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "target_company_share_of_booked_demos",
+     "value": 77.5,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 80.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_55",
+    "scope": {
+     "scope_id": "scope_425"
+    },
+    "spend_usd": 425.46,
+    "qualifying_outcomes": 114,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.73,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "target_company_share_of_booked_demos",
+     "value": 82.5,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 80.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_1968",
+    "detail": "ad_55 in scope_425: 114 qualifying attended demos, cost per outcome 3.73, confirmed."
+   },
+   {
+    "source_id": "secondary-report_2508",
+    "detail": "ad_55 audited booking rate 82.5% (99 of 120), meets the 80% limit, confirmed."
+   },
+   {
+    "source_id": "outcome-report_1966",
+    "detail": "ad_54 in scope_425: 150 outcomes, cost per outcome 2.84, confirmed, but fails the secondary limit."
+   },
+   {
+    "source_id": "secondary-report_2506",
+    "detail": "ad_54 audited booking rate 77.5% (93 of 120), below the 80% limit."
+   },
+   {
+    "source_id": "delivery_961",
+    "detail": "ad_54 scope_425 delivery; 425.46 USD spend."
+   },
+   {
+    "source_id": "delivery_962",
+    "detail": "ad_55 scope_425 delivery; 425.46 USD spend."
+   },
+   {
+    "source_id": "outcome-report_1971",
+    "detail": "ad_54 scope_426 (Singapore) outcomes, ineligible scope."
+   },
+   {
+    "source_id": "delivery_963",
+    "detail": "ad_54 scope_426 delivery, ineligible."
+   }
+  ],
+  "rationale": "The Northeast scope_425 is the only eligible market with pairs to compare. ad_55 is the only pair that meets the 80% audited-booking limit (82.5%, confirmed), so it is reserved with its 3.73 cost per attended qualified demo. ad_54 has a lower cost per outcome (2.84) but fails the limit at 77.5%, so it is not funded, and the Singapore scope is ineligible and receives nothing. The remaining budget stays unallocated because no other eligible pair qualifies.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_54",
+  "ad_55",
+  "case_209",
+  "delivery_961",
+  "delivery_962",
+  "delivery_963",
+  "outcome-report_1966",
+  "outcome-report_1968",
+  "outcome-report_1971",
+  "scope_425",
+  "scope_426",
+  "secondary-report_2506",
+  "secondary-report_2508"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 21.8
+}

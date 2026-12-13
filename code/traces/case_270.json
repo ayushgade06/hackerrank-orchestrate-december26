@@ -1,0 +1,824 @@
+{
+ "case_id": "case_270",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Recommend where the next spend should go, backed by the most efficient qualified delivery for fulfilled paid featured-drink orders",
+    "quote": {
+     "source_id": "question",
+     "text": "Where would the next spend be backed by the most efficient qualified delivery for fulfilled paid featured-drink orders?"
+    }
+   },
+   {
+    "kind": "analyze_comparison",
+    "detail": "Explain which breakdown matters for the comparison",
+    "quote": {
+     "source_id": "question",
+     "text": "Explain which breakdown matters."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_270",
+   "campaign_id": "campaign_22",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for fulfilled paid featured-drink orders? Explain which breakdown matters. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+   "as_of": "2026-07-25",
+   "decision_deadline": "2026-07-27",
+   "budget_usd": 135.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "paid_pickup_cancellation_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_270",
+  "question": "Where would the next spend be backed by the most efficient qualified delivery for fulfilled paid featured-drink orders? Explain which breakdown matters. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+  "request": {
+   "campaign_id": "campaign_22",
+   "as_of": "2026-07-25",
+   "decision_deadline": "2026-07-27",
+   "budget_usd": 135.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "paid_pickup_cancellation_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Recommend where the next spend should go, backed by the most efficient qualified delivery for fulfilled paid featured-drink orders"
+    },
+    {
+     "kind": "analyze_comparison",
+     "detail": "Explain which breakdown matters for the comparison"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_101",
+    "scope_id": "scope_812",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Los Angeles",
+     "audience": "Nearby tea shoppers who checked the pickup menu",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1564"
+    ],
+    "spend_usd": 936.88,
+    "qualifying_outcomes": 49,
+    "primary": {
+     "value": 19.12,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3292"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.5,
+     "numerator": 77,
+     "denominator": 1400,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1633"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 112,
+      "current_numerator": 77,
+      "steps": "floor(8% x 1400) = floor(112.00) = 112"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 135.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 135.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_812",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Los Angeles",
+     "audience": "Nearby tea shoppers who checked the pickup menu",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1563"
+    ],
+    "spend_usd": 936.88,
+    "qualifying_outcomes": 105,
+    "primary": {
+     "value": 8.92,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3290"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.08,
+     "numerator": 21,
+     "denominator": 413,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1632"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 33,
+      "current_numerator": 21,
+      "steps": "floor(8% x 413) = floor(33.04) = 33"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 135.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 135.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_101",
+    "scope_id": "scope_813",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Los Angeles",
+     "audience": "Nearby tea shoppers who checked the pickup menu",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1566"
+    ],
+    "spend_usd": 936.88,
+    "qualifying_outcomes": 133,
+    "primary": {
+     "value": 7.04,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3296"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.58,
+     "numerator": 91,
+     "denominator": 1631,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1635"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 130,
+      "current_numerator": 91,
+      "steps": "floor(8% x 1631) = floor(130.48) = 130"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero"
+    ]
+   },
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_813",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Los Angeles",
+     "audience": "Nearby tea shoppers who checked the pickup menu",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1565"
+    ],
+    "spend_usd": 936.88,
+    "qualifying_outcomes": 42,
+    "primary": {
+     "value": 22.31,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3294"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.17,
+     "numerator": 21,
+     "denominator": 406,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1634"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 32,
+      "current_numerator": 21,
+      "steps": "floor(8% x 406) = floor(32.48) = 32"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero"
+    ]
+   },
+   {
+    "ad_id": "ad_101",
+    "scope_id": "scope_814",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Orange County",
+     "audience": "Nearby tea shoppers who checked the pickup menu",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1568"
+    ],
+    "spend_usd": 1769.6,
+    "qualifying_outcomes": 189,
+    "primary": {
+     "value": 9.36,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3300"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.92,
+     "numerator": 14,
+     "denominator": 357,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1637"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 28,
+      "current_numerator": 14,
+      "steps": "floor(8% x 357) = floor(28.56) = 28"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_814",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Orange County",
+     "audience": "Nearby tea shoppers who checked the pickup menu",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1567"
+    ],
+    "spend_usd": 2498.3,
+    "qualifying_outcomes": 126,
+    "primary": {
+     "value": 19.83,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3298"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.76,
+     "numerator": 21,
+     "denominator": 441,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1636"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 35,
+      "current_numerator": 21,
+      "steps": "floor(8% x 441) = floor(35.28) = 35"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 9579,
+   "output_tokens": 2849,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_812",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per fulfilled paid featured-tiramisu order among eligible pairs ($8.92 per outcome, 105 outcomes); secondary paid pickup cancellation rate is confirmed at 5.08% against the 8% limit; scope_812 has headroom to the $135 cap.",
+        "source_ids": [
+         "outcome-report_3290",
+         "secondary-report_1632",
+         "delivery_1563"
+        ]
+       },
+       {
+        "ad_id": "ad_101",
+        "scope_id": "scope_812",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and meets the 8% cancellation limit (5.5%, confirmed), but cost per outcome is $19.12, more than double ad_102 in the same scope, and it draws on the same $135 scope cap, so it is not funded ahead of the more efficient pair.",
+        "source_ids": [
+         "outcome-report_3292",
+         "secondary-report_1633"
+        ]
+       },
+       {
+        "ad_id": "ad_101",
+        "scope_id": "scope_813",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope cap is zero (closed), so no money can go here despite a confirmed $7.04 cost per outcome and a passing 5.58% cancellation rate.",
+        "source_ids": [
+         "outcome-report_3296",
+         "secondary-report_1635"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_813",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope cap is zero (closed); its $22.31 cost per outcome is also the weakest of the eligible options.",
+        "source_ids": [
+         "outcome-report_3294",
+         "secondary-report_1634"
+        ]
+       },
+       {
+        "ad_id": "ad_101",
+        "scope_id": "scope_814",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Orange County); no funding regardless of its confirmed results.",
+        "source_ids": [
+         "outcome-report_3300",
+         "secondary-report_1637"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_814",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Orange County); no funding regardless of its confirmed results.",
+        "source_ids": [
+         "outcome-report_3298",
+         "secondary-report_1636"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3290",
+        "detail": "ad_102 in scope_812: 105 qualifying outcomes, $8.92 cost per outcome, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1632",
+        "detail": "ad_102 in scope_812: cancellation 21/413 = 5.08%, confirmed, within the 8% limit (max 33 cancellations)."
+       },
+       {
+        "source_id": "delivery_1563",
+        "detail": "Delivery behind ad_102 in scope_812 (Los Angeles, Facebook feed, mobile iOS)."
+       },
+       {
+        "source_id": "outcome-report_3292",
+        "detail": "ad_101 in scope_812: $19.12 cost per outcome, confirmed; less efficient than ad_102 in the same scope."
+       },
+       {
+        "source_id": "secondary-report_1633",
+        "detail": "ad_101 in scope_812: cancellation 77/1400 = 5.5%, confirmed, within limit."
+       }
+      ],
+      "rationale": "The $135 goes to ad_102 in scope_812 (Los Angeles, mobile iOS), the eligible pair with the lowest confirmed cost per fulfilled paid featured-tiramisu order ($8.92) that also passes the 8% paid pickup cancellation limit (5.08% confirmed). The breakdown that matters is the ad-by-scope level, since cost per outcome varies more than twofold across the same audience by device and placement. ad_101 in scope_812 passes the limit but costs more per outcome and shares the same scope cap, so it is held back. Scopes 813 are closed, Orange County is ineligible, and the remaining budget stays unallocated."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_812",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per fulfilled paid featured-tiramisu order among eligible pairs ($8.92 per outcome, 105 outcomes); secondary paid pickup cancellation rate is confirmed at 5.08% against the 8% limit; scope_812 has headroom to the $135 cap.",
+      "source_ids": [
+       "outcome-report_3290",
+       "secondary-report_1632",
+       "delivery_1563"
+      ]
+     },
+     {
+      "ad_id": "ad_101",
+      "scope_id": "scope_812",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and meets the 8% cancellation limit (5.5%, confirmed), but cost per outcome is $19.12, more than double ad_102 in the same scope, and it draws on the same $135 scope cap, so it is not funded ahead of the more efficient pair.",
+      "source_ids": [
+       "outcome-report_3292",
+       "secondary-report_1633"
+      ]
+     },
+     {
+      "ad_id": "ad_101",
+      "scope_id": "scope_813",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope cap is zero (closed), so no money can go here despite a confirmed $7.04 cost per outcome and a passing 5.58% cancellation rate.",
+      "source_ids": [
+       "outcome-report_3296",
+       "secondary-report_1635"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_813",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope cap is zero (closed); its $22.31 cost per outcome is also the weakest of the eligible options.",
+      "source_ids": [
+       "outcome-report_3294",
+       "secondary-report_1634"
+      ]
+     },
+     {
+      "ad_id": "ad_101",
+      "scope_id": "scope_814",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Orange County); no funding regardless of its confirmed results.",
+      "source_ids": [
+       "outcome-report_3300",
+       "secondary-report_1637"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_814",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Orange County); no funding regardless of its confirmed results.",
+      "source_ids": [
+       "outcome-report_3298",
+       "secondary-report_1636"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3290",
+      "detail": "ad_102 in scope_812: 105 qualifying outcomes, $8.92 cost per outcome, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1632",
+      "detail": "ad_102 in scope_812: cancellation 21/413 = 5.08%, confirmed, within the 8% limit (max 33 cancellations)."
+     },
+     {
+      "source_id": "delivery_1563",
+      "detail": "Delivery behind ad_102 in scope_812 (Los Angeles, Facebook feed, mobile iOS)."
+     },
+     {
+      "source_id": "outcome-report_3292",
+      "detail": "ad_101 in scope_812: $19.12 cost per outcome, confirmed; less efficient than ad_102 in the same scope."
+     },
+     {
+      "source_id": "secondary-report_1633",
+      "detail": "ad_101 in scope_812: cancellation 77/1400 = 5.5%, confirmed, within limit."
+     }
+    ],
+    "rationale": "The $135 goes to ad_102 in scope_812 (Los Angeles, mobile iOS), the eligible pair with the lowest confirmed cost per fulfilled paid featured-tiramisu order ($8.92) that also passes the 8% paid pickup cancellation limit (5.08% confirmed). The breakdown that matters is the ad-by-scope level, since cost per outcome varies more than twofold across the same audience by device and placement. ad_101 in scope_812 passes the limit but costs more per outcome and shares the same scope cap, so it is held back. Scopes 813 are closed, Orange County is ineligible, and the remaining budget stays unallocated."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9579,
+ "plan": {
+  "case_id": "case_270",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_812"
+    },
+    "allocation_usd": 135
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_812"
+    },
+    "spend_usd": 936.88,
+    "qualifying_outcomes": 49,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 19.12,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.5,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_812"
+    },
+    "spend_usd": 936.88,
+    "qualifying_outcomes": 105,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.92,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.08,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_813"
+    },
+    "spend_usd": 936.88,
+    "qualifying_outcomes": 133,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.04,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.58,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_813"
+    },
+    "spend_usd": 936.88,
+    "qualifying_outcomes": 42,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 22.31,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.17,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_3290",
+    "detail": "ad_102 in scope_812: 105 qualifying outcomes, $8.92 cost per outcome, confirmed."
+   },
+   {
+    "source_id": "secondary-report_1632",
+    "detail": "ad_102 in scope_812: cancellation 21/413 = 5.08%, confirmed, within the 8% limit (max 33 cancellations)."
+   },
+   {
+    "source_id": "delivery_1563",
+    "detail": "Delivery behind ad_102 in scope_812 (Los Angeles, Facebook feed, mobile iOS)."
+   },
+   {
+    "source_id": "outcome-report_3292",
+    "detail": "ad_101 in scope_812: $19.12 cost per outcome, confirmed; less efficient than ad_102 in the same scope."
+   },
+   {
+    "source_id": "secondary-report_1633",
+    "detail": "ad_101 in scope_812: cancellation 77/1400 = 5.5%, confirmed, within limit."
+   }
+  ],
+  "rationale": "The $135 goes to ad_102 in scope_812 (Los Angeles, mobile iOS), the eligible pair with the lowest confirmed cost per fulfilled paid featured-tiramisu order ($8.92) that also passes the 8% paid pickup cancellation limit (5.08% confirmed). The breakdown that matters is the ad-by-scope level, since cost per outcome varies more than twofold across the same audience by device and placement. ad_101 in scope_812 passes the limit but costs more per outcome and shares the same scope cap, so it is held back. Scopes 813 are closed, Orange County is ineligible, and the remaining budget stays unallocated.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_101",
+  "ad_102",
+  "case_270",
+  "delivery_1563",
+  "delivery_1564",
+  "delivery_1565",
+  "delivery_1566",
+  "delivery_1567",
+  "delivery_1568",
+  "outcome-report_3290",
+  "outcome-report_3292",
+  "outcome-report_3294",
+  "outcome-report_3296",
+  "outcome-report_3298",
+  "outcome-report_3300",
+  "scope_812",
+  "scope_813",
+  "scope_814",
+  "secondary-report_1632",
+  "secondary-report_1633",
+  "secondary-report_1634",
+  "secondary-report_1635",
+  "secondary-report_1636",
+  "secondary-report_1637"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 17.8
+}

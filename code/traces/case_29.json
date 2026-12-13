@@ -1,0 +1,2258 @@
+{
+ "case_id": "case_29",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "benchmark_check",
+    "detail": "Judge whether the overseas signup report can justify the Texas sandbox buy",
+    "quote": {
+     "source_id": "question",
+     "text": "LinkedIn's account team wants to use an overseas signup report to justify the Texas sandbox buy."
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Identify the highest verified-publish count in the archive",
+    "quote": {
+     "source_id": "question",
+     "text": "Identify the highest verified-publish count in the archive"
+    }
+   },
+   {
+    "kind": "explain_blocker",
+    "detail": "Explain why that scope cannot get this money",
+    "quote": {
+     "source_id": "question",
+     "text": "explain why that scope cannot get this money"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Show which Texas delivery both earns and can take the next reservation",
+    "quote": {
+     "source_id": "question",
+     "text": "Show which Texas delivery both earns and can take the next reservation."
+    }
+   }
+  ],
+  "named_markets": [
+   "Texas"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_29",
+   "campaign_id": "campaign_28",
+   "question": "LinkedIn's account team wants to use an overseas signup report to justify the Texas sandbox buy. Identify the highest verified-publish count in the archive and explain why that scope cannot get this money. Show which Texas delivery both earns and can take the next reservation. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+   "as_of": "2026-09-08",
+   "decision_deadline": "2026-09-10",
+   "budget_usd": 145.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "sandbox_publish_verification_rate",
+   "secondary_operator": ">=",
+   "secondary_limit_pct": 90.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_29",
+  "question": "LinkedIn's account team wants to use an overseas signup report to justify the Texas sandbox buy. Identify the highest verified-publish count in the archive and explain why that scope cannot get this money. Show which Texas delivery both earns and can take the next reservation. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+  "request": {
+   "campaign_id": "campaign_28",
+   "as_of": "2026-09-08",
+   "decision_deadline": "2026-09-10",
+   "budget_usd": 145.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "sandbox_publish_verification_rate",
+   "secondary_operator": ">=",
+   "secondary_limit_pct": 90.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "benchmark_check",
+     "detail": "Judge whether the overseas signup report can justify the Texas sandbox buy"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Identify the highest verified-publish count in the archive"
+    },
+    {
+     "kind": "explain_blocker",
+     "detail": "Explain why that scope cannot get this money"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Show which Texas delivery both earns and can take the next reservation"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Texas"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_47",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "eligible first-time advertiser organizations",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_480"
+    ],
+    "spend_usd": 61.0,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "value": 7.62,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_960"
+     ]
+    },
+    "secondary": {
+     "value_pct": 88.89,
+     "numerator": 8,
+     "denominator": 9,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_537"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 9,
+      "current_numerator": 8,
+      "steps": "ceil(90% x 9) = ceil(8.10) = 9"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_132",
+    "scope_id": "scope_47",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "eligible first-time advertiser organizations",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_478"
+    ],
+    "spend_usd": 51.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "value": 3.4,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_956"
+     ]
+    },
+    "secondary": {
+     "value_pct": 93.75,
+     "numerator": 15,
+     "denominator": 16,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_534"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 15,
+      "current_numerator": 15,
+      "steps": "ceil(90% x 16) = ceil(14.40) = 15"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero"
+    ]
+   },
+   {
+    "ad_id": "ad_133",
+    "scope_id": "scope_47",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "eligible first-time advertiser organizations",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_479"
+    ],
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "value": 5.09,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_958"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 12,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-09-09",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_535"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero",
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_134",
+    "scope_id": "scope_47",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "eligible first-time advertiser organizations",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_477"
+    ],
+    "spend_usd": 80.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "value": 5.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_954"
+     ]
+    },
+    "secondary": {
+     "value_pct": 80.0,
+     "numerator": 16,
+     "denominator": 20,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_533"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 18,
+      "current_numerator": 16,
+      "steps": "ceil(90% x 20) = ceil(18.00) = 18"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_55",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "eligible first-time advertiser organizations",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_471"
+    ],
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "value": 5.2,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_942"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 11,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-09-09",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_526"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 96.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 96.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_132",
+    "scope_id": "scope_55",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "eligible first-time advertiser organizations",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_470"
+    ],
+    "spend_usd": 60.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "value": 4.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_940"
+     ]
+    },
+    "secondary": {
+     "value_pct": 93.75,
+     "numerator": 15,
+     "denominator": 16,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_525"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 15,
+      "current_numerator": 15,
+      "steps": "ceil(90% x 16) = ceil(14.40) = 15"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 96.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 96.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_133",
+    "scope_id": "scope_55",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "eligible first-time advertiser organizations",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_469"
+    ],
+    "spend_usd": 51.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "value": 3.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_938"
+     ]
+    },
+    "secondary": {
+     "value_pct": 80.95,
+     "numerator": 17,
+     "denominator": 21,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_524"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 19,
+      "current_numerator": 17,
+      "steps": "ceil(90% x 21) = ceil(18.90) = 19"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 96.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 96.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_134",
+    "scope_id": "scope_55",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "eligible first-time advertiser organizations",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_472"
+    ],
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 7,
+    "primary": {
+     "value": 10.43,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_944"
+     ]
+    },
+    "secondary": {
+     "value_pct": 87.5,
+     "numerator": 7,
+     "denominator": 8,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_528"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 8,
+      "current_numerator": 7,
+      "steps": "ceil(90% x 8) = ceil(7.20) = 8"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 96.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 96.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_80",
+    "eligible": false,
+    "scope": {
+     "country": "IE",
+     "region": "Dublin",
+     "audience": "B2B marketers at recruitment and professional services firms",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-IE",
+     "age_band": "25–54"
+    },
+    "delivery_ids": [
+     "delivery_475"
+    ],
+    "spend_usd": 79.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "value": 3.95,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_950"
+     ]
+    },
+    "secondary": {
+     "value_pct": 95.24,
+     "numerator": 20,
+     "denominator": 21,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_531"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 19,
+      "current_numerator": 20,
+      "steps": "ceil(90% x 21) = ceil(18.90) = 19"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_132",
+    "scope_id": "scope_80",
+    "eligible": false,
+    "scope": {
+     "country": "IE",
+     "region": "Dublin",
+     "audience": "B2B marketers at recruitment and professional services firms",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-IE",
+     "age_band": "25–54"
+    },
+    "delivery_ids": [
+     "delivery_473"
+    ],
+    "spend_usd": 69.0,
+    "qualifying_outcomes": 26,
+    "primary": {
+     "value": 2.65,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_946"
+     ]
+    },
+    "secondary": {
+     "value_pct": 81.25,
+     "numerator": 26,
+     "denominator": 32,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_529"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 29,
+      "current_numerator": 26,
+      "steps": "ceil(90% x 32) = ceil(28.80) = 29"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_133",
+    "scope_id": "scope_80",
+    "eligible": false,
+    "scope": {
+     "country": "IE",
+     "region": "Dublin",
+     "audience": "B2B marketers at recruitment and professional services firms",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-IE",
+     "age_band": "25–54"
+    },
+    "delivery_ids": [
+     "delivery_476"
+    ],
+    "spend_usd": 58.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "value": 3.41,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_952"
+     ]
+    },
+    "secondary": {
+     "value_pct": 94.44,
+     "numerator": 17,
+     "denominator": 18,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_532"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 17,
+      "current_numerator": 17,
+      "steps": "ceil(90% x 18) = ceil(16.20) = 17"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_134",
+    "scope_id": "scope_80",
+    "eligible": false,
+    "scope": {
+     "country": "IE",
+     "region": "Dublin",
+     "audience": "B2B marketers at recruitment and professional services firms",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-IE",
+     "age_band": "25–54"
+    },
+    "delivery_ids": [
+     "delivery_474"
+    ],
+    "spend_usd": 59.0,
+    "qualifying_outcomes": 25,
+    "primary": {
+     "value": 2.36,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_948"
+     ]
+    },
+    "secondary": {
+     "value_pct": 96.15,
+     "numerator": 25,
+     "denominator": 26,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_530"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 24,
+      "current_numerator": 25,
+      "steps": "ceil(90% x 26) = ceil(23.40) = 24"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_95",
+    "eligible": false,
+    "scope": {
+     "country": "MX",
+     "region": "Mexico City",
+     "audience": "event and trade association teams planning a first B2B campaign",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "es-MX",
+     "age_band": "25–54"
+    },
+    "delivery_ids": [
+     "delivery_484"
+    ],
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "value": 4.05,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_968"
+     ]
+    },
+    "secondary": {
+     "value_pct": 95.0,
+     "numerator": 19,
+     "denominator": 20,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_541"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 18,
+      "current_numerator": 19,
+      "steps": "ceil(90% x 20) = ceil(18.00) = 18"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_132",
+    "scope_id": "scope_95",
+    "eligible": false,
+    "scope": {
+     "country": "MX",
+     "region": "Mexico City",
+     "audience": "event and trade association teams planning a first B2B campaign",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "es-MX",
+     "age_band": "25–54"
+    },
+    "delivery_ids": [
+     "delivery_483"
+    ],
+    "spend_usd": 75.0,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "value": 3.57,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_966"
+     ]
+    },
+    "secondary": {
+     "value_pct": 95.45,
+     "numerator": 21,
+     "denominator": 22,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_540"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 20,
+      "current_numerator": 21,
+      "steps": "ceil(90% x 22) = ceil(19.80) = 20"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_133",
+    "scope_id": "scope_95",
+    "eligible": false,
+    "scope": {
+     "country": "MX",
+     "region": "Mexico City",
+     "audience": "event and trade association teams planning a first B2B campaign",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "es-MX",
+     "age_band": "25–54"
+    },
+    "delivery_ids": [
+     "delivery_481"
+    ],
+    "spend_usd": 55.0,
+    "qualifying_outcomes": 27,
+    "primary": {
+     "value": 2.04,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_962"
+     ]
+    },
+    "secondary": {
+     "value_pct": 81.82,
+     "numerator": 27,
+     "denominator": 33,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_538"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 30,
+      "current_numerator": 27,
+      "steps": "ceil(90% x 33) = ceil(29.70) = 30"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_134",
+    "scope_id": "scope_95",
+    "eligible": false,
+    "scope": {
+     "country": "MX",
+     "region": "Mexico City",
+     "audience": "event and trade association teams planning a first B2B campaign",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "es-MX",
+     "age_band": "25–54"
+    },
+    "delivery_ids": [
+     "delivery_482"
+    ],
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 24,
+    "primary": {
+     "value": 2.33,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_964"
+     ]
+    },
+    "secondary": {
+     "value_pct": 96.0,
+     "numerator": 24,
+     "denominator": 25,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_539"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 23,
+      "current_numerator": 24,
+      "steps": "ceil(90% x 25) = ceil(22.50) = 23"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 14121,
+   "output_tokens": 3618,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_55",
+        "fund": true,
+        "priority": 1,
+        "reason": "Texas (eligible scope) with confirmed secondary 93.75% (15/16) meeting the >=90% limit and the lowest confirmed cost per outcome among fundable pairs (4.0); 96 USD scope-cap headroom is the only room left.",
+        "source_ids": [
+         "delivery_470",
+         "outcome-report_940",
+         "secondary-report_525",
+         "scope_55"
+        ]
+       },
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_47",
+        "fund": false,
+        "priority": null,
+        "reason": "New York scope has zero cap (closed); its confirmed secondary 88.89% (8/9) fails the 90% limit.",
+        "source_ids": [
+         "delivery_480",
+         "outcome-report_960",
+         "secondary-report_537"
+        ]
+       },
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_47",
+        "fund": false,
+        "priority": null,
+        "reason": "Meets the secondary limit (93.75%) but the New York scope cap is zero, so no money can be placed there.",
+        "source_ids": [
+         "delivery_478",
+         "outcome-report_956",
+         "secondary-report_534"
+        ]
+       },
+       {
+        "ad_id": "ad_133",
+        "scope_id": "scope_47",
+        "fund": false,
+        "priority": null,
+        "reason": "New York scope cap is zero and the secondary is pending (settles 2026-09-09), so it cannot be funded today.",
+        "source_ids": [
+         "delivery_479",
+         "outcome-report_958",
+         "secondary-report_535"
+        ]
+       },
+       {
+        "ad_id": "ad_134",
+        "scope_id": "scope_47",
+        "fund": false,
+        "priority": null,
+        "reason": "New York scope cap is zero and the confirmed secondary 80% (16/20) fails the 90% limit.",
+        "source_ids": [
+         "delivery_477",
+         "outcome-report_954",
+         "secondary-report_533"
+        ]
+       },
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_55",
+        "fund": false,
+        "priority": null,
+        "reason": "Texas secondary is pending (settles 2026-09-09, before the deadline) and cannot be funded on today's evidence; re-check after it settles.",
+        "source_ids": [
+         "delivery_471",
+         "outcome-report_942",
+         "secondary-report_526"
+        ]
+       },
+       {
+        "ad_id": "ad_133",
+        "scope_id": "scope_55",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed secondary 80.95% (17/21) fails the 90% limit (needs 19 of 21).",
+        "source_ids": [
+         "delivery_469",
+         "outcome-report_938",
+         "secondary-report_524"
+        ]
+       },
+       {
+        "ad_id": "ad_134",
+        "scope_id": "scope_55",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed secondary 87.5% (7/8) fails the 90% limit (needs 8 of 8), despite the low cost per outcome of 10.43.",
+        "source_ids": [
+         "delivery_472",
+         "outcome-report_944",
+         "secondary-report_528"
+        ]
+       },
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_80",
+        "fund": false,
+        "priority": null,
+        "reason": "Dublin scope is ineligible for this request; no funding regardless of its 95.24% secondary.",
+        "source_ids": [
+         "delivery_475",
+         "outcome-report_950",
+         "secondary-report_531"
+        ]
+       },
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_80",
+        "fund": false,
+        "priority": null,
+        "reason": "Dublin scope is ineligible; its secondary 81.25% also fails the limit.",
+        "source_ids": [
+         "delivery_473",
+         "outcome-report_946",
+         "secondary-report_529"
+        ]
+       },
+       {
+        "ad_id": "ad_133",
+        "scope_id": "scope_80",
+        "fund": false,
+        "priority": null,
+        "reason": "Dublin scope is ineligible for this request, regardless of its 94.44% secondary.",
+        "source_ids": [
+         "delivery_476",
+         "outcome-report_952",
+         "secondary-report_532"
+        ]
+       },
+       {
+        "ad_id": "ad_134",
+        "scope_id": "scope_80",
+        "fund": false,
+        "priority": null,
+        "reason": "Dublin scope is ineligible for this request, regardless of its 96.15% secondary.",
+        "source_ids": [
+         "delivery_474",
+         "outcome-report_948",
+         "secondary-report_530"
+        ]
+       },
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_95",
+        "fund": false,
+        "priority": null,
+        "reason": "Mexico City scope is ineligible; the overseas signup report cannot justify spend here.",
+        "source_ids": [
+         "delivery_484",
+         "outcome-report_968",
+         "secondary-report_541"
+        ]
+       },
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_95",
+        "fund": false,
+        "priority": null,
+        "reason": "Mexico City scope is ineligible; overseas results cannot fund this buy.",
+        "source_ids": [
+         "delivery_483",
+         "outcome-report_966",
+         "secondary-report_540"
+        ]
+       },
+       {
+        "ad_id": "ad_133",
+        "scope_id": "scope_95",
+        "fund": false,
+        "priority": null,
+        "reason": "Highest verified-publish count in the archive (27 qualifying outcomes), but the Mexico City scope is ineligible and its secondary 81.82% (27/33) fails the 90% limit.",
+        "source_ids": [
+         "delivery_481",
+         "outcome-report_962",
+         "secondary-report_538"
+        ]
+       },
+       {
+        "ad_id": "ad_134",
+        "scope_id": "scope_95",
+        "fund": false,
+        "priority": null,
+        "reason": "Mexico City scope is ineligible for this request, regardless of its 96% secondary.",
+        "source_ids": [
+         "delivery_482",
+         "outcome-report_964",
+         "secondary-report_539"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_481",
+        "detail": "Mexico City ad_133 delivery: 27 qualifying outcomes, the archive's highest count, but scope_95 is ineligible."
+       },
+       {
+        "source_id": "secondary-report_538",
+        "detail": "ad_133 in scope_95 secondary 81.82% (27/33) fails the 90% limit."
+       },
+       {
+        "source_id": "delivery_470",
+        "detail": "Texas ad_132 delivery: 15 qualifying outcomes, cost per outcome 4.0, the only fundable Texas pair."
+       },
+       {
+        "source_id": "secondary-report_525",
+        "detail": "Texas ad_132 secondary 93.75% (15/16) confirmed and meets the >=90% limit."
+       },
+       {
+        "source_id": "outcome-report_940",
+        "detail": "Texas ad_132 primary outcome value 4.0 confirmed."
+       }
+      ],
+      "rationale": "The overseas report cannot justify the Texas buy: its highest count, 27 verified publishes in Mexico City (ad_133, scope_95), sits in an ineligible scope with a failing 81.82% sandbox verification rate, so it receives nothing. The Texas buy stands on its own evidence: ad_132 in scope_55 is the only fundable pair, with a confirmed 93.75% verification rate that meets the 90% limit and a cost per outcome of 4.0, and it can take the 96 USD scope-cap headroom. Texas ad_131 is pending until 2026-09-09, before the deadline, so it is not funded today. Texas ad_133 and ad_134 fail the limit, and the New York scope is closed. The remaining budget stays unallocated."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 17921,
+   "output_tokens": 2536,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_55",
+        "fund": true,
+        "priority": 1,
+        "reason": "Texas (eligible scope) with confirmed secondary 93.75% (15/16) meeting the >=90% limit and the lowest confirmed cost per outcome among fundable pairs (4.0); 96 USD scope-cap headroom is the only room left.",
+        "source_ids": [
+         "delivery_470",
+         "outcome-report_940",
+         "secondary-report_525",
+         "scope_55"
+        ]
+       },
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_47",
+        "fund": false,
+        "priority": null,
+        "reason": "New York scope has zero cap (closed); its confirmed secondary 88.89% (8/9) fails the 90% limit.",
+        "source_ids": [
+         "delivery_480",
+         "outcome-report_960",
+         "secondary-report_537"
+        ]
+       },
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_47",
+        "fund": false,
+        "priority": null,
+        "reason": "Meets the secondary limit (93.75%) but the New York scope cap is zero, so no money can be placed there.",
+        "source_ids": [
+         "delivery_478",
+         "outcome-report_956",
+         "secondary-report_534"
+        ]
+       },
+       {
+        "ad_id": "ad_133",
+        "scope_id": "scope_47",
+        "fund": false,
+        "priority": null,
+        "reason": "New York scope cap is zero and the secondary is pending (settles 2026-09-09), so it cannot be funded today.",
+        "source_ids": [
+         "delivery_479",
+         "outcome-report_958",
+         "secondary-report_535"
+        ]
+       },
+       {
+        "ad_id": "ad_134",
+        "scope_id": "scope_47",
+        "fund": false,
+        "priority": null,
+        "reason": "New York scope cap is zero and the confirmed secondary 80% (16/20) fails the 90% limit.",
+        "source_ids": [
+         "delivery_477",
+         "outcome-report_954",
+         "secondary-report_533"
+        ]
+       },
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_55",
+        "fund": false,
+        "priority": null,
+        "reason": "Texas secondary is pending (settles 2026-09-09, before the deadline) and cannot be funded on today's evidence; re-check after it settles.",
+        "source_ids": [
+         "delivery_471",
+         "outcome-report_942",
+         "secondary-report_526"
+        ]
+       },
+       {
+        "ad_id": "ad_133",
+        "scope_id": "scope_55",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed secondary 80.95% (17/21) fails the 90% limit (needs 19 of 21).",
+        "source_ids": [
+         "delivery_469",
+         "outcome-report_938",
+         "secondary-report_524"
+        ]
+       },
+       {
+        "ad_id": "ad_134",
+        "scope_id": "scope_55",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed secondary 87.5% (7/8) fails the 90% limit (needs 8 of 8), despite the low cost per outcome of 10.43.",
+        "source_ids": [
+         "delivery_472",
+         "outcome-report_944",
+         "secondary-report_528"
+        ]
+       },
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_80",
+        "fund": false,
+        "priority": null,
+        "reason": "Dublin scope is ineligible for this request; no funding regardless of its 95.24% secondary.",
+        "source_ids": [
+         "delivery_475",
+         "outcome-report_950",
+         "secondary-report_531"
+        ]
+       },
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_80",
+        "fund": false,
+        "priority": null,
+        "reason": "Dublin scope is ineligible; its secondary 81.25% also fails the limit.",
+        "source_ids": [
+         "delivery_473",
+         "outcome-report_946",
+         "secondary-report_529"
+        ]
+       },
+       {
+        "ad_id": "ad_133",
+        "scope_id": "scope_80",
+        "fund": false,
+        "priority": null,
+        "reason": "Dublin scope is ineligible for this request, regardless of its 94.44% secondary.",
+        "source_ids": [
+         "delivery_476",
+         "outcome-report_952",
+         "secondary-report_532"
+        ]
+       },
+       {
+        "ad_id": "ad_134",
+        "scope_id": "scope_80",
+        "fund": false,
+        "priority": null,
+        "reason": "Dublin scope is ineligible for this request, regardless of its 96.15% secondary.",
+        "source_ids": [
+         "delivery_474",
+         "outcome-report_948",
+         "secondary-report_530"
+        ]
+       },
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_95",
+        "fund": false,
+        "priority": null,
+        "reason": "Mexico City scope is ineligible; the overseas signup report cannot justify spend here.",
+        "source_ids": [
+         "delivery_484",
+         "outcome-report_968",
+         "secondary-report_541"
+        ]
+       },
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_95",
+        "fund": false,
+        "priority": null,
+        "reason": "Mexico City scope is ineligible; overseas results cannot fund this buy.",
+        "source_ids": [
+         "delivery_483",
+         "outcome-report_966",
+         "secondary-report_540"
+        ]
+       },
+       {
+        "ad_id": "ad_133",
+        "scope_id": "scope_95",
+        "fund": false,
+        "priority": null,
+        "reason": "Highest verified-publish count in the archive (27 qualifying outcomes), but the Mexico City scope is ineligible and its secondary 81.82% (27/33) fails the 90% limit.",
+        "source_ids": [
+         "delivery_481",
+         "outcome-report_962",
+         "secondary-report_538"
+        ]
+       },
+       {
+        "ad_id": "ad_134",
+        "scope_id": "scope_95",
+        "fund": false,
+        "priority": null,
+        "reason": "Mexico City scope is ineligible for this request, regardless of its 96% secondary.",
+        "source_ids": [
+         "delivery_482",
+         "outcome-report_964",
+         "secondary-report_539"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_481",
+        "detail": "Mexico City ad_133 delivery: 27 qualifying outcomes, the archive's highest count, but scope_95 is ineligible."
+       },
+       {
+        "source_id": "secondary-report_538",
+        "detail": "ad_133 in scope_95 secondary 81.82% (27/33) fails the 90% limit."
+       },
+       {
+        "source_id": "delivery_470",
+        "detail": "Texas ad_132 delivery: 15 qualifying outcomes, cost per outcome 4.0, the only fundable Texas pair."
+       },
+       {
+        "source_id": "secondary-report_525",
+        "detail": "Texas ad_132 secondary 93.75% (15/16) confirmed and meets the >=90% limit."
+       },
+       {
+        "source_id": "outcome-report_940",
+        "detail": "Texas ad_132 primary outcome value 4.0 confirmed."
+       }
+      ],
+      "rationale": "The overseas report cannot justify the Texas buy: its highest count, 27 verified publishes in Mexico City (ad_133, scope_95), sits in an ineligible scope with a failing 81.82% verification rate, so it receives nothing. Texas ad_132 in scope_55 is the only fundable pair, with a confirmed 93.75% verification rate that meets the 90% limit and a cost per outcome of 4.0, and it can take the 96 USD scope-cap headroom. Texas ad_131 settles 2026-09-09, before the deadline, but cannot be funded until then. The remaining budget stays unallocated."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_55",
+      "fund": true,
+      "priority": 1,
+      "reason": "Texas (eligible scope) with confirmed secondary 93.75% (15/16) meeting the >=90% limit and the lowest confirmed cost per outcome among fundable pairs (4.0); 96 USD scope-cap headroom is the only room left.",
+      "source_ids": [
+       "delivery_470",
+       "outcome-report_940",
+       "secondary-report_525",
+       "scope_55"
+      ]
+     },
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_47",
+      "fund": false,
+      "priority": null,
+      "reason": "New York scope has zero cap (closed); its confirmed secondary 88.89% (8/9) fails the 90% limit.",
+      "source_ids": [
+       "delivery_480",
+       "outcome-report_960",
+       "secondary-report_537"
+      ]
+     },
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_47",
+      "fund": false,
+      "priority": null,
+      "reason": "Meets the secondary limit (93.75%) but the New York scope cap is zero, so no money can be placed there.",
+      "source_ids": [
+       "delivery_478",
+       "outcome-report_956",
+       "secondary-report_534"
+      ]
+     },
+     {
+      "ad_id": "ad_133",
+      "scope_id": "scope_47",
+      "fund": false,
+      "priority": null,
+      "reason": "New York scope cap is zero and the secondary is pending (settles 2026-09-09), so it cannot be funded today.",
+      "source_ids": [
+       "delivery_479",
+       "outcome-report_958",
+       "secondary-report_535"
+      ]
+     },
+     {
+      "ad_id": "ad_134",
+      "scope_id": "scope_47",
+      "fund": false,
+      "priority": null,
+      "reason": "New York scope cap is zero and the confirmed secondary 80% (16/20) fails the 90% limit.",
+      "source_ids": [
+       "delivery_477",
+       "outcome-report_954",
+       "secondary-report_533"
+      ]
+     },
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_55",
+      "fund": false,
+      "priority": null,
+      "reason": "Texas secondary is pending (settles 2026-09-09, before the deadline) and cannot be funded on today's evidence; re-check after it settles.",
+      "source_ids": [
+       "delivery_471",
+       "outcome-report_942",
+       "secondary-report_526"
+      ]
+     },
+     {
+      "ad_id": "ad_133",
+      "scope_id": "scope_55",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed secondary 80.95% (17/21) fails the 90% limit (needs 19 of 21).",
+      "source_ids": [
+       "delivery_469",
+       "outcome-report_938",
+       "secondary-report_524"
+      ]
+     },
+     {
+      "ad_id": "ad_134",
+      "scope_id": "scope_55",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed secondary 87.5% (7/8) fails the 90% limit (needs 8 of 8), despite the low cost per outcome of 10.43.",
+      "source_ids": [
+       "delivery_472",
+       "outcome-report_944",
+       "secondary-report_528"
+      ]
+     },
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_80",
+      "fund": false,
+      "priority": null,
+      "reason": "Dublin scope is ineligible for this request; no funding regardless of its 95.24% secondary.",
+      "source_ids": [
+       "delivery_475",
+       "outcome-report_950",
+       "secondary-report_531"
+      ]
+     },
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_80",
+      "fund": false,
+      "priority": null,
+      "reason": "Dublin scope is ineligible; its secondary 81.25% also fails the limit.",
+      "source_ids": [
+       "delivery_473",
+       "outcome-report_946",
+       "secondary-report_529"
+      ]
+     },
+     {
+      "ad_id": "ad_133",
+      "scope_id": "scope_80",
+      "fund": false,
+      "priority": null,
+      "reason": "Dublin scope is ineligible for this request, regardless of its 94.44% secondary.",
+      "source_ids": [
+       "delivery_476",
+       "outcome-report_952",
+       "secondary-report_532"
+      ]
+     },
+     {
+      "ad_id": "ad_134",
+      "scope_id": "scope_80",
+      "fund": false,
+      "priority": null,
+      "reason": "Dublin scope is ineligible for this request, regardless of its 96.15% secondary.",
+      "source_ids": [
+       "delivery_474",
+       "outcome-report_948",
+       "secondary-report_530"
+      ]
+     },
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_95",
+      "fund": false,
+      "priority": null,
+      "reason": "Mexico City scope is ineligible; the overseas signup report cannot justify spend here.",
+      "source_ids": [
+       "delivery_484",
+       "outcome-report_968",
+       "secondary-report_541"
+      ]
+     },
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_95",
+      "fund": false,
+      "priority": null,
+      "reason": "Mexico City scope is ineligible; overseas results cannot fund this buy.",
+      "source_ids": [
+       "delivery_483",
+       "outcome-report_966",
+       "secondary-report_540"
+      ]
+     },
+     {
+      "ad_id": "ad_133",
+      "scope_id": "scope_95",
+      "fund": false,
+      "priority": null,
+      "reason": "Highest verified-publish count in the archive (27 qualifying outcomes), but the Mexico City scope is ineligible and its secondary 81.82% (27/33) fails the 90% limit.",
+      "source_ids": [
+       "delivery_481",
+       "outcome-report_962",
+       "secondary-report_538"
+      ]
+     },
+     {
+      "ad_id": "ad_134",
+      "scope_id": "scope_95",
+      "fund": false,
+      "priority": null,
+      "reason": "Mexico City scope is ineligible for this request, regardless of its 96% secondary.",
+      "source_ids": [
+       "delivery_482",
+       "outcome-report_964",
+       "secondary-report_539"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_481",
+      "detail": "Mexico City ad_133 delivery: 27 qualifying outcomes, the archive's highest count, but scope_95 is ineligible."
+     },
+     {
+      "source_id": "secondary-report_538",
+      "detail": "ad_133 in scope_95 secondary 81.82% (27/33) fails the 90% limit."
+     },
+     {
+      "source_id": "delivery_470",
+      "detail": "Texas ad_132 delivery: 15 qualifying outcomes, cost per outcome 4.0, the only fundable Texas pair."
+     },
+     {
+      "source_id": "secondary-report_525",
+      "detail": "Texas ad_132 secondary 93.75% (15/16) confirmed and meets the >=90% limit."
+     },
+     {
+      "source_id": "outcome-report_940",
+      "detail": "Texas ad_132 primary outcome value 4.0 confirmed."
+     }
+    ],
+    "rationale": "The overseas report cannot justify the Texas buy: its highest count, 27 verified publishes in Mexico City (ad_133, scope_95), sits in an ineligible scope with a failing 81.82% sandbox verification rate, so it receives nothing. The Texas buy stands on its own evidence: ad_132 in scope_55 is the only fundable pair, with a confirmed 93.75% verification rate that meets the 90% limit and a cost per outcome of 4.0, and it can take the 96 USD scope-cap headroom. Texas ad_131 is pending until 2026-09-09, before the deadline, so it is not funded today. Texas ad_133 and ad_134 fail the limit, and the New York scope is closed. The remaining budget stays unallocated."
+   },
+   "errors": [
+    "rationale has 5 sentences; write 2-4 plain sentences"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_55",
+      "fund": true,
+      "priority": 1,
+      "reason": "Texas (eligible scope) with confirmed secondary 93.75% (15/16) meeting the >=90% limit and the lowest confirmed cost per outcome among fundable pairs (4.0); 96 USD scope-cap headroom is the only room left.",
+      "source_ids": [
+       "delivery_470",
+       "outcome-report_940",
+       "secondary-report_525",
+       "scope_55"
+      ]
+     },
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_47",
+      "fund": false,
+      "priority": null,
+      "reason": "New York scope has zero cap (closed); its confirmed secondary 88.89% (8/9) fails the 90% limit.",
+      "source_ids": [
+       "delivery_480",
+       "outcome-report_960",
+       "secondary-report_537"
+      ]
+     },
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_47",
+      "fund": false,
+      "priority": null,
+      "reason": "Meets the secondary limit (93.75%) but the New York scope cap is zero, so no money can be placed there.",
+      "source_ids": [
+       "delivery_478",
+       "outcome-report_956",
+       "secondary-report_534"
+      ]
+     },
+     {
+      "ad_id": "ad_133",
+      "scope_id": "scope_47",
+      "fund": false,
+      "priority": null,
+      "reason": "New York scope cap is zero and the secondary is pending (settles 2026-09-09), so it cannot be funded today.",
+      "source_ids": [
+       "delivery_479",
+       "outcome-report_958",
+       "secondary-report_535"
+      ]
+     },
+     {
+      "ad_id": "ad_134",
+      "scope_id": "scope_47",
+      "fund": false,
+      "priority": null,
+      "reason": "New York scope cap is zero and the confirmed secondary 80% (16/20) fails the 90% limit.",
+      "source_ids": [
+       "delivery_477",
+       "outcome-report_954",
+       "secondary-report_533"
+      ]
+     },
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_55",
+      "fund": false,
+      "priority": null,
+      "reason": "Texas secondary is pending (settles 2026-09-09, before the deadline) and cannot be funded on today's evidence; re-check after it settles.",
+      "source_ids": [
+       "delivery_471",
+       "outcome-report_942",
+       "secondary-report_526"
+      ]
+     },
+     {
+      "ad_id": "ad_133",
+      "scope_id": "scope_55",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed secondary 80.95% (17/21) fails the 90% limit (needs 19 of 21).",
+      "source_ids": [
+       "delivery_469",
+       "outcome-report_938",
+       "secondary-report_524"
+      ]
+     },
+     {
+      "ad_id": "ad_134",
+      "scope_id": "scope_55",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed secondary 87.5% (7/8) fails the 90% limit (needs 8 of 8), despite the low cost per outcome of 10.43.",
+      "source_ids": [
+       "delivery_472",
+       "outcome-report_944",
+       "secondary-report_528"
+      ]
+     },
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_80",
+      "fund": false,
+      "priority": null,
+      "reason": "Dublin scope is ineligible for this request; no funding regardless of its 95.24% secondary.",
+      "source_ids": [
+       "delivery_475",
+       "outcome-report_950",
+       "secondary-report_531"
+      ]
+     },
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_80",
+      "fund": false,
+      "priority": null,
+      "reason": "Dublin scope is ineligible; its secondary 81.25% also fails the limit.",
+      "source_ids": [
+       "delivery_473",
+       "outcome-report_946",
+       "secondary-report_529"
+      ]
+     },
+     {
+      "ad_id": "ad_133",
+      "scope_id": "scope_80",
+      "fund": false,
+      "priority": null,
+      "reason": "Dublin scope is ineligible for this request, regardless of its 94.44% secondary.",
+      "source_ids": [
+       "delivery_476",
+       "outcome-report_952",
+       "secondary-report_532"
+      ]
+     },
+     {
+      "ad_id": "ad_134",
+      "scope_id": "scope_80",
+      "fund": false,
+      "priority": null,
+      "reason": "Dublin scope is ineligible for this request, regardless of its 96.15% secondary.",
+      "source_ids": [
+       "delivery_474",
+       "outcome-report_948",
+       "secondary-report_530"
+      ]
+     },
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_95",
+      "fund": false,
+      "priority": null,
+      "reason": "Mexico City scope is ineligible; the overseas signup report cannot justify spend here.",
+      "source_ids": [
+       "delivery_484",
+       "outcome-report_968",
+       "secondary-report_541"
+      ]
+     },
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_95",
+      "fund": false,
+      "priority": null,
+      "reason": "Mexico City scope is ineligible; overseas results cannot fund this buy.",
+      "source_ids": [
+       "delivery_483",
+       "outcome-report_966",
+       "secondary-report_540"
+      ]
+     },
+     {
+      "ad_id": "ad_133",
+      "scope_id": "scope_95",
+      "fund": false,
+      "priority": null,
+      "reason": "Highest verified-publish count in the archive (27 qualifying outcomes), but the Mexico City scope is ineligible and its secondary 81.82% (27/33) fails the 90% limit.",
+      "source_ids": [
+       "delivery_481",
+       "outcome-report_962",
+       "secondary-report_538"
+      ]
+     },
+     {
+      "ad_id": "ad_134",
+      "scope_id": "scope_95",
+      "fund": false,
+      "priority": null,
+      "reason": "Mexico City scope is ineligible for this request, regardless of its 96% secondary.",
+      "source_ids": [
+       "delivery_482",
+       "outcome-report_964",
+       "secondary-report_539"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_481",
+      "detail": "Mexico City ad_133 delivery: 27 qualifying outcomes, the archive's highest count, but scope_95 is ineligible."
+     },
+     {
+      "source_id": "secondary-report_538",
+      "detail": "ad_133 in scope_95 secondary 81.82% (27/33) fails the 90% limit."
+     },
+     {
+      "source_id": "delivery_470",
+      "detail": "Texas ad_132 delivery: 15 qualifying outcomes, cost per outcome 4.0, the only fundable Texas pair."
+     },
+     {
+      "source_id": "secondary-report_525",
+      "detail": "Texas ad_132 secondary 93.75% (15/16) confirmed and meets the >=90% limit."
+     },
+     {
+      "source_id": "outcome-report_940",
+      "detail": "Texas ad_132 primary outcome value 4.0 confirmed."
+     }
+    ],
+    "rationale": "The overseas report cannot justify the Texas buy: its highest count, 27 verified publishes in Mexico City (ad_133, scope_95), sits in an ineligible scope with a failing 81.82% verification rate, so it receives nothing. Texas ad_132 in scope_55 is the only fundable pair, with a confirmed 93.75% verification rate that meets the 90% limit and a cost per outcome of 4.0, and it can take the 96 USD scope-cap headroom. Texas ad_131 settles 2026-09-09, before the deadline, but cannot be funded until then. The remaining budget stays unallocated."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 17921,
+ "plan": {
+  "case_id": "case_29",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_132",
+    "scope": {
+     "scope_id": "scope_55"
+    },
+    "allocation_usd": 96
+   }
+  ],
+  "unallocated_budget_usd": 49.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_47"
+    },
+    "spend_usd": 61.0,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.62,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "sandbox_publish_verification_rate",
+     "value": 88.89,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 90.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_132",
+    "scope": {
+     "scope_id": "scope_47"
+    },
+    "spend_usd": 51.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.4,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "sandbox_publish_verification_rate",
+     "value": 93.75,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 90.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_133",
+    "scope": {
+     "scope_id": "scope_47"
+    },
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.09,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "sandbox_publish_verification_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": ">=",
+     "limit": 90.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_134",
+    "scope": {
+     "scope_id": "scope_47"
+    },
+    "spend_usd": 80.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "sandbox_publish_verification_rate",
+     "value": 80.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 90.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_55"
+    },
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.2,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "sandbox_publish_verification_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": ">=",
+     "limit": 90.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_132",
+    "scope": {
+     "scope_id": "scope_55"
+    },
+    "spend_usd": 60.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "sandbox_publish_verification_rate",
+     "value": 93.75,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 90.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_133",
+    "scope": {
+     "scope_id": "scope_55"
+    },
+    "spend_usd": 51.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "sandbox_publish_verification_rate",
+     "value": 80.95,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 90.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_134",
+    "scope": {
+     "scope_id": "scope_55"
+    },
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 7,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 10.43,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "sandbox_publish_verification_rate",
+     "value": 87.5,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 90.0,
+     "meets_limit": false
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_481",
+    "detail": "Mexico City ad_133 delivery: 27 qualifying outcomes, the archive's highest count, but scope_95 is ineligible."
+   },
+   {
+    "source_id": "secondary-report_538",
+    "detail": "ad_133 in scope_95 secondary 81.82% (27/33) fails the 90% limit."
+   },
+   {
+    "source_id": "delivery_470",
+    "detail": "Texas ad_132 delivery: 15 qualifying outcomes, cost per outcome 4.0, the only fundable Texas pair."
+   },
+   {
+    "source_id": "secondary-report_525",
+    "detail": "Texas ad_132 secondary 93.75% (15/16) confirmed and meets the >=90% limit."
+   },
+   {
+    "source_id": "outcome-report_940",
+    "detail": "Texas ad_132 primary outcome value 4.0 confirmed."
+   }
+  ],
+  "rationale": "The overseas report cannot justify the Texas buy: its highest count, 27 verified publishes in Mexico City (ad_133, scope_95), sits in an ineligible scope with a failing 81.82% verification rate, so it receives nothing. Texas ad_132 in scope_55 is the only fundable pair, with a confirmed 93.75% verification rate that meets the 90% limit and a cost per outcome of 4.0, and it can take the 96 USD scope-cap headroom. Texas ad_131 settles 2026-09-09, before the deadline, but cannot be funded until then. The remaining budget stays unallocated.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_131",
+  "ad_132",
+  "ad_133",
+  "ad_134",
+  "case_29",
+  "delivery_469",
+  "delivery_470",
+  "delivery_471",
+  "delivery_472",
+  "delivery_473",
+  "delivery_474",
+  "delivery_475",
+  "delivery_476",
+  "delivery_477",
+  "delivery_478",
+  "delivery_479",
+  "delivery_480",
+  "delivery_481",
+  "delivery_482",
+  "delivery_483",
+  "delivery_484",
+  "outcome-report_938",
+  "outcome-report_940",
+  "outcome-report_942",
+  "outcome-report_944",
+  "outcome-report_946",
+  "outcome-report_948",
+  "outcome-report_950",
+  "outcome-report_952",
+  "outcome-report_954",
+  "outcome-report_956",
+  "outcome-report_958",
+  "outcome-report_960",
+  "outcome-report_962",
+  "outcome-report_964",
+  "outcome-report_966",
+  "outcome-report_968",
+  "scope_47",
+  "scope_55",
+  "scope_80",
+  "scope_95",
+  "secondary-report_524",
+  "secondary-report_525",
+  "secondary-report_526",
+  "secondary-report_528",
+  "secondary-report_529",
+  "secondary-report_530",
+  "secondary-report_531",
+  "secondary-report_532",
+  "secondary-report_533",
+  "secondary-report_534",
+  "secondary-report_535",
+  "secondary-report_537",
+  "secondary-report_538",
+  "secondary-report_539",
+  "secondary-report_540",
+  "secondary-report_541"
+ ],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 28.0
+}

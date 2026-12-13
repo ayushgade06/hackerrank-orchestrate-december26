@@ -1,0 +1,688 @@
+{
+ "case_id": "case_199",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "explain_blocker",
+    "detail": "Explain why playset carts and orders placed disagree with the final result",
+    "quote": {
+     "source_id": "question",
+     "text": "why playset carts and orders placed and the final result disagree"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Say where the next $125 should go",
+    "quote": {
+     "source_id": "question",
+     "text": "Where should the next $125 go?"
+    }
+   },
+   {
+    "kind": "funnel_vs_outcome",
+    "detail": "Contrast carts and orders placed with the counted final outcome",
+    "quote": {
+     "source_id": "question",
+     "text": "why playset carts and orders placed and the final result disagree"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_199",
+   "campaign_id": "campaign_11",
+   "question": "The client asks why playset carts and orders placed and the final result disagree. Where should the next $125 go? Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+   "as_of": "2026-12-18",
+   "decision_deadline": "2026-12-21",
+   "budget_usd": 125.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_playset_order",
+   "outcome_value_usd": 26.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_delivery_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_199",
+  "question": "The client asks why playset carts and orders placed and the final result disagree. Where should the next $125 go? Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+  "request": {
+   "campaign_id": "campaign_11",
+   "as_of": "2026-12-18",
+   "decision_deadline": "2026-12-21",
+   "budget_usd": 125.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_playset_order",
+   "outcome_value_usd": 26.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_delivery_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "explain_blocker",
+     "detail": "Explain why playset carts and orders placed disagree with the final result"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Say where the next $125 should go"
+    },
+    {
+     "kind": "funnel_vs_outcome",
+     "detail": "Contrast carts and orders placed with the counted final outcome"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_419",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Parents and relatives checking store stock for the holiday",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_952"
+    ],
+    "spend_usd": 909.5,
+    "qualifying_outcomes": 160,
+    "primary": {
+     "value": 3250.5,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1948"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.34,
+     "numerator": 42,
+     "denominator": 786,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1021"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 62,
+      "current_numerator": 42,
+      "steps": "floor(8% x 786) = floor(62.88) = 62"
+     }
+    },
+    "value_per_dollar": 3.57,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_51",
+    "scope_id": "scope_419",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Parents and relatives checking store stock for the holiday",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_953"
+    ],
+    "spend_usd": 909.5,
+    "qualifying_outcomes": 200,
+    "primary": {
+     "value": 4290.5,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1947"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.33,
+     "numerator": 36,
+     "denominator": 675,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1022"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 54,
+      "current_numerator": 36,
+      "steps": "floor(8% x 675) = floor(54.00) = 54"
+     }
+    },
+    "value_per_dollar": 4.72,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_420",
+    "eligible": false,
+    "scope": {
+     "country": "CA",
+     "region": "Toronto",
+     "audience": "Parents and relatives checking store stock for the holiday",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_954"
+    ],
+    "spend_usd": 909.5,
+    "qualifying_outcomes": 310,
+    "primary": {
+     "value": 7150.5,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1950"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.49,
+     "numerator": 30,
+     "denominator": 546,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1023"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 43,
+      "current_numerator": 30,
+      "steps": "floor(8% x 546) = floor(43.68) = 43"
+     }
+    },
+    "value_per_dollar": 7.86,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8131,
+   "output_tokens": 1787,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_51",
+        "scope_id": "scope_419",
+        "fund": true,
+        "priority": 1,
+        "reason": "Highest net value per dollar among eligible pairs (4.72). Primary confirmed at 200 qualifying outcomes; secondary confirmed at 5.33% (36 of 675), under the 8% limit.",
+        "source_ids": [
+         "delivery_953",
+         "outcome-report_1947",
+         "secondary-report_1022"
+        ]
+       },
+       {
+        "ad_id": "ad_50",
+        "scope_id": "scope_419",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible and confirmed on both metrics (secondary 5.34%, 42 of 786, under the 8% limit), but lower net value per dollar (3.57) than ad_51. Funded only as overflow after ad_51 fills its headroom.",
+        "source_ids": [
+         "delivery_952",
+         "outcome-report_1948",
+         "secondary-report_1021"
+        ]
+       },
+       {
+        "ad_id": "ad_50",
+        "scope_id": "scope_420",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Canada, Toronto, Android). It gets no spend regardless of its results.",
+        "source_ids": [
+         "delivery_954"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1947",
+        "detail": "ad_51 in scope_419: 200 qualifying outcomes, primary confirmed at value 4290.5."
+       },
+       {
+        "source_id": "secondary-report_1022",
+        "detail": "ad_51 in scope_419: late gift delivery 5.33% (36/675), confirmed, meets the <=8% limit."
+       },
+       {
+        "source_id": "outcome-report_1948",
+        "detail": "ad_50 in scope_419: 160 qualifying outcomes, primary confirmed at value 3250.5."
+       },
+       {
+        "source_id": "secondary-report_1021",
+        "detail": "ad_50 in scope_419: late gift delivery 5.34% (42/786), confirmed, meets the <=8% limit."
+       },
+       {
+        "source_id": "delivery_954",
+        "detail": "ad_50 in scope_420 (CA, Toronto) is ineligible and receives no funding."
+       }
+      ],
+      "rationale": "The eligible money goes to scope_419, the only eligible US scope. ad_51 ranks first on net value per dollar (4.72 vs 3.57) and both pairs meet the late-delivery limit on confirmed data, so the $125 goes to ad_51 first and ad_50 takes any overflow. The Canadian scope is ineligible and gets nothing. The carts-versus-orders gap is a counting difference: the ledger counts only confirmed, retained, eligible playset orders, and the tools hold no cart or order-placed funnel data, so I cannot reconcile those earlier-stage numbers and have not tried to."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10068,
+   "output_tokens": 1081,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_51",
+        "scope_id": "scope_419",
+        "fund": true,
+        "priority": 1,
+        "reason": "Highest net value per dollar among eligible pairs (4.72). Primary confirmed at 200 qualifying outcomes; secondary confirmed at 5.33% (36 of 675), under the 8% limit. Receives the full $125.",
+        "source_ids": [
+         "delivery_953",
+         "outcome-report_1947",
+         "secondary-report_1022"
+        ]
+       },
+       {
+        "ad_id": "ad_50",
+        "scope_id": "scope_419",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and confirmed on both metrics (secondary 5.34%, 42 of 786, under the 8% limit), but lower net value per dollar (3.57). The shared scope cap is used up by ad_51, so it receives $0 this round.",
+        "source_ids": [
+         "delivery_952",
+         "outcome-report_1948",
+         "secondary-report_1021"
+        ]
+       },
+       {
+        "ad_id": "ad_50",
+        "scope_id": "scope_420",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Canada, Toronto, Android). It gets no spend regardless of its results.",
+        "source_ids": [
+         "delivery_954"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1947",
+        "detail": "ad_51 in scope_419: 200 qualifying outcomes, primary confirmed at value 4290.5."
+       },
+       {
+        "source_id": "secondary-report_1022",
+        "detail": "ad_51 in scope_419: late gift delivery 5.33% (36/675), confirmed, meets the <=8% limit."
+       },
+       {
+        "source_id": "outcome-report_1948",
+        "detail": "ad_50 in scope_419: 160 qualifying outcomes, primary confirmed at value 3250.5."
+       },
+       {
+        "source_id": "secondary-report_1021",
+        "detail": "ad_50 in scope_419: late gift delivery 5.34% (42/786), confirmed, meets the <=8% limit."
+       },
+       {
+        "source_id": "delivery_954",
+        "detail": "ad_50 in scope_420 (CA, Toronto) is ineligible and receives no funding."
+       }
+      ],
+      "rationale": "The full $125 goes to ad_51 in scope_419, the only eligible US scope, because it ranks first on net value per dollar (4.72) and meets the late-delivery limit on confirmed data. ad_50 in scope_419 is also eligible and confirmed but ranks lower (3.57) and the shared scope cap leaves it no room, so it gets $0. The Canadian scope is ineligible and gets nothing. The carts-versus-orders gap is a counting difference: the ledger counts only confirmed, retained, eligible playset orders, and the tools hold no cart or order-placed funnel data, so I cannot reconcile those earlier-stage numbers."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_51",
+      "scope_id": "scope_419",
+      "fund": true,
+      "priority": 1,
+      "reason": "Highest net value per dollar among eligible pairs (4.72). Primary confirmed at 200 qualifying outcomes; secondary confirmed at 5.33% (36 of 675), under the 8% limit.",
+      "source_ids": [
+       "delivery_953",
+       "outcome-report_1947",
+       "secondary-report_1022"
+      ]
+     },
+     {
+      "ad_id": "ad_50",
+      "scope_id": "scope_419",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible and confirmed on both metrics (secondary 5.34%, 42 of 786, under the 8% limit), but lower net value per dollar (3.57) than ad_51. Funded only as overflow after ad_51 fills its headroom.",
+      "source_ids": [
+       "delivery_952",
+       "outcome-report_1948",
+       "secondary-report_1021"
+      ]
+     },
+     {
+      "ad_id": "ad_50",
+      "scope_id": "scope_420",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Canada, Toronto, Android). It gets no spend regardless of its results.",
+      "source_ids": [
+       "delivery_954"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1947",
+      "detail": "ad_51 in scope_419: 200 qualifying outcomes, primary confirmed at value 4290.5."
+     },
+     {
+      "source_id": "secondary-report_1022",
+      "detail": "ad_51 in scope_419: late gift delivery 5.33% (36/675), confirmed, meets the <=8% limit."
+     },
+     {
+      "source_id": "outcome-report_1948",
+      "detail": "ad_50 in scope_419: 160 qualifying outcomes, primary confirmed at value 3250.5."
+     },
+     {
+      "source_id": "secondary-report_1021",
+      "detail": "ad_50 in scope_419: late gift delivery 5.34% (42/786), confirmed, meets the <=8% limit."
+     },
+     {
+      "source_id": "delivery_954",
+      "detail": "ad_50 in scope_420 (CA, Toronto) is ineligible and receives no funding."
+     }
+    ],
+    "rationale": "The eligible money goes to scope_419, the only eligible US scope. ad_51 ranks first on net value per dollar (4.72 vs 3.57) and both pairs meet the late-delivery limit on confirmed data, so the $125 goes to ad_51 first and ad_50 takes any overflow. The Canadian scope is ineligible and gets nothing. The carts-versus-orders gap is a counting difference: the ledger counts only confirmed, retained, eligible playset orders, and the tools hold no cart or order-placed funnel data, so I cannot reconcile those earlier-stage numbers and have not tried to."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_50@scope_419 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_51@scope_419=$125; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_51",
+      "scope_id": "scope_419",
+      "fund": true,
+      "priority": 1,
+      "reason": "Highest net value per dollar among eligible pairs (4.72). Primary confirmed at 200 qualifying outcomes; secondary confirmed at 5.33% (36 of 675), under the 8% limit. Receives the full $125.",
+      "source_ids": [
+       "delivery_953",
+       "outcome-report_1947",
+       "secondary-report_1022"
+      ]
+     },
+     {
+      "ad_id": "ad_50",
+      "scope_id": "scope_419",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and confirmed on both metrics (secondary 5.34%, 42 of 786, under the 8% limit), but lower net value per dollar (3.57). The shared scope cap is used up by ad_51, so it receives $0 this round.",
+      "source_ids": [
+       "delivery_952",
+       "outcome-report_1948",
+       "secondary-report_1021"
+      ]
+     },
+     {
+      "ad_id": "ad_50",
+      "scope_id": "scope_420",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Canada, Toronto, Android). It gets no spend regardless of its results.",
+      "source_ids": [
+       "delivery_954"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1947",
+      "detail": "ad_51 in scope_419: 200 qualifying outcomes, primary confirmed at value 4290.5."
+     },
+     {
+      "source_id": "secondary-report_1022",
+      "detail": "ad_51 in scope_419: late gift delivery 5.33% (36/675), confirmed, meets the <=8% limit."
+     },
+     {
+      "source_id": "outcome-report_1948",
+      "detail": "ad_50 in scope_419: 160 qualifying outcomes, primary confirmed at value 3250.5."
+     },
+     {
+      "source_id": "secondary-report_1021",
+      "detail": "ad_50 in scope_419: late gift delivery 5.34% (42/786), confirmed, meets the <=8% limit."
+     },
+     {
+      "source_id": "delivery_954",
+      "detail": "ad_50 in scope_420 (CA, Toronto) is ineligible and receives no funding."
+     }
+    ],
+    "rationale": "The full $125 goes to ad_51 in scope_419, the only eligible US scope, because it ranks first on net value per dollar (4.72) and meets the late-delivery limit on confirmed data. ad_50 in scope_419 is also eligible and confirmed but ranks lower (3.57) and the shared scope cap leaves it no room, so it gets $0. The Canadian scope is ineligible and gets nothing. The carts-versus-orders gap is a counting difference: the ledger counts only confirmed, retained, eligible playset orders, and the tools hold no cart or order-placed funnel data, so I cannot reconcile those earlier-stage numbers."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10068,
+ "plan": {
+  "case_id": "case_199",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_51",
+    "scope": {
+     "scope_id": "scope_419"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope": {
+     "scope_id": "scope_419"
+    },
+    "spend_usd": 909.5,
+    "qualifying_outcomes": 160,
+    "primary": {
+     "name": "net_value",
+     "value": 3250.5,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 5.34,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_51",
+    "scope": {
+     "scope_id": "scope_419"
+    },
+    "spend_usd": 909.5,
+    "qualifying_outcomes": 200,
+    "primary": {
+     "name": "net_value",
+     "value": 4290.5,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 5.33,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_1947",
+    "detail": "ad_51 in scope_419: 200 qualifying outcomes, primary confirmed at value 4290.5."
+   },
+   {
+    "source_id": "secondary-report_1022",
+    "detail": "ad_51 in scope_419: late gift delivery 5.33% (36/675), confirmed, meets the <=8% limit."
+   },
+   {
+    "source_id": "outcome-report_1948",
+    "detail": "ad_50 in scope_419: 160 qualifying outcomes, primary confirmed at value 3250.5."
+   },
+   {
+    "source_id": "secondary-report_1021",
+    "detail": "ad_50 in scope_419: late gift delivery 5.34% (42/786), confirmed, meets the <=8% limit."
+   },
+   {
+    "source_id": "delivery_954",
+    "detail": "ad_50 in scope_420 (CA, Toronto) is ineligible and receives no funding."
+   }
+  ],
+  "rationale": "The full $125 goes to ad_51 in scope_419, the only eligible US scope, because it ranks first on net value per dollar (4.72) and meets the late-delivery limit on confirmed data. ad_50 in scope_419 is also eligible and confirmed but ranks lower (3.57) and the shared scope cap leaves it no room, so it gets $0. The Canadian scope is ineligible and gets nothing. The carts-versus-orders gap is a counting difference: the ledger counts only confirmed, retained, eligible playset orders, and the tools hold no cart or order-placed funnel data, so I cannot reconcile those earlier-stage numbers.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_50",
+  "ad_51",
+  "case_199",
+  "delivery_952",
+  "delivery_953",
+  "delivery_954",
+  "outcome-report_1947",
+  "outcome-report_1948",
+  "outcome-report_1950",
+  "scope_419",
+  "scope_420",
+  "secondary-report_1021",
+  "secondary-report_1022",
+  "secondary-report_1023"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 16.4
+}

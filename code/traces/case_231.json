@@ -1,0 +1,717 @@
+{
+ "case_id": "case_231",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Pick which creative earns the next $140 for unique intended PDF downloads within the 8% failed guide delivery cap",
+    "quote": {
+     "source_id": "question",
+     "text": "Which creative earns the next $140 when the client is optimizing for unique intended PDF downloads and caps the failed guide delivery rate at 8%?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_231",
+   "campaign_id": "campaign_05",
+   "question": "Which creative earns the next $140 when the client is optimizing for unique intended PDF downloads and caps the failed guide delivery rate at 8%? Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+   "as_of": "2026-02-22",
+   "decision_deadline": "2026-02-25",
+   "budget_usd": 140.0,
+   "objective": "cost_per_outcome",
+   "success_event": "unique_confirmed_intended_guide_download",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "failed_guide_delivery_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_231",
+  "question": "Which creative earns the next $140 when the client is optimizing for unique intended PDF downloads and caps the failed guide delivery rate at 8%? Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+  "request": {
+   "campaign_id": "campaign_05",
+   "as_of": "2026-02-22",
+   "decision_deadline": "2026-02-25",
+   "budget_usd": 140.0,
+   "objective": "cost_per_outcome",
+   "success_event": "unique_confirmed_intended_guide_download",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "failed_guide_delivery_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Pick which creative earns the next $140 for unique intended PDF downloads within the 8% failed guide delivery cap"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_24",
+    "scope_id": "scope_438",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "United States",
+     "audience": "API owners who visited the governance guide page",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_980"
+    ],
+    "spend_usd": 251.19,
+    "qualifying_outcomes": 63,
+    "primary": {
+     "value": 3.99,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2010"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.0,
+     "numerator": 18,
+     "denominator": 200,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1049"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 16,
+      "current_numerator": 18,
+      "steps": "floor(8% x 200) = floor(16.00) = 16"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 140.0,
+     "binding": "budget",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_25",
+    "scope_id": "scope_438",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "United States",
+     "audience": "API owners who visited the governance guide page",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_981"
+    ],
+    "spend_usd": 251.19,
+    "qualifying_outcomes": 48,
+    "primary": {
+     "value": 5.23,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2012"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.0,
+     "numerator": 12,
+     "denominator": 200,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1050"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 16,
+      "current_numerator": 12,
+      "steps": "floor(8% x 200) = floor(16.00) = 16"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 140.0,
+     "binding": "budget",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_24",
+    "scope_id": "scope_439",
+    "eligible": false,
+    "scope": {
+     "country": "CA",
+     "region": "Canada",
+     "audience": "API owners who visited the governance guide page",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-CA",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_982"
+    ],
+    "spend_usd": 313.98,
+    "qualifying_outcomes": 81,
+    "primary": {
+     "value": 3.88,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2014"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.0,
+     "numerator": 21,
+     "denominator": 300,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1051"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 24,
+      "current_numerator": 21,
+      "steps": "floor(8% x 300) = floor(24.00) = 24"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8072,
+   "output_tokens": 1466,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_25",
+        "scope_id": "scope_438",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only eligible pair whose failed guide delivery rate meets the 8% cap (6%, 12 of 200, confirmed); confirmed cost per unique download of 5.23 is the best fundable option. Takes the full $140 headroom.",
+        "source_ids": [
+         "delivery_981",
+         "outcome-report_2012",
+         "secondary-report_1050",
+         "ad-limit"
+        ]
+       },
+       {
+        "ad_id": "ad_24",
+        "scope_id": "scope_438",
+        "fund": false,
+        "priority": null,
+        "reason": "Fails the secondary cap: 9% failed guide delivery (18 of 200) exceeds the 8% limit, so it is blocked despite a lower confirmed primary of 3.99.",
+        "source_ids": [
+         "delivery_980",
+         "outcome-report_2010",
+         "secondary-report_1049"
+        ]
+       },
+       {
+        "ad_id": "ad_24",
+        "scope_id": "scope_439",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible; it receives no money whatever its results (it passes the cap at 7%, but that does not matter).",
+        "source_ids": [
+         "delivery_982",
+         "outcome-report_2014",
+         "secondary-report_1051"
+        ]
+       },
+       {
+        "ad_id": "ad_25",
+        "scope_id": "scope_439",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible, so no funding even though the ad is otherwise the strongest candidate.",
+        "source_ids": [
+         "secondary-report_1051"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_981",
+        "detail": "ad_25 delivery in scope_438, $251.19 spend, 48 qualifying outcomes"
+       },
+       {
+        "source_id": "outcome-report_2012",
+        "detail": "ad_25 confirmed primary cost per unique intended download 5.23"
+       },
+       {
+        "source_id": "secondary-report_1050",
+        "detail": "ad_25 failed guide delivery 12 of 200 (6%), confirmed, meets the 8% limit"
+       },
+       {
+        "source_id": "secondary-report_1049",
+        "detail": "ad_24 failed guide delivery 18 of 200 (9%), confirmed, fails the 8% limit; limit allows at most 16"
+       },
+       {
+        "source_id": "outcome-report_2010",
+        "detail": "ad_24 in scope_438 confirmed primary 3.99, not funded because of the secondary fail"
+       },
+       {
+        "source_id": "secondary-report_1051",
+        "detail": "scope_439 is ineligible; its 7% result cannot be used to fund"
+       }
+      ],
+      "rationale": "The $140 goes to ad_25 in scope_438, the only eligible pair that meets the 8% failed guide delivery cap (6%, confirmed), and it has the best fundable cost per unique intended download at 5.23. ad_24 in the same scope has a lower primary cost but fails the cap at 9%, so it is not funded. scope_439 is ineligible and receives nothing, so the remaining money is not allocated beyond the $140 headroom on ad_25."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9628,
+   "output_tokens": 1053,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_25",
+        "scope_id": "scope_438",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only eligible pair whose failed guide delivery rate meets the 8% cap (6%, 12 of 200, confirmed); confirmed cost per unique download of 5.23 is the best fundable option. Takes the full $140 headroom.",
+        "source_ids": [
+         "delivery_981",
+         "outcome-report_2012",
+         "secondary-report_1050"
+        ]
+       },
+       {
+        "ad_id": "ad_24",
+        "scope_id": "scope_438",
+        "fund": false,
+        "priority": null,
+        "reason": "Fails the secondary cap: 9% failed guide delivery (18 of 200) exceeds the 8% limit, so it is blocked despite a lower confirmed primary of 3.99.",
+        "source_ids": [
+         "delivery_980",
+         "outcome-report_2010",
+         "secondary-report_1049"
+        ]
+       },
+       {
+        "ad_id": "ad_24",
+        "scope_id": "scope_439",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible; it receives no money whatever its results (it passes the cap at 7%, but that does not matter).",
+        "source_ids": [
+         "delivery_982",
+         "outcome-report_2014",
+         "secondary-report_1051"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_981",
+        "detail": "ad_25 delivery in scope_438, $251.19 spend, 48 qualifying outcomes"
+       },
+       {
+        "source_id": "outcome-report_2012",
+        "detail": "ad_25 confirmed primary cost per unique intended download 5.23"
+       },
+       {
+        "source_id": "secondary-report_1050",
+        "detail": "ad_25 failed guide delivery 12 of 200 (6%), confirmed, meets the 8% limit"
+       },
+       {
+        "source_id": "secondary-report_1049",
+        "detail": "ad_24 failed guide delivery 18 of 200 (9%), confirmed, fails the 8% limit; limit allows at most 16"
+       },
+       {
+        "source_id": "outcome-report_2010",
+        "detail": "ad_24 in scope_438 confirmed primary 3.99, not funded because of the secondary fail"
+       },
+       {
+        "source_id": "secondary-report_1051",
+        "detail": "scope_439 is ineligible; its 7% result cannot be used to fund"
+       }
+      ],
+      "rationale": "The $140 goes to ad_25 in scope_438, the only eligible pair that meets the 8% failed guide delivery cap (6%, confirmed), and it has the best fundable cost per unique intended download at 5.23. ad_24 in the same scope has a lower primary cost but fails the cap at 9%, so it is not funded. scope_439 is ineligible and receives nothing, so no further money is allocated beyond the $140 headroom on ad_25."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_25",
+      "scope_id": "scope_438",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only eligible pair whose failed guide delivery rate meets the 8% cap (6%, 12 of 200, confirmed); confirmed cost per unique download of 5.23 is the best fundable option. Takes the full $140 headroom.",
+      "source_ids": [
+       "delivery_981",
+       "outcome-report_2012",
+       "secondary-report_1050",
+       "ad-limit"
+      ]
+     },
+     {
+      "ad_id": "ad_24",
+      "scope_id": "scope_438",
+      "fund": false,
+      "priority": null,
+      "reason": "Fails the secondary cap: 9% failed guide delivery (18 of 200) exceeds the 8% limit, so it is blocked despite a lower confirmed primary of 3.99.",
+      "source_ids": [
+       "delivery_980",
+       "outcome-report_2010",
+       "secondary-report_1049"
+      ]
+     },
+     {
+      "ad_id": "ad_24",
+      "scope_id": "scope_439",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible; it receives no money whatever its results (it passes the cap at 7%, but that does not matter).",
+      "source_ids": [
+       "delivery_982",
+       "outcome-report_2014",
+       "secondary-report_1051"
+      ]
+     },
+     {
+      "ad_id": "ad_25",
+      "scope_id": "scope_439",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible, so no funding even though the ad is otherwise the strongest candidate.",
+      "source_ids": [
+       "secondary-report_1051"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_981",
+      "detail": "ad_25 delivery in scope_438, $251.19 spend, 48 qualifying outcomes"
+     },
+     {
+      "source_id": "outcome-report_2012",
+      "detail": "ad_25 confirmed primary cost per unique intended download 5.23"
+     },
+     {
+      "source_id": "secondary-report_1050",
+      "detail": "ad_25 failed guide delivery 12 of 200 (6%), confirmed, meets the 8% limit"
+     },
+     {
+      "source_id": "secondary-report_1049",
+      "detail": "ad_24 failed guide delivery 18 of 200 (9%), confirmed, fails the 8% limit; limit allows at most 16"
+     },
+     {
+      "source_id": "outcome-report_2010",
+      "detail": "ad_24 in scope_438 confirmed primary 3.99, not funded because of the secondary fail"
+     },
+     {
+      "source_id": "secondary-report_1051",
+      "detail": "scope_439 is ineligible; its 7% result cannot be used to fund"
+     }
+    ],
+    "rationale": "The $140 goes to ad_25 in scope_438, the only eligible pair that meets the 8% failed guide delivery cap (6%, confirmed), and it has the best fundable cost per unique intended download at 5.23. ad_24 in the same scope has a lower primary cost but fails the cap at 9%, so it is not funded. scope_439 is ineligible and receives nothing, so the remaining money is not allocated beyond the $140 headroom on ad_25."
+   },
+   "errors": [
+    "funding ad_25 x scope_439: not a pair in this case's ledger table",
+    "cited IDs that no tool or the case summary returned: ['ad-limit']"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_25",
+      "scope_id": "scope_438",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only eligible pair whose failed guide delivery rate meets the 8% cap (6%, 12 of 200, confirmed); confirmed cost per unique download of 5.23 is the best fundable option. Takes the full $140 headroom.",
+      "source_ids": [
+       "delivery_981",
+       "outcome-report_2012",
+       "secondary-report_1050"
+      ]
+     },
+     {
+      "ad_id": "ad_24",
+      "scope_id": "scope_438",
+      "fund": false,
+      "priority": null,
+      "reason": "Fails the secondary cap: 9% failed guide delivery (18 of 200) exceeds the 8% limit, so it is blocked despite a lower confirmed primary of 3.99.",
+      "source_ids": [
+       "delivery_980",
+       "outcome-report_2010",
+       "secondary-report_1049"
+      ]
+     },
+     {
+      "ad_id": "ad_24",
+      "scope_id": "scope_439",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible; it receives no money whatever its results (it passes the cap at 7%, but that does not matter).",
+      "source_ids": [
+       "delivery_982",
+       "outcome-report_2014",
+       "secondary-report_1051"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_981",
+      "detail": "ad_25 delivery in scope_438, $251.19 spend, 48 qualifying outcomes"
+     },
+     {
+      "source_id": "outcome-report_2012",
+      "detail": "ad_25 confirmed primary cost per unique intended download 5.23"
+     },
+     {
+      "source_id": "secondary-report_1050",
+      "detail": "ad_25 failed guide delivery 12 of 200 (6%), confirmed, meets the 8% limit"
+     },
+     {
+      "source_id": "secondary-report_1049",
+      "detail": "ad_24 failed guide delivery 18 of 200 (9%), confirmed, fails the 8% limit; limit allows at most 16"
+     },
+     {
+      "source_id": "outcome-report_2010",
+      "detail": "ad_24 in scope_438 confirmed primary 3.99, not funded because of the secondary fail"
+     },
+     {
+      "source_id": "secondary-report_1051",
+      "detail": "scope_439 is ineligible; its 7% result cannot be used to fund"
+     }
+    ],
+    "rationale": "The $140 goes to ad_25 in scope_438, the only eligible pair that meets the 8% failed guide delivery cap (6%, confirmed), and it has the best fundable cost per unique intended download at 5.23. ad_24 in the same scope has a lower primary cost but fails the cap at 9%, so it is not funded. scope_439 is ineligible and receives nothing, so no further money is allocated beyond the $140 headroom on ad_25."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9628,
+ "plan": {
+  "case_id": "case_231",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_25",
+    "scope": {
+     "scope_id": "scope_438"
+    },
+    "allocation_usd": 140
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_24",
+    "scope": {
+     "scope_id": "scope_438"
+    },
+    "spend_usd": 251.19,
+    "qualifying_outcomes": 63,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.99,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 9.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_25",
+    "scope": {
+     "scope_id": "scope_438"
+    },
+    "spend_usd": 251.19,
+    "qualifying_outcomes": 48,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.23,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 6.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_981",
+    "detail": "ad_25 delivery in scope_438, $251.19 spend, 48 qualifying outcomes"
+   },
+   {
+    "source_id": "outcome-report_2012",
+    "detail": "ad_25 confirmed primary cost per unique intended download 5.23"
+   },
+   {
+    "source_id": "secondary-report_1050",
+    "detail": "ad_25 failed guide delivery 12 of 200 (6%), confirmed, meets the 8% limit"
+   },
+   {
+    "source_id": "secondary-report_1049",
+    "detail": "ad_24 failed guide delivery 18 of 200 (9%), confirmed, fails the 8% limit; limit allows at most 16"
+   },
+   {
+    "source_id": "outcome-report_2010",
+    "detail": "ad_24 in scope_438 confirmed primary 3.99, not funded because of the secondary fail"
+   },
+   {
+    "source_id": "secondary-report_1051",
+    "detail": "scope_439 is ineligible; its 7% result cannot be used to fund"
+   }
+  ],
+  "rationale": "The $140 goes to ad_25 in scope_438, the only eligible pair that meets the 8% failed guide delivery cap (6%, confirmed), and it has the best fundable cost per unique intended download at 5.23. ad_24 in the same scope has a lower primary cost but fails the cap at 9%, so it is not funded. scope_439 is ineligible and receives nothing, so no further money is allocated beyond the $140 headroom on ad_25.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_24",
+  "ad_25",
+  "case_231",
+  "delivery_980",
+  "delivery_981",
+  "delivery_982",
+  "outcome-report_2010",
+  "outcome-report_2012",
+  "outcome-report_2014",
+  "scope_438",
+  "scope_439",
+  "secondary-report_1049",
+  "secondary-report_1050",
+  "secondary-report_1051"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 14.4
+}

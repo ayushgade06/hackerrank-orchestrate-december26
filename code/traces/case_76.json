@@ -1,0 +1,535 @@
+{
+ "case_id": "case_76",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "The audited rate must be at least 88%."
+   },
+   {
+    "source_id": "question",
+    "text": "Divide audited QR sessions initiated at signed Greater London campaign posters by all audited QR sessions attributed to the ad, including sessions that never submitted a claim."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Allocate the London budget to support the participating Secret Santa poster network",
+    "quote": {
+     "source_id": "question",
+     "text": "Cadbury wants the London budget to support the participating Secret Santa poster network."
+    }
+   },
+   {
+    "kind": "benchmark_check",
+    "detail": "Check the source audit before comparing cost per confirmed gift claim",
+    "quote": {
+     "source_id": "question",
+     "text": "Check the source audit before comparing cost per confirmed gift claim."
+    }
+   }
+  ],
+  "named_markets": [
+   "London",
+   "Greater London"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count only eligible claims confirmed for dispatch.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": "Divide audited QR sessions initiated at signed Greater London campaign posters by all audited QR sessions attributed to the ad, including sessions that never submitted a claim.",
+  "columns": {
+   "case_id": "case_76",
+   "campaign_id": "campaign_04",
+   "question": "Cadbury wants the London budget to support the participating Secret Santa poster network. Check the source audit before comparing cost per confirmed gift claim. Count only eligible claims confirmed for dispatch. The audited rate must be at least 88%. Divide audited QR sessions initiated at signed Greater London campaign posters by all audited QR sessions attributed to the ad, including sessions that never submitted a claim.",
+   "as_of": "2026-12-11",
+   "decision_deadline": "2026-12-13",
+   "budget_usd": 135.0,
+   "objective": "cost_per_outcome",
+   "success_event": "confirmed_eligible_gift_claim",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "approved_poster_share_of_qr_entries",
+   "secondary_operator": ">=",
+   "secondary_limit_pct": 88.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_76",
+  "question": "Cadbury wants the London budget to support the participating Secret Santa poster network. Check the source audit before comparing cost per confirmed gift claim. Count only eligible claims confirmed for dispatch. The audited rate must be at least 88%. Divide audited QR sessions initiated at signed Greater London campaign posters by all audited QR sessions attributed to the ad, including sessions that never submitted a claim.",
+  "request": {
+   "campaign_id": "campaign_04",
+   "as_of": "2026-12-11",
+   "decision_deadline": "2026-12-13",
+   "budget_usd": 135.0,
+   "objective": "cost_per_outcome",
+   "success_event": "confirmed_eligible_gift_claim",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "approved_poster_share_of_qr_entries",
+   "secondary_operator": ">=",
+   "secondary_limit_pct": 88.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Allocate the London budget to support the participating Secret Santa poster network"
+    },
+    {
+     "kind": "benchmark_check",
+     "detail": "Check the source audit before comparing cost per confirmed gift claim"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "London",
+    "Greater London"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "The audited rate must be at least 88%.",
+    "Divide audited QR sessions initiated at signed Greater London campaign posters by all audited QR sessions attributed to the ad, including sessions that never submitted a claim."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_21",
+    "scope_id": "scope_353",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "Adults near a participating poster who viewed the claim instructions",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_850"
+    ],
+    "spend_usd": 1234.08,
+    "qualifying_outcomes": 288,
+    "primary": {
+     "value": 4.29,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1710"
+     ]
+    },
+    "secondary": {
+     "value_pct": 83.33,
+     "numerator": 90,
+     "denominator": 108,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2511"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 96,
+      "current_numerator": 90,
+      "steps": "ceil(88% x 108) = ceil(95.04) = 96"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 135.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 135.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_23",
+    "scope_id": "scope_353",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "Adults near a participating poster who viewed the claim instructions",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_851"
+    ],
+    "spend_usd": 1234.08,
+    "qualifying_outcomes": 192,
+    "primary": {
+     "value": 6.43,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1712"
+     ]
+    },
+    "secondary": {
+     "value_pct": 88.18,
+     "numerator": 97,
+     "denominator": 110,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2512"
+     ],
+     "limit_boundary": {
+      "min_numerator_to_meet_limit": 97,
+      "current_numerator": 97,
+      "steps": "ceil(88% x 110) = ceil(96.80) = 97"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 135.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 135.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_21",
+    "scope_id": "scope_354",
+    "eligible": false,
+    "scope": {
+     "country": "IE",
+     "region": "Dublin",
+     "audience": "Adults near a participating poster who viewed the claim instructions",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-GB",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_852"
+    ],
+    "spend_usd": 1234.08,
+    "qualifying_outcomes": 368,
+    "primary": {
+     "value": 3.35,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1715"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": null,
+     "status": "unavailable",
+     "meets_limit": null,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_unavailable"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8232,
+   "output_tokens": 1500,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_23",
+        "scope_id": "scope_353",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible Greater London scope; secondary approved-poster share is 88.18% (97/110), confirmed and meets the >=88% limit; lowest cost per confirmed outcome of the London pairs at 6.43.",
+        "source_ids": [
+         "delivery_851",
+         "outcome-report_1712",
+         "secondary-report_2512"
+        ]
+       },
+       {
+        "ad_id": "ad_21",
+        "scope_id": "scope_353",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary fails: 83.33% (90/108) is below the 88% limit; it would need 96 approved entries, so it is not funded despite 4.29 cost per outcome.",
+        "source_ids": [
+         "delivery_850",
+         "outcome-report_1710",
+         "secondary-report_2511"
+        ]
+       },
+       {
+        "ad_id": "ad_21",
+        "scope_id": "scope_354",
+        "fund": false,
+        "priority": null,
+        "reason": "Dublin (IE) is not an eligible scope for the Greater London budget; secondary is also unavailable.",
+        "source_ids": [
+         "delivery_852",
+         "outcome-report_1715"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_2512",
+        "detail": "ad_23 in scope_353: 97 of 110 approved poster QR entries = 88.18%, confirmed, meets >=88%."
+       },
+       {
+        "source_id": "secondary-report_2511",
+        "detail": "ad_21 in scope_353: 90 of 108 = 83.33%, confirmed, fails the limit; 96 needed."
+       },
+       {
+        "source_id": "outcome-report_1712",
+        "detail": "ad_23 scope_353 cost per confirmed gift claim 6.43 on 192 qualifying outcomes."
+       },
+       {
+        "source_id": "outcome-report_1710",
+        "detail": "ad_21 scope_353 cost per confirmed claim 4.29, not fundable because the secondary fails."
+       }
+      ],
+      "rationale": "Only ad_23 in Greater London (scope_353) clears both the confirmed outcome measure and the audited 88% approved-poster share limit (88.18%), so it is funded up to its $135 headroom. ad_21 in Greater London has a cheaper cost per claim but fails the audit at 83.33%, so it is not funded. The Dublin scope is ineligible for the London budget and receives nothing. Money not supported by a passing pair stays unallocated."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_23",
+      "scope_id": "scope_353",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible Greater London scope; secondary approved-poster share is 88.18% (97/110), confirmed and meets the >=88% limit; lowest cost per confirmed outcome of the London pairs at 6.43.",
+      "source_ids": [
+       "delivery_851",
+       "outcome-report_1712",
+       "secondary-report_2512"
+      ]
+     },
+     {
+      "ad_id": "ad_21",
+      "scope_id": "scope_353",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary fails: 83.33% (90/108) is below the 88% limit; it would need 96 approved entries, so it is not funded despite 4.29 cost per outcome.",
+      "source_ids": [
+       "delivery_850",
+       "outcome-report_1710",
+       "secondary-report_2511"
+      ]
+     },
+     {
+      "ad_id": "ad_21",
+      "scope_id": "scope_354",
+      "fund": false,
+      "priority": null,
+      "reason": "Dublin (IE) is not an eligible scope for the Greater London budget; secondary is also unavailable.",
+      "source_ids": [
+       "delivery_852",
+       "outcome-report_1715"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_2512",
+      "detail": "ad_23 in scope_353: 97 of 110 approved poster QR entries = 88.18%, confirmed, meets >=88%."
+     },
+     {
+      "source_id": "secondary-report_2511",
+      "detail": "ad_21 in scope_353: 90 of 108 = 83.33%, confirmed, fails the limit; 96 needed."
+     },
+     {
+      "source_id": "outcome-report_1712",
+      "detail": "ad_23 scope_353 cost per confirmed gift claim 6.43 on 192 qualifying outcomes."
+     },
+     {
+      "source_id": "outcome-report_1710",
+      "detail": "ad_21 scope_353 cost per confirmed claim 4.29, not fundable because the secondary fails."
+     }
+    ],
+    "rationale": "Only ad_23 in Greater London (scope_353) clears both the confirmed outcome measure and the audited 88% approved-poster share limit (88.18%), so it is funded up to its $135 headroom. ad_21 in Greater London has a cheaper cost per claim but fails the audit at 83.33%, so it is not funded. The Dublin scope is ineligible for the London budget and receives nothing. Money not supported by a passing pair stays unallocated."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 8232,
+ "plan": {
+  "case_id": "case_76",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_23",
+    "scope": {
+     "scope_id": "scope_353"
+    },
+    "allocation_usd": 135
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_21",
+    "scope": {
+     "scope_id": "scope_353"
+    },
+    "spend_usd": 1234.08,
+    "qualifying_outcomes": 288,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.29,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "approved_poster_share_of_qr_entries",
+     "value": 83.33,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 88.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_23",
+    "scope": {
+     "scope_id": "scope_353"
+    },
+    "spend_usd": 1234.08,
+    "qualifying_outcomes": 192,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.43,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "approved_poster_share_of_qr_entries",
+     "value": 88.18,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": ">=",
+     "limit": 88.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "secondary-report_2512",
+    "detail": "ad_23 in scope_353: 97 of 110 approved poster QR entries = 88.18%, confirmed, meets >=88%."
+   },
+   {
+    "source_id": "secondary-report_2511",
+    "detail": "ad_21 in scope_353: 90 of 108 = 83.33%, confirmed, fails the limit; 96 needed."
+   },
+   {
+    "source_id": "outcome-report_1712",
+    "detail": "ad_23 scope_353 cost per confirmed gift claim 6.43 on 192 qualifying outcomes."
+   },
+   {
+    "source_id": "outcome-report_1710",
+    "detail": "ad_21 scope_353 cost per confirmed claim 4.29, not fundable because the secondary fails."
+   }
+  ],
+  "rationale": "Only ad_23 in Greater London (scope_353) clears both the confirmed outcome measure and the audited 88% approved-poster share limit (88.18%), so it is funded up to its $135 headroom. ad_21 in Greater London has a cheaper cost per claim but fails the audit at 83.33%, so it is not funded. The Dublin scope is ineligible for the London budget and receives nothing. Money not supported by a passing pair stays unallocated.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_21",
+  "ad_23",
+  "case_76",
+  "delivery_850",
+  "delivery_851",
+  "delivery_852",
+  "outcome-report_1710",
+  "outcome-report_1712",
+  "outcome-report_1715",
+  "scope_353",
+  "scope_354",
+  "secondary-report_2511",
+  "secondary-report_2512"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 11.9
+}

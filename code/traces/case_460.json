@@ -1,0 +1,1115 @@
+{
+ "case_id": "case_460",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Recommend where the next spend should go, based on the most efficient qualified delivery for net contribution from retained Coastal Collection orders",
+    "quote": {
+     "source_id": "question",
+     "text": "Where would the next spend be backed by the most efficient qualified delivery for net contribution from retained Coastal Collection orders?"
+    }
+   },
+   {
+    "kind": "funnel_vs_outcome",
+    "detail": "Explain which breakdown matters for the retained-order contribution result",
+    "quote": {
+     "source_id": "question",
+     "text": "Explain which breakdown matters."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_460",
+   "campaign_id": "campaign_26",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for net contribution from retained Coastal Collection orders? Explain which breakdown matters. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+   "as_of": "2026-06-20",
+   "decision_deadline": "2026-06-23",
+   "budget_usd": 155.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "outcome_value_usd": 42.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_460",
+  "question": "Where would the next spend be backed by the most efficient qualified delivery for net contribution from retained Coastal Collection orders? Explain which breakdown matters. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "request": {
+   "campaign_id": "campaign_26",
+   "as_of": "2026-06-20",
+   "decision_deadline": "2026-06-23",
+   "budget_usd": 155.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "outcome_value_usd": 42.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Recommend where the next spend should go, based on the most efficient qualified delivery for net contribution from retained Coastal Collection orders"
+    },
+    {
+     "kind": "funnel_vs_outcome",
+     "detail": "Explain which breakdown matters for the retained-order contribution result"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_935",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Bose shoppers who saved a Coastal Collection color",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_1745"
+    ],
+    "spend_usd": 1253.98,
+    "qualifying_outcomes": 286,
+    "primary": {
+     "value": 10758.02,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3668"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.77,
+     "numerator": 63,
+     "denominator": 1092,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1814"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 87,
+      "current_numerator": 63,
+      "steps": "floor(8% x 1092) = floor(87.36) = 87"
+     }
+    },
+    "value_per_dollar": 8.58,
+    "caps": {
+     "headroom_usd": 155.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 155.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_124",
+    "scope_id": "scope_935",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Bose shoppers who saved a Coastal Collection color",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_1746"
+    ],
+    "spend_usd": 1253.98,
+    "qualifying_outcomes": 182,
+    "primary": {
+     "value": 6390.02,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3670"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.41,
+     "numerator": 36,
+     "denominator": 816,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1815"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 65,
+      "current_numerator": 36,
+      "steps": "floor(8% x 816) = floor(65.28) = 65"
+     }
+    },
+    "value_per_dollar": 5.1,
+    "caps": {
+     "headroom_usd": 155.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 155.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_936",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Bose shoppers who saved a Coastal Collection color",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_1747"
+    ],
+    "spend_usd": 1253.98,
+    "qualifying_outcomes": 169,
+    "primary": {
+     "value": 5844.02,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3672"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.76,
+     "numerator": 48,
+     "denominator": 834,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1816"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 66,
+      "current_numerator": 48,
+      "steps": "floor(8% x 834) = floor(66.72) = 66"
+     }
+    },
+    "value_per_dollar": 4.66,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero"
+    ]
+   },
+   {
+    "ad_id": "ad_124",
+    "scope_id": "scope_936",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Bose shoppers who saved a Coastal Collection color",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_1748"
+    ],
+    "spend_usd": 1253.98,
+    "qualifying_outcomes": 338,
+    "primary": {
+     "value": 12942.02,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3674"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.0,
+     "numerator": 24,
+     "denominator": 480,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1817"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 38,
+      "current_numerator": 24,
+      "steps": "floor(8% x 480) = floor(38.40) = 38"
+     }
+    },
+    "value_per_dollar": 10.32,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero"
+    ]
+   },
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_937",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Massachusetts",
+     "audience": "Bose shoppers who saved a Coastal Collection color",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_1749"
+    ],
+    "spend_usd": 3344.25,
+    "qualifying_outcomes": 325,
+    "primary": {
+     "value": 10305.75,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3676"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.0,
+     "numerator": 63,
+     "denominator": 1050,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1818"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 84,
+      "current_numerator": 63,
+      "steps": "floor(8% x 1050) = floor(84.00) = 84"
+     }
+    },
+    "value_per_dollar": 3.08,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_124",
+    "scope_id": "scope_937",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Massachusetts",
+     "audience": "Bose shoppers who saved a Coastal Collection color",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_1750"
+    ],
+    "spend_usd": 2368.73,
+    "qualifying_outcomes": 442,
+    "primary": {
+     "value": 16195.27,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3678"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.77,
+     "numerator": 33,
+     "denominator": 572,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1819"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 45,
+      "current_numerator": 33,
+      "steps": "floor(8% x 572) = floor(45.76) = 45"
+     }
+    },
+    "value_per_dollar": 6.84,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 9593,
+   "output_tokens": 2566,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_935",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible US New York Facebook feed scope with the highest net value per dollar among fundable pairs; secondary return rate is confirmed at 5.77%, within the 8% limit, and headroom covers the full 155 budget.",
+        "source_ids": [
+         "delivery_1745",
+         "outcome-report_3668",
+         "secondary-report_1814"
+        ]
+       },
+       {
+        "ad_id": "ad_124",
+        "scope_id": "scope_935",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible and within the return-rate limit (4.41% confirmed), but lower net value per dollar than ad_123 in the same scope; it only receives residual budget, which is expected to be zero because ad_123 can absorb the full 155.",
+        "source_ids": [
+         "delivery_1746",
+         "outcome-report_3670",
+         "secondary-report_1815"
+        ]
+       },
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_936",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope cap is zero (closed), so no spend is available here despite a confirmed 5.76% return rate.",
+        "source_ids": [
+         "delivery_1747",
+         "outcome-report_3672",
+         "secondary-report_1816"
+        ]
+       },
+       {
+        "ad_id": "ad_124",
+        "scope_id": "scope_936",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope cap is zero (closed); its strong net value per dollar cannot be funded here.",
+        "source_ids": [
+         "delivery_1748",
+         "outcome-report_3674",
+         "secondary-report_1817"
+        ]
+       },
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_937",
+        "fund": false,
+        "priority": null,
+        "reason": "Massachusetts scope is ineligible and receives no money regardless of its results.",
+        "source_ids": [
+         "delivery_1749",
+         "outcome-report_3676",
+         "secondary-report_1818"
+        ]
+       },
+       {
+        "ad_id": "ad_124",
+        "scope_id": "scope_937",
+        "fund": false,
+        "priority": null,
+        "reason": "Massachusetts scope is ineligible and receives no money regardless of its results.",
+        "source_ids": [
+         "delivery_1750",
+         "outcome-report_3678",
+         "secondary-report_1819"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3668",
+        "detail": "ad_123 in scope_935: confirmed primary value on 286 qualifying outcomes, 8.58 value per dollar."
+       },
+       {
+        "source_id": "secondary-report_1814",
+        "detail": "ad_123 in scope_935: confirmed Coastal Collection return rate 5.77%, meets the 8% limit."
+       },
+       {
+        "source_id": "outcome-report_3670",
+        "detail": "ad_124 in scope_935: confirmed primary value, 5.10 value per dollar."
+       },
+       {
+        "source_id": "secondary-report_1815",
+        "detail": "ad_124 in scope_935: confirmed return rate 4.41%, meets the limit."
+       },
+       {
+        "source_id": "secondary-report_1816",
+        "detail": "ad_123 in scope_936: return rate 5.76% confirmed, but scope cap is zero."
+       },
+       {
+        "source_id": "outcome-report_3674",
+        "detail": "ad_124 in scope_936: strongest per-dollar result, but scope cap is zero."
+       },
+       {
+        "source_id": "secondary-report_1818",
+        "detail": "ad_123 in scope_937: ineligible market (Massachusetts)."
+       },
+       {
+        "source_id": "secondary-report_1819",
+        "detail": "ad_124 in scope_937: ineligible market (Massachusetts)."
+       }
+      ],
+      "rationale": "The 155 budget goes to scope_935 (US, New York, Facebook feed, mobile), where ad_123 has the highest confirmed net value per dollar among fundable pairs and its Coastal Collection return rate of 5.77% is within the 8% limit. ad_124 in the same scope is also within the limit but ranks lower, so it receives only residual money, which should be zero because ad_123's headroom covers the full budget. Scope_936 is closed to new spend despite strong per-dollar results, and scope_937 is ineligible, so neither gets money. The breakdown that matters for retained-order net contribution is the scope-level net value per dollar after returns (return rate is the constraint), not the funnel volume of outcomes; ad_124 in scope_936 had more outcomes but cannot be funded."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 12365,
+   "output_tokens": 1577,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_935",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible US New York Facebook feed scope with the highest net value per dollar among fundable pairs; secondary return rate is confirmed at 5.77%, within the 8% limit, and headroom covers the full 155 budget.",
+        "source_ids": [
+         "delivery_1745",
+         "outcome-report_3668",
+         "secondary-report_1814"
+        ]
+       },
+       {
+        "ad_id": "ad_124",
+        "scope_id": "scope_935",
+        "fund": false,
+        "priority": null,
+        "reason": "Within the return-rate limit (4.41% confirmed), but lower net value per dollar than ad_123 in the same shared scope; ad_123 absorbs the full budget, so nothing is left for it.",
+        "source_ids": [
+         "delivery_1746",
+         "outcome-report_3670",
+         "secondary-report_1815"
+        ]
+       },
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_936",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope cap is zero (closed), so no spend is available here despite a confirmed 5.76% return rate.",
+        "source_ids": [
+         "delivery_1747",
+         "outcome-report_3672",
+         "secondary-report_1816"
+        ]
+       },
+       {
+        "ad_id": "ad_124",
+        "scope_id": "scope_936",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope cap is zero (closed); its strong net value per dollar cannot be funded here.",
+        "source_ids": [
+         "delivery_1748",
+         "outcome-report_3674",
+         "secondary-report_1817"
+        ]
+       },
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_937",
+        "fund": false,
+        "priority": null,
+        "reason": "Massachusetts scope is ineligible and receives no money regardless of its results.",
+        "source_ids": [
+         "delivery_1749",
+         "outcome-report_3676",
+         "secondary-report_1818"
+        ]
+       },
+       {
+        "ad_id": "ad_124",
+        "scope_id": "scope_937",
+        "fund": false,
+        "priority": null,
+        "reason": "Massachusetts scope is ineligible and receives no money regardless of its results.",
+        "source_ids": [
+         "delivery_1750",
+         "outcome-report_3678",
+         "secondary-report_1819"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3668",
+        "detail": "ad_123 in scope_935: confirmed primary value on 286 qualifying outcomes, 8.58 value per dollar."
+       },
+       {
+        "source_id": "secondary-report_1814",
+        "detail": "ad_123 in scope_935: confirmed Coastal Collection return rate 5.77%, meets the 8% limit."
+       },
+       {
+        "source_id": "outcome-report_3670",
+        "detail": "ad_124 in scope_935: confirmed primary value, 5.10 value per dollar."
+       },
+       {
+        "source_id": "secondary-report_1815",
+        "detail": "ad_124 in scope_935: confirmed return rate 4.41%, meets the limit."
+       },
+       {
+        "source_id": "secondary-report_1816",
+        "detail": "ad_123 in scope_936: return rate 5.76% confirmed, but scope cap is zero."
+       },
+       {
+        "source_id": "outcome-report_3674",
+        "detail": "ad_124 in scope_936: strongest per-dollar result, but scope cap is zero."
+       },
+       {
+        "source_id": "secondary-report_1818",
+        "detail": "ad_123 in scope_937: ineligible market (Massachusetts)."
+       },
+       {
+        "source_id": "secondary-report_1819",
+        "detail": "ad_124 in scope_937: ineligible market (Massachusetts)."
+       }
+      ],
+      "rationale": "The full $155 budget goes to ad_123 in scope_935 (US, New York, Facebook feed, mobile), the eligible pair with the highest confirmed net value per dollar (8.58) whose Coastal Collection return rate of 5.77% is within the 8% limit. ad_124 in the same scope passes the limit but ranks lower and shares that scope, so it is not funded because the budget is used up by ad_123. Scope_936 is closed to new spend despite strong per-dollar results, and scope_937 is ineligible, so neither gets money. For retained-order net contribution, the scope-level net value per dollar after returns is the breakdown that matters, not raw outcome volume: ad_124 in scope_936 had more outcomes but cannot be funded."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_935",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible US New York Facebook feed scope with the highest net value per dollar among fundable pairs; secondary return rate is confirmed at 5.77%, within the 8% limit, and headroom covers the full 155 budget.",
+      "source_ids": [
+       "delivery_1745",
+       "outcome-report_3668",
+       "secondary-report_1814"
+      ]
+     },
+     {
+      "ad_id": "ad_124",
+      "scope_id": "scope_935",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible and within the return-rate limit (4.41% confirmed), but lower net value per dollar than ad_123 in the same scope; it only receives residual budget, which is expected to be zero because ad_123 can absorb the full 155.",
+      "source_ids": [
+       "delivery_1746",
+       "outcome-report_3670",
+       "secondary-report_1815"
+      ]
+     },
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_936",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope cap is zero (closed), so no spend is available here despite a confirmed 5.76% return rate.",
+      "source_ids": [
+       "delivery_1747",
+       "outcome-report_3672",
+       "secondary-report_1816"
+      ]
+     },
+     {
+      "ad_id": "ad_124",
+      "scope_id": "scope_936",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope cap is zero (closed); its strong net value per dollar cannot be funded here.",
+      "source_ids": [
+       "delivery_1748",
+       "outcome-report_3674",
+       "secondary-report_1817"
+      ]
+     },
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_937",
+      "fund": false,
+      "priority": null,
+      "reason": "Massachusetts scope is ineligible and receives no money regardless of its results.",
+      "source_ids": [
+       "delivery_1749",
+       "outcome-report_3676",
+       "secondary-report_1818"
+      ]
+     },
+     {
+      "ad_id": "ad_124",
+      "scope_id": "scope_937",
+      "fund": false,
+      "priority": null,
+      "reason": "Massachusetts scope is ineligible and receives no money regardless of its results.",
+      "source_ids": [
+       "delivery_1750",
+       "outcome-report_3678",
+       "secondary-report_1819"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3668",
+      "detail": "ad_123 in scope_935: confirmed primary value on 286 qualifying outcomes, 8.58 value per dollar."
+     },
+     {
+      "source_id": "secondary-report_1814",
+      "detail": "ad_123 in scope_935: confirmed Coastal Collection return rate 5.77%, meets the 8% limit."
+     },
+     {
+      "source_id": "outcome-report_3670",
+      "detail": "ad_124 in scope_935: confirmed primary value, 5.10 value per dollar."
+     },
+     {
+      "source_id": "secondary-report_1815",
+      "detail": "ad_124 in scope_935: confirmed return rate 4.41%, meets the limit."
+     },
+     {
+      "source_id": "secondary-report_1816",
+      "detail": "ad_123 in scope_936: return rate 5.76% confirmed, but scope cap is zero."
+     },
+     {
+      "source_id": "outcome-report_3674",
+      "detail": "ad_124 in scope_936: strongest per-dollar result, but scope cap is zero."
+     },
+     {
+      "source_id": "secondary-report_1818",
+      "detail": "ad_123 in scope_937: ineligible market (Massachusetts)."
+     },
+     {
+      "source_id": "secondary-report_1819",
+      "detail": "ad_124 in scope_937: ineligible market (Massachusetts)."
+     }
+    ],
+    "rationale": "The 155 budget goes to scope_935 (US, New York, Facebook feed, mobile), where ad_123 has the highest confirmed net value per dollar among fundable pairs and its Coastal Collection return rate of 5.77% is within the 8% limit. ad_124 in the same scope is also within the limit but ranks lower, so it receives only residual money, which should be zero because ad_123's headroom covers the full budget. Scope_936 is closed to new spend despite strong per-dollar results, and scope_937 is ineligible, so neither gets money. The breakdown that matters for retained-order net contribution is the scope-level net value per dollar after returns (return rate is the constraint), not the funnel volume of outcomes; ad_124 in scope_936 had more outcomes but cannot be funded."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_124@scope_935 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_123@scope_935=$155; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_935",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible US New York Facebook feed scope with the highest net value per dollar among fundable pairs; secondary return rate is confirmed at 5.77%, within the 8% limit, and headroom covers the full 155 budget.",
+      "source_ids": [
+       "delivery_1745",
+       "outcome-report_3668",
+       "secondary-report_1814"
+      ]
+     },
+     {
+      "ad_id": "ad_124",
+      "scope_id": "scope_935",
+      "fund": false,
+      "priority": null,
+      "reason": "Within the return-rate limit (4.41% confirmed), but lower net value per dollar than ad_123 in the same shared scope; ad_123 absorbs the full budget, so nothing is left for it.",
+      "source_ids": [
+       "delivery_1746",
+       "outcome-report_3670",
+       "secondary-report_1815"
+      ]
+     },
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_936",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope cap is zero (closed), so no spend is available here despite a confirmed 5.76% return rate.",
+      "source_ids": [
+       "delivery_1747",
+       "outcome-report_3672",
+       "secondary-report_1816"
+      ]
+     },
+     {
+      "ad_id": "ad_124",
+      "scope_id": "scope_936",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope cap is zero (closed); its strong net value per dollar cannot be funded here.",
+      "source_ids": [
+       "delivery_1748",
+       "outcome-report_3674",
+       "secondary-report_1817"
+      ]
+     },
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_937",
+      "fund": false,
+      "priority": null,
+      "reason": "Massachusetts scope is ineligible and receives no money regardless of its results.",
+      "source_ids": [
+       "delivery_1749",
+       "outcome-report_3676",
+       "secondary-report_1818"
+      ]
+     },
+     {
+      "ad_id": "ad_124",
+      "scope_id": "scope_937",
+      "fund": false,
+      "priority": null,
+      "reason": "Massachusetts scope is ineligible and receives no money regardless of its results.",
+      "source_ids": [
+       "delivery_1750",
+       "outcome-report_3678",
+       "secondary-report_1819"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3668",
+      "detail": "ad_123 in scope_935: confirmed primary value on 286 qualifying outcomes, 8.58 value per dollar."
+     },
+     {
+      "source_id": "secondary-report_1814",
+      "detail": "ad_123 in scope_935: confirmed Coastal Collection return rate 5.77%, meets the 8% limit."
+     },
+     {
+      "source_id": "outcome-report_3670",
+      "detail": "ad_124 in scope_935: confirmed primary value, 5.10 value per dollar."
+     },
+     {
+      "source_id": "secondary-report_1815",
+      "detail": "ad_124 in scope_935: confirmed return rate 4.41%, meets the limit."
+     },
+     {
+      "source_id": "secondary-report_1816",
+      "detail": "ad_123 in scope_936: return rate 5.76% confirmed, but scope cap is zero."
+     },
+     {
+      "source_id": "outcome-report_3674",
+      "detail": "ad_124 in scope_936: strongest per-dollar result, but scope cap is zero."
+     },
+     {
+      "source_id": "secondary-report_1818",
+      "detail": "ad_123 in scope_937: ineligible market (Massachusetts)."
+     },
+     {
+      "source_id": "secondary-report_1819",
+      "detail": "ad_124 in scope_937: ineligible market (Massachusetts)."
+     }
+    ],
+    "rationale": "The full $155 budget goes to ad_123 in scope_935 (US, New York, Facebook feed, mobile), the eligible pair with the highest confirmed net value per dollar (8.58) whose Coastal Collection return rate of 5.77% is within the 8% limit. ad_124 in the same scope passes the limit but ranks lower and shares that scope, so it is not funded because the budget is used up by ad_123. Scope_936 is closed to new spend despite strong per-dollar results, and scope_937 is ineligible, so neither gets money. For retained-order net contribution, the scope-level net value per dollar after returns is the breakdown that matters, not raw outcome volume: ad_124 in scope_936 had more outcomes but cannot be funded."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 12365,
+ "plan": {
+  "case_id": "case_460",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope": {
+     "scope_id": "scope_935"
+    },
+    "allocation_usd": 155
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope": {
+     "scope_id": "scope_935"
+    },
+    "spend_usd": 1253.98,
+    "qualifying_outcomes": 286,
+    "primary": {
+     "name": "net_value",
+     "value": 10758.02,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 5.77,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_124",
+    "scope": {
+     "scope_id": "scope_935"
+    },
+    "spend_usd": 1253.98,
+    "qualifying_outcomes": 182,
+    "primary": {
+     "name": "net_value",
+     "value": 6390.02,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 4.41,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_123",
+    "scope": {
+     "scope_id": "scope_936"
+    },
+    "spend_usd": 1253.98,
+    "qualifying_outcomes": 169,
+    "primary": {
+     "name": "net_value",
+     "value": 5844.02,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 5.76,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_124",
+    "scope": {
+     "scope_id": "scope_936"
+    },
+    "spend_usd": 1253.98,
+    "qualifying_outcomes": 338,
+    "primary": {
+     "name": "net_value",
+     "value": 12942.02,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 5.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_3668",
+    "detail": "ad_123 in scope_935: confirmed primary value on 286 qualifying outcomes, 8.58 value per dollar."
+   },
+   {
+    "source_id": "secondary-report_1814",
+    "detail": "ad_123 in scope_935: confirmed Coastal Collection return rate 5.77%, meets the 8% limit."
+   },
+   {
+    "source_id": "outcome-report_3670",
+    "detail": "ad_124 in scope_935: confirmed primary value, 5.10 value per dollar."
+   },
+   {
+    "source_id": "secondary-report_1815",
+    "detail": "ad_124 in scope_935: confirmed return rate 4.41%, meets the limit."
+   },
+   {
+    "source_id": "secondary-report_1816",
+    "detail": "ad_123 in scope_936: return rate 5.76% confirmed, but scope cap is zero."
+   },
+   {
+    "source_id": "outcome-report_3674",
+    "detail": "ad_124 in scope_936: strongest per-dollar result, but scope cap is zero."
+   },
+   {
+    "source_id": "secondary-report_1818",
+    "detail": "ad_123 in scope_937: ineligible market (Massachusetts)."
+   },
+   {
+    "source_id": "secondary-report_1819",
+    "detail": "ad_124 in scope_937: ineligible market (Massachusetts)."
+   }
+  ],
+  "rationale": "The full $155 budget goes to ad_123 in scope_935 (US, New York, Facebook feed, mobile), the eligible pair with the highest confirmed net value per dollar (8.58) whose Coastal Collection return rate of 5.77% is within the 8% limit. ad_124 in the same scope passes the limit but ranks lower and shares that scope, so it is not funded because the budget is used up by ad_123. Scope_936 is closed to new spend despite strong per-dollar results, and scope_937 is ineligible, so neither gets money. For retained-order net contribution, the scope-level net value per dollar after returns is the breakdown that matters, not raw outcome volume: ad_124 in scope_936 had more outcomes but cannot be funded.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_123",
+  "ad_124",
+  "case_460",
+  "delivery_1745",
+  "delivery_1746",
+  "delivery_1747",
+  "delivery_1748",
+  "delivery_1749",
+  "delivery_1750",
+  "outcome-report_3668",
+  "outcome-report_3670",
+  "outcome-report_3672",
+  "outcome-report_3674",
+  "outcome-report_3676",
+  "outcome-report_3678",
+  "scope_935",
+  "scope_936",
+  "scope_937",
+  "secondary-report_1814",
+  "secondary-report_1815",
+  "secondary-report_1816",
+  "secondary-report_1817",
+  "secondary-report_1818",
+  "secondary-report_1819"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 17.5
+}

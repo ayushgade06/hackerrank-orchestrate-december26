@@ -1,0 +1,568 @@
+{
+ "case_id": "case_422",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide whether to commit the last $120 today and plan spend for verified eligible kit requests",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $120 today?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+  "min_confirmed_outcomes_unproven": 9,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_422",
+   "campaign_id": "campaign_01",
+   "question": "Can we commit the last $120 today? The client needs verified eligible kit requests and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+   "as_of": "2026-01-27",
+   "decision_deadline": "2026-01-30",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "confirmed_eligible_kit_request",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "kit_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_422",
+  "question": "Can we commit the last $120 today? The client needs verified eligible kit requests and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+  "request": {
+   "campaign_id": "campaign_01",
+   "as_of": "2026-01-27",
+   "decision_deadline": "2026-01-30",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "confirmed_eligible_kit_request",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "kit_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide whether to commit the last $120 today and plan spend for verified eligible kit requests"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 9,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_01",
+    "scope_id": "scope_547",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York City",
+     "audience": "Dresser owners who opened the model checker",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_1146"
+    ],
+    "spend_usd": 83.53,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "value": 4.18,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2393"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.52,
+     "numerator": 10,
+     "denominator": 105,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1215"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 12,
+      "current_numerator": 10,
+      "steps": "floor(12% x 105) = floor(12.60) = 12"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "budget",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_05",
+    "scope_id": "scope_547",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York City",
+     "audience": "Dresser owners who opened the model checker",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_1147"
+    ],
+    "spend_usd": 83.53,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "value": 7.59,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2391"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.88,
+     "numerator": 8,
+     "denominator": 81,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1216"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 9,
+      "current_numerator": 8,
+      "steps": "floor(12% x 81) = floor(9.72) = 9"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 60.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": null,
+     "ad_limit_usd": 60.0,
+     "ad_limit_id": "ad-limit_111",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7617,
+   "output_tokens": 1456,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_547",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per confirmed eligible kit request in the ledger (20 outcomes). Secondary rejection rate 9.52% is confirmed and within the 12% limit, and it clears the 9-outcome minimum. Headroom is the full $120 budget.",
+        "source_ids": [
+         "delivery_1146",
+         "outcome-report_2393",
+         "secondary-report_1215"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_547",
+        "fund": true,
+        "priority": 2,
+        "reason": "Fundable: 11 confirmed outcomes (meets the 9 minimum), secondary 9.88% confirmed and within the 12% limit. Costlier per outcome than ad_01, and capped at $60 by its ad limit, so it only receives money left after ad_01.",
+        "source_ids": [
+         "delivery_1147",
+         "outcome-report_2391",
+         "secondary-report_1216",
+         "ad-limit_111"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2393",
+        "detail": "ad_01 in scope_547: 20 confirmed eligible kit requests, primary cost per outcome 4.18."
+       },
+       {
+        "source_id": "secondary-report_1215",
+        "detail": "ad_01 rejection rate 10/105 = 9.52%, confirmed, meets the <=12% limit; limit allows up to 12 rejections."
+       },
+       {
+        "source_id": "outcome-report_2391",
+        "detail": "ad_05 in scope_547: 11 confirmed eligible kit requests, primary cost per outcome 7.59."
+       },
+       {
+        "source_id": "secondary-report_1216",
+        "detail": "ad_05 rejection rate 8/81 = 9.88%, confirmed, meets the <=12% limit; limit allows up to 9 rejections."
+       },
+       {
+        "source_id": "ad-limit_111",
+        "detail": "ad_05 ad limit of $60 in scope_547."
+       }
+      ],
+      "rationale": "Both eligible pairs in scope_547 have confirmed secondary results within the 12% rejection limit and at least 9 confirmed outcomes, so both qualify for funding. Ranked by cost per confirmed eligible kit request, ad_01 ($4.18 per outcome) comes first and can absorb the full $120 headroom, so ad_05 ($7.59 per outcome, capped at $60) is funded only with whatever remains. No money goes to any other pair, and no spend is forced beyond what the evidence supports."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9246,
+   "output_tokens": 1025,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_547",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per confirmed eligible kit request in the ledger (20 outcomes). Secondary rejection rate 9.52% is confirmed and within the 12% limit, and it clears the 9-outcome minimum. Headroom is the full $120 budget.",
+        "source_ids": [
+         "delivery_1146",
+         "outcome-report_2393",
+         "secondary-report_1215"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_547",
+        "fund": false,
+        "priority": null,
+        "reason": "Fundable on evidence (11 confirmed outcomes, secondary 9.88% confirmed within the 12% limit), but it is costlier per outcome than ad_01 and the $120 budget is fully used by ad_01, so it receives $0 today.",
+        "source_ids": [
+         "delivery_1147",
+         "outcome-report_2391",
+         "secondary-report_1216",
+         "ad-limit_111"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2393",
+        "detail": "ad_01 in scope_547: 20 confirmed eligible kit requests, primary cost per outcome 4.18."
+       },
+       {
+        "source_id": "secondary-report_1215",
+        "detail": "ad_01 rejection rate 10/105 = 9.52%, confirmed, meets the <=12% limit; limit allows up to 12 rejections."
+       },
+       {
+        "source_id": "outcome-report_2391",
+        "detail": "ad_05 in scope_547: 11 confirmed eligible kit requests, primary cost per outcome 7.59."
+       },
+       {
+        "source_id": "secondary-report_1216",
+        "detail": "ad_05 rejection rate 8/81 = 9.88%, confirmed, meets the <=12% limit; limit allows up to 9 rejections."
+       },
+       {
+        "source_id": "ad-limit_111",
+        "detail": "ad_05 ad limit of $60 in scope_547."
+       }
+      ],
+      "rationale": "Both eligible pairs in scope_547 have confirmed secondary results within the 12% rejection limit and at least 9 confirmed outcomes, so both qualify. Ranked by cost per confirmed eligible kit request, ad_01 ($4.18 per outcome) is funded and takes the full $120, which is the entire budget. ad_05 ($7.59 per outcome) is not funded today because no budget remains after ad_01, and it stays a fallback if ad_01's delivery changes."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_547",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per confirmed eligible kit request in the ledger (20 outcomes). Secondary rejection rate 9.52% is confirmed and within the 12% limit, and it clears the 9-outcome minimum. Headroom is the full $120 budget.",
+      "source_ids": [
+       "delivery_1146",
+       "outcome-report_2393",
+       "secondary-report_1215"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_547",
+      "fund": true,
+      "priority": 2,
+      "reason": "Fundable: 11 confirmed outcomes (meets the 9 minimum), secondary 9.88% confirmed and within the 12% limit. Costlier per outcome than ad_01, and capped at $60 by its ad limit, so it only receives money left after ad_01.",
+      "source_ids": [
+       "delivery_1147",
+       "outcome-report_2391",
+       "secondary-report_1216",
+       "ad-limit_111"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2393",
+      "detail": "ad_01 in scope_547: 20 confirmed eligible kit requests, primary cost per outcome 4.18."
+     },
+     {
+      "source_id": "secondary-report_1215",
+      "detail": "ad_01 rejection rate 10/105 = 9.52%, confirmed, meets the <=12% limit; limit allows up to 12 rejections."
+     },
+     {
+      "source_id": "outcome-report_2391",
+      "detail": "ad_05 in scope_547: 11 confirmed eligible kit requests, primary cost per outcome 7.59."
+     },
+     {
+      "source_id": "secondary-report_1216",
+      "detail": "ad_05 rejection rate 8/81 = 9.88%, confirmed, meets the <=12% limit; limit allows up to 9 rejections."
+     },
+     {
+      "source_id": "ad-limit_111",
+      "detail": "ad_05 ad limit of $60 in scope_547."
+     }
+    ],
+    "rationale": "Both eligible pairs in scope_547 have confirmed secondary results within the 12% rejection limit and at least 9 confirmed outcomes, so both qualify for funding. Ranked by cost per confirmed eligible kit request, ad_01 ($4.18 per outcome) comes first and can absorb the full $120 headroom, so ad_05 ($7.59 per outcome, capped at $60) is funded only with whatever remains. No money goes to any other pair, and no spend is forced beyond what the evidence supports."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_05@scope_547 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_01@scope_547=$120; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_547",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per confirmed eligible kit request in the ledger (20 outcomes). Secondary rejection rate 9.52% is confirmed and within the 12% limit, and it clears the 9-outcome minimum. Headroom is the full $120 budget.",
+      "source_ids": [
+       "delivery_1146",
+       "outcome-report_2393",
+       "secondary-report_1215"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_547",
+      "fund": false,
+      "priority": null,
+      "reason": "Fundable on evidence (11 confirmed outcomes, secondary 9.88% confirmed within the 12% limit), but it is costlier per outcome than ad_01 and the $120 budget is fully used by ad_01, so it receives $0 today.",
+      "source_ids": [
+       "delivery_1147",
+       "outcome-report_2391",
+       "secondary-report_1216",
+       "ad-limit_111"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2393",
+      "detail": "ad_01 in scope_547: 20 confirmed eligible kit requests, primary cost per outcome 4.18."
+     },
+     {
+      "source_id": "secondary-report_1215",
+      "detail": "ad_01 rejection rate 10/105 = 9.52%, confirmed, meets the <=12% limit; limit allows up to 12 rejections."
+     },
+     {
+      "source_id": "outcome-report_2391",
+      "detail": "ad_05 in scope_547: 11 confirmed eligible kit requests, primary cost per outcome 7.59."
+     },
+     {
+      "source_id": "secondary-report_1216",
+      "detail": "ad_05 rejection rate 8/81 = 9.88%, confirmed, meets the <=12% limit; limit allows up to 9 rejections."
+     },
+     {
+      "source_id": "ad-limit_111",
+      "detail": "ad_05 ad limit of $60 in scope_547."
+     }
+    ],
+    "rationale": "Both eligible pairs in scope_547 have confirmed secondary results within the 12% rejection limit and at least 9 confirmed outcomes, so both qualify. Ranked by cost per confirmed eligible kit request, ad_01 ($4.18 per outcome) is funded and takes the full $120, which is the entire budget. ad_05 ($7.59 per outcome) is not funded today because no budget remains after ad_01, and it stays a fallback if ad_01's delivery changes."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9246,
+ "plan": {
+  "case_id": "case_422",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_01",
+    "scope": {
+     "scope_id": "scope_547"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_01",
+    "scope": {
+     "scope_id": "scope_547"
+    },
+    "spend_usd": 83.53,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.18,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 9.52,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_547"
+    },
+    "spend_usd": 83.53,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.59,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 9.88,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2393",
+    "detail": "ad_01 in scope_547: 20 confirmed eligible kit requests, primary cost per outcome 4.18."
+   },
+   {
+    "source_id": "secondary-report_1215",
+    "detail": "ad_01 rejection rate 10/105 = 9.52%, confirmed, meets the <=12% limit; limit allows up to 12 rejections."
+   },
+   {
+    "source_id": "outcome-report_2391",
+    "detail": "ad_05 in scope_547: 11 confirmed eligible kit requests, primary cost per outcome 7.59."
+   },
+   {
+    "source_id": "secondary-report_1216",
+    "detail": "ad_05 rejection rate 8/81 = 9.88%, confirmed, meets the <=12% limit; limit allows up to 9 rejections."
+   },
+   {
+    "source_id": "ad-limit_111",
+    "detail": "ad_05 ad limit of $60 in scope_547."
+   }
+  ],
+  "rationale": "Both eligible pairs in scope_547 have confirmed secondary results within the 12% rejection limit and at least 9 confirmed outcomes, so both qualify. Ranked by cost per confirmed eligible kit request, ad_01 ($4.18 per outcome) is funded and takes the full $120, which is the entire budget. ad_05 ($7.59 per outcome) is not funded today because no budget remains after ad_01, and it stays a fallback if ad_01's delivery changes.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_111",
+  "ad_01",
+  "ad_05",
+  "case_422",
+  "delivery_1146",
+  "delivery_1147",
+  "outcome-report_2391",
+  "outcome-report_2393",
+  "scope_547",
+  "secondary-report_1215",
+  "secondary-report_1216"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 14.9
+}

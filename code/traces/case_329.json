@@ -1,0 +1,705 @@
+{
+ "case_id": "case_329",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "funnel_vs_outcome",
+    "detail": "Explain why parlour directions taps and the final result disagree",
+    "quote": {
+     "source_id": "question",
+     "text": "why parlour directions taps and the final result disagree"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Recommend where the next $150 should go",
+    "quote": {
+     "source_id": "question",
+     "text": "Where should the next $150 go?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_329",
+   "campaign_id": "campaign_16",
+   "question": "The client asks why parlour directions taps and the final result disagree. Where should the next $150 go? Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+   "as_of": "2026-05-21",
+   "decision_deadline": "2026-05-23",
+   "budget_usd": 150.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_eligible_in_store_purchase",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "invalid_campaign_code_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_329",
+  "question": "The client asks why parlour directions taps and the final result disagree. Where should the next $150 go? Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+  "request": {
+   "campaign_id": "campaign_16",
+   "as_of": "2026-05-21",
+   "decision_deadline": "2026-05-23",
+   "budget_usd": 150.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_eligible_in_store_purchase",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "invalid_campaign_code_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "funnel_vs_outcome",
+     "detail": "Explain why parlour directions taps and the final result disagree"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Recommend where the next $150 should go"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_72",
+    "scope_id": "scope_493",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Parbhani",
+     "audience": "People searching for directions to a participating parlour",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "tablet",
+     "os": "iPadOS",
+     "language": "en-IN",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_1066"
+    ],
+    "spend_usd": 335.76,
+    "qualifying_outcomes": 120,
+    "primary": {
+     "value": 2.8,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2209"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.0,
+     "numerator": 26,
+     "denominator": 325,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1135"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 32,
+      "current_numerator": 26,
+      "steps": "floor(10% x 325) = floor(32.50) = 32"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 150.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 150.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_71",
+    "scope_id": "scope_494",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Nashik",
+     "audience": "People searching for directions to a participating parlour",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-IN",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_1067"
+    ],
+    "spend_usd": 335.76,
+    "qualifying_outcomes": 84,
+    "primary": {
+     "value": 4.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2211"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.67,
+     "numerator": 30,
+     "denominator": 450,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1136"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 45,
+      "current_numerator": 30,
+      "steps": "floor(10% x 450) = floor(45.00) = 45"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 150.0,
+     "binding": "budget",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_72",
+    "scope_id": "scope_495",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "nonparticipating parlour catchment",
+     "audience": "People searching for directions to a participating parlour",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-IN",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_1068"
+    ],
+    "spend_usd": 335.76,
+    "qualifying_outcomes": 150,
+    "primary": {
+     "value": 2.24,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2214"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.07,
+     "numerator": 42,
+     "denominator": 594,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1137"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 59,
+      "current_numerator": 42,
+      "steps": "floor(10% x 594) = floor(59.40) = 59"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8083,
+   "output_tokens": 2260,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_72",
+        "scope_id": "scope_493",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible Parbhani Instagram tablet scope. Lowest cost per verified in-store purchase (2.8) among fundable pairs, and invalid campaign code rate 8.0% is confirmed and within the 10% limit (26 of 325; limit allows 32). Headroom of $150 covers the whole budget.",
+        "source_ids": [
+         "outcome-report_2209",
+         "secondary-report_1135",
+         "delivery_1066"
+        ]
+       },
+       {
+        "ad_id": "ad_71",
+        "scope_id": "scope_494",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible Nashik Android scope, confirmed and within the invalid code limit (6.67%, 30 of 450; limit allows 45). Cost per outcome is 4.0, higher than scope_493, so it is second in line and gets no money once the $150 is placed on scope_493.",
+        "source_ids": [
+         "outcome-report_2211",
+         "secondary-report_1136",
+         "delivery_1067"
+        ]
+       },
+       {
+        "ad_id": "ad_72",
+        "scope_id": "scope_495",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible nonparticipating parlour catchment. It has 150 outcomes at 2.24 and a passing secondary, but it cannot receive money whatever its results. This is the likely source of the funnel-versus-result gap if taps are counted across all catchments.",
+        "source_ids": [
+         "outcome-report_2214",
+         "secondary-report_1137",
+         "delivery_1068"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2209",
+        "detail": "ad_72 in scope_493: 120 verified outcomes, cost per outcome 2.8, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1135",
+        "detail": "ad_72 in scope_493: invalid campaign code 26 of 325 (8.0%), confirmed, within 10% limit."
+       },
+       {
+        "source_id": "outcome-report_2211",
+        "detail": "ad_71 in scope_494: 84 verified outcomes, cost per outcome 4.0, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1136",
+        "detail": "ad_71 in scope_494: invalid campaign code 30 of 450 (6.67%), confirmed, within limit."
+       },
+       {
+        "source_id": "outcome-report_2214",
+        "detail": "ad_72 in scope_495 (ineligible): 150 outcomes at 2.24, not fundable."
+       },
+       {
+        "source_id": "secondary-report_1137",
+        "detail": "ad_72 in scope_495: invalid code 42 of 594 (7.07%), confirmed, but scope is ineligible."
+       }
+      ],
+      "rationale": "The $150 goes to ad_72 in scope_493 (Parbhani), the eligible pair with the lowest cost per verified in-store purchase (2.8) that also passes the 10% invalid-code limit confirmed at 8.0%. Its headroom covers the full budget, so ad_71 in scope_494 (Nashik, cost 4.0, also passing at 6.67%) is ranked second and receives nothing this round. ad_72 in scope_495 is ineligible and is excluded even though its tap-level results look strong. The ledger holds only verified outcomes and no tap data, so the taps-versus-result disagreement is not fully explained here; the ineligible catchment is the most likely cause and should be checked against the tap definition."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10491,
+   "output_tokens": 1294,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_72",
+        "scope_id": "scope_493",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible Parbhani Instagram tablet scope. Lowest cost per verified in-store purchase (2.8) among fundable pairs, and invalid campaign code rate 8.0% is confirmed and within the 10% limit (26 of 325; limit allows 32). Headroom of $150 covers the whole budget.",
+        "source_ids": [
+         "outcome-report_2209",
+         "secondary-report_1135",
+         "delivery_1066"
+        ]
+       },
+       {
+        "ad_id": "ad_71",
+        "scope_id": "scope_494",
+        "fund": false,
+        "priority": 2,
+        "reason": "Eligible Nashik Android scope, confirmed and within the invalid code limit (6.67%, 30 of 450; limit allows 45). Cost per outcome is 4.0, higher than scope_493, so it is fundable but receives nothing because the $150 budget is used by scope_493.",
+        "source_ids": [
+         "outcome-report_2211",
+         "secondary-report_1136",
+         "delivery_1067"
+        ]
+       },
+       {
+        "ad_id": "ad_72",
+        "scope_id": "scope_495",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible nonparticipating parlour catchment. It has 150 outcomes at 2.24 and a passing secondary, but it cannot receive money whatever its results. This is the likely source of the funnel-versus-result gap if taps are counted across all catchments.",
+        "source_ids": [
+         "outcome-report_2214",
+         "secondary-report_1137",
+         "delivery_1068"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2209",
+        "detail": "ad_72 in scope_493: 120 verified outcomes, cost per outcome 2.8, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1135",
+        "detail": "ad_72 in scope_493: invalid campaign code 26 of 325 (8.0%), confirmed, within 10% limit."
+       },
+       {
+        "source_id": "outcome-report_2211",
+        "detail": "ad_71 in scope_494: 84 verified outcomes, cost per outcome 4.0, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1136",
+        "detail": "ad_71 in scope_494: invalid campaign code 30 of 450 (6.67%), confirmed, within limit."
+       },
+       {
+        "source_id": "outcome-report_2214",
+        "detail": "ad_72 in scope_495 (ineligible): 150 outcomes at 2.24, not fundable."
+       },
+       {
+        "source_id": "secondary-report_1137",
+        "detail": "ad_72 in scope_495: invalid code 42 of 594 (7.07%), confirmed, but scope is ineligible."
+       }
+      ],
+      "rationale": "The full $150 goes to ad_72 in scope_493 (Parbhani), the eligible pair with the lowest cost per verified in-store purchase (2.8) that also passes the 10% invalid-code limit, confirmed at 8.0%. ad_71 in scope_494 (Nashik, cost 4.0, passing at 6.67%) is fundable but gets $0 this round because the budget is used up by the higher-priority pair. ad_72 in scope_495 is ineligible and is excluded even though its tap-level results look strong. The ledger holds only verified outcomes and no tap data, so the taps-versus-result disagreement is not fully explained here; the ineligible catchment is the most likely cause and should be checked against the tap definition."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_72",
+      "scope_id": "scope_493",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible Parbhani Instagram tablet scope. Lowest cost per verified in-store purchase (2.8) among fundable pairs, and invalid campaign code rate 8.0% is confirmed and within the 10% limit (26 of 325; limit allows 32). Headroom of $150 covers the whole budget.",
+      "source_ids": [
+       "outcome-report_2209",
+       "secondary-report_1135",
+       "delivery_1066"
+      ]
+     },
+     {
+      "ad_id": "ad_71",
+      "scope_id": "scope_494",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible Nashik Android scope, confirmed and within the invalid code limit (6.67%, 30 of 450; limit allows 45). Cost per outcome is 4.0, higher than scope_493, so it is second in line and gets no money once the $150 is placed on scope_493.",
+      "source_ids": [
+       "outcome-report_2211",
+       "secondary-report_1136",
+       "delivery_1067"
+      ]
+     },
+     {
+      "ad_id": "ad_72",
+      "scope_id": "scope_495",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible nonparticipating parlour catchment. It has 150 outcomes at 2.24 and a passing secondary, but it cannot receive money whatever its results. This is the likely source of the funnel-versus-result gap if taps are counted across all catchments.",
+      "source_ids": [
+       "outcome-report_2214",
+       "secondary-report_1137",
+       "delivery_1068"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2209",
+      "detail": "ad_72 in scope_493: 120 verified outcomes, cost per outcome 2.8, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1135",
+      "detail": "ad_72 in scope_493: invalid campaign code 26 of 325 (8.0%), confirmed, within 10% limit."
+     },
+     {
+      "source_id": "outcome-report_2211",
+      "detail": "ad_71 in scope_494: 84 verified outcomes, cost per outcome 4.0, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1136",
+      "detail": "ad_71 in scope_494: invalid campaign code 30 of 450 (6.67%), confirmed, within limit."
+     },
+     {
+      "source_id": "outcome-report_2214",
+      "detail": "ad_72 in scope_495 (ineligible): 150 outcomes at 2.24, not fundable."
+     },
+     {
+      "source_id": "secondary-report_1137",
+      "detail": "ad_72 in scope_495: invalid code 42 of 594 (7.07%), confirmed, but scope is ineligible."
+     }
+    ],
+    "rationale": "The $150 goes to ad_72 in scope_493 (Parbhani), the eligible pair with the lowest cost per verified in-store purchase (2.8) that also passes the 10% invalid-code limit confirmed at 8.0%. Its headroom covers the full budget, so ad_71 in scope_494 (Nashik, cost 4.0, also passing at 6.67%) is ranked second and receives nothing this round. ad_72 in scope_495 is ineligible and is excluded even though its tap-level results look strong. The ledger holds only verified outcomes and no tap data, so the taps-versus-result disagreement is not fully explained here; the ineligible catchment is the most likely cause and should be checked against the tap definition."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_71@scope_494 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_72@scope_493=$150; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_72",
+      "scope_id": "scope_493",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible Parbhani Instagram tablet scope. Lowest cost per verified in-store purchase (2.8) among fundable pairs, and invalid campaign code rate 8.0% is confirmed and within the 10% limit (26 of 325; limit allows 32). Headroom of $150 covers the whole budget.",
+      "source_ids": [
+       "outcome-report_2209",
+       "secondary-report_1135",
+       "delivery_1066"
+      ]
+     },
+     {
+      "ad_id": "ad_71",
+      "scope_id": "scope_494",
+      "fund": false,
+      "priority": 2,
+      "reason": "Eligible Nashik Android scope, confirmed and within the invalid code limit (6.67%, 30 of 450; limit allows 45). Cost per outcome is 4.0, higher than scope_493, so it is fundable but receives nothing because the $150 budget is used by scope_493.",
+      "source_ids": [
+       "outcome-report_2211",
+       "secondary-report_1136",
+       "delivery_1067"
+      ]
+     },
+     {
+      "ad_id": "ad_72",
+      "scope_id": "scope_495",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible nonparticipating parlour catchment. It has 150 outcomes at 2.24 and a passing secondary, but it cannot receive money whatever its results. This is the likely source of the funnel-versus-result gap if taps are counted across all catchments.",
+      "source_ids": [
+       "outcome-report_2214",
+       "secondary-report_1137",
+       "delivery_1068"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2209",
+      "detail": "ad_72 in scope_493: 120 verified outcomes, cost per outcome 2.8, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1135",
+      "detail": "ad_72 in scope_493: invalid campaign code 26 of 325 (8.0%), confirmed, within 10% limit."
+     },
+     {
+      "source_id": "outcome-report_2211",
+      "detail": "ad_71 in scope_494: 84 verified outcomes, cost per outcome 4.0, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1136",
+      "detail": "ad_71 in scope_494: invalid campaign code 30 of 450 (6.67%), confirmed, within limit."
+     },
+     {
+      "source_id": "outcome-report_2214",
+      "detail": "ad_72 in scope_495 (ineligible): 150 outcomes at 2.24, not fundable."
+     },
+     {
+      "source_id": "secondary-report_1137",
+      "detail": "ad_72 in scope_495: invalid code 42 of 594 (7.07%), confirmed, but scope is ineligible."
+     }
+    ],
+    "rationale": "The full $150 goes to ad_72 in scope_493 (Parbhani), the eligible pair with the lowest cost per verified in-store purchase (2.8) that also passes the 10% invalid-code limit, confirmed at 8.0%. ad_71 in scope_494 (Nashik, cost 4.0, passing at 6.67%) is fundable but gets $0 this round because the budget is used up by the higher-priority pair. ad_72 in scope_495 is ineligible and is excluded even though its tap-level results look strong. The ledger holds only verified outcomes and no tap data, so the taps-versus-result disagreement is not fully explained here; the ineligible catchment is the most likely cause and should be checked against the tap definition."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10491,
+ "plan": {
+  "case_id": "case_329",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_72",
+    "scope": {
+     "scope_id": "scope_493"
+    },
+    "allocation_usd": 150
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_72",
+    "scope": {
+     "scope_id": "scope_493"
+    },
+    "spend_usd": 335.76,
+    "qualifying_outcomes": 120,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.8,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "value": 8.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_71",
+    "scope": {
+     "scope_id": "scope_494"
+    },
+    "spend_usd": 335.76,
+    "qualifying_outcomes": 84,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2209",
+    "detail": "ad_72 in scope_493: 120 verified outcomes, cost per outcome 2.8, confirmed."
+   },
+   {
+    "source_id": "secondary-report_1135",
+    "detail": "ad_72 in scope_493: invalid campaign code 26 of 325 (8.0%), confirmed, within 10% limit."
+   },
+   {
+    "source_id": "outcome-report_2211",
+    "detail": "ad_71 in scope_494: 84 verified outcomes, cost per outcome 4.0, confirmed."
+   },
+   {
+    "source_id": "secondary-report_1136",
+    "detail": "ad_71 in scope_494: invalid campaign code 30 of 450 (6.67%), confirmed, within limit."
+   },
+   {
+    "source_id": "outcome-report_2214",
+    "detail": "ad_72 in scope_495 (ineligible): 150 outcomes at 2.24, not fundable."
+   },
+   {
+    "source_id": "secondary-report_1137",
+    "detail": "ad_72 in scope_495: invalid code 42 of 594 (7.07%), confirmed, but scope is ineligible."
+   }
+  ],
+  "rationale": "The full $150 goes to ad_72 in scope_493 (Parbhani), the eligible pair with the lowest cost per verified in-store purchase (2.8) that also passes the 10% invalid-code limit, confirmed at 8.0%. ad_71 in scope_494 (Nashik, cost 4.0, passing at 6.67%) is fundable but gets $0 this round because the budget is used up by the higher-priority pair. ad_72 in scope_495 is ineligible and is excluded even though its tap-level results look strong. The ledger holds only verified outcomes and no tap data, so the taps-versus-result disagreement is not fully explained here; the ineligible catchment is the most likely cause and should be checked against the tap definition.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_71",
+  "ad_72",
+  "case_329",
+  "delivery_1066",
+  "delivery_1067",
+  "delivery_1068",
+  "outcome-report_2209",
+  "outcome-report_2211",
+  "outcome-report_2214",
+  "scope_493",
+  "scope_494",
+  "scope_495",
+  "secondary-report_1135",
+  "secondary-report_1136",
+  "secondary-report_1137"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 20.9
+}

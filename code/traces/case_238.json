@@ -1,0 +1,556 @@
+{
+ "case_id": "case_238",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide whether to commit the last $130 today",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $130 today?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+  "min_confirmed_outcomes_unproven": 9,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_238",
+   "campaign_id": "campaign_21",
+   "question": "Can we commit the last $130 today? The client needs fulfilled first app orders and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+   "as_of": "2026-10-14",
+   "decision_deadline": "2026-10-18",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_first_app_order_from_new_install",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_238",
+  "question": "Can we commit the last $130 today? The client needs fulfilled first app orders and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+  "request": {
+   "campaign_id": "campaign_21",
+   "as_of": "2026-10-14",
+   "decision_deadline": "2026-10-18",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_first_app_order_from_new_install",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide whether to commit the last $130 today"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 9,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_97",
+    "scope_id": "scope_444",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Colorado",
+     "audience": "Early-access subscribers with no PUMA app purchase",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_989"
+    ],
+    "spend_usd": 120.13,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "value": 6.01,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2035"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.25,
+     "numerator": 5,
+     "denominator": 69,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1058"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 6,
+      "current_numerator": 5,
+      "steps": "floor(10% x 69) = floor(6.90) = 6"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 130.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_98",
+    "scope_id": "scope_444",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Colorado",
+     "audience": "Early-access subscribers with no PUMA app purchase",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_990"
+    ],
+    "spend_usd": 120.13,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "value": 10.92,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2033"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.95,
+     "numerator": 7,
+     "denominator": 88,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1059"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 8,
+      "current_numerator": 7,
+      "steps": "floor(10% x 88) = floor(8.80) = 8"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 65.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": 65.0,
+     "ad_limit_id": "ad-limit_95",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7619,
+   "output_tokens": 1942,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_97",
+        "scope_id": "scope_444",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per fulfilled first app order ($6.01 confirmed, 20 outcomes). Secondary 7.25% uninstall (5/69) is confirmed and within the 10% limit. Eligible scope with 130 headroom.",
+        "source_ids": [
+         "outcome-report_2035",
+         "secondary-report_1058",
+         "delivery_989"
+        ]
+       },
+       {
+        "ad_id": "ad_98",
+        "scope_id": "scope_444",
+        "fund": true,
+        "priority": 2,
+        "reason": "Fundable but second on cost per outcome ($10.92, 11 confirmed outcomes, above the 9 minimum). Secondary 7.95% (7/88) is confirmed and within the limit. Receives only what remains after ad_97 under the $130 budget.",
+        "source_ids": [
+         "outcome-report_2033",
+         "secondary-report_1059",
+         "ad-limit_95",
+         "delivery_990"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2035",
+        "detail": "ad_97 scope_444: $6.01 cost per fulfilled first app order, 20 confirmed outcomes"
+       },
+       {
+        "source_id": "secondary-report_1058",
+        "detail": "ad_97 seven-day uninstall 5/69 = 7.25%, confirmed, meets <=10%"
+       },
+       {
+        "source_id": "outcome-report_2033",
+        "detail": "ad_98 scope_444: $10.92 cost per fulfilled first app order, 11 confirmed outcomes (meets 9 minimum)"
+       },
+       {
+        "source_id": "secondary-report_1059",
+        "detail": "ad_98 seven-day uninstall 7/88 = 7.95%, confirmed, meets <=10%"
+       },
+       {
+        "source_id": "ad-limit_95",
+        "detail": "ad_98 ad limit of $65 headroom"
+       }
+      ],
+      "rationale": "Both eligible pairs in scope_444 have confirmed secondary results within the 10% uninstall limit and clear the 9-outcome minimum, so both are fundable today. Ranked by cost per fulfilled first app order, ad_97 ($6.01) comes first and can absorb the full $130 headroom, so the commitment should go to ad_97 in scope_444. ad_98 ($10.92) is second and is funded only for whatever remains after ad_97, which is likely nothing at the $130 total. No money goes to ineligible scopes, and no comparison or creative change is needed for this decision."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9709,
+   "output_tokens": 870,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_97",
+        "scope_id": "scope_444",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per fulfilled first app order ($6.01 confirmed, 20 outcomes). Secondary 7.25% uninstall (5/69) is confirmed and within the 10% limit. Takes the full remaining $130.",
+        "source_ids": [
+         "outcome-report_2035",
+         "secondary-report_1058",
+         "delivery_989"
+        ]
+       },
+       {
+        "ad_id": "ad_98",
+        "scope_id": "scope_444",
+        "fund": false,
+        "priority": 2,
+        "reason": "Fundable on evidence (11 confirmed outcomes, $10.92 per order, secondary 7.95% confirmed within limit), but higher cost per outcome than ad_97. The $130 is fully used by ad_97, so it receives $0 today.",
+        "source_ids": [
+         "outcome-report_2033",
+         "secondary-report_1059",
+         "ad-limit_95",
+         "delivery_990"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2035",
+        "detail": "ad_97 scope_444: $6.01 cost per fulfilled first app order, 20 confirmed outcomes"
+       },
+       {
+        "source_id": "secondary-report_1058",
+        "detail": "ad_97 seven-day uninstall 5/69 = 7.25%, confirmed, meets <=10%"
+       },
+       {
+        "source_id": "outcome-report_2033",
+        "detail": "ad_98 scope_444: $10.92 cost per fulfilled first app order, 11 confirmed outcomes (meets 9 minimum)"
+       },
+       {
+        "source_id": "secondary-report_1059",
+        "detail": "ad_98 seven-day uninstall 7/88 = 7.95%, confirmed, meets <=10%"
+       }
+      ],
+      "rationale": "Both eligible pairs in scope_444 have confirmed uninstall results within the 10% limit and clear the 9-outcome minimum. ad_97 has the lower cost per fulfilled first app order ($6.01 vs $10.92), so it receives the full $130 today. ad_98 is not funded because the budget is used up by ad_97, and it stays a fallback for the next decision. No money goes to any other scope."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_97",
+      "scope_id": "scope_444",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per fulfilled first app order ($6.01 confirmed, 20 outcomes). Secondary 7.25% uninstall (5/69) is confirmed and within the 10% limit. Eligible scope with 130 headroom.",
+      "source_ids": [
+       "outcome-report_2035",
+       "secondary-report_1058",
+       "delivery_989"
+      ]
+     },
+     {
+      "ad_id": "ad_98",
+      "scope_id": "scope_444",
+      "fund": true,
+      "priority": 2,
+      "reason": "Fundable but second on cost per outcome ($10.92, 11 confirmed outcomes, above the 9 minimum). Secondary 7.95% (7/88) is confirmed and within the limit. Receives only what remains after ad_97 under the $130 budget.",
+      "source_ids": [
+       "outcome-report_2033",
+       "secondary-report_1059",
+       "ad-limit_95",
+       "delivery_990"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2035",
+      "detail": "ad_97 scope_444: $6.01 cost per fulfilled first app order, 20 confirmed outcomes"
+     },
+     {
+      "source_id": "secondary-report_1058",
+      "detail": "ad_97 seven-day uninstall 5/69 = 7.25%, confirmed, meets <=10%"
+     },
+     {
+      "source_id": "outcome-report_2033",
+      "detail": "ad_98 scope_444: $10.92 cost per fulfilled first app order, 11 confirmed outcomes (meets 9 minimum)"
+     },
+     {
+      "source_id": "secondary-report_1059",
+      "detail": "ad_98 seven-day uninstall 7/88 = 7.95%, confirmed, meets <=10%"
+     },
+     {
+      "source_id": "ad-limit_95",
+      "detail": "ad_98 ad limit of $65 headroom"
+     }
+    ],
+    "rationale": "Both eligible pairs in scope_444 have confirmed secondary results within the 10% uninstall limit and clear the 9-outcome minimum, so both are fundable today. Ranked by cost per fulfilled first app order, ad_97 ($6.01) comes first and can absorb the full $130 headroom, so the commitment should go to ad_97 in scope_444. ad_98 ($10.92) is second and is funded only for whatever remains after ad_97, which is likely nothing at the $130 total. No money goes to ineligible scopes, and no comparison or creative change is needed for this decision."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_98@scope_444 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_97@scope_444=$130; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_97",
+      "scope_id": "scope_444",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per fulfilled first app order ($6.01 confirmed, 20 outcomes). Secondary 7.25% uninstall (5/69) is confirmed and within the 10% limit. Takes the full remaining $130.",
+      "source_ids": [
+       "outcome-report_2035",
+       "secondary-report_1058",
+       "delivery_989"
+      ]
+     },
+     {
+      "ad_id": "ad_98",
+      "scope_id": "scope_444",
+      "fund": false,
+      "priority": 2,
+      "reason": "Fundable on evidence (11 confirmed outcomes, $10.92 per order, secondary 7.95% confirmed within limit), but higher cost per outcome than ad_97. The $130 is fully used by ad_97, so it receives $0 today.",
+      "source_ids": [
+       "outcome-report_2033",
+       "secondary-report_1059",
+       "ad-limit_95",
+       "delivery_990"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2035",
+      "detail": "ad_97 scope_444: $6.01 cost per fulfilled first app order, 20 confirmed outcomes"
+     },
+     {
+      "source_id": "secondary-report_1058",
+      "detail": "ad_97 seven-day uninstall 5/69 = 7.25%, confirmed, meets <=10%"
+     },
+     {
+      "source_id": "outcome-report_2033",
+      "detail": "ad_98 scope_444: $10.92 cost per fulfilled first app order, 11 confirmed outcomes (meets 9 minimum)"
+     },
+     {
+      "source_id": "secondary-report_1059",
+      "detail": "ad_98 seven-day uninstall 7/88 = 7.95%, confirmed, meets <=10%"
+     }
+    ],
+    "rationale": "Both eligible pairs in scope_444 have confirmed uninstall results within the 10% limit and clear the 9-outcome minimum. ad_97 has the lower cost per fulfilled first app order ($6.01 vs $10.92), so it receives the full $130 today. ad_98 is not funded because the budget is used up by ad_97, and it stays a fallback for the next decision. No money goes to any other scope."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9709,
+ "plan": {
+  "case_id": "case_238",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_97",
+    "scope": {
+     "scope_id": "scope_444"
+    },
+    "allocation_usd": 130
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_97",
+    "scope": {
+     "scope_id": "scope_444"
+    },
+    "spend_usd": 120.13,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.01,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.25,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_444"
+    },
+    "spend_usd": 120.13,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 10.92,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.95,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2035",
+    "detail": "ad_97 scope_444: $6.01 cost per fulfilled first app order, 20 confirmed outcomes"
+   },
+   {
+    "source_id": "secondary-report_1058",
+    "detail": "ad_97 seven-day uninstall 5/69 = 7.25%, confirmed, meets <=10%"
+   },
+   {
+    "source_id": "outcome-report_2033",
+    "detail": "ad_98 scope_444: $10.92 cost per fulfilled first app order, 11 confirmed outcomes (meets 9 minimum)"
+   },
+   {
+    "source_id": "secondary-report_1059",
+    "detail": "ad_98 seven-day uninstall 7/88 = 7.95%, confirmed, meets <=10%"
+   }
+  ],
+  "rationale": "Both eligible pairs in scope_444 have confirmed uninstall results within the 10% limit and clear the 9-outcome minimum. ad_97 has the lower cost per fulfilled first app order ($6.01 vs $10.92), so it receives the full $130 today. ad_98 is not funded because the budget is used up by ad_97, and it stays a fallback for the next decision. No money goes to any other scope.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_95",
+  "ad_97",
+  "ad_98",
+  "case_238",
+  "delivery_989",
+  "delivery_990",
+  "outcome-report_2033",
+  "outcome-report_2035",
+  "scope_444",
+  "secondary-report_1058",
+  "secondary-report_1059"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 18.3
+}

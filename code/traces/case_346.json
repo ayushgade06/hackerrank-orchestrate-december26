@@ -1,0 +1,713 @@
+{
+ "case_id": "case_346",
+ "spec": {
+  "booking_mode": "at_most_one_full_budget",
+  "projection_rule": "floor_price_x_outcomes_per_dollar",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Use the settled historical secondary rate to check eligibility."
+   },
+   {
+    "source_id": "question",
+    "text": "leave the budget unallocated if neither offers positive net value"
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Choose at most one of the full-budget reservations to maximize contribution net of the per-order incentive and reservation price, or leave the budget unallocated if neither has positive net value",
+    "quote": {
+     "source_id": "question",
+     "text": "Nike wants to maximize contribution from one California Air Monarch IV booking."
+    }
+   }
+  ],
+  "named_markets": [
+   "California"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one retained qualifying paid and fulfilled Air Monarch IV order once its returns window has settled.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": "Use the settled historical secondary rate to check eligibility.",
+  "columns": {
+   "case_id": "case_346",
+   "campaign_id": "campaign_20",
+   "question": "Nike wants to maximize contribution from one California Air Monarch IV booking. Reconcile the finalized order count, product mix contribution and offer credit under the current return ceiling before moving the budget. Count one retained qualifying paid and fulfilled Air Monarch IV order once its returns window has settled. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+   "as_of": "2026-09-25",
+   "decision_deadline": "2026-09-28",
+   "budget_usd": 125.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_air_monarch_iv_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": 3.0,
+   "secondary_metric": "eligible_air_monarch_iv_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [
+   {
+    "limit_id": "ad-limit_752",
+    "ad_id": "ad_92",
+    "term_type": "block_price",
+    "amount": 125.0,
+    "status": "signed",
+    "indivisible": false,
+    "quote": {
+     "source_id": "ad-limit_752",
+     "text": "full $125 booking"
+    },
+    "scope_id": "scope_504",
+    "reported_on": "2026-09-24",
+    "effective_on": "2026-09-24",
+    "grounding_errors": []
+   },
+   {
+    "limit_id": "ad-limit_752",
+    "ad_id": "ad_92",
+    "term_type": "contribution_per_outcome",
+    "amount": 17.8,
+    "status": "signed",
+    "indivisible": false,
+    "quote": {
+     "source_id": "ad-limit_752",
+     "text": "Contribution is $17.80 per qualifying order"
+    },
+    "scope_id": "scope_504",
+    "reported_on": "2026-09-24",
+    "effective_on": "2026-09-24",
+    "grounding_errors": []
+   },
+   {
+    "limit_id": "ad-limit_754",
+    "ad_id": "ad_93",
+    "term_type": "block_price",
+    "amount": 125.0,
+    "status": "signed",
+    "indivisible": false,
+    "quote": {
+     "source_id": "ad-limit_754",
+     "text": "full $125 booking"
+    },
+    "scope_id": "scope_504",
+    "reported_on": "2026-09-24",
+    "effective_on": "2026-09-24",
+    "grounding_errors": []
+   },
+   {
+    "limit_id": "ad-limit_754",
+    "ad_id": "ad_93",
+    "term_type": "contribution_per_outcome",
+    "amount": 27.85,
+    "status": "signed",
+    "indivisible": false,
+    "quote": {
+     "source_id": "ad-limit_754",
+     "text": "Contribution is $27.85 per qualifying order"
+    },
+    "scope_id": "scope_504",
+    "reported_on": "2026-09-24",
+    "effective_on": "2026-09-24",
+    "grounding_errors": []
+   }
+  ],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_346",
+  "question": "Nike wants to maximize contribution from one California Air Monarch IV booking. Reconcile the finalized order count, product mix contribution and offer credit under the current return ceiling before moving the budget. Count one retained qualifying paid and fulfilled Air Monarch IV order once its returns window has settled. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+  "request": {
+   "campaign_id": "campaign_20",
+   "as_of": "2026-09-25",
+   "decision_deadline": "2026-09-28",
+   "budget_usd": 125.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_air_monarch_iv_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": 3.0,
+   "secondary_metric": "eligible_air_monarch_iv_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Choose at most one of the full-budget reservations to maximize contribution net of the per-order incentive and reservation price, or leave the budget unallocated if neither has positive net value"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "California"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "at_most_one_full_budget",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Use the settled historical secondary rate to check eligibility.",
+    "leave the budget unallocated if neither offers positive net value"
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "contribution_per_outcome": [
+   {
+    "ad_id": "ad_92",
+    "scope_id": "scope_504",
+    "usd": 17.8,
+    "source": "ad-limit_752"
+   },
+   {
+    "ad_id": "ad_93",
+    "scope_id": "scope_504",
+    "usd": 27.85,
+    "source": "ad-limit_754"
+   },
+   {
+    "ad_id": "ad_92",
+    "scope_id": "scope_505",
+    "usd": null,
+    "source": "none"
+   }
+  ],
+  "note_terms_in_use": [
+   {
+    "limit_id": "ad-limit_752",
+    "ad_id": "ad_92",
+    "scope_id": "scope_504",
+    "term": "block_price",
+    "amount": 125.0,
+    "indivisible": false,
+    "quote": "full $125 booking"
+   },
+   {
+    "limit_id": "ad-limit_752",
+    "ad_id": "ad_92",
+    "scope_id": "scope_504",
+    "term": "contribution_per_outcome",
+    "amount": 17.8,
+    "indivisible": false,
+    "quote": "Contribution is $17.80 per qualifying order"
+   },
+   {
+    "limit_id": "ad-limit_754",
+    "ad_id": "ad_93",
+    "scope_id": "scope_504",
+    "term": "block_price",
+    "amount": 125.0,
+    "indivisible": false,
+    "quote": "full $125 booking"
+   },
+   {
+    "limit_id": "ad-limit_754",
+    "ad_id": "ad_93",
+    "scope_id": "scope_504",
+    "term": "contribution_per_outcome",
+    "amount": 27.85,
+    "indivisible": false,
+    "quote": "Contribution is $27.85 per qualifying order"
+   }
+  ],
+  "test_schedules": [],
+  "booking_options": [
+   {
+    "option_id": "ad_92@scope_504",
+    "ad_id": "ad_92",
+    "scope_id": "scope_504",
+    "price_usd": 125.0,
+    "projected_outcomes": 28,
+    "contribution_per_outcome": 17.8,
+    "net_usd": 289.4,
+    "feasible": true,
+    "steps": [
+     "price = 125 (ad limit)",
+     "projected = floor(125 x 207 / 899.19) = 28",
+     "net = 28 x (17.8 contribution [ad-limit_752] - 3 incentive) - 125 = 289.40"
+    ],
+    "legs": []
+   },
+   {
+    "option_id": "ad_93@scope_504",
+    "ad_id": "ad_93",
+    "scope_id": "scope_504",
+    "price_usd": 125.0,
+    "projected_outcomes": 21,
+    "contribution_per_outcome": 27.85,
+    "net_usd": 396.85,
+    "feasible": true,
+    "steps": [
+     "price = 125 (ad limit)",
+     "projected = floor(125 x 153 / 899.19) = 21",
+     "net = 21 x (27.85 contribution [ad-limit_754] - 3 incentive) - 125 = 396.85"
+    ],
+    "legs": []
+   }
+  ],
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_92",
+    "scope_id": "scope_504",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "Shoppers comparing everyday trainers for long shifts",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1081"
+    ],
+    "spend_usd": 899.19,
+    "qualifying_outcomes": 207,
+    "primary": {
+     "value": 2164.41,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2244"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.14,
+     "numerator": 26,
+     "denominator": 364,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1150"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 36,
+      "current_numerator": 26,
+      "steps": "floor(10% x 364) = floor(36.40) = 36"
+     }
+    },
+    "value_per_dollar": 2.41,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": 125.0,
+     "ad_limit_id": "ad-limit_752",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_93",
+    "scope_id": "scope_504",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "Shoppers comparing everyday trainers for long shifts",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1082"
+    ],
+    "spend_usd": 899.19,
+    "qualifying_outcomes": 153,
+    "primary": {
+     "value": 2902.86,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2246"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.0,
+     "numerator": 14,
+     "denominator": 200,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1151"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 20,
+      "current_numerator": 14,
+      "steps": "floor(10% x 200) = floor(20.00) = 20"
+     }
+    },
+    "value_per_dollar": 3.23,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": 125.0,
+     "ad_limit_id": "ad-limit_754",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_92",
+    "scope_id": "scope_505",
+    "eligible": false,
+    "scope": {
+     "country": "BR",
+     "region": "São Paulo",
+     "audience": "Shoppers comparing everyday trainers for long shifts",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1083"
+    ],
+    "spend_usd": 899.19,
+    "qualifying_outcomes": 252,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": [
+      "outcome-report_2249"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.63,
+     "numerator": 50,
+     "denominator": 655,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1152"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 65,
+      "current_numerator": 50,
+      "steps": "floor(10% x 655) = floor(65.50) = 65"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "primary_unavailable"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 9233,
+   "output_tokens": 1752,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_93",
+        "scope_id": "scope_504",
+        "fund": true,
+        "priority": 1,
+        "reason": "Highest projected net of the two full-budget reservations: 21 projected orders at $27.85 contribution less $3 incentive, net $396.85 after the $125 reservation. Settled secondary return rate 7.0% (14/200) is within the 10% limit.",
+        "source_ids": [
+         "ad-limit_754",
+         "delivery_1082",
+         "outcome-report_2246",
+         "secondary-report_1151"
+        ]
+       },
+       {
+        "ad_id": "ad_92",
+        "scope_id": "scope_504",
+        "fund": false,
+        "priority": null,
+        "reason": "Alternative $125 reservation with lower projected net ($289.40). Only one full-budget booking can be used, and ad_93 at this scope ranks higher. Its settled return rate of 7.14% (26/364) is within the limit, so it is eligible but not chosen.",
+        "source_ids": [
+         "ad-limit_752",
+         "delivery_1081",
+         "outcome-report_2244",
+         "secondary-report_1150"
+        ]
+       },
+       {
+        "ad_id": "ad_92",
+        "scope_id": "scope_505",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Brazil, São Paulo) and primary metric unavailable. It receives no funding.",
+        "source_ids": [
+         "delivery_1083",
+         "outcome-report_2249",
+         "secondary-report_1152"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "ad-limit_754",
+        "detail": "ad_93 at scope_504: $125 full booking, $27.85 contribution per qualifying order"
+       },
+       {
+        "source_id": "ad-limit_752",
+        "detail": "ad_92 at scope_504: $125 full booking, $17.80 contribution per qualifying order"
+       },
+       {
+        "source_id": "secondary-report_1151",
+        "detail": "ad_93 scope_504 confirmed return rate 7.0% (14/200), meets the 10% limit"
+       },
+       {
+        "source_id": "secondary-report_1150",
+        "detail": "ad_92 scope_504 confirmed return rate 7.14% (26/364), meets the 10% limit"
+       },
+       {
+        "source_id": "outcome-report_2246",
+        "detail": "ad_93 scope_504 historical outcomes 153 on $899.19 spend, used for projection"
+       },
+       {
+        "source_id": "delivery_1083",
+        "detail": "ad_92 scope_505 is Brazil, ineligible"
+       }
+      ],
+      "rationale": "Fund only ad_93 at scope_504 (California), since it has the highest projected net among the two full-budget reservations: $396.85, versus $289.40 for ad_92. Both pass the settled 10% return-rate limit, and the booking is all or nothing, so ad_92 is not funded. The Brazil scope is ineligible and has no primary metric, so it gets nothing. The rest of the $125 is left unallocated, because only one reservation can be used."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_93",
+      "scope_id": "scope_504",
+      "fund": true,
+      "priority": 1,
+      "reason": "Highest projected net of the two full-budget reservations: 21 projected orders at $27.85 contribution less $3 incentive, net $396.85 after the $125 reservation. Settled secondary return rate 7.0% (14/200) is within the 10% limit.",
+      "source_ids": [
+       "ad-limit_754",
+       "delivery_1082",
+       "outcome-report_2246",
+       "secondary-report_1151"
+      ]
+     },
+     {
+      "ad_id": "ad_92",
+      "scope_id": "scope_504",
+      "fund": false,
+      "priority": null,
+      "reason": "Alternative $125 reservation with lower projected net ($289.40). Only one full-budget booking can be used, and ad_93 at this scope ranks higher. Its settled return rate of 7.14% (26/364) is within the limit, so it is eligible but not chosen.",
+      "source_ids": [
+       "ad-limit_752",
+       "delivery_1081",
+       "outcome-report_2244",
+       "secondary-report_1150"
+      ]
+     },
+     {
+      "ad_id": "ad_92",
+      "scope_id": "scope_505",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Brazil, São Paulo) and primary metric unavailable. It receives no funding.",
+      "source_ids": [
+       "delivery_1083",
+       "outcome-report_2249",
+       "secondary-report_1152"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "ad-limit_754",
+      "detail": "ad_93 at scope_504: $125 full booking, $27.85 contribution per qualifying order"
+     },
+     {
+      "source_id": "ad-limit_752",
+      "detail": "ad_92 at scope_504: $125 full booking, $17.80 contribution per qualifying order"
+     },
+     {
+      "source_id": "secondary-report_1151",
+      "detail": "ad_93 scope_504 confirmed return rate 7.0% (14/200), meets the 10% limit"
+     },
+     {
+      "source_id": "secondary-report_1150",
+      "detail": "ad_92 scope_504 confirmed return rate 7.14% (26/364), meets the 10% limit"
+     },
+     {
+      "source_id": "outcome-report_2246",
+      "detail": "ad_93 scope_504 historical outcomes 153 on $899.19 spend, used for projection"
+     },
+     {
+      "source_id": "delivery_1083",
+      "detail": "ad_92 scope_505 is Brazil, ineligible"
+     }
+    ],
+    "rationale": "Fund only ad_93 at scope_504 (California), since it has the highest projected net among the two full-budget reservations: $396.85, versus $289.40 for ad_92. Both pass the settled 10% return-rate limit, and the booking is all or nothing, so ad_92 is not funded. The Brazil scope is ineligible and has no primary metric, so it gets nothing. The rest of the $125 is left unallocated, because only one reservation can be used."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9233,
+ "plan": {
+  "case_id": "case_346",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_93",
+    "scope": {
+     "scope_id": "scope_504"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_92",
+    "scope": {
+     "scope_id": "scope_504"
+    },
+    "spend_usd": 899.19,
+    "qualifying_outcomes": 207,
+    "primary": {
+     "name": "net_value",
+     "value": 2164.41,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_air_monarch_iv_return_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_93",
+    "scope": {
+     "scope_id": "scope_504"
+    },
+    "spend_usd": 899.19,
+    "qualifying_outcomes": 153,
+    "primary": {
+     "name": "net_value",
+     "value": 2902.86,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_air_monarch_iv_return_rate",
+     "value": 7.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "ad-limit_754",
+    "detail": "ad_93 at scope_504: $125 full booking, $27.85 contribution per qualifying order"
+   },
+   {
+    "source_id": "ad-limit_752",
+    "detail": "ad_92 at scope_504: $125 full booking, $17.80 contribution per qualifying order"
+   },
+   {
+    "source_id": "secondary-report_1151",
+    "detail": "ad_93 scope_504 confirmed return rate 7.0% (14/200), meets the 10% limit"
+   },
+   {
+    "source_id": "secondary-report_1150",
+    "detail": "ad_92 scope_504 confirmed return rate 7.14% (26/364), meets the 10% limit"
+   },
+   {
+    "source_id": "outcome-report_2246",
+    "detail": "ad_93 scope_504 historical outcomes 153 on $899.19 spend, used for projection"
+   },
+   {
+    "source_id": "delivery_1083",
+    "detail": "ad_92 scope_505 is Brazil, ineligible"
+   }
+  ],
+  "rationale": "Fund only ad_93 at scope_504 (California), since it has the highest projected net among the two full-budget reservations: $396.85, versus $289.40 for ad_92. Both pass the settled 10% return-rate limit, and the booking is all or nothing, so ad_92 is not funded. The Brazil scope is ineligible and has no primary metric, so it gets nothing. The rest of the $125 is left unallocated, because only one reservation can be used.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_752",
+  "ad-limit_754",
+  "ad_92",
+  "ad_93",
+  "case_346",
+  "delivery_1081",
+  "delivery_1082",
+  "delivery_1083",
+  "outcome-report_2244",
+  "outcome-report_2246",
+  "outcome-report_2249",
+  "scope_504",
+  "scope_505",
+  "secondary-report_1150",
+  "secondary-report_1151",
+  "secondary-report_1152"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 8.1
+}

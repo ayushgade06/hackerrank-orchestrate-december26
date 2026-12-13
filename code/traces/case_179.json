@@ -1,0 +1,569 @@
+{
+ "case_id": "case_179",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "caps the late gift fulfillment rate at 6%"
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide which creative earns the next $125 for net fulfilled featured Apple units within the 6% late gift fulfillment rate cap",
+    "quote": {
+     "source_id": "question",
+     "text": "Which creative earns the next $125 when the client is optimizing for net fulfilled featured Apple units and caps the late gift fulfillment rate at 6%?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_179",
+   "campaign_id": "campaign_02",
+   "question": "Which creative earns the next $125 when the client is optimizing for net fulfilled featured Apple units and caps the late gift fulfillment rate at 6%? Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+   "as_of": "2026-12-20",
+   "decision_deadline": "2026-12-23",
+   "budget_usd": 125.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "net_fulfilled_featured_apple_unit",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_fulfillment_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 6.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_179",
+  "question": "Which creative earns the next $125 when the client is optimizing for net fulfilled featured Apple units and caps the late gift fulfillment rate at 6%? Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+  "request": {
+   "campaign_id": "campaign_02",
+   "as_of": "2026-12-20",
+   "decision_deadline": "2026-12-23",
+   "budget_usd": 125.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "net_fulfilled_featured_apple_unit",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_fulfillment_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 6.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide which creative earns the next $125 for net fulfilled featured Apple units within the 6% late gift fulfillment rate cap"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "caps the late gift fulfillment rate at 6%"
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_409",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Twin Cities",
+     "audience": "Gift shoppers checking stock for same-day Apple pickup",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_937"
+    ],
+    "spend_usd": 870.39,
+    "qualifying_outcomes": 198,
+    "primary": {
+     "value": 198.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1913"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.0,
+     "numerator": 36,
+     "denominator": 600,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1006"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 36,
+      "current_numerator": 36,
+      "steps": "floor(6% x 600) = floor(36.00) = 36"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "budget",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_11",
+    "scope_id": "scope_409",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Twin Cities",
+     "audience": "Gift shoppers checking stock for same-day Apple pickup",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_938"
+    ],
+    "spend_usd": 870.39,
+    "qualifying_outcomes": 153,
+    "primary": {
+     "value": 153.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1915"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.0,
+     "numerator": 30,
+     "denominator": 750,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1007"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 45,
+      "current_numerator": 30,
+      "steps": "floor(6% x 750) = floor(45.00) = 45"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "budget",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_410",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "Gift shoppers checking stock for same-day Apple pickup",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_939"
+    ],
+    "spend_usd": 1088.01,
+    "qualifying_outcomes": 252,
+    "primary": {
+     "value": 252.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1917"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.0,
+     "numerator": 45,
+     "denominator": 900,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1008"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 54,
+      "current_numerator": 45,
+      "steps": "floor(6% x 900) = floor(54.00) = 54"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8120,
+   "output_tokens": 2087,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_09",
+        "scope_id": "scope_409",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible, highest net fulfilled featured Apple units per dollar (198 confirmed on $870.39 spend), and the late gift fulfillment rate is confirmed at 6.0% (36/600), which meets the <=6% cap. Headroom is the full $125 budget.",
+        "source_ids": [
+         "delivery_937",
+         "outcome-report_1913",
+         "secondary-report_1006"
+        ]
+       },
+       {
+        "ad_id": "ad_11",
+        "scope_id": "scope_409",
+        "fund": false,
+        "priority": 2,
+        "reason": "Eligible and within the 6% cap (4.0%, 30/750), but fewer confirmed outcomes per dollar (153 on $870.39) than ad_09. The $125 is fully used by ad_09, so nothing is left for it.",
+        "source_ids": [
+         "delivery_938",
+         "outcome-report_1915",
+         "secondary-report_1007"
+        ]
+       },
+       {
+        "ad_id": "ad_09",
+        "scope_id": "scope_410",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Chicago, Android), so it receives no money despite 252 confirmed outcomes and a 5.0% late rate.",
+        "source_ids": [
+         "delivery_939",
+         "outcome-report_1917",
+         "secondary-report_1008"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_09",
+        "element": "late gift fulfillment margin",
+        "proposed_change": "Monitor late fulfillment daily during the run; the cohort sits exactly at the 6% cap (36 of 600), so any further late units would breach it.",
+        "reference": "limit_boundary: max_numerator_within_limit 36, current_numerator 36",
+        "reason": "Ad_09 in scope_409 has zero secondary headroom, so the creative's fulfillment performance, not its volume, is the risk to the cap.",
+        "source_id": "secondary-report_1006"
+       }
+      ],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_937",
+        "detail": "ad_09 in scope_409 (Twin Cities, Google Ads, mobile iOS): $870.39 spend, 198 confirmed net fulfilled featured Apple units."
+       },
+       {
+        "source_id": "outcome-report_1913",
+        "detail": "Confirmed primary outcome of 198 for ad_09 in scope_409."
+       },
+       {
+        "source_id": "secondary-report_1006",
+        "detail": "Late gift fulfillment 6.0% (36/600), confirmed, meets the <=6% limit with no numerator headroom."
+       },
+       {
+        "source_id": "delivery_938",
+        "detail": "ad_11 in scope_409: 153 confirmed outcomes on $870.39, lower per dollar than ad_09."
+       },
+       {
+        "source_id": "secondary-report_1007",
+        "detail": "ad_11 late rate 4.0% (30/750), confirmed, meets the cap."
+       },
+       {
+        "source_id": "delivery_939",
+        "detail": "ad_09 in scope_410 (Chicago, Android) is ineligible and receives no funding."
+       }
+      ],
+      "rationale": "The objective is most confirmed net fulfilled featured Apple units per dollar, and both eligible pairs in scope_409 are confirmed within the 6% late-fulfillment cap. Ad_09 in scope_409 gives 198 units on the same $870.39 spend that yields 153 for ad_11, so it earns the next $125 in full. Ad_09 in scope_410 is ineligible and is excluded despite its higher count. Ad_09 sits exactly at the 6% cap, so its late-fulfillment rate needs daily monitoring; the remaining budget is not needed for ad_11 because the $125 is used by the top pair."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_09",
+      "scope_id": "scope_409",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible, highest net fulfilled featured Apple units per dollar (198 confirmed on $870.39 spend), and the late gift fulfillment rate is confirmed at 6.0% (36/600), which meets the <=6% cap. Headroom is the full $125 budget.",
+      "source_ids": [
+       "delivery_937",
+       "outcome-report_1913",
+       "secondary-report_1006"
+      ]
+     },
+     {
+      "ad_id": "ad_11",
+      "scope_id": "scope_409",
+      "fund": false,
+      "priority": 2,
+      "reason": "Eligible and within the 6% cap (4.0%, 30/750), but fewer confirmed outcomes per dollar (153 on $870.39) than ad_09. The $125 is fully used by ad_09, so nothing is left for it.",
+      "source_ids": [
+       "delivery_938",
+       "outcome-report_1915",
+       "secondary-report_1007"
+      ]
+     },
+     {
+      "ad_id": "ad_09",
+      "scope_id": "scope_410",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Chicago, Android), so it receives no money despite 252 confirmed outcomes and a 5.0% late rate.",
+      "source_ids": [
+       "delivery_939",
+       "outcome-report_1917",
+       "secondary-report_1008"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_09",
+      "element": "late gift fulfillment margin",
+      "proposed_change": "Monitor late fulfillment daily during the run; the cohort sits exactly at the 6% cap (36 of 600), so any further late units would breach it.",
+      "reference": "limit_boundary: max_numerator_within_limit 36, current_numerator 36",
+      "reason": "Ad_09 in scope_409 has zero secondary headroom, so the creative's fulfillment performance, not its volume, is the risk to the cap.",
+      "source_id": "secondary-report_1006"
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_937",
+      "detail": "ad_09 in scope_409 (Twin Cities, Google Ads, mobile iOS): $870.39 spend, 198 confirmed net fulfilled featured Apple units."
+     },
+     {
+      "source_id": "outcome-report_1913",
+      "detail": "Confirmed primary outcome of 198 for ad_09 in scope_409."
+     },
+     {
+      "source_id": "secondary-report_1006",
+      "detail": "Late gift fulfillment 6.0% (36/600), confirmed, meets the <=6% limit with no numerator headroom."
+     },
+     {
+      "source_id": "delivery_938",
+      "detail": "ad_11 in scope_409: 153 confirmed outcomes on $870.39, lower per dollar than ad_09."
+     },
+     {
+      "source_id": "secondary-report_1007",
+      "detail": "ad_11 late rate 4.0% (30/750), confirmed, meets the cap."
+     },
+     {
+      "source_id": "delivery_939",
+      "detail": "ad_09 in scope_410 (Chicago, Android) is ineligible and receives no funding."
+     }
+    ],
+    "rationale": "The objective is most confirmed net fulfilled featured Apple units per dollar, and both eligible pairs in scope_409 are confirmed within the 6% late-fulfillment cap. Ad_09 in scope_409 gives 198 units on the same $870.39 spend that yields 153 for ad_11, so it earns the next $125 in full. Ad_09 in scope_410 is ineligible and is excluded despite its higher count. Ad_09 sits exactly at the 6% cap, so its late-fulfillment rate needs daily monitoring; the remaining budget is not needed for ad_11 because the $125 is used by the top pair."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 8120,
+ "plan": {
+  "case_id": "case_179",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_409"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_409"
+    },
+    "spend_usd": 870.39,
+    "qualifying_outcomes": 198,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 198.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 6.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_11",
+    "scope": {
+     "scope_id": "scope_409"
+    },
+    "spend_usd": 870.39,
+    "qualifying_outcomes": 153,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 153.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 4.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_09",
+    "element": "late gift fulfillment margin",
+    "proposed_change": "Monitor late fulfillment daily during the run; the cohort sits exactly at the 6% cap (36 of 600), so any further late units would breach it.",
+    "reference": "limit_boundary: max_numerator_within_limit 36, current_numerator 36",
+    "reason": "Ad_09 in scope_409 has zero secondary headroom, so the creative's fulfillment performance, not its volume, is the risk to the cap.",
+    "source_id": "secondary-report_1006"
+   }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_937",
+    "detail": "ad_09 in scope_409 (Twin Cities, Google Ads, mobile iOS): $870.39 spend, 198 confirmed net fulfilled featured Apple units."
+   },
+   {
+    "source_id": "outcome-report_1913",
+    "detail": "Confirmed primary outcome of 198 for ad_09 in scope_409."
+   },
+   {
+    "source_id": "secondary-report_1006",
+    "detail": "Late gift fulfillment 6.0% (36/600), confirmed, meets the <=6% limit with no numerator headroom."
+   },
+   {
+    "source_id": "delivery_938",
+    "detail": "ad_11 in scope_409: 153 confirmed outcomes on $870.39, lower per dollar than ad_09."
+   },
+   {
+    "source_id": "secondary-report_1007",
+    "detail": "ad_11 late rate 4.0% (30/750), confirmed, meets the cap."
+   },
+   {
+    "source_id": "delivery_939",
+    "detail": "ad_09 in scope_410 (Chicago, Android) is ineligible and receives no funding."
+   }
+  ],
+  "rationale": "The objective is most confirmed net fulfilled featured Apple units per dollar, and both eligible pairs in scope_409 are confirmed within the 6% late-fulfillment cap. Ad_09 in scope_409 gives 198 units on the same $870.39 spend that yields 153 for ad_11, so it earns the next $125 in full. Ad_09 in scope_410 is ineligible and is excluded despite its higher count. Ad_09 sits exactly at the 6% cap, so its late-fulfillment rate needs daily monitoring; the remaining budget is not needed for ad_11 because the $125 is used by the top pair.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_09",
+  "ad_11",
+  "case_179",
+  "delivery_937",
+  "delivery_938",
+  "delivery_939",
+  "outcome-report_1913",
+  "outcome-report_1915",
+  "outcome-report_1917",
+  "scope_409",
+  "scope_410",
+  "secondary-report_1006",
+  "secondary-report_1007",
+  "secondary-report_1008"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 9.6
+}

@@ -1,0 +1,594 @@
+{
+ "case_id": "case_443",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Identify which additional spend can be used for eligible attributed first app opens before the next operating cutoff",
+    "quote": {
+     "source_id": "question",
+     "text": "Which additional spend can we actually use for eligible attributed first app opens before the next operating cutoff?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one eligible first app open following a new install attributed to the ad.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_443",
+   "campaign_id": "campaign_14",
+   "question": "Which additional spend can we actually use for eligible attributed first app opens before the next operating cutoff? Count one eligible first app open following a new install attributed to the ad.",
+   "as_of": "2026-09-16",
+   "decision_deadline": "2026-09-18",
+   "budget_usd": 140.0,
+   "objective": "cost_per_outcome",
+   "success_event": "eligible_attributed_first_app_open",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "install_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 5.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_443",
+  "question": "Which additional spend can we actually use for eligible attributed first app opens before the next operating cutoff? Count one eligible first app open following a new install attributed to the ad.",
+  "request": {
+   "campaign_id": "campaign_14",
+   "as_of": "2026-09-16",
+   "decision_deadline": "2026-09-18",
+   "budget_usd": 140.0,
+   "objective": "cost_per_outcome",
+   "success_event": "eligible_attributed_first_app_open",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "install_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 5.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Identify which additional spend can be used for eligible attributed first app opens before the next operating cutoff"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_63",
+    "scope_id": "scope_923",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "designated area A",
+     "audience": "Eligible adults viewing the lineup guide for a first contest",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1725"
+    ],
+    "spend_usd": 986.15,
+    "qualifying_outcomes": 231,
+    "primary": {
+     "value": 4.27,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3626"
+     ]
+    },
+    "secondary": {
+     "value_pct": 2.54,
+     "numerator": 18,
+     "denominator": 708,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1794"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 35,
+      "current_numerator": 18,
+      "steps": "floor(5% x 708) = floor(35.40) = 35"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 140.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 140.0,
+     "ad_limit_usd": 140.0,
+     "ad_limit_id": "ad-limit_347",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_64",
+    "scope_id": "scope_924",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "designated area B",
+     "audience": "Eligible adults viewing the lineup guide for a first contest",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1726"
+    ],
+    "spend_usd": 986.15,
+    "qualifying_outcomes": 165,
+    "primary": {
+     "value": 5.98,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3628"
+     ]
+    },
+    "secondary": {
+     "value_pct": 1.92,
+     "numerator": 18,
+     "denominator": 936,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1795"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 46,
+      "current_numerator": 18,
+      "steps": "floor(5% x 936) = floor(46.80) = 46"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 70.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 140.0,
+     "ad_limit_usd": 70.0,
+     "ad_limit_id": "ad-limit_349",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7610,
+   "output_tokens": 1545,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_63",
+        "scope_id": "scope_923",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per eligible attributed first app open (about 4.27 per outcome, 231 confirmed). Secondary install rejection rate is confirmed at 2.54% against the 5% maximum. Headroom is 140, the full budget.",
+        "source_ids": [
+         "outcome-report_3626",
+         "secondary-report_1794",
+         "ad-limit_347",
+         "delivery_1725"
+        ]
+       },
+       {
+        "ad_id": "ad_64",
+        "scope_id": "scope_924",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible and confirmed, with rejection rate 1.92% against the 5% maximum. Cost per outcome is higher (about 5.98), so it ranks second. It can only receive budget left after ad_63 fills its headroom, which leaves none of the 140.",
+        "source_ids": [
+         "outcome-report_3628",
+         "secondary-report_1795",
+         "ad-limit_349",
+         "delivery_1726"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3626",
+        "detail": "ad_63 / scope_923: 231 qualifying outcomes, primary 4.27, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1794",
+        "detail": "ad_63 / scope_923: rejection 18 of 708 (2.54%), confirmed, meets the 5% maximum."
+       },
+       {
+        "source_id": "ad-limit_347",
+        "detail": "ad_63 ad limit 140, equal to the scope cap; binding constraint is scope_cap."
+       },
+       {
+        "source_id": "outcome-report_3628",
+        "detail": "ad_64 / scope_924: 165 qualifying outcomes, primary 5.98, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1795",
+        "detail": "ad_64 / scope_924: rejection 18 of 936 (1.92%), confirmed, meets the 5% maximum."
+       },
+       {
+        "source_id": "ad-limit_349",
+        "detail": "ad_64 ad limit 70 is the binding constraint for that pair."
+       }
+      ],
+      "rationale": "Both eligible pairs are confirmed and meet the 5% install rejection maximum, so both qualify under the cost-per-outcome objective. ad_63 in scope_923 has the lower cost per eligible first app open and its 140 headroom covers the full budget, so it is funded first. ad_64 in scope_924 is funded as a second-priority fallback, but it is more expensive per outcome and will receive nothing if ad_63 uses the full 140. No money is spent outside eligible, confirmed, limit-meeting pairs."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9303,
+   "output_tokens": 995,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_63",
+        "scope_id": "scope_923",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per eligible attributed first app open (about 4.27 per outcome, 231 confirmed). Secondary install rejection rate is confirmed at 2.54% against the 5% maximum. Headroom is 140, the full budget.",
+        "source_ids": [
+         "outcome-report_3626",
+         "secondary-report_1794",
+         "ad-limit_347",
+         "delivery_1725"
+        ]
+       },
+       {
+        "ad_id": "ad_64",
+        "scope_id": "scope_924",
+        "fund": false,
+        "priority": 2,
+        "reason": "Eligible and confirmed (rejection 1.92% against the 5% maximum), but more expensive per outcome (about 5.98). Ad_63 uses the full 140 budget, so this pair receives $0 and is not funded.",
+        "source_ids": [
+         "outcome-report_3628",
+         "secondary-report_1795",
+         "ad-limit_349",
+         "delivery_1726"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3626",
+        "detail": "ad_63 / scope_923: 231 qualifying outcomes, primary 4.27, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1794",
+        "detail": "ad_63 / scope_923: rejection 18 of 708 (2.54%), confirmed, meets the 5% maximum."
+       },
+       {
+        "source_id": "ad-limit_347",
+        "detail": "ad_63 ad limit 140, equal to the scope cap; binding constraint is scope_cap."
+       },
+       {
+        "source_id": "outcome-report_3628",
+        "detail": "ad_64 / scope_924: 165 qualifying outcomes, primary 5.98, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1795",
+        "detail": "ad_64 / scope_924: rejection 18 of 936 (1.92%), confirmed, meets the 5% maximum."
+       },
+       {
+        "source_id": "ad-limit_349",
+        "detail": "ad_64 ad limit 70 is the binding constraint for that pair."
+       }
+      ],
+      "rationale": "Both eligible pairs are confirmed and meet the 5% install rejection maximum. Under the cost-per-outcome objective, ad_63 in scope_923 is cheaper per eligible first app open, and its 140 headroom covers the full budget, so all 140 goes there. ad_64 in scope_924 qualifies but is more expensive per outcome and receives $0 because the budget is used up. The remaining money is unallocated, and no spend goes to ineligible or unconfirmed pairs."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_63",
+      "scope_id": "scope_923",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per eligible attributed first app open (about 4.27 per outcome, 231 confirmed). Secondary install rejection rate is confirmed at 2.54% against the 5% maximum. Headroom is 140, the full budget.",
+      "source_ids": [
+       "outcome-report_3626",
+       "secondary-report_1794",
+       "ad-limit_347",
+       "delivery_1725"
+      ]
+     },
+     {
+      "ad_id": "ad_64",
+      "scope_id": "scope_924",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible and confirmed, with rejection rate 1.92% against the 5% maximum. Cost per outcome is higher (about 5.98), so it ranks second. It can only receive budget left after ad_63 fills its headroom, which leaves none of the 140.",
+      "source_ids": [
+       "outcome-report_3628",
+       "secondary-report_1795",
+       "ad-limit_349",
+       "delivery_1726"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3626",
+      "detail": "ad_63 / scope_923: 231 qualifying outcomes, primary 4.27, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1794",
+      "detail": "ad_63 / scope_923: rejection 18 of 708 (2.54%), confirmed, meets the 5% maximum."
+     },
+     {
+      "source_id": "ad-limit_347",
+      "detail": "ad_63 ad limit 140, equal to the scope cap; binding constraint is scope_cap."
+     },
+     {
+      "source_id": "outcome-report_3628",
+      "detail": "ad_64 / scope_924: 165 qualifying outcomes, primary 5.98, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1795",
+      "detail": "ad_64 / scope_924: rejection 18 of 936 (1.92%), confirmed, meets the 5% maximum."
+     },
+     {
+      "source_id": "ad-limit_349",
+      "detail": "ad_64 ad limit 70 is the binding constraint for that pair."
+     }
+    ],
+    "rationale": "Both eligible pairs are confirmed and meet the 5% install rejection maximum, so both qualify under the cost-per-outcome objective. ad_63 in scope_923 has the lower cost per eligible first app open and its 140 headroom covers the full budget, so it is funded first. ad_64 in scope_924 is funded as a second-priority fallback, but it is more expensive per outcome and will receive nothing if ad_63 uses the full 140. No money is spent outside eligible, confirmed, limit-meeting pairs."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_64@scope_924 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_63@scope_923=$140; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_63",
+      "scope_id": "scope_923",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per eligible attributed first app open (about 4.27 per outcome, 231 confirmed). Secondary install rejection rate is confirmed at 2.54% against the 5% maximum. Headroom is 140, the full budget.",
+      "source_ids": [
+       "outcome-report_3626",
+       "secondary-report_1794",
+       "ad-limit_347",
+       "delivery_1725"
+      ]
+     },
+     {
+      "ad_id": "ad_64",
+      "scope_id": "scope_924",
+      "fund": false,
+      "priority": 2,
+      "reason": "Eligible and confirmed (rejection 1.92% against the 5% maximum), but more expensive per outcome (about 5.98). Ad_63 uses the full 140 budget, so this pair receives $0 and is not funded.",
+      "source_ids": [
+       "outcome-report_3628",
+       "secondary-report_1795",
+       "ad-limit_349",
+       "delivery_1726"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3626",
+      "detail": "ad_63 / scope_923: 231 qualifying outcomes, primary 4.27, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1794",
+      "detail": "ad_63 / scope_923: rejection 18 of 708 (2.54%), confirmed, meets the 5% maximum."
+     },
+     {
+      "source_id": "ad-limit_347",
+      "detail": "ad_63 ad limit 140, equal to the scope cap; binding constraint is scope_cap."
+     },
+     {
+      "source_id": "outcome-report_3628",
+      "detail": "ad_64 / scope_924: 165 qualifying outcomes, primary 5.98, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1795",
+      "detail": "ad_64 / scope_924: rejection 18 of 936 (1.92%), confirmed, meets the 5% maximum."
+     },
+     {
+      "source_id": "ad-limit_349",
+      "detail": "ad_64 ad limit 70 is the binding constraint for that pair."
+     }
+    ],
+    "rationale": "Both eligible pairs are confirmed and meet the 5% install rejection maximum. Under the cost-per-outcome objective, ad_63 in scope_923 is cheaper per eligible first app open, and its 140 headroom covers the full budget, so all 140 goes there. ad_64 in scope_924 qualifies but is more expensive per outcome and receives $0 because the budget is used up. The remaining money is unallocated, and no spend goes to ineligible or unconfirmed pairs."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9303,
+ "plan": {
+  "case_id": "case_443",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_63",
+    "scope": {
+     "scope_id": "scope_923"
+    },
+    "allocation_usd": 140
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_63",
+    "scope": {
+     "scope_id": "scope_923"
+    },
+    "spend_usd": 986.15,
+    "qualifying_outcomes": 231,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.27,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "install_eligibility_rejection_rate",
+     "value": 2.54,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_64",
+    "scope": {
+     "scope_id": "scope_924"
+    },
+    "spend_usd": 986.15,
+    "qualifying_outcomes": 165,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.98,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "install_eligibility_rejection_rate",
+     "value": 1.92,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 5.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_3626",
+    "detail": "ad_63 / scope_923: 231 qualifying outcomes, primary 4.27, confirmed."
+   },
+   {
+    "source_id": "secondary-report_1794",
+    "detail": "ad_63 / scope_923: rejection 18 of 708 (2.54%), confirmed, meets the 5% maximum."
+   },
+   {
+    "source_id": "ad-limit_347",
+    "detail": "ad_63 ad limit 140, equal to the scope cap; binding constraint is scope_cap."
+   },
+   {
+    "source_id": "outcome-report_3628",
+    "detail": "ad_64 / scope_924: 165 qualifying outcomes, primary 5.98, confirmed."
+   },
+   {
+    "source_id": "secondary-report_1795",
+    "detail": "ad_64 / scope_924: rejection 18 of 936 (1.92%), confirmed, meets the 5% maximum."
+   },
+   {
+    "source_id": "ad-limit_349",
+    "detail": "ad_64 ad limit 70 is the binding constraint for that pair."
+   }
+  ],
+  "rationale": "Both eligible pairs are confirmed and meet the 5% install rejection maximum. Under the cost-per-outcome objective, ad_63 in scope_923 is cheaper per eligible first app open, and its 140 headroom covers the full budget, so all 140 goes there. ad_64 in scope_924 qualifies but is more expensive per outcome and receives $0 because the budget is used up. The remaining money is unallocated, and no spend goes to ineligible or unconfirmed pairs.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_347",
+  "ad-limit_349",
+  "ad_63",
+  "ad_64",
+  "case_443",
+  "delivery_1725",
+  "delivery_1726",
+  "outcome-report_3626",
+  "outcome-report_3628",
+  "scope_923",
+  "scope_924",
+  "secondary-report_1794",
+  "secondary-report_1795"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 11.6
+}

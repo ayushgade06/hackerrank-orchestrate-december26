@@ -1,0 +1,575 @@
+{
+ "case_id": "case_177",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Require at least 11 confirmed outcomes before funding an unproven option."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide whether to commit the last $125 today and plan the spend for net contribution from retained eligible playsets",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $125 today?"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Plan the spend to deliver net contribution from retained eligible playsets before the booking deadline",
+    "quote": {
+     "source_id": "question",
+     "text": "The client needs net contribution from retained eligible playsets and wants a plan before the booking deadline."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+  "min_confirmed_outcomes_unproven": 11,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_177",
+   "campaign_id": "campaign_11",
+   "question": "Can we commit the last $125 today? The client needs net contribution from retained eligible playsets and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+   "as_of": "2026-12-16",
+   "decision_deadline": "2026-12-19",
+   "budget_usd": 125.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_playset_order",
+   "outcome_value_usd": 26.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_delivery_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_177",
+  "question": "Can we commit the last $125 today? The client needs net contribution from retained eligible playsets and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+  "request": {
+   "campaign_id": "campaign_11",
+   "as_of": "2026-12-16",
+   "decision_deadline": "2026-12-19",
+   "budget_usd": 125.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_playset_order",
+   "outcome_value_usd": 26.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_delivery_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide whether to commit the last $125 today and plan the spend for net contribution from retained eligible playsets"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Plan the spend to deliver net contribution from retained eligible playsets before the booking deadline"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 11,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Require at least 11 confirmed outcomes before funding an unproven option."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_408",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Adults comparing Cozy Cottage and Country Home as gifts",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "tablet",
+     "os": "iPadOS",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_935"
+    ],
+    "spend_usd": 119.68,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "value": 452.32,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1911"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.06,
+     "numerator": 6,
+     "denominator": 99,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1004"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 7,
+      "current_numerator": 6,
+      "steps": "floor(8% x 99) = floor(7.92) = 7"
+     }
+    },
+    "value_per_dollar": 3.78,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_51",
+    "scope_id": "scope_408",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Adults comparing Cozy Cottage and Country Home as gifts",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "tablet",
+     "os": "iPadOS",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_936"
+    ],
+    "spend_usd": 119.68,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "value": 218.32,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1909"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.68,
+     "numerator": 5,
+     "denominator": 88,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1005"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 7,
+      "current_numerator": 5,
+      "steps": "floor(8% x 88) = floor(7.04) = 7"
+     }
+    },
+    "value_per_dollar": 1.82,
+    "caps": {
+     "headroom_usd": 62.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": 62.0,
+     "ad_limit_id": "ad-limit_89",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7735,
+   "output_tokens": 1339,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_50",
+        "scope_id": "scope_408",
+        "fund": true,
+        "priority": 1,
+        "reason": "Highest net value per dollar (3.78) among eligible pairs; 22 confirmed outcomes clear the 11-outcome minimum; late-gift rate 6.06% is confirmed and within the 8% limit.",
+        "source_ids": [
+         "delivery_935",
+         "outcome-report_1911",
+         "secondary-report_1004"
+        ]
+       },
+       {
+        "ad_id": "ad_51",
+        "scope_id": "scope_408",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible and confirmed with 13 outcomes and a 5.68% late-gift rate within limit, but lower net value per dollar (1.82); it is funded only if budget remains after ad_50, within its ad limit.",
+        "source_ids": [
+         "delivery_936",
+         "outcome-report_1909",
+         "secondary-report_1005",
+         "ad-limit_89"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1911",
+        "detail": "ad_50 scope_408: 22 qualifying outcomes, confirmed net primary value 452.32 on 119.68 spend."
+       },
+       {
+        "source_id": "secondary-report_1004",
+        "detail": "ad_50 scope_408: late-gift delivery 6 of 99 (6.06%), confirmed, meets <=8% limit."
+       },
+       {
+        "source_id": "outcome-report_1909",
+        "detail": "ad_51 scope_408: 13 qualifying outcomes, confirmed primary value 218.32 on 119.68 spend."
+       },
+       {
+        "source_id": "secondary-report_1005",
+        "detail": "ad_51 scope_408: late-gift delivery 5 of 88 (5.68%), confirmed, meets <=8% limit."
+       },
+       {
+        "source_id": "ad-limit_89",
+        "detail": "ad_51 is capped at 62 USD by ad limit."
+       }
+      ],
+      "rationale": "Both eligible pairs in scope_408 have confirmed outcomes above the 11-outcome minimum and confirmed late-gift rates within the 8% limit, so both are fundable. Ranked by net value per dollar, ad_50 (3.78) comes first and can absorb the full $125 up to its scope cap, leaving ad_51 (1.82, capped at 62 USD by ad_51's limit) with no remaining budget in practice. No pending secondaries or ineligible scopes are involved, and no creative or test spend is proposed."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9222,
+   "output_tokens": 873,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_50",
+        "scope_id": "scope_408",
+        "fund": true,
+        "priority": 1,
+        "reason": "Highest net value per dollar (3.78) among eligible pairs; 22 confirmed outcomes clear the 11-outcome minimum; late-gift rate 6.06% is confirmed and within the 8% limit.",
+        "source_ids": [
+         "delivery_935",
+         "outcome-report_1911",
+         "secondary-report_1004"
+        ]
+       },
+       {
+        "ad_id": "ad_51",
+        "scope_id": "scope_408",
+        "fund": false,
+        "priority": 2,
+        "reason": "Eligible and confirmed (13 outcomes, 5.68% late-gift within limit), but lower net value per dollar (1.82); the $125 budget is used up by ad_50, so nothing is left for it.",
+        "source_ids": [
+         "delivery_936",
+         "outcome-report_1909",
+         "secondary-report_1005",
+         "ad-limit_89"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1911",
+        "detail": "ad_50 scope_408: 22 qualifying outcomes, confirmed net primary value 452.32 on 119.68 spend."
+       },
+       {
+        "source_id": "secondary-report_1004",
+        "detail": "ad_50 scope_408: late-gift delivery 6 of 99 (6.06%), confirmed, meets <=8% limit."
+       },
+       {
+        "source_id": "outcome-report_1909",
+        "detail": "ad_51 scope_408: 13 qualifying outcomes, confirmed primary value 218.32 on 119.68 spend."
+       },
+       {
+        "source_id": "secondary-report_1005",
+        "detail": "ad_51 scope_408: late-gift delivery 5 of 88 (5.68%), confirmed, meets <=8% limit."
+       }
+      ],
+      "rationale": "Both eligible pairs in scope_408 have confirmed outcomes above the 11-outcome minimum and confirmed late-gift rates within the 8% limit. Ranked by net value per dollar, ad_50 (3.78) takes the full $125 up to its scope cap, so ad_51 (1.82) receives $0 and is not funded today. No pending secondaries or ineligible scopes are involved, and no creative or test spend is proposed."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_50",
+      "scope_id": "scope_408",
+      "fund": true,
+      "priority": 1,
+      "reason": "Highest net value per dollar (3.78) among eligible pairs; 22 confirmed outcomes clear the 11-outcome minimum; late-gift rate 6.06% is confirmed and within the 8% limit.",
+      "source_ids": [
+       "delivery_935",
+       "outcome-report_1911",
+       "secondary-report_1004"
+      ]
+     },
+     {
+      "ad_id": "ad_51",
+      "scope_id": "scope_408",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible and confirmed with 13 outcomes and a 5.68% late-gift rate within limit, but lower net value per dollar (1.82); it is funded only if budget remains after ad_50, within its ad limit.",
+      "source_ids": [
+       "delivery_936",
+       "outcome-report_1909",
+       "secondary-report_1005",
+       "ad-limit_89"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1911",
+      "detail": "ad_50 scope_408: 22 qualifying outcomes, confirmed net primary value 452.32 on 119.68 spend."
+     },
+     {
+      "source_id": "secondary-report_1004",
+      "detail": "ad_50 scope_408: late-gift delivery 6 of 99 (6.06%), confirmed, meets <=8% limit."
+     },
+     {
+      "source_id": "outcome-report_1909",
+      "detail": "ad_51 scope_408: 13 qualifying outcomes, confirmed primary value 218.32 on 119.68 spend."
+     },
+     {
+      "source_id": "secondary-report_1005",
+      "detail": "ad_51 scope_408: late-gift delivery 5 of 88 (5.68%), confirmed, meets <=8% limit."
+     },
+     {
+      "source_id": "ad-limit_89",
+      "detail": "ad_51 is capped at 62 USD by ad limit."
+     }
+    ],
+    "rationale": "Both eligible pairs in scope_408 have confirmed outcomes above the 11-outcome minimum and confirmed late-gift rates within the 8% limit, so both are fundable. Ranked by net value per dollar, ad_50 (3.78) comes first and can absorb the full $125 up to its scope cap, leaving ad_51 (1.82, capped at 62 USD by ad_51's limit) with no remaining budget in practice. No pending secondaries or ineligible scopes are involved, and no creative or test spend is proposed."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_51@scope_408 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_50@scope_408=$125; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_50",
+      "scope_id": "scope_408",
+      "fund": true,
+      "priority": 1,
+      "reason": "Highest net value per dollar (3.78) among eligible pairs; 22 confirmed outcomes clear the 11-outcome minimum; late-gift rate 6.06% is confirmed and within the 8% limit.",
+      "source_ids": [
+       "delivery_935",
+       "outcome-report_1911",
+       "secondary-report_1004"
+      ]
+     },
+     {
+      "ad_id": "ad_51",
+      "scope_id": "scope_408",
+      "fund": false,
+      "priority": 2,
+      "reason": "Eligible and confirmed (13 outcomes, 5.68% late-gift within limit), but lower net value per dollar (1.82); the $125 budget is used up by ad_50, so nothing is left for it.",
+      "source_ids": [
+       "delivery_936",
+       "outcome-report_1909",
+       "secondary-report_1005",
+       "ad-limit_89"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1911",
+      "detail": "ad_50 scope_408: 22 qualifying outcomes, confirmed net primary value 452.32 on 119.68 spend."
+     },
+     {
+      "source_id": "secondary-report_1004",
+      "detail": "ad_50 scope_408: late-gift delivery 6 of 99 (6.06%), confirmed, meets <=8% limit."
+     },
+     {
+      "source_id": "outcome-report_1909",
+      "detail": "ad_51 scope_408: 13 qualifying outcomes, confirmed primary value 218.32 on 119.68 spend."
+     },
+     {
+      "source_id": "secondary-report_1005",
+      "detail": "ad_51 scope_408: late-gift delivery 5 of 88 (5.68%), confirmed, meets <=8% limit."
+     }
+    ],
+    "rationale": "Both eligible pairs in scope_408 have confirmed outcomes above the 11-outcome minimum and confirmed late-gift rates within the 8% limit. Ranked by net value per dollar, ad_50 (3.78) takes the full $125 up to its scope cap, so ad_51 (1.82) receives $0 and is not funded today. No pending secondaries or ineligible scopes are involved, and no creative or test spend is proposed."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9222,
+ "plan": {
+  "case_id": "case_177",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope": {
+     "scope_id": "scope_408"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope": {
+     "scope_id": "scope_408"
+    },
+    "spend_usd": 119.68,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "name": "net_value",
+     "value": 452.32,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 6.06,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_51",
+    "scope": {
+     "scope_id": "scope_408"
+    },
+    "spend_usd": 119.68,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "net_value",
+     "value": 218.32,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 5.68,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_1911",
+    "detail": "ad_50 scope_408: 22 qualifying outcomes, confirmed net primary value 452.32 on 119.68 spend."
+   },
+   {
+    "source_id": "secondary-report_1004",
+    "detail": "ad_50 scope_408: late-gift delivery 6 of 99 (6.06%), confirmed, meets <=8% limit."
+   },
+   {
+    "source_id": "outcome-report_1909",
+    "detail": "ad_51 scope_408: 13 qualifying outcomes, confirmed primary value 218.32 on 119.68 spend."
+   },
+   {
+    "source_id": "secondary-report_1005",
+    "detail": "ad_51 scope_408: late-gift delivery 5 of 88 (5.68%), confirmed, meets <=8% limit."
+   }
+  ],
+  "rationale": "Both eligible pairs in scope_408 have confirmed outcomes above the 11-outcome minimum and confirmed late-gift rates within the 8% limit. Ranked by net value per dollar, ad_50 (3.78) takes the full $125 up to its scope cap, so ad_51 (1.82) receives $0 and is not funded today. No pending secondaries or ineligible scopes are involved, and no creative or test spend is proposed.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_89",
+  "ad_50",
+  "ad_51",
+  "case_177",
+  "delivery_935",
+  "delivery_936",
+  "outcome-report_1909",
+  "outcome-report_1911",
+  "scope_408",
+  "secondary-report_1004",
+  "secondary-report_1005"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 14.7
+}

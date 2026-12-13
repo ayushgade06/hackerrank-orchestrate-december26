@@ -1,0 +1,806 @@
+{
+ "case_id": "case_364",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "benchmark_check",
+    "detail": "Say whether the past campaign report is a usable benchmark for this client",
+    "quote": {
+     "source_id": "question",
+     "text": "Does it give us a usable benchmark for this client"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Allocate spend for net contribution from retained Coastal Collection orders",
+    "quote": {
+     "source_id": "question",
+     "text": "where should we spend for net contribution from retained Coastal Collection orders?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [
+   "delivery_2207"
+  ],
+  "qualifying_outcome_text": "Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_364",
+   "campaign_id": "campaign_26",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for net contribution from retained Coastal Collection orders? Use delivery_2207 as the reference extract for this review. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+   "as_of": "2026-06-21",
+   "decision_deadline": "2026-06-24",
+   "budget_usd": 155.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "outcome_value_usd": 42.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_364",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for net contribution from retained Coastal Collection orders? Use delivery_2207 as the reference extract for this review. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "request": {
+   "campaign_id": "campaign_26",
+   "as_of": "2026-06-21",
+   "decision_deadline": "2026-06-24",
+   "budget_usd": 155.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "outcome_value_usd": 42.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "benchmark_check",
+     "detail": "Say whether the past campaign report is a usable benchmark for this client"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Allocate spend for net contribution from retained Coastal Collection orders"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [
+    "delivery_2207"
+   ],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [
+   {
+    "delivery_id": "delivery_2207",
+    "ad_id": "ad_123",
+    "scope_id": "scope_1257",
+    "usable": false,
+    "reasons": [
+     "counts no outcome event, not the client's retained_eligible_coastal_collection_order",
+     "window unknown days vs the client's [7]"
+    ],
+    "outcome_report_ids": [
+     "outcome-report_4637",
+     "outcome-report_4638"
+    ]
+   }
+  ],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_1257",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Audio shoppers comparing available Coastal Collection colors",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2207"
+    ],
+    "spend_usd": 1084.44,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": []
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": null,
+     "status": "unavailable",
+     "meets_limit": null,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "primary_unavailable",
+     "secondary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_1258",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Audio shoppers comparing available Coastal Collection colors",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2204"
+    ],
+    "spend_usd": 1148.28,
+    "qualifying_outcomes": 266,
+    "primary": {
+     "value": 10023.72,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4631"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.55,
+     "numerator": 25,
+     "denominator": 550,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2236"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 44,
+      "current_numerator": 25,
+      "steps": "floor(8% x 550) = floor(44.00) = 44"
+     }
+    },
+    "value_per_dollar": 8.73,
+    "caps": {
+     "headroom_usd": 155.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 155.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_124",
+    "scope_id": "scope_1258",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Audio shoppers comparing available Coastal Collection colors",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2205"
+    ],
+    "spend_usd": 1148.28,
+    "qualifying_outcomes": 210,
+    "primary": {
+     "value": 7671.72,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4633"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.35,
+     "numerator": 40,
+     "denominator": 630,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2237"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 50,
+      "current_numerator": 40,
+      "steps": "floor(8% x 630) = floor(50.40) = 50"
+     }
+    },
+    "value_per_dollar": 6.68,
+    "caps": {
+     "headroom_usd": 155.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 155.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_124",
+    "scope_id": "scope_1259",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Massachusetts",
+     "audience": "Audio shoppers comparing available Coastal Collection colors",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2206"
+    ],
+    "spend_usd": 1352.4,
+    "qualifying_outcomes": 406,
+    "primary": {
+     "value": 15699.6,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4635"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.61,
+     "numerator": 54,
+     "denominator": 963,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2238"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 77,
+      "current_numerator": 54,
+      "steps": "floor(8% x 963) = floor(77.04) = 77"
+     }
+    },
+    "value_per_dollar": 11.61,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8706,
+   "output_tokens": 2272,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_1258",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; highest net value per dollar among fundable pairs (8.73); confirmed primary and secondary 4.55% meets the 8% return-rate limit with room to spare.",
+        "source_ids": [
+         "delivery_2204",
+         "outcome-report_4631",
+         "secondary-report_2236"
+        ]
+       },
+       {
+        "ad_id": "ad_124",
+        "scope_id": "scope_1258",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible scope; confirmed secondary 6.35% meets the 8% limit; lower net value per dollar (6.68) than ad_123, so it takes only money left after ad_123 in the shared 155 USD budget.",
+        "source_ids": [
+         "delivery_2205",
+         "outcome-report_4633",
+         "secondary-report_2237"
+        ]
+       },
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_1257",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible; no primary or secondary result is available for it.",
+        "source_ids": [
+         "delivery_2207",
+         "outcome-report_4637",
+         "outcome-report_4638"
+        ]
+       },
+       {
+        "ad_id": "ad_124",
+        "scope_id": "scope_1259",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible despite strong reported value per dollar (11.61); it cannot receive money.",
+        "source_ids": [
+         "delivery_2206",
+         "outcome-report_4635",
+         "secondary-report_2238"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2207",
+        "detail": "Reference extract for the past campaign; ad_123 in scope_1257 is ineligible and counts no retained-order outcome event, with an unknown window (vs the client's 7 days), so it is not a usable benchmark."
+       },
+       {
+        "source_id": "outcome-report_4631",
+        "detail": "ad_123 scope_1258 primary value 10023.72 confirmed, 266 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_2236",
+        "detail": "ad_123 scope_1258 coastal_collection_return_rate 4.55% (25/550), confirmed, meets the <=8% limit; limit boundary 44 returns."
+       },
+       {
+        "source_id": "outcome-report_4633",
+        "detail": "ad_124 scope_1258 primary value 7671.72 confirmed, 210 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_2237",
+        "detail": "ad_124 scope_1258 return rate 6.35% (40/630), confirmed, meets the <=8% limit; limit boundary 50 returns."
+       }
+      ],
+      "rationale": "The past campaign report (delivery_2207) is not a usable benchmark: its scope is ineligible, it counts no retained-order event, and its window is unknown against the client's 7-day window. Within the 155 USD budget, ad_123 in scope_1258 is funded first because it has the highest net value per dollar (8.73) and a confirmed 4.55% return rate under the 8% limit. ad_124 in the same eligible scope also meets the limit (6.35%) at a lower 6.68 per dollar, so it is funded second and receives only what remains. The ineligible pairs in scope_1257 and scope_1259 receive nothing, including ad_124 in scope_1259 despite its higher reported ratio."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 11166,
+   "output_tokens": 1266,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_1258",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; highest net value per dollar among fundable pairs (8.73); confirmed primary and secondary 4.55% meets the 8% return-rate limit with room to spare.",
+        "source_ids": [
+         "delivery_2204",
+         "outcome-report_4631",
+         "secondary-report_2236"
+        ]
+       },
+       {
+        "ad_id": "ad_124",
+        "scope_id": "scope_1258",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and its confirmed return rate (6.35%) meets the 8% limit, but it ranks below ad_123 (6.68 vs 8.73 per dollar) and the shared 155 USD cap/budget is fully used by ad_123, so it receives 0.",
+        "source_ids": [
+         "delivery_2205",
+         "outcome-report_4633",
+         "secondary-report_2237"
+        ]
+       },
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_1257",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible; no primary or secondary result is available for it.",
+        "source_ids": [
+         "delivery_2207",
+         "outcome-report_4637",
+         "outcome-report_4638"
+        ]
+       },
+       {
+        "ad_id": "ad_124",
+        "scope_id": "scope_1259",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible despite strong reported value per dollar (11.61); it cannot receive money.",
+        "source_ids": [
+         "delivery_2206",
+         "outcome-report_4635",
+         "secondary-report_2238"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2207",
+        "detail": "Reference extract for the past campaign; ad_123 in scope_1257 is ineligible and counts no retained-order outcome event, with an unknown window (vs the client's 7 days), so it is not a usable benchmark."
+       },
+       {
+        "source_id": "outcome-report_4631",
+        "detail": "ad_123 scope_1258 primary value 10023.72 confirmed, 266 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_2236",
+        "detail": "ad_123 scope_1258 coastal_collection_return_rate 4.55% (25/550), confirmed, meets the <=8% limit; limit boundary 44 returns."
+       },
+       {
+        "source_id": "outcome-report_4633",
+        "detail": "ad_124 scope_1258 primary value 7671.72 confirmed, 210 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_2237",
+        "detail": "ad_124 scope_1258 return rate 6.35% (40/630), confirmed, meets the <=8% limit; limit boundary 50 returns."
+       }
+      ],
+      "rationale": "The past campaign report (delivery_2207) is not a usable benchmark: its scope is ineligible, it counts no retained-order event, and its window is unknown against the client's 7-day window. The full 155 USD goes to ad_123 in scope_1258, the highest net value per dollar (8.73) among fundable pairs, with a confirmed 4.55% return rate under the 8% limit. ad_124 in the same scope also meets the limit but ranks lower and receives nothing because the shared cap and budget are used up. The ineligible pairs in scope_1257 and scope_1259 receive nothing, including ad_124 in scope_1259 despite its higher reported ratio."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_1258",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; highest net value per dollar among fundable pairs (8.73); confirmed primary and secondary 4.55% meets the 8% return-rate limit with room to spare.",
+      "source_ids": [
+       "delivery_2204",
+       "outcome-report_4631",
+       "secondary-report_2236"
+      ]
+     },
+     {
+      "ad_id": "ad_124",
+      "scope_id": "scope_1258",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible scope; confirmed secondary 6.35% meets the 8% limit; lower net value per dollar (6.68) than ad_123, so it takes only money left after ad_123 in the shared 155 USD budget.",
+      "source_ids": [
+       "delivery_2205",
+       "outcome-report_4633",
+       "secondary-report_2237"
+      ]
+     },
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_1257",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible; no primary or secondary result is available for it.",
+      "source_ids": [
+       "delivery_2207",
+       "outcome-report_4637",
+       "outcome-report_4638"
+      ]
+     },
+     {
+      "ad_id": "ad_124",
+      "scope_id": "scope_1259",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible despite strong reported value per dollar (11.61); it cannot receive money.",
+      "source_ids": [
+       "delivery_2206",
+       "outcome-report_4635",
+       "secondary-report_2238"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2207",
+      "detail": "Reference extract for the past campaign; ad_123 in scope_1257 is ineligible and counts no retained-order outcome event, with an unknown window (vs the client's 7 days), so it is not a usable benchmark."
+     },
+     {
+      "source_id": "outcome-report_4631",
+      "detail": "ad_123 scope_1258 primary value 10023.72 confirmed, 266 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_2236",
+      "detail": "ad_123 scope_1258 coastal_collection_return_rate 4.55% (25/550), confirmed, meets the <=8% limit; limit boundary 44 returns."
+     },
+     {
+      "source_id": "outcome-report_4633",
+      "detail": "ad_124 scope_1258 primary value 7671.72 confirmed, 210 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_2237",
+      "detail": "ad_124 scope_1258 return rate 6.35% (40/630), confirmed, meets the <=8% limit; limit boundary 50 returns."
+     }
+    ],
+    "rationale": "The past campaign report (delivery_2207) is not a usable benchmark: its scope is ineligible, it counts no retained-order event, and its window is unknown against the client's 7-day window. Within the 155 USD budget, ad_123 in scope_1258 is funded first because it has the highest net value per dollar (8.73) and a confirmed 4.55% return rate under the 8% limit. ad_124 in the same eligible scope also meets the limit (6.35%) at a lower 6.68 per dollar, so it is funded second and receives only what remains. The ineligible pairs in scope_1257 and scope_1259 receive nothing, including ad_124 in scope_1259 despite its higher reported ratio."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_124@scope_1258 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_123@scope_1258=$155; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_1258",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; highest net value per dollar among fundable pairs (8.73); confirmed primary and secondary 4.55% meets the 8% return-rate limit with room to spare.",
+      "source_ids": [
+       "delivery_2204",
+       "outcome-report_4631",
+       "secondary-report_2236"
+      ]
+     },
+     {
+      "ad_id": "ad_124",
+      "scope_id": "scope_1258",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and its confirmed return rate (6.35%) meets the 8% limit, but it ranks below ad_123 (6.68 vs 8.73 per dollar) and the shared 155 USD cap/budget is fully used by ad_123, so it receives 0.",
+      "source_ids": [
+       "delivery_2205",
+       "outcome-report_4633",
+       "secondary-report_2237"
+      ]
+     },
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_1257",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible; no primary or secondary result is available for it.",
+      "source_ids": [
+       "delivery_2207",
+       "outcome-report_4637",
+       "outcome-report_4638"
+      ]
+     },
+     {
+      "ad_id": "ad_124",
+      "scope_id": "scope_1259",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible despite strong reported value per dollar (11.61); it cannot receive money.",
+      "source_ids": [
+       "delivery_2206",
+       "outcome-report_4635",
+       "secondary-report_2238"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2207",
+      "detail": "Reference extract for the past campaign; ad_123 in scope_1257 is ineligible and counts no retained-order outcome event, with an unknown window (vs the client's 7 days), so it is not a usable benchmark."
+     },
+     {
+      "source_id": "outcome-report_4631",
+      "detail": "ad_123 scope_1258 primary value 10023.72 confirmed, 266 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_2236",
+      "detail": "ad_123 scope_1258 coastal_collection_return_rate 4.55% (25/550), confirmed, meets the <=8% limit; limit boundary 44 returns."
+     },
+     {
+      "source_id": "outcome-report_4633",
+      "detail": "ad_124 scope_1258 primary value 7671.72 confirmed, 210 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_2237",
+      "detail": "ad_124 scope_1258 return rate 6.35% (40/630), confirmed, meets the <=8% limit; limit boundary 50 returns."
+     }
+    ],
+    "rationale": "The past campaign report (delivery_2207) is not a usable benchmark: its scope is ineligible, it counts no retained-order event, and its window is unknown against the client's 7-day window. The full 155 USD goes to ad_123 in scope_1258, the highest net value per dollar (8.73) among fundable pairs, with a confirmed 4.55% return rate under the 8% limit. ad_124 in the same scope also meets the limit but ranks lower and receives nothing because the shared cap and budget are used up. The ineligible pairs in scope_1257 and scope_1259 receive nothing, including ad_124 in scope_1259 despite its higher reported ratio."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 11166,
+ "plan": {
+  "case_id": "case_364",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope": {
+     "scope_id": "scope_1258"
+    },
+    "allocation_usd": 155
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope": {
+     "scope_id": "scope_1258"
+    },
+    "spend_usd": 1148.28,
+    "qualifying_outcomes": 266,
+    "primary": {
+     "name": "net_value",
+     "value": 10023.72,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 4.55,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_124",
+    "scope": {
+     "scope_id": "scope_1258"
+    },
+    "spend_usd": 1148.28,
+    "qualifying_outcomes": 210,
+    "primary": {
+     "name": "net_value",
+     "value": 7671.72,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 6.35,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_2207",
+    "detail": "Reference extract for the past campaign; ad_123 in scope_1257 is ineligible and counts no retained-order outcome event, with an unknown window (vs the client's 7 days), so it is not a usable benchmark."
+   },
+   {
+    "source_id": "outcome-report_4631",
+    "detail": "ad_123 scope_1258 primary value 10023.72 confirmed, 266 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2236",
+    "detail": "ad_123 scope_1258 coastal_collection_return_rate 4.55% (25/550), confirmed, meets the <=8% limit; limit boundary 44 returns."
+   },
+   {
+    "source_id": "outcome-report_4633",
+    "detail": "ad_124 scope_1258 primary value 7671.72 confirmed, 210 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2237",
+    "detail": "ad_124 scope_1258 return rate 6.35% (40/630), confirmed, meets the <=8% limit; limit boundary 50 returns."
+   }
+  ],
+  "rationale": "The past campaign report (delivery_2207) is not a usable benchmark: its scope is ineligible, it counts no retained-order event, and its window is unknown against the client's 7-day window. The full 155 USD goes to ad_123 in scope_1258, the highest net value per dollar (8.73) among fundable pairs, with a confirmed 4.55% return rate under the 8% limit. ad_124 in the same scope also meets the limit but ranks lower and receives nothing because the shared cap and budget are used up. The ineligible pairs in scope_1257 and scope_1259 receive nothing, including ad_124 in scope_1259 despite its higher reported ratio.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_123",
+  "ad_124",
+  "case_364",
+  "delivery_2204",
+  "delivery_2205",
+  "delivery_2206",
+  "delivery_2207",
+  "outcome-report_4631",
+  "outcome-report_4633",
+  "outcome-report_4635",
+  "outcome-report_4637",
+  "outcome-report_4638",
+  "scope_1257",
+  "scope_1258",
+  "scope_1259",
+  "secondary-report_2236",
+  "secondary-report_2237",
+  "secondary-report_2238"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 18.1
+}

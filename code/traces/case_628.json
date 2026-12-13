@@ -1,0 +1,753 @@
+{
+ "case_id": "case_628",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "The test is awaiting approval."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Split $160 across the two approved markets",
+    "quote": {
+     "source_id": "question",
+     "text": "How should we split $160 across the two approved markets for fulfilled first grocery orders?"
+    }
+   },
+   {
+    "kind": "analyze_comparison",
+    "detail": "Say whether the proposed creative comparison should affect today's spend",
+    "quote": {
+     "source_id": "question",
+     "text": "Say whether the proposed creative comparison should affect today’s spend."
+    }
+   },
+   {
+    "kind": "propose_test",
+    "detail": "Recommend a creative comparison if it addresses the draft question about the ZIP availability check and basket example",
+    "quote": {
+     "source_id": "question",
+     "text": "recommend a comparison if it addresses the question"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Give the current rollout allocation",
+    "quote": {
+     "source_id": "question",
+     "text": "Give the current rollout allocation"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one paid and fulfilled first grocery order per eligible customer.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_628",
+   "campaign_id": "campaign_18",
+   "question": "How should we split $160 across the two approved markets for fulfilled first grocery orders? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘should the ZIP availability check appear before the basket example?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one paid and fulfilled first grocery order per eligible customer.",
+   "as_of": "2026-07-01",
+   "decision_deadline": "2026-07-05",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_eligible_first_grocery_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_628",
+  "question": "How should we split $160 across the two approved markets for fulfilled first grocery orders? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘should the ZIP availability check appear before the basket example?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one paid and fulfilled first grocery order per eligible customer.",
+  "request": {
+   "campaign_id": "campaign_18",
+   "as_of": "2026-07-01",
+   "decision_deadline": "2026-07-05",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_eligible_first_grocery_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Split $160 across the two approved markets"
+    },
+    {
+     "kind": "analyze_comparison",
+     "detail": "Say whether the proposed creative comparison should affect today's spend"
+    },
+    {
+     "kind": "propose_test",
+     "detail": "Recommend a creative comparison if it addresses the draft question about the ZIP availability check and basket example"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Give the current rollout allocation"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "The test is awaiting approval."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_81",
+    "scope_id": "scope_1449",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Atlanta",
+     "audience": "New Amazon Grocery customers checking ZIP-code delivery",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_2462"
+    ],
+    "spend_usd": 898.9,
+    "qualifying_outcomes": 230,
+    "primary": {
+     "value": 3.91,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_5160"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.67,
+     "numerator": 35,
+     "denominator": 525,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2473"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 52,
+      "current_numerator": 35,
+      "steps": "floor(10% x 525) = floor(52.50) = 52"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 60.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": 60.0,
+     "ad_limit_id": "ad-limit_618",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_84",
+    "scope_id": "scope_1449",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Atlanta",
+     "audience": "New Amazon Grocery customers checking ZIP-code delivery",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_2464"
+    ],
+    "spend_usd": 898.9,
+    "qualifying_outcomes": 310,
+    "primary": {
+     "value": 2.9,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_5164"
+     ]
+    },
+    "secondary": {
+     "value_pct": 14.95,
+     "numerator": 80,
+     "denominator": 535,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2475"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 53,
+      "current_numerator": 80,
+      "steps": "floor(10% x 535) = floor(53.50) = 53"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_82",
+    "scope_id": "scope_1450",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "New Amazon Grocery customers checking ZIP-code delivery",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "tablet",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_2463"
+    ],
+    "spend_usd": 898.9,
+    "qualifying_outcomes": 160,
+    "primary": {
+     "value": 5.62,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_5162"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.89,
+     "numerator": 48,
+     "denominator": 608,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2474"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 60,
+      "current_numerator": 48,
+      "steps": "floor(10% x 608) = floor(60.80) = 60"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 90.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 100.0,
+     "ad_limit_usd": 90.0,
+     "ad_limit_id": "ad-limit_619",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8295,
+   "output_tokens": 727,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_ab_test",
+     "input": {}
+    },
+    {
+     "name": "inspect_creative",
+     "input": {
+      "ad_id": "ad_81"
+     }
+    },
+    {
+     "name": "get_brief",
+     "input": {}
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10398,
+   "output_tokens": 1913,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_81",
+        "scope_id": "scope_1449",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per fulfilled first grocery order (3.91) among fundable pairs; substitution rate 6.67% confirmed and within the 10% limit. Funded up to its ad limit headroom.",
+        "source_ids": [
+         "outcome-report_5160",
+         "secondary-report_2473",
+         "ad-limit_618",
+         "delivery_2462"
+        ]
+       },
+       {
+        "ad_id": "ad_82",
+        "scope_id": "scope_1450",
+        "fund": true,
+        "priority": 2,
+        "reason": "Confirmed cost per order 5.62 with substitution 7.89% within the 10% limit; higher cost than ad_81 so ranked second. Funded up to its ad limit headroom.",
+        "source_ids": [
+         "outcome-report_5162",
+         "secondary-report_2474",
+         "ad-limit_619",
+         "delivery_2463"
+        ]
+       },
+       {
+        "ad_id": "ad_84",
+        "scope_id": "scope_1449",
+        "fund": false,
+        "priority": null,
+        "reason": "Substitution rate 14.95% (80 of 535) is confirmed and fails the 10% maximum; it cannot be funded despite the lowest-looking cost of 2.90 per order. Max within limit is 53 substitutions.",
+        "source_ids": [
+         "outcome-report_5164",
+         "secondary-report_2475"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_81",
+        "element": "opening sequence and ZIP-check visibility",
+        "proposed_change": "Hold the current opening (porch scene with Amazon Grocery bags at 00:00-00:02) and test the ZIP availability check against the basket example as the first product message in a separate variant.",
+        "reference": "ad_81 timeline 00:00-00:02 porch scene; 00:03-00:04.8 app banner 'Low prices, every day.'",
+        "reason": "The current ad_81 creative shows no ZIP availability check; the draft question cannot be answered from it, so the change must be built as a new variant.",
+        "source_id": "delivery_2462"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "Basket example first (current order)",
+         "ZIP availability check first"
+        ],
+        "varied": [
+         "order of ZIP availability check and basket example in the opening message"
+        ],
+        "held_fixed": [
+         "audience (New Amazon Grocery customers checking ZIP-code delivery)",
+         "placement (Instagram feed, mobile)",
+         "offer",
+         "copy lines",
+         "spend per arm"
+        ],
+        "decision_rule": "Switch the ad to ZIP-check-first if cost per fulfilled first grocery order falls and substitution rate stays at or below 10%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_5160",
+        "detail": "ad_81 Atlanta: cost per order 3.91 confirmed, 230 outcomes"
+       },
+       {
+        "source_id": "outcome-report_5162",
+        "detail": "ad_82 Chicago: cost per order 5.62 confirmed, 160 outcomes"
+       },
+       {
+        "source_id": "outcome-report_5164",
+        "detail": "ad_84 Atlanta: cost per order 2.90 confirmed but substitution fails limit"
+       },
+       {
+        "source_id": "secondary-report_2473",
+        "detail": "ad_81 substitution 35/525 = 6.67%, meets 10% limit"
+       },
+       {
+        "source_id": "secondary-report_2474",
+        "detail": "ad_82 substitution 48/608 = 7.89%, meets limit"
+       },
+       {
+        "source_id": "secondary-report_2475",
+        "detail": "ad_84 substitution 80/535 = 14.95%, fails limit"
+       },
+       {
+        "source_id": "dataset/campaign_briefs/amazon.md",
+        "detail": "Primary metric is cost per fulfilled first grocery order; one paid fulfilled order per eligible customer"
+       }
+      ],
+      "rationale": "The $160 goes to the two fundable pairs in cost-per-order order: ad_81 in Atlanta first, then ad_82 in Chicago, each up to its ad limit headroom (60 and 90 USD), leaving about $10 unallocated rather than funding ad_84. ad_84 has the lowest cost per order but its confirmed substitution rate of 14.95% fails the 10% maximum, so it is excluded. The proposed ZIP-check-versus-basket comparison has no approved or run record in the system, so it should not change today's spend; if approved, it should be run as a held-fixed test and its result judged after settled outcomes, with no effect on the current allocation."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_ab_test",
+  "inspect_creative",
+  "get_brief",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_81",
+      "scope_id": "scope_1449",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per fulfilled first grocery order (3.91) among fundable pairs; substitution rate 6.67% confirmed and within the 10% limit. Funded up to its ad limit headroom.",
+      "source_ids": [
+       "outcome-report_5160",
+       "secondary-report_2473",
+       "ad-limit_618",
+       "delivery_2462"
+      ]
+     },
+     {
+      "ad_id": "ad_82",
+      "scope_id": "scope_1450",
+      "fund": true,
+      "priority": 2,
+      "reason": "Confirmed cost per order 5.62 with substitution 7.89% within the 10% limit; higher cost than ad_81 so ranked second. Funded up to its ad limit headroom.",
+      "source_ids": [
+       "outcome-report_5162",
+       "secondary-report_2474",
+       "ad-limit_619",
+       "delivery_2463"
+      ]
+     },
+     {
+      "ad_id": "ad_84",
+      "scope_id": "scope_1449",
+      "fund": false,
+      "priority": null,
+      "reason": "Substitution rate 14.95% (80 of 535) is confirmed and fails the 10% maximum; it cannot be funded despite the lowest-looking cost of 2.90 per order. Max within limit is 53 substitutions.",
+      "source_ids": [
+       "outcome-report_5164",
+       "secondary-report_2475"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_81",
+      "element": "opening sequence and ZIP-check visibility",
+      "proposed_change": "Hold the current opening (porch scene with Amazon Grocery bags at 00:00-00:02) and test the ZIP availability check against the basket example as the first product message in a separate variant.",
+      "reference": "ad_81 timeline 00:00-00:02 porch scene; 00:03-00:04.8 app banner 'Low prices, every day.'",
+      "reason": "The current ad_81 creative shows no ZIP availability check; the draft question cannot be answered from it, so the change must be built as a new variant.",
+      "source_id": "delivery_2462"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "Basket example first (current order)",
+       "ZIP availability check first"
+      ],
+      "varied": [
+       "order of ZIP availability check and basket example in the opening message"
+      ],
+      "held_fixed": [
+       "audience (New Amazon Grocery customers checking ZIP-code delivery)",
+       "placement (Instagram feed, mobile)",
+       "offer",
+       "copy lines",
+       "spend per arm"
+      ],
+      "finding": null,
+      "decision_rule": "Switch the ad to ZIP-check-first if cost per fulfilled first grocery order falls and substitution rate stays at or below 10%.",
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_5160",
+      "detail": "ad_81 Atlanta: cost per order 3.91 confirmed, 230 outcomes"
+     },
+     {
+      "source_id": "outcome-report_5162",
+      "detail": "ad_82 Chicago: cost per order 5.62 confirmed, 160 outcomes"
+     },
+     {
+      "source_id": "outcome-report_5164",
+      "detail": "ad_84 Atlanta: cost per order 2.90 confirmed but substitution fails limit"
+     },
+     {
+      "source_id": "secondary-report_2473",
+      "detail": "ad_81 substitution 35/525 = 6.67%, meets 10% limit"
+     },
+     {
+      "source_id": "secondary-report_2474",
+      "detail": "ad_82 substitution 48/608 = 7.89%, meets limit"
+     },
+     {
+      "source_id": "secondary-report_2475",
+      "detail": "ad_84 substitution 80/535 = 14.95%, fails limit"
+     },
+     {
+      "source_id": "dataset/campaign_briefs/amazon.md",
+      "detail": "Primary metric is cost per fulfilled first grocery order; one paid fulfilled order per eligible customer"
+     }
+    ],
+    "rationale": "The $160 goes to the two fundable pairs in cost-per-order order: ad_81 in Atlanta first, then ad_82 in Chicago, each up to its ad limit headroom (60 and 90 USD), leaving about $10 unallocated rather than funding ad_84. ad_84 has the lowest cost per order but its confirmed substitution rate of 14.95% fails the 10% maximum, so it is excluded. The proposed ZIP-check-versus-basket comparison has no approved or run record in the system, so it should not change today's spend; if approved, it should be run as a held-fixed test and its result judged after settled outcomes, with no effect on the current allocation."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10398,
+ "plan": {
+  "case_id": "case_628",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_1449"
+    },
+    "allocation_usd": 60
+   },
+   {
+    "ad_variant_id": "ad_82",
+    "scope": {
+     "scope_id": "scope_1450"
+    },
+    "allocation_usd": 90
+   }
+  ],
+  "unallocated_budget_usd": 10.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_1449"
+    },
+    "spend_usd": 898.9,
+    "qualifying_outcomes": 230,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.91,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_84",
+    "scope": {
+     "scope_id": "scope_1449"
+    },
+    "spend_usd": 898.9,
+    "qualifying_outcomes": 310,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.9,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 14.95,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_82",
+    "scope": {
+     "scope_id": "scope_1450"
+    },
+    "spend_usd": 898.9,
+    "qualifying_outcomes": 160,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.62,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "substitution_rate",
+     "value": 7.89,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_81",
+    "element": "opening sequence and ZIP-check visibility",
+    "proposed_change": "Hold the current opening (porch scene with Amazon Grocery bags at 00:00-00:02) and test the ZIP availability check against the basket example as the first product message in a separate variant.",
+    "reference": "ad_81 timeline 00:00-00:02 porch scene; 00:03-00:04.8 app banner 'Low prices, every day.'",
+    "reason": "The current ad_81 creative shows no ZIP availability check; the draft question cannot be answered from it, so the change must be built as a new variant.",
+    "source_id": "delivery_2462"
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "Basket example first (current order)",
+     "ZIP availability check first"
+    ],
+    "varied": [
+     "order of ZIP availability check and basket example in the opening message"
+    ],
+    "held_fixed": [
+     "audience (New Amazon Grocery customers checking ZIP-code delivery)",
+     "placement (Instagram feed, mobile)",
+     "offer",
+     "copy lines",
+     "spend per arm"
+    ],
+    "finding": null,
+    "decision_rule": "Switch the ad to ZIP-check-first if cost per fulfilled first grocery order falls and substitution rate stays at or below 10%.",
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_5160",
+    "detail": "ad_81 Atlanta: cost per order 3.91 confirmed, 230 outcomes"
+   },
+   {
+    "source_id": "outcome-report_5162",
+    "detail": "ad_82 Chicago: cost per order 5.62 confirmed, 160 outcomes"
+   },
+   {
+    "source_id": "outcome-report_5164",
+    "detail": "ad_84 Atlanta: cost per order 2.90 confirmed but substitution fails limit"
+   },
+   {
+    "source_id": "secondary-report_2473",
+    "detail": "ad_81 substitution 35/525 = 6.67%, meets 10% limit"
+   },
+   {
+    "source_id": "secondary-report_2474",
+    "detail": "ad_82 substitution 48/608 = 7.89%, meets limit"
+   },
+   {
+    "source_id": "secondary-report_2475",
+    "detail": "ad_84 substitution 80/535 = 14.95%, fails limit"
+   },
+   {
+    "source_id": "dataset/campaign_briefs/amazon.md",
+    "detail": "Primary metric is cost per fulfilled first grocery order; one paid fulfilled order per eligible customer"
+   }
+  ],
+  "rationale": "The $160 goes to the two fundable pairs in cost-per-order order: ad_81 in Atlanta first, then ad_82 in Chicago, each up to its ad limit headroom (60 and 90 USD), leaving about $10 unallocated rather than funding ad_84. ad_84 has the lowest cost per order but its confirmed substitution rate of 14.95% fails the 10% maximum, so it is excluded. The proposed ZIP-check-versus-basket comparison has no approved or run record in the system, so it should not change today's spend; if approved, it should be run as a held-fixed test and its result judged after settled outcomes, with no effect on the current allocation.",
+  "fallback_used": false
+ },
+ "tool_call_count": 3,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_618",
+  "ad-limit_619",
+  "ad_81",
+  "ad_82",
+  "ad_84",
+  "case_628",
+  "dataset/campaign_briefs/amazon.md",
+  "delivery_2462",
+  "delivery_2463",
+  "delivery_2464",
+  "outcome-report_5160",
+  "outcome-report_5162",
+  "outcome-report_5164",
+  "scope_1449",
+  "scope_1450",
+  "secondary-report_2473",
+  "secondary-report_2474",
+  "secondary-report_2475"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 13.2
+}

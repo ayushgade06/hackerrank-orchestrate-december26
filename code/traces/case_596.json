@@ -1,0 +1,1218 @@
+{
+ "case_id": "case_596",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide which version earns the next California booking",
+    "quote": {
+     "source_id": "question",
+     "text": "Decide which version earns the next California booking"
+    }
+   },
+   {
+    "kind": "analyze_comparison",
+    "detail": "Decide which part of the Fold8 challenger gain can be carried forward",
+    "quote": {
+     "source_id": "question",
+     "text": "which part of the gain can be carried forward"
+    }
+   },
+   {
+    "kind": "propose_test",
+    "detail": "Specify any rerun using the experiment delivery and household eligibility audit",
+    "quote": {
+     "source_id": "question",
+     "text": "Use the experiment delivery and household eligibility audit to specify any rerun"
+    }
+   }
+  ],
+  "named_markets": [
+   "California"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count the first paid and fulfilled switcher order still kept after the return window, once per eligible household.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_596",
+   "campaign_id": "campaign_09",
+   "question": "Samsung has a strong Fold8 challenger result. Decide which version earns the next California booking and which part of the gain can be carried forward. Use the experiment delivery and household eligibility audit to specify any rerun. Count the first paid and fulfilled switcher order still kept after the return window, once per eligible household.",
+   "as_of": "2026-03-27",
+   "decision_deadline": "2026-03-30",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_eligible_fold8_switcher_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "eligible_fold8_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_596",
+  "question": "Samsung has a strong Fold8 challenger result. Decide which version earns the next California booking and which part of the gain can be carried forward. Use the experiment delivery and household eligibility audit to specify any rerun. Count the first paid and fulfilled switcher order still kept after the return window, once per eligible household.",
+  "request": {
+   "campaign_id": "campaign_09",
+   "as_of": "2026-03-27",
+   "decision_deadline": "2026-03-30",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_eligible_fold8_switcher_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "eligible_fold8_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide which version earns the next California booking"
+    },
+    {
+     "kind": "analyze_comparison",
+     "detail": "Decide which part of the Fold8 challenger gain can be carried forward"
+    },
+    {
+     "kind": "propose_test",
+     "detail": "Specify any rerun using the experiment delivery and household eligibility audit"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "California"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [
+   "ab-test_596"
+  ],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_156",
+    "scope_id": "scope_162",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "People switching to Fold8 who want to keep their chats",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_578"
+    ],
+    "spend_usd": 349.44,
+    "qualifying_outcomes": 40,
+    "primary": {
+     "value": 8.74,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1212"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.0,
+     "numerator": 48,
+     "denominator": 600,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_669"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 60,
+      "current_numerator": 48,
+      "steps": "floor(10% x 600) = floor(60.00) = 60"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_41",
+    "scope_id": "scope_162",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "People switching to Fold8 who want to keep their chats",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_577"
+    ],
+    "spend_usd": 582.48,
+    "qualifying_outcomes": 80,
+    "primary": {
+     "value": 7.28,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1210"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.7,
+     "numerator": 48,
+     "denominator": 552,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_668"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 55,
+      "current_numerator": 48,
+      "steps": "floor(10% x 552) = floor(55.20) = 55"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_42",
+    "scope_id": "scope_163",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "People switching to Fold8 who want to keep their chats",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_580"
+    ],
+    "spend_usd": 495.12,
+    "qualifying_outcomes": 208,
+    "primary": {
+     "value": 2.38,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1216"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.6,
+     "numerator": 64,
+     "denominator": 744,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_671"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 74,
+      "current_numerator": 64,
+      "steps": "floor(10% x 744) = floor(74.40) = 74"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_156",
+    "scope_id": "scope_164",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "Open prospecting outside the assigned eligibility cohort",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_579"
+    ],
+    "spend_usd": 233.04,
+    "qualifying_outcomes": 128,
+    "primary": {
+     "value": 1.82,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1214"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.52,
+     "numerator": 32,
+     "denominator": 336,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_670"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 33,
+      "current_numerator": 32,
+      "steps": "floor(10% x 336) = floor(33.60) = 33"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8636,
+   "output_tokens": 524,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_ab_test",
+     "input": {
+      "comparison_id": "ab-test_596"
+     }
+    },
+    {
+     "name": "list_scopes",
+     "input": {}
+    },
+    {
+     "name": "get_brief",
+     "input": {}
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 11075,
+   "output_tokens": 3071,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_41",
+        "scope_id": "scope_162",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only eligible California pair with a confirmed cost per outcome (7.28) and a confirmed eligible return rate of 8.7% within the 10% limit; first booking in the California scope.",
+        "source_ids": [
+         "outcome-report_1210",
+         "secondary-report_668",
+         "delivery_577"
+        ]
+       },
+       {
+        "ad_id": "ad_156",
+        "scope_id": "scope_162",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible California pair meets the return limit (8.0%) but its cost per outcome (8.74) is higher than ad_41's 7.28, so it does not earn the booking; the pooled 3.47 figure in the arm comparison includes ineligible scope_164 delivery and is not used.",
+        "source_ids": [
+         "outcome-report_1212",
+         "secondary-report_669",
+         "delivery_578"
+        ]
+       },
+       {
+        "ad_id": "ad_42",
+        "scope_id": "scope_163",
+        "fund": false,
+        "priority": null,
+        "reason": "Texas scope is ineligible for this booking; its strong 2.38 cost per outcome cannot be funded.",
+        "source_ids": [
+         "outcome-report_1216",
+         "secondary-report_671",
+         "delivery_580"
+        ]
+       },
+       {
+        "ad_id": "ad_156",
+        "scope_id": "scope_164",
+        "fund": false,
+        "priority": null,
+        "reason": "Open prospecting outside the assigned eligibility cohort is ineligible; no money, despite the low 1.82 cost per outcome.",
+        "source_ids": [
+         "outcome-report_1214",
+         "secondary-report_670",
+         "delivery_579"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_156",
+        "element": "opening line",
+        "proposed_change": "Do not carry forward the 'See what happens to your group chats when you switch to the Fold8.' opening line as a proven gain; retest it in isolation against the 'Curious what happens...' opening on eligible scope_162 only.",
+        "reference": "ab-test_596 arm_02 vs arm_01 catalog diff ad_copy",
+        "reason": "The comparison is not isolated: the audience, placement and spend were not held fixed, the pooled arm_02 includes ineligible scope_164 delivery, and household overlap could not be cleared, so the apparent gain cannot be credited to the opening line.",
+        "source_id": "ab-test_596"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_596",
+        "arms": [
+         "arm_01: ad_41 Curious-first opening (delivery_577)",
+         "arm_02: ad_156 See-what-happens opening (delivery_578 + delivery_579)"
+        ],
+        "varied": [
+         "opening line"
+        ],
+        "held_fixed": [
+         "offer",
+         "CTA",
+         "media",
+         "body copy",
+         "market",
+         "channel",
+         "delivery dates"
+        ],
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current Curious-first opening (ad_41)",
+         "See-what-happens opening (ad_156 copy)"
+        ],
+        "varied": [
+         "opening line"
+        ],
+        "held_fixed": [
+         "audience (Fold8 switchers who keep chats)",
+         "placement (Facebook feed, mobile iOS)",
+         "offer",
+         "CTA",
+         "media",
+         "body copy",
+         "market (California scope_162 only)",
+         "spend per arm",
+         "delivery dates",
+         "household de-duplication against prior exposure"
+        ],
+        "decision_rule": "Switch to the See-what-happens opening if cost per retained eligible Fold8 switcher order falls versus the current opening and the eligible Fold8 return rate stays at or below 10%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "ab-test_596",
+        "detail": "Arm comparison not isolated (audience, placement, spend not held fixed; household overlap uncleared; arm_02 pooled with ineligible scope_164)."
+       },
+       {
+        "source_id": "outcome-report_1210",
+        "detail": "ad_41 California eligible primary 7.28 confirmed."
+       },
+       {
+        "source_id": "secondary-report_668",
+        "detail": "ad_41 eligible return rate 8.7% (48/552) confirmed, meets <=10%."
+       },
+       {
+        "source_id": "outcome-report_1212",
+        "detail": "ad_156 California eligible primary 8.74 confirmed."
+       },
+       {
+        "source_id": "secondary-report_669",
+        "detail": "ad_156 California eligible return rate 8.0% confirmed, meets limit."
+       },
+       {
+        "source_id": "outcome-report_1214",
+        "detail": "ad_156 open prospecting (scope_164) ineligible; excluded."
+       },
+       {
+        "source_id": "outcome-report_1216",
+        "detail": "ad_42 Texas (scope_163) ineligible; excluded."
+       },
+       {
+        "source_id": "dataset/campaign_briefs/samsung.md",
+        "detail": "Success metric is cost per retained Fold8 switcher order, one per eligible household after returns settle; testing allowance up to USD 310 of total."
+       }
+      ],
+      "rationale": "The next California booking goes to ad_41 in scope_162, the only eligible pair with the lowest confirmed cost per retained eligible order (7.28) and a return rate of 8.7%, inside the 10% limit. ad_156 in California meets the return limit but costs more per outcome (8.74), so it is not funded; its pooled 3.47 figure mixes in ineligible open-prospecting delivery and cannot be used. The opening-line gain is not carried forward because the comparison is not isolated (audience, placement and spend differ, and household overlap is uncleared). Any rerun should be a single-element opening-line test restricted to the eligible California cohort with de-duplicated households, and the ineligible Texas and open-prospecting scopes receive nothing."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 14311,
+   "output_tokens": 2306,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_41",
+        "scope_id": "scope_162",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only eligible California pair with a confirmed cost per outcome (7.28) and a confirmed eligible return rate of 8.7% within the 10% limit; first booking in the California scope.",
+        "source_ids": [
+         "outcome-report_1210",
+         "secondary-report_668",
+         "delivery_577"
+        ]
+       },
+       {
+        "ad_id": "ad_156",
+        "scope_id": "scope_162",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible California pair meets the return limit (8.0%) but its cost per outcome (8.74) is higher than ad_41's 7.28, so it does not earn the booking; the pooled 3.47 figure in the arm comparison includes ineligible scope_164 delivery and is not used.",
+        "source_ids": [
+         "outcome-report_1212",
+         "secondary-report_669",
+         "delivery_578"
+        ]
+       },
+       {
+        "ad_id": "ad_42",
+        "scope_id": "scope_163",
+        "fund": false,
+        "priority": null,
+        "reason": "Texas scope is ineligible for this booking; its strong 2.38 cost per outcome cannot be funded.",
+        "source_ids": [
+         "outcome-report_1216",
+         "secondary-report_671",
+         "delivery_580"
+        ]
+       },
+       {
+        "ad_id": "ad_156",
+        "scope_id": "scope_164",
+        "fund": false,
+        "priority": null,
+        "reason": "Open prospecting outside the assigned eligibility cohort is ineligible; no money, despite the low 1.82 cost per outcome.",
+        "source_ids": [
+         "outcome-report_1214",
+         "secondary-report_670",
+         "delivery_579"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_156",
+        "element": "opening line",
+        "proposed_change": "Do not carry forward the 'See what happens to your group chats when you switch to the Fold8.' opening line as a proven gain; retest it in isolation against the 'Curious what happens...' opening on eligible scope_162 only.",
+        "reference": "ab-test_596 arm_02 vs arm_01 catalog diff ad_copy",
+        "reason": "The comparison is not isolated: the audience, placement and spend were not held fixed, the pooled arm_02 includes ineligible scope_164 delivery, and household overlap could not be cleared, so the apparent gain cannot be credited to the opening line.",
+        "source_id": "ab-test_596"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_596",
+        "arms": [
+         "arm_01: ad_41 Curious-first opening (delivery_577)",
+         "arm_02: ad_156 See-what-happens opening (delivery_578 + delivery_579)"
+        ],
+        "varied": [
+         "opening line"
+        ],
+        "held_fixed": [
+         "offer",
+         "CTA",
+         "media",
+         "body copy",
+         "market",
+         "channel",
+         "delivery dates"
+        ],
+        "finding": "arm_01 (ad_41, delivery_577): cost per outcome 7.28, confirmed; eligible return rate 8.7% (48/552), confirmed, meets the 10% limit. arm_02 (ad_156, delivery_578 + delivery_579): pooled cost per outcome 3.47, confirmed; return rate 8.55% (80/936), confirmed, meets the limit. Both arms met the limit; none are pending. The comparison is not isolated (audience, placement and spend not held fixed; household overlap uncleared; arm_02 includes ineligible scope_164 delivery), so the opening-line gain is not credited.",
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current Curious-first opening (ad_41)",
+         "See-what-happens opening (ad_156 copy)"
+        ],
+        "varied": [
+         "opening line"
+        ],
+        "held_fixed": [
+         "audience (Fold8 switchers who keep chats)",
+         "placement (Facebook feed, mobile iOS)",
+         "offer",
+         "CTA",
+         "media",
+         "body copy",
+         "market (California scope_162 only)",
+         "spend per arm",
+         "delivery dates",
+         "household de-duplication against prior exposure"
+        ],
+        "decision_rule": "Switch to the See-what-happens opening if cost per retained eligible Fold8 switcher order falls versus the current opening and the eligible Fold8 return rate stays at or below 10%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "ab-test_596",
+        "detail": "Arm comparison not isolated (audience, placement, spend not held fixed; household overlap uncleared; arm_02 pooled with ineligible scope_164)."
+       },
+       {
+        "source_id": "outcome-report_1210",
+        "detail": "ad_41 California eligible primary 7.28 confirmed."
+       },
+       {
+        "source_id": "secondary-report_668",
+        "detail": "ad_41 eligible return rate 8.7% (48/552) confirmed, meets <=10%."
+       },
+       {
+        "source_id": "outcome-report_1212",
+        "detail": "ad_156 California eligible primary 8.74 confirmed."
+       },
+       {
+        "source_id": "secondary-report_669",
+        "detail": "ad_156 California eligible return rate 8.0% confirmed, meets limit."
+       },
+       {
+        "source_id": "outcome-report_1214",
+        "detail": "ad_156 open prospecting (scope_164) ineligible; excluded."
+       },
+       {
+        "source_id": "outcome-report_1216",
+        "detail": "ad_42 Texas (scope_163) ineligible; excluded."
+       },
+       {
+        "source_id": "dataset/campaign_briefs/samsung.md",
+        "detail": "Success metric is cost per retained Fold8 switcher order, one per eligible household after returns settle; testing allowance up to USD 310 of total."
+       }
+      ],
+      "rationale": "The next California booking goes to ad_41 in scope_162, the only eligible pair with the lowest confirmed cost per retained eligible order (7.28) and a return rate of 8.7%, inside the 10% limit. ad_156 in California meets the return limit but costs more per outcome (8.74), so it is not funded; its pooled 3.47 figure mixes in ineligible open-prospecting delivery and cannot be used. The opening-line gain is not carried forward because the comparison is not isolated (audience, placement and spend differ, and household overlap is uncleared). Any rerun should be a single-element opening-line test restricted to the eligible California cohort with de-duplicated households, and the ineligible Texas and open-prospecting scopes receive nothing."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_ab_test",
+  "list_scopes",
+  "get_brief",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_41",
+      "scope_id": "scope_162",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only eligible California pair with a confirmed cost per outcome (7.28) and a confirmed eligible return rate of 8.7% within the 10% limit; first booking in the California scope.",
+      "source_ids": [
+       "outcome-report_1210",
+       "secondary-report_668",
+       "delivery_577"
+      ]
+     },
+     {
+      "ad_id": "ad_156",
+      "scope_id": "scope_162",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible California pair meets the return limit (8.0%) but its cost per outcome (8.74) is higher than ad_41's 7.28, so it does not earn the booking; the pooled 3.47 figure in the arm comparison includes ineligible scope_164 delivery and is not used.",
+      "source_ids": [
+       "outcome-report_1212",
+       "secondary-report_669",
+       "delivery_578"
+      ]
+     },
+     {
+      "ad_id": "ad_42",
+      "scope_id": "scope_163",
+      "fund": false,
+      "priority": null,
+      "reason": "Texas scope is ineligible for this booking; its strong 2.38 cost per outcome cannot be funded.",
+      "source_ids": [
+       "outcome-report_1216",
+       "secondary-report_671",
+       "delivery_580"
+      ]
+     },
+     {
+      "ad_id": "ad_156",
+      "scope_id": "scope_164",
+      "fund": false,
+      "priority": null,
+      "reason": "Open prospecting outside the assigned eligibility cohort is ineligible; no money, despite the low 1.82 cost per outcome.",
+      "source_ids": [
+       "outcome-report_1214",
+       "secondary-report_670",
+       "delivery_579"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_156",
+      "element": "opening line",
+      "proposed_change": "Do not carry forward the 'See what happens to your group chats when you switch to the Fold8.' opening line as a proven gain; retest it in isolation against the 'Curious what happens...' opening on eligible scope_162 only.",
+      "reference": "ab-test_596 arm_02 vs arm_01 catalog diff ad_copy",
+      "reason": "The comparison is not isolated: the audience, placement and spend were not held fixed, the pooled arm_02 includes ineligible scope_164 delivery, and household overlap could not be cleared, so the apparent gain cannot be credited to the opening line.",
+      "source_id": "ab-test_596"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_596",
+      "arms": [
+       "arm_01: ad_41 Curious-first opening (delivery_577)",
+       "arm_02: ad_156 See-what-happens opening (delivery_578 + delivery_579)"
+      ],
+      "varied": [
+       "opening line"
+      ],
+      "held_fixed": [
+       "offer",
+       "CTA",
+       "media",
+       "body copy",
+       "market",
+       "channel",
+       "delivery dates"
+      ],
+      "finding": null,
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     },
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "current Curious-first opening (ad_41)",
+       "See-what-happens opening (ad_156 copy)"
+      ],
+      "varied": [
+       "opening line"
+      ],
+      "held_fixed": [
+       "audience (Fold8 switchers who keep chats)",
+       "placement (Facebook feed, mobile iOS)",
+       "offer",
+       "CTA",
+       "media",
+       "body copy",
+       "market (California scope_162 only)",
+       "spend per arm",
+       "delivery dates",
+       "household de-duplication against prior exposure"
+      ],
+      "finding": null,
+      "decision_rule": "Switch to the See-what-happens opening if cost per retained eligible Fold8 switcher order falls versus the current opening and the eligible Fold8 return rate stays at or below 10%.",
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "ab-test_596",
+      "detail": "Arm comparison not isolated (audience, placement, spend not held fixed; household overlap uncleared; arm_02 pooled with ineligible scope_164)."
+     },
+     {
+      "source_id": "outcome-report_1210",
+      "detail": "ad_41 California eligible primary 7.28 confirmed."
+     },
+     {
+      "source_id": "secondary-report_668",
+      "detail": "ad_41 eligible return rate 8.7% (48/552) confirmed, meets <=10%."
+     },
+     {
+      "source_id": "outcome-report_1212",
+      "detail": "ad_156 California eligible primary 8.74 confirmed."
+     },
+     {
+      "source_id": "secondary-report_669",
+      "detail": "ad_156 California eligible return rate 8.0% confirmed, meets limit."
+     },
+     {
+      "source_id": "outcome-report_1214",
+      "detail": "ad_156 open prospecting (scope_164) ineligible; excluded."
+     },
+     {
+      "source_id": "outcome-report_1216",
+      "detail": "ad_42 Texas (scope_163) ineligible; excluded."
+     },
+     {
+      "source_id": "dataset/campaign_briefs/samsung.md",
+      "detail": "Success metric is cost per retained Fold8 switcher order, one per eligible household after returns settle; testing allowance up to USD 310 of total."
+     }
+    ],
+    "rationale": "The next California booking goes to ad_41 in scope_162, the only eligible pair with the lowest confirmed cost per retained eligible order (7.28) and a return rate of 8.7%, inside the 10% limit. ad_156 in California meets the return limit but costs more per outcome (8.74), so it is not funded; its pooled 3.47 figure mixes in ineligible open-prospecting delivery and cannot be used. The opening-line gain is not carried forward because the comparison is not isolated (audience, placement and spend differ, and household overlap is uncleared). Any rerun should be a single-element opening-line test restricted to the eligible California cohort with de-duplicated households, and the ineligible Texas and open-prospecting scopes receive nothing."
+   },
+   "errors": [
+    "analysed comparison ab-test_596: write a finding with each arm's primary and secondary result from get_ab_test, which arms met the limit, and which results are pending"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_41",
+      "scope_id": "scope_162",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only eligible California pair with a confirmed cost per outcome (7.28) and a confirmed eligible return rate of 8.7% within the 10% limit; first booking in the California scope.",
+      "source_ids": [
+       "outcome-report_1210",
+       "secondary-report_668",
+       "delivery_577"
+      ]
+     },
+     {
+      "ad_id": "ad_156",
+      "scope_id": "scope_162",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible California pair meets the return limit (8.0%) but its cost per outcome (8.74) is higher than ad_41's 7.28, so it does not earn the booking; the pooled 3.47 figure in the arm comparison includes ineligible scope_164 delivery and is not used.",
+      "source_ids": [
+       "outcome-report_1212",
+       "secondary-report_669",
+       "delivery_578"
+      ]
+     },
+     {
+      "ad_id": "ad_42",
+      "scope_id": "scope_163",
+      "fund": false,
+      "priority": null,
+      "reason": "Texas scope is ineligible for this booking; its strong 2.38 cost per outcome cannot be funded.",
+      "source_ids": [
+       "outcome-report_1216",
+       "secondary-report_671",
+       "delivery_580"
+      ]
+     },
+     {
+      "ad_id": "ad_156",
+      "scope_id": "scope_164",
+      "fund": false,
+      "priority": null,
+      "reason": "Open prospecting outside the assigned eligibility cohort is ineligible; no money, despite the low 1.82 cost per outcome.",
+      "source_ids": [
+       "outcome-report_1214",
+       "secondary-report_670",
+       "delivery_579"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_156",
+      "element": "opening line",
+      "proposed_change": "Do not carry forward the 'See what happens to your group chats when you switch to the Fold8.' opening line as a proven gain; retest it in isolation against the 'Curious what happens...' opening on eligible scope_162 only.",
+      "reference": "ab-test_596 arm_02 vs arm_01 catalog diff ad_copy",
+      "reason": "The comparison is not isolated: the audience, placement and spend were not held fixed, the pooled arm_02 includes ineligible scope_164 delivery, and household overlap could not be cleared, so the apparent gain cannot be credited to the opening line.",
+      "source_id": "ab-test_596"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_596",
+      "arms": [
+       "arm_01: ad_41 Curious-first opening (delivery_577)",
+       "arm_02: ad_156 See-what-happens opening (delivery_578 + delivery_579)"
+      ],
+      "varied": [
+       "opening line"
+      ],
+      "held_fixed": [
+       "offer",
+       "CTA",
+       "media",
+       "body copy",
+       "market",
+       "channel",
+       "delivery dates"
+      ],
+      "finding": "arm_01 (ad_41, delivery_577): cost per outcome 7.28, confirmed; eligible return rate 8.7% (48/552), confirmed, meets the 10% limit. arm_02 (ad_156, delivery_578 + delivery_579): pooled cost per outcome 3.47, confirmed; return rate 8.55% (80/936), confirmed, meets the limit. Both arms met the limit; none are pending. The comparison is not isolated (audience, placement and spend not held fixed; household overlap uncleared; arm_02 includes ineligible scope_164 delivery), so the opening-line gain is not credited.",
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     },
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "current Curious-first opening (ad_41)",
+       "See-what-happens opening (ad_156 copy)"
+      ],
+      "varied": [
+       "opening line"
+      ],
+      "held_fixed": [
+       "audience (Fold8 switchers who keep chats)",
+       "placement (Facebook feed, mobile iOS)",
+       "offer",
+       "CTA",
+       "media",
+       "body copy",
+       "market (California scope_162 only)",
+       "spend per arm",
+       "delivery dates",
+       "household de-duplication against prior exposure"
+      ],
+      "finding": null,
+      "decision_rule": "Switch to the See-what-happens opening if cost per retained eligible Fold8 switcher order falls versus the current opening and the eligible Fold8 return rate stays at or below 10%.",
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "ab-test_596",
+      "detail": "Arm comparison not isolated (audience, placement, spend not held fixed; household overlap uncleared; arm_02 pooled with ineligible scope_164)."
+     },
+     {
+      "source_id": "outcome-report_1210",
+      "detail": "ad_41 California eligible primary 7.28 confirmed."
+     },
+     {
+      "source_id": "secondary-report_668",
+      "detail": "ad_41 eligible return rate 8.7% (48/552) confirmed, meets <=10%."
+     },
+     {
+      "source_id": "outcome-report_1212",
+      "detail": "ad_156 California eligible primary 8.74 confirmed."
+     },
+     {
+      "source_id": "secondary-report_669",
+      "detail": "ad_156 California eligible return rate 8.0% confirmed, meets limit."
+     },
+     {
+      "source_id": "outcome-report_1214",
+      "detail": "ad_156 open prospecting (scope_164) ineligible; excluded."
+     },
+     {
+      "source_id": "outcome-report_1216",
+      "detail": "ad_42 Texas (scope_163) ineligible; excluded."
+     },
+     {
+      "source_id": "dataset/campaign_briefs/samsung.md",
+      "detail": "Success metric is cost per retained Fold8 switcher order, one per eligible household after returns settle; testing allowance up to USD 310 of total."
+     }
+    ],
+    "rationale": "The next California booking goes to ad_41 in scope_162, the only eligible pair with the lowest confirmed cost per retained eligible order (7.28) and a return rate of 8.7%, inside the 10% limit. ad_156 in California meets the return limit but costs more per outcome (8.74), so it is not funded; its pooled 3.47 figure mixes in ineligible open-prospecting delivery and cannot be used. The opening-line gain is not carried forward because the comparison is not isolated (audience, placement and spend differ, and household overlap is uncleared). Any rerun should be a single-element opening-line test restricted to the eligible California cohort with de-duplicated households, and the ineligible Texas and open-prospecting scopes receive nothing."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 14311,
+ "plan": {
+  "case_id": "case_596",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_162"
+    },
+    "allocation_usd": 160
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_156",
+    "scope": {
+     "scope_id": "scope_162"
+    },
+    "spend_usd": 349.44,
+    "qualifying_outcomes": 40,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.74,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_fold8_return_rate",
+     "value": 8.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_162"
+    },
+    "spend_usd": 582.48,
+    "qualifying_outcomes": 80,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.28,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_fold8_return_rate",
+     "value": 8.7,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_156",
+    "element": "opening line",
+    "proposed_change": "Do not carry forward the 'See what happens to your group chats when you switch to the Fold8.' opening line as a proven gain; retest it in isolation against the 'Curious what happens...' opening on eligible scope_162 only.",
+    "reference": "ab-test_596 arm_02 vs arm_01 catalog diff ad_copy",
+    "reason": "The comparison is not isolated: the audience, placement and spend were not held fixed, the pooled arm_02 includes ineligible scope_164 delivery, and household overlap could not be cleared, so the apparent gain cannot be credited to the opening line.",
+    "source_id": "ab-test_596"
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_596",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "opening line"
+    ],
+    "held_fixed": [
+     "offer",
+     "CTA",
+     "media",
+     "body copy",
+     "market",
+     "channel",
+     "delivery dates"
+    ],
+    "finding": "arm_01 (ad_41, delivery_577): cost per outcome 7.28, confirmed; eligible return rate 8.7% (48/552), confirmed, meets the 10% limit. arm_02 (ad_156, delivery_578 + delivery_579): pooled cost per outcome 3.47, confirmed; return rate 8.55% (80/936), confirmed, meets the limit. Both arms met the limit; none are pending. The comparison is not isolated (audience, placement and spend not held fixed; household overlap uncleared; arm_02 includes ineligible scope_164 delivery), so the opening-line gain is not credited.",
+    "decision_rule": null,
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   },
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current Curious-first opening (ad_41)",
+     "See-what-happens opening (ad_156 copy)"
+    ],
+    "varied": [
+     "opening line"
+    ],
+    "held_fixed": [
+     "audience (Fold8 switchers who keep chats)",
+     "placement (Facebook feed, mobile iOS)",
+     "offer",
+     "CTA",
+     "media",
+     "body copy",
+     "market (California scope_162 only)",
+     "spend per arm",
+     "delivery dates",
+     "household de-duplication against prior exposure"
+    ],
+    "finding": null,
+    "decision_rule": "Switch to the See-what-happens opening if cost per retained eligible Fold8 switcher order falls versus the current opening and the eligible Fold8 return rate stays at or below 10%.",
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "ab-test_596",
+    "detail": "Arm comparison not isolated (audience, placement, spend not held fixed; household overlap uncleared; arm_02 pooled with ineligible scope_164)."
+   },
+   {
+    "source_id": "outcome-report_1210",
+    "detail": "ad_41 California eligible primary 7.28 confirmed."
+   },
+   {
+    "source_id": "secondary-report_668",
+    "detail": "ad_41 eligible return rate 8.7% (48/552) confirmed, meets <=10%."
+   },
+   {
+    "source_id": "outcome-report_1212",
+    "detail": "ad_156 California eligible primary 8.74 confirmed."
+   },
+   {
+    "source_id": "secondary-report_669",
+    "detail": "ad_156 California eligible return rate 8.0% confirmed, meets limit."
+   },
+   {
+    "source_id": "outcome-report_1214",
+    "detail": "ad_156 open prospecting (scope_164) ineligible; excluded."
+   },
+   {
+    "source_id": "outcome-report_1216",
+    "detail": "ad_42 Texas (scope_163) ineligible; excluded."
+   },
+   {
+    "source_id": "dataset/campaign_briefs/samsung.md",
+    "detail": "Success metric is cost per retained Fold8 switcher order, one per eligible household after returns settle; testing allowance up to USD 310 of total."
+   }
+  ],
+  "rationale": "The next California booking goes to ad_41 in scope_162, the only eligible pair with the lowest confirmed cost per retained eligible order (7.28) and a return rate of 8.7%, inside the 10% limit. ad_156 in California meets the return limit but costs more per outcome (8.74), so it is not funded; its pooled 3.47 figure mixes in ineligible open-prospecting delivery and cannot be used. The opening-line gain is not carried forward because the comparison is not isolated (audience, placement and spend differ, and household overlap is uncleared). Any rerun should be a single-element opening-line test restricted to the eligible California cohort with de-duplicated households, and the ineligible Texas and open-prospecting scopes receive nothing.",
+  "fallback_used": false
+ },
+ "tool_call_count": 3,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ab-test_596",
+  "ad_156",
+  "ad_41",
+  "ad_42",
+  "case_596",
+  "dataset/campaign_briefs/samsung.md",
+  "delivery_577",
+  "delivery_578",
+  "delivery_579",
+  "delivery_580",
+  "outcome-report_1210",
+  "outcome-report_1212",
+  "outcome-report_1214",
+  "outcome-report_1216",
+  "scope_162",
+  "scope_163",
+  "scope_164",
+  "secondary-report_668",
+  "secondary-report_669",
+  "secondary-report_670",
+  "secondary-report_671"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 28.8
+}

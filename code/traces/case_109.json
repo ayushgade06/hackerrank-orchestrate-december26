@@ -1,0 +1,821 @@
+{
+ "case_id": "case_109",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Recommend a follow-up creative test for ad_58 only if the current cohort has a settled count of zero."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Say what budget can be committed now",
+    "quote": {
+     "source_id": "question",
+     "text": "What can we commit now"
+    }
+   },
+   {
+    "kind": "creative_brief",
+    "detail": "Advise whether to revise the next creative after the disappointing launch",
+    "quote": {
+     "source_id": "question",
+     "text": "whether to revise the next creative"
+    }
+   },
+   {
+    "kind": "propose_test",
+    "detail": "Decide what should happen to the current test",
+    "quote": {
+     "source_id": "question",
+     "text": "what should happen to the test"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "A workspace counts once its first announcement is confirmed live on both assigned channels.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_109",
+   "campaign_id": "campaign_13",
+   "question": "The client asks whether to revise the next creative after a disappointing launch for first verified two-channel cross-posts. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_58 only if the current cohort has a settled count of zero. A workspace counts once its first announcement is confirmed live on both assigned channels.",
+   "as_of": "2026-04-07",
+   "decision_deadline": "2026-04-10",
+   "budget_usd": 135.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_confirmed_two_channel_cross_post",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "two_channel_publication_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_109",
+  "question": "The client asks whether to revise the next creative after a disappointing launch for first verified two-channel cross-posts. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_58 only if the current cohort has a settled count of zero. A workspace counts once its first announcement is confirmed live on both assigned channels.",
+  "request": {
+   "campaign_id": "campaign_13",
+   "as_of": "2026-04-07",
+   "decision_deadline": "2026-04-10",
+   "budget_usd": 135.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_confirmed_two_channel_cross_post",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "two_channel_publication_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Say what budget can be committed now"
+    },
+    {
+     "kind": "creative_brief",
+     "detail": "Advise whether to revise the next creative after the disappointing launch"
+    },
+    {
+     "kind": "propose_test",
+     "detail": "Decide what should happen to the current test"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Recommend a follow-up creative test for ad_58 only if the current cohort has a settled count of zero."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_58",
+    "scope_id": "scope_366",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "US Eastern",
+     "audience": "Small teams with a launch post saved in their workspace",
+     "platform": "Fanout",
+     "channel": "publishing_checklist",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_871"
+    ],
+    "spend_usd": 271.52,
+    "qualifying_outcomes": 0,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": [
+      "outcome-report_1762"
+     ]
+    },
+    "secondary": {
+     "value_pct": 10.32,
+     "numerator": 39,
+     "denominator": 378,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_940"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 45,
+      "current_numerator": 39,
+      "steps": "floor(12% x 378) = floor(45.36) = 45"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 135.0,
+     "binding": "budget",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "primary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_61",
+    "scope_id": "scope_366",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "US Eastern",
+     "audience": "Small teams with a launch post saved in their workspace",
+     "platform": "Fanout",
+     "channel": "publishing_checklist",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_872"
+    ],
+    "spend_usd": 322.44,
+    "qualifying_outcomes": 44,
+    "primary": {
+     "value": 7.33,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1760"
+     ]
+    },
+    "secondary": {
+     "value_pct": 10.11,
+     "numerator": 36,
+     "denominator": 356,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_941"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 42,
+      "current_numerator": 36,
+      "steps": "floor(12% x 356) = floor(42.72) = 42"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 67.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": null,
+     "ad_limit_usd": 67.0,
+     "ad_limit_id": "ad-limit_79",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_58",
+    "scope_id": "scope_367",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "US Pacific",
+     "audience": "Small teams with a launch post saved in their workspace",
+     "platform": "Fanout",
+     "channel": "publishing_checklist",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_873"
+    ],
+    "spend_usd": 135.76,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "value": 16.97,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1764"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.77,
+     "numerator": 20,
+     "denominator": 228,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_942"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 27,
+      "current_numerator": 20,
+      "steps": "floor(12% x 228) = floor(27.36) = 27"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8201,
+   "output_tokens": 929,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_brief",
+     "input": {}
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9454,
+   "output_tokens": 1479,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_61",
+        "scope_id": "scope_366",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only pair with a confirmed primary (cost per confirmed cross-post) and a confirmed secondary within the 12% failure limit; headroom is capped by ad-limit_79.",
+        "source_ids": [
+         "outcome-report_1760",
+         "secondary-report_941",
+         "ad-limit_79"
+        ]
+       },
+       {
+        "ad_id": "ad_58",
+        "scope_id": "scope_366",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary metric unavailable with zero qualifying outcomes; cost per outcome cannot be judged, so no funding. Secondary passes but does not qualify a pair whose primary is unproven.",
+        "source_ids": [
+         "outcome-report_1762",
+         "secondary-report_940"
+        ]
+       },
+       {
+        "ad_id": "ad_58",
+        "scope_id": "scope_367",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible; it gets no money regardless of its results.",
+        "source_ids": [
+         "secondary-report_942"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1760",
+        "detail": "ad_61 scope_366 confirmed primary, cost per confirmed cross-post 7.33"
+       },
+       {
+        "source_id": "secondary-report_941",
+        "detail": "ad_61 scope_366 failure rate 10.11% confirmed, within 12% limit"
+       },
+       {
+        "source_id": "ad-limit_79",
+        "detail": "ad_61 scope_366 ad limit is the binding cap on what can be committed now"
+       },
+       {
+        "source_id": "outcome-report_1762",
+        "detail": "ad_58 scope_366 primary unavailable, zero qualifying outcomes, not settled"
+       },
+       {
+        "source_id": "secondary-report_940",
+        "detail": "ad_58 scope_366 failure rate 10.32% confirmed; does not offset missing primary"
+       },
+       {
+        "source_id": "secondary-report_942",
+        "detail": "ad_58 scope_367 is in an ineligible scope (US Pacific)"
+       },
+       {
+        "source_id": "dataset/campaign_briefs/fanout.md",
+        "detail": "Primary metric is cost per first confirmed cross-post; a workspace counts once"
+       }
+      ],
+      "rationale": "Commit only the ad_61 scope_366 headroom now, since it is the only pair with a confirmed cost per outcome and a confirmed secondary within the 12% failure limit; the rest of the request budget stays unallocated. ad_58 in scope_366 has no settled primary (zero outcomes, unavailable), and its only other outcomes sit in ineligible scope_367, so the account condition for a follow-up ad_58 creative test (a settled count of zero in the current cohort) is not met and no follow-up test is recommended. Revisit the creative and the test only after the primary settles for ad_58 and the scheduled posts have settled before the decision deadline."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 11024,
+   "output_tokens": 1612,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_61",
+        "scope_id": "scope_366",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only pair with a confirmed primary (cost per confirmed cross-post) and a confirmed secondary within the 12% failure limit; headroom is capped by ad-limit_79.",
+        "source_ids": [
+         "outcome-report_1760",
+         "secondary-report_941",
+         "ad-limit_79"
+        ]
+       },
+       {
+        "ad_id": "ad_58",
+        "scope_id": "scope_366",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary metric unavailable with zero qualifying outcomes; cost per outcome cannot be judged, so no funding. Secondary passes but does not qualify a pair whose primary is unproven.",
+        "source_ids": [
+         "outcome-report_1762",
+         "secondary-report_940"
+        ]
+       },
+       {
+        "ad_id": "ad_58",
+        "scope_id": "scope_367",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible; it gets no money regardless of its results.",
+        "source_ids": [
+         "secondary-report_942"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current ad_58 creative",
+         "revised opening creative"
+        ],
+        "varied": [
+         "opening creative"
+        ],
+        "held_fixed": [
+         "audience",
+         "placement",
+         "offer",
+         "copy",
+         "spend per arm"
+        ],
+        "decision_rule": "Switch if cost per confirmed cross-post falls and the two-channel failure rate stays at or below 12%. Run only if the ad_58 eligible cohort settles at zero qualifying outcomes; otherwise do not launch.",
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1760",
+        "detail": "ad_61 scope_366 confirmed primary, cost per confirmed cross-post 7.33"
+       },
+       {
+        "source_id": "secondary-report_941",
+        "detail": "ad_61 scope_366 failure rate 10.11% confirmed, within 12% limit"
+       },
+       {
+        "source_id": "ad-limit_79",
+        "detail": "ad_61 scope_366 ad limit is the binding cap on what can be committed now"
+       },
+       {
+        "source_id": "outcome-report_1762",
+        "detail": "ad_58 scope_366 primary unavailable, zero qualifying outcomes, not settled"
+       },
+       {
+        "source_id": "secondary-report_940",
+        "detail": "ad_58 scope_366 failure rate 10.32% confirmed; does not offset missing primary"
+       },
+       {
+        "source_id": "secondary-report_942",
+        "detail": "ad_58 scope_367 is in an ineligible scope (US Pacific)"
+       },
+       {
+        "source_id": "dataset/campaign_briefs/fanout.md",
+        "detail": "Primary metric is cost per first confirmed cross-post; a workspace counts once"
+       }
+      ],
+      "rationale": "Commit only the ad_61 scope_366 headroom now, since it is the only pair with a confirmed cost per outcome and a confirmed secondary within the 12% failure limit; the rest of the request budget stays unallocated. ad_58 in scope_366 has no settled primary (zero outcomes, unavailable), and its other outcomes sit in ineligible scope_367, so the account condition for a follow-up ad_58 creative test (a settled zero count) is not met and no test is recommended yet. The proposed creative comparison is held until that count settles before the decision deadline."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_brief",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_61",
+      "scope_id": "scope_366",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only pair with a confirmed primary (cost per confirmed cross-post) and a confirmed secondary within the 12% failure limit; headroom is capped by ad-limit_79.",
+      "source_ids": [
+       "outcome-report_1760",
+       "secondary-report_941",
+       "ad-limit_79"
+      ]
+     },
+     {
+      "ad_id": "ad_58",
+      "scope_id": "scope_366",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary metric unavailable with zero qualifying outcomes; cost per outcome cannot be judged, so no funding. Secondary passes but does not qualify a pair whose primary is unproven.",
+      "source_ids": [
+       "outcome-report_1762",
+       "secondary-report_940"
+      ]
+     },
+     {
+      "ad_id": "ad_58",
+      "scope_id": "scope_367",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible; it gets no money regardless of its results.",
+      "source_ids": [
+       "secondary-report_942"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1760",
+      "detail": "ad_61 scope_366 confirmed primary, cost per confirmed cross-post 7.33"
+     },
+     {
+      "source_id": "secondary-report_941",
+      "detail": "ad_61 scope_366 failure rate 10.11% confirmed, within 12% limit"
+     },
+     {
+      "source_id": "ad-limit_79",
+      "detail": "ad_61 scope_366 ad limit is the binding cap on what can be committed now"
+     },
+     {
+      "source_id": "outcome-report_1762",
+      "detail": "ad_58 scope_366 primary unavailable, zero qualifying outcomes, not settled"
+     },
+     {
+      "source_id": "secondary-report_940",
+      "detail": "ad_58 scope_366 failure rate 10.32% confirmed; does not offset missing primary"
+     },
+     {
+      "source_id": "secondary-report_942",
+      "detail": "ad_58 scope_367 is in an ineligible scope (US Pacific)"
+     },
+     {
+      "source_id": "dataset/campaign_briefs/fanout.md",
+      "detail": "Primary metric is cost per first confirmed cross-post; a workspace counts once"
+     }
+    ],
+    "rationale": "Commit only the ad_61 scope_366 headroom now, since it is the only pair with a confirmed cost per outcome and a confirmed secondary within the 12% failure limit; the rest of the request budget stays unallocated. ad_58 in scope_366 has no settled primary (zero outcomes, unavailable), and its only other outcomes sit in ineligible scope_367, so the account condition for a follow-up ad_58 creative test (a settled count of zero in the current cohort) is not met and no follow-up test is recommended. Revisit the creative and the test only after the primary settles for ad_58 and the scheduled posts have settled before the decision deadline."
+   },
+   "errors": [
+    "the request involves a test (asked for, or priced in the request or its notes): add a comparison with status 'proposed' that answers whether it can run; code fills its cost and timing"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_61",
+      "scope_id": "scope_366",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only pair with a confirmed primary (cost per confirmed cross-post) and a confirmed secondary within the 12% failure limit; headroom is capped by ad-limit_79.",
+      "source_ids": [
+       "outcome-report_1760",
+       "secondary-report_941",
+       "ad-limit_79"
+      ]
+     },
+     {
+      "ad_id": "ad_58",
+      "scope_id": "scope_366",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary metric unavailable with zero qualifying outcomes; cost per outcome cannot be judged, so no funding. Secondary passes but does not qualify a pair whose primary is unproven.",
+      "source_ids": [
+       "outcome-report_1762",
+       "secondary-report_940"
+      ]
+     },
+     {
+      "ad_id": "ad_58",
+      "scope_id": "scope_367",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible; it gets no money regardless of its results.",
+      "source_ids": [
+       "secondary-report_942"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "current ad_58 creative",
+       "revised opening creative"
+      ],
+      "varied": [
+       "opening creative"
+      ],
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "copy",
+       "spend per arm"
+      ],
+      "finding": null,
+      "decision_rule": "Switch if cost per confirmed cross-post falls and the two-channel failure rate stays at or below 12%. Run only if the ad_58 eligible cohort settles at zero qualifying outcomes; otherwise do not launch.",
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1760",
+      "detail": "ad_61 scope_366 confirmed primary, cost per confirmed cross-post 7.33"
+     },
+     {
+      "source_id": "secondary-report_941",
+      "detail": "ad_61 scope_366 failure rate 10.11% confirmed, within 12% limit"
+     },
+     {
+      "source_id": "ad-limit_79",
+      "detail": "ad_61 scope_366 ad limit is the binding cap on what can be committed now"
+     },
+     {
+      "source_id": "outcome-report_1762",
+      "detail": "ad_58 scope_366 primary unavailable, zero qualifying outcomes, not settled"
+     },
+     {
+      "source_id": "secondary-report_940",
+      "detail": "ad_58 scope_366 failure rate 10.32% confirmed; does not offset missing primary"
+     },
+     {
+      "source_id": "secondary-report_942",
+      "detail": "ad_58 scope_367 is in an ineligible scope (US Pacific)"
+     },
+     {
+      "source_id": "dataset/campaign_briefs/fanout.md",
+      "detail": "Primary metric is cost per first confirmed cross-post; a workspace counts once"
+     }
+    ],
+    "rationale": "Commit only the ad_61 scope_366 headroom now, since it is the only pair with a confirmed cost per outcome and a confirmed secondary within the 12% failure limit; the rest of the request budget stays unallocated. ad_58 in scope_366 has no settled primary (zero outcomes, unavailable), and its other outcomes sit in ineligible scope_367, so the account condition for a follow-up ad_58 creative test (a settled zero count) is not met and no test is recommended yet. The proposed creative comparison is held until that count settles before the decision deadline."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 11024,
+ "plan": {
+  "case_id": "case_109",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_61",
+    "scope": {
+     "scope_id": "scope_366"
+    },
+    "allocation_usd": 67
+   }
+  ],
+  "unallocated_budget_usd": 68.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_58",
+    "scope": {
+     "scope_id": "scope_366"
+    },
+    "spend_usd": 271.52,
+    "qualifying_outcomes": 0,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "unavailable"
+    },
+    "secondary": {
+     "name": "two_channel_publication_failure_rate",
+     "value": 10.32,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_61",
+    "scope": {
+     "scope_id": "scope_366"
+    },
+    "spend_usd": 322.44,
+    "qualifying_outcomes": 44,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.33,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publication_failure_rate",
+     "value": 10.11,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current ad_58 creative",
+     "revised opening creative"
+    ],
+    "varied": [
+     "opening creative"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer",
+     "copy",
+     "spend per arm"
+    ],
+    "finding": null,
+    "decision_rule": "Switch if cost per confirmed cross-post falls and the two-channel failure rate stays at or below 12%. Run only if the ad_58 eligible cohort settles at zero qualifying outcomes; otherwise do not launch.",
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_1760",
+    "detail": "ad_61 scope_366 confirmed primary, cost per confirmed cross-post 7.33"
+   },
+   {
+    "source_id": "secondary-report_941",
+    "detail": "ad_61 scope_366 failure rate 10.11% confirmed, within 12% limit"
+   },
+   {
+    "source_id": "ad-limit_79",
+    "detail": "ad_61 scope_366 ad limit is the binding cap on what can be committed now"
+   },
+   {
+    "source_id": "outcome-report_1762",
+    "detail": "ad_58 scope_366 primary unavailable, zero qualifying outcomes, not settled"
+   },
+   {
+    "source_id": "secondary-report_940",
+    "detail": "ad_58 scope_366 failure rate 10.32% confirmed; does not offset missing primary"
+   },
+   {
+    "source_id": "secondary-report_942",
+    "detail": "ad_58 scope_367 is in an ineligible scope (US Pacific)"
+   },
+   {
+    "source_id": "dataset/campaign_briefs/fanout.md",
+    "detail": "Primary metric is cost per first confirmed cross-post; a workspace counts once"
+   }
+  ],
+  "rationale": "Commit only the ad_61 scope_366 headroom now, since it is the only pair with a confirmed cost per outcome and a confirmed secondary within the 12% failure limit; the rest of the request budget stays unallocated. ad_58 in scope_366 has no settled primary (zero outcomes, unavailable), and its other outcomes sit in ineligible scope_367, so the account condition for a follow-up ad_58 creative test (a settled zero count) is not met and no test is recommended yet. The proposed creative comparison is held until that count settles before the decision deadline.",
+  "fallback_used": false
+ },
+ "tool_call_count": 1,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_79",
+  "ad_58",
+  "ad_61",
+  "case_109",
+  "dataset/campaign_briefs/fanout.md",
+  "delivery_871",
+  "delivery_872",
+  "delivery_873",
+  "outcome-report_1760",
+  "outcome-report_1762",
+  "outcome-report_1764",
+  "scope_366",
+  "scope_367",
+  "secondary-report_940",
+  "secondary-report_941",
+  "secondary-report_942"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 27.4
+}

@@ -1,0 +1,752 @@
+{
+ "case_id": "case_73",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "benchmark_check",
+    "detail": "Say whether the past campaign report is a usable benchmark for this client",
+    "quote": {
+     "source_id": "question",
+     "text": "Does it give us a usable benchmark for this client"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Allocate spend for first submitted reviews of passing agent changes",
+    "quote": {
+     "source_id": "question",
+     "text": "where should we spend for first submitted reviews of passing agent changes?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [
+   "delivery_1988"
+  ],
+  "qualifying_outcome_text": "Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_73",
+   "campaign_id": "campaign_29",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first submitted reviews of passing agent changes? Use delivery_1988 as the reference extract for this review. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+   "as_of": "2026-10-10",
+   "decision_deadline": "2026-10-13",
+   "budget_usd": 125.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_submitted_review_of_passing_agent_change",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_exercise_test_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_73",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first submitted reviews of passing agent changes? Use delivery_1988 as the reference extract for this review. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+  "request": {
+   "campaign_id": "campaign_29",
+   "as_of": "2026-10-10",
+   "decision_deadline": "2026-10-13",
+   "budget_usd": 125.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_submitted_review_of_passing_agent_change",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_exercise_test_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "benchmark_check",
+     "detail": "Say whether the past campaign report is a usable benchmark for this client"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Allocate spend for first submitted reviews of passing agent changes"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [
+    "delivery_1988"
+   ],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [
+   {
+    "delivery_id": "delivery_1988",
+    "ad_id": "ad_135",
+    "scope_id": "scope_1099",
+    "usable": false,
+    "reasons": [
+     "counts no outcome event, not the client's first_submitted_review_of_passing_agent_change",
+     "window unknown days vs the client's [3]"
+    ],
+    "outcome_report_ids": [
+     "outcome-report_4178"
+    ]
+   }
+  ],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_135",
+    "scope_id": "scope_1099",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Developers preparing their first tested agent change",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1988"
+    ],
+    "spend_usd": 352.28,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": []
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": null,
+     "status": "unavailable",
+     "meets_limit": null,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "primary_unavailable",
+     "secondary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_135",
+    "scope_id": "scope_1100",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Developers preparing their first tested agent change",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1985"
+    ],
+    "spend_usd": 373.04,
+    "qualifying_outcomes": 76,
+    "primary": {
+     "value": 4.91,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4172"
+     ]
+    },
+    "secondary": {
+     "value_pct": 10.0,
+     "numerator": 16,
+     "denominator": 160,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2050"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 19,
+      "current_numerator": 16,
+      "steps": "floor(12% x 160) = floor(19.20) = 19"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_136",
+    "scope_id": "scope_1100",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Developers preparing their first tested agent change",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1986"
+    ],
+    "spend_usd": 373.04,
+    "qualifying_outcomes": 60,
+    "primary": {
+     "value": 6.22,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4174"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.8,
+     "numerator": 20,
+     "denominator": 204,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2051"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 24,
+      "current_numerator": 20,
+      "steps": "floor(12% x 204) = floor(24.48) = 24"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_136",
+    "scope_id": "scope_1101",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "West Coast",
+     "audience": "Developers preparing their first tested agent change",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1987"
+    ],
+    "spend_usd": 439.32,
+    "qualifying_outcomes": 116,
+    "primary": {
+     "value": 3.79,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4176"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.24,
+     "numerator": 44,
+     "denominator": 476,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2052"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 57,
+      "current_numerator": 44,
+      "steps": "floor(12% x 476) = floor(57.12) = 57"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8650,
+   "output_tokens": 1710,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_135",
+        "scope_id": "scope_1100",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope with a confirmed primary of 4.91 cost per first submitted review (lowest of the eligible pairs) and a confirmed secondary of 10% at or below the 12% limit; the limit boundary allows up to 19 failures against 16 observed.",
+        "source_ids": [
+         "outcome-report_4172",
+         "secondary-report_2050",
+         "delivery_1985"
+        ]
+       },
+       {
+        "ad_id": "ad_136",
+        "scope_id": "scope_1100",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible scope with a confirmed primary of 6.22 (higher cost per outcome than ad_135) and a confirmed secondary of 9.8% within the 12% limit; funded only as second priority from the remaining headroom on the same scope cap.",
+        "source_ids": [
+         "outcome-report_4174",
+         "secondary-report_2051",
+         "delivery_1986"
+        ]
+       },
+       {
+        "ad_id": "ad_135",
+        "scope_id": "scope_1099",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible for this client; no spend allowed, and its primary and secondary results are unavailable.",
+        "source_ids": [
+         "delivery_1988"
+        ]
+       },
+       {
+        "ad_id": "ad_136",
+        "scope_id": "scope_1101",
+        "fund": false,
+        "priority": null,
+        "reason": "West Coast scope is ineligible for this client, so it gets no spend despite a confirmed 3.79 primary and 9.24% secondary.",
+        "source_ids": [
+         "outcome-report_4176",
+         "secondary-report_2052"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_4178",
+        "detail": "delivery_1988 (ad_135, scope_1099) counts no outcome event matching first_submitted_review_of_passing_agent_change and its window is unknown versus the client's 3 days, so it is not a usable benchmark."
+       },
+       {
+        "source_id": "delivery_1985",
+        "detail": "ad_135 on scope_1100: 76 qualifying outcomes, 373.04 spend, primary 4.91 confirmed."
+       },
+       {
+        "source_id": "delivery_1986",
+        "detail": "ad_136 on scope_1100: 60 qualifying outcomes, 373.04 spend, primary 6.22 confirmed."
+       }
+      ],
+      "rationale": "The past campaign report (delivery_1988) is not a usable benchmark for this client: it counts no first-submitted-review outcome and its window does not match the 3-day window. Within the eligible scope_1100, ad_135 has the lowest confirmed cost per outcome (4.91) and meets the 12% first-exercise failure limit (10% observed), so it is funded first; ad_136 (6.22, 9.8%) is funded second from the remaining headroom on the same scope cap. Both West Coast and the scope_1099 pair are ineligible and receive nothing, and any budget not absorbed by the scope cap stays unspent."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10512,
+   "output_tokens": 1256,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_135",
+        "scope_id": "scope_1100",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope with a confirmed primary of 4.91 cost per first submitted review (lowest of the eligible pairs) and a confirmed secondary of 10% at or below the 12% limit; the limit boundary allows up to 19 failures against 16 observed.",
+        "source_ids": [
+         "outcome-report_4172",
+         "secondary-report_2050",
+         "delivery_1985"
+        ]
+       },
+       {
+        "ad_id": "ad_136",
+        "scope_id": "scope_1100",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and confirmed (primary 6.22, secondary 9.8% within limit) but higher cost per outcome than ad_135, and the shared scope_1100 cap is fully used by ad_135, so it receives no spend.",
+        "source_ids": [
+         "outcome-report_4174",
+         "secondary-report_2051",
+         "delivery_1986"
+        ]
+       },
+       {
+        "ad_id": "ad_135",
+        "scope_id": "scope_1099",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible for this client; no spend allowed, and its primary and secondary results are unavailable.",
+        "source_ids": [
+         "delivery_1988"
+        ]
+       },
+       {
+        "ad_id": "ad_136",
+        "scope_id": "scope_1101",
+        "fund": false,
+        "priority": null,
+        "reason": "West Coast scope is ineligible for this client, so it gets no spend despite a confirmed 3.79 primary and 9.24% secondary.",
+        "source_ids": [
+         "outcome-report_4176",
+         "secondary-report_2052"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_4178",
+        "detail": "delivery_1988 (ad_135, scope_1099) counts no outcome event matching first_submitted_review_of_passing_agent_change and its window is unknown versus the client's 3 days, so it is not a usable benchmark."
+       },
+       {
+        "source_id": "delivery_1985",
+        "detail": "ad_135 on scope_1100: 76 qualifying outcomes, 373.04 spend, primary 4.91 confirmed."
+       },
+       {
+        "source_id": "delivery_1986",
+        "detail": "ad_136 on scope_1100: 60 qualifying outcomes, 373.04 spend, primary 6.22 confirmed."
+       }
+      ],
+      "rationale": "The past campaign report (delivery_1988) is not a usable benchmark for this client: it counts no first-submitted-review outcome and its window does not match the 3-day window. Within the only eligible scope with confirmed results, scope_1100, ad_135 has the lowest cost per outcome (4.91) and meets the 12% first-exercise failure limit (10% observed), so the full $125 goes to ad_135. ad_136 (6.22, 9.8%) is not funded because the shared scope cap is used up and it costs more per outcome; the West Coast and scope_1099 pairs are ineligible and receive nothing."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_135",
+      "scope_id": "scope_1100",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope with a confirmed primary of 4.91 cost per first submitted review (lowest of the eligible pairs) and a confirmed secondary of 10% at or below the 12% limit; the limit boundary allows up to 19 failures against 16 observed.",
+      "source_ids": [
+       "outcome-report_4172",
+       "secondary-report_2050",
+       "delivery_1985"
+      ]
+     },
+     {
+      "ad_id": "ad_136",
+      "scope_id": "scope_1100",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible scope with a confirmed primary of 6.22 (higher cost per outcome than ad_135) and a confirmed secondary of 9.8% within the 12% limit; funded only as second priority from the remaining headroom on the same scope cap.",
+      "source_ids": [
+       "outcome-report_4174",
+       "secondary-report_2051",
+       "delivery_1986"
+      ]
+     },
+     {
+      "ad_id": "ad_135",
+      "scope_id": "scope_1099",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible for this client; no spend allowed, and its primary and secondary results are unavailable.",
+      "source_ids": [
+       "delivery_1988"
+      ]
+     },
+     {
+      "ad_id": "ad_136",
+      "scope_id": "scope_1101",
+      "fund": false,
+      "priority": null,
+      "reason": "West Coast scope is ineligible for this client, so it gets no spend despite a confirmed 3.79 primary and 9.24% secondary.",
+      "source_ids": [
+       "outcome-report_4176",
+       "secondary-report_2052"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_4178",
+      "detail": "delivery_1988 (ad_135, scope_1099) counts no outcome event matching first_submitted_review_of_passing_agent_change and its window is unknown versus the client's 3 days, so it is not a usable benchmark."
+     },
+     {
+      "source_id": "delivery_1985",
+      "detail": "ad_135 on scope_1100: 76 qualifying outcomes, 373.04 spend, primary 4.91 confirmed."
+     },
+     {
+      "source_id": "delivery_1986",
+      "detail": "ad_136 on scope_1100: 60 qualifying outcomes, 373.04 spend, primary 6.22 confirmed."
+     }
+    ],
+    "rationale": "The past campaign report (delivery_1988) is not a usable benchmark for this client: it counts no first-submitted-review outcome and its window does not match the 3-day window. Within the eligible scope_1100, ad_135 has the lowest confirmed cost per outcome (4.91) and meets the 12% first-exercise failure limit (10% observed), so it is funded first; ad_136 (6.22, 9.8%) is funded second from the remaining headroom on the same scope cap. Both West Coast and the scope_1099 pair are ineligible and receive nothing, and any budget not absorbed by the scope cap stays unspent."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_136@scope_1100 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_135@scope_1100=$125; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_135",
+      "scope_id": "scope_1100",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope with a confirmed primary of 4.91 cost per first submitted review (lowest of the eligible pairs) and a confirmed secondary of 10% at or below the 12% limit; the limit boundary allows up to 19 failures against 16 observed.",
+      "source_ids": [
+       "outcome-report_4172",
+       "secondary-report_2050",
+       "delivery_1985"
+      ]
+     },
+     {
+      "ad_id": "ad_136",
+      "scope_id": "scope_1100",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and confirmed (primary 6.22, secondary 9.8% within limit) but higher cost per outcome than ad_135, and the shared scope_1100 cap is fully used by ad_135, so it receives no spend.",
+      "source_ids": [
+       "outcome-report_4174",
+       "secondary-report_2051",
+       "delivery_1986"
+      ]
+     },
+     {
+      "ad_id": "ad_135",
+      "scope_id": "scope_1099",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible for this client; no spend allowed, and its primary and secondary results are unavailable.",
+      "source_ids": [
+       "delivery_1988"
+      ]
+     },
+     {
+      "ad_id": "ad_136",
+      "scope_id": "scope_1101",
+      "fund": false,
+      "priority": null,
+      "reason": "West Coast scope is ineligible for this client, so it gets no spend despite a confirmed 3.79 primary and 9.24% secondary.",
+      "source_ids": [
+       "outcome-report_4176",
+       "secondary-report_2052"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_4178",
+      "detail": "delivery_1988 (ad_135, scope_1099) counts no outcome event matching first_submitted_review_of_passing_agent_change and its window is unknown versus the client's 3 days, so it is not a usable benchmark."
+     },
+     {
+      "source_id": "delivery_1985",
+      "detail": "ad_135 on scope_1100: 76 qualifying outcomes, 373.04 spend, primary 4.91 confirmed."
+     },
+     {
+      "source_id": "delivery_1986",
+      "detail": "ad_136 on scope_1100: 60 qualifying outcomes, 373.04 spend, primary 6.22 confirmed."
+     }
+    ],
+    "rationale": "The past campaign report (delivery_1988) is not a usable benchmark for this client: it counts no first-submitted-review outcome and its window does not match the 3-day window. Within the only eligible scope with confirmed results, scope_1100, ad_135 has the lowest cost per outcome (4.91) and meets the 12% first-exercise failure limit (10% observed), so the full $125 goes to ad_135. ad_136 (6.22, 9.8%) is not funded because the shared scope cap is used up and it costs more per outcome; the West Coast and scope_1099 pairs are ineligible and receive nothing."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10512,
+ "plan": {
+  "case_id": "case_73",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_135",
+    "scope": {
+     "scope_id": "scope_1100"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_135",
+    "scope": {
+     "scope_id": "scope_1100"
+    },
+    "spend_usd": 373.04,
+    "qualifying_outcomes": 76,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.91,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_exercise_test_failure_rate",
+     "value": 10.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_136",
+    "scope": {
+     "scope_id": "scope_1100"
+    },
+    "spend_usd": 373.04,
+    "qualifying_outcomes": 60,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.22,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_exercise_test_failure_rate",
+     "value": 9.8,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_4178",
+    "detail": "delivery_1988 (ad_135, scope_1099) counts no outcome event matching first_submitted_review_of_passing_agent_change and its window is unknown versus the client's 3 days, so it is not a usable benchmark."
+   },
+   {
+    "source_id": "delivery_1985",
+    "detail": "ad_135 on scope_1100: 76 qualifying outcomes, 373.04 spend, primary 4.91 confirmed."
+   },
+   {
+    "source_id": "delivery_1986",
+    "detail": "ad_136 on scope_1100: 60 qualifying outcomes, 373.04 spend, primary 6.22 confirmed."
+   }
+  ],
+  "rationale": "The past campaign report (delivery_1988) is not a usable benchmark for this client: it counts no first-submitted-review outcome and its window does not match the 3-day window. Within the only eligible scope with confirmed results, scope_1100, ad_135 has the lowest cost per outcome (4.91) and meets the 12% first-exercise failure limit (10% observed), so the full $125 goes to ad_135. ad_136 (6.22, 9.8%) is not funded because the shared scope cap is used up and it costs more per outcome; the West Coast and scope_1099 pairs are ineligible and receive nothing.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_135",
+  "ad_136",
+  "case_73",
+  "delivery_1985",
+  "delivery_1986",
+  "delivery_1987",
+  "delivery_1988",
+  "outcome-report_4172",
+  "outcome-report_4174",
+  "outcome-report_4176",
+  "outcome-report_4178",
+  "scope_1099",
+  "scope_1100",
+  "scope_1101",
+  "secondary-report_2050",
+  "secondary-report_2051",
+  "secondary-report_2052"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 24.2
+}

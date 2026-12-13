@@ -1,0 +1,684 @@
+{
+ "case_id": "case_437",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "analyze_comparison",
+    "detail": "Review the completed A/B report for retained orders containing a featured Creme Bar",
+    "quote": {
+     "source_id": "question",
+     "text": "Review the A/B report for retained orders containing a featured Creme Bar"
+    }
+   },
+   {
+    "kind": "placement_check",
+    "detail": "Check whether the proposed creative edit can be applied in Northeast before the next flight",
+    "quote": {
+     "source_id": "question",
+     "text": "Can the team apply the proposed creative edit in Northeast before the next flight?"
+    }
+   }
+  ],
+  "named_markets": [
+   "Northeast"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_437",
+   "campaign_id": "campaign_27",
+   "question": "Review the A/B report for retained orders containing a featured Creme Bar. Can the team apply the proposed creative edit in Northeast before the next flight? Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+   "as_of": "2026-05-08",
+   "decision_deadline": "2026-05-12",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_437",
+  "question": "Review the A/B report for retained orders containing a featured Creme Bar. Can the team apply the proposed creative edit in Northeast before the next flight? Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+  "request": {
+   "campaign_id": "campaign_27",
+   "as_of": "2026-05-08",
+   "decision_deadline": "2026-05-12",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "analyze_comparison",
+     "detail": "Review the completed A/B report for retained orders containing a featured Creme Bar"
+    },
+    {
+     "kind": "placement_check",
+     "detail": "Check whether the proposed creative edit can be applied in Northeast before the next flight"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Northeast"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [
+   "ab-test_437"
+  ],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_237",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Shoppers looking for Creme Bars at participating retailers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_690"
+    ],
+    "spend_usd": 652.88,
+    "qualifying_outcomes": 112,
+    "primary": {
+     "value": 5.83,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1436"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.79,
+     "numerator": 64,
+     "denominator": 728,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_787"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 72,
+      "current_numerator": 64,
+      "steps": "floor(10% x 728) = floor(72.80) = 72"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_183",
+    "scope_id": "scope_237",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Shoppers looking for Creme Bars at participating retailers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_691"
+    ],
+    "spend_usd": 652.88,
+    "qualifying_outcomes": 184,
+    "primary": {
+     "value": 3.55,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1438"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 798,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-05-13",
+     "settles_by_deadline": false,
+     "source_ids": [
+      "secondary-report_788"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_128",
+    "scope_id": "scope_238",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Midwest",
+     "audience": "Shoppers looking for Creme Bars at participating retailers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_692"
+    ],
+    "spend_usd": 554.96,
+    "qualifying_outcomes": 224,
+    "primary": {
+     "value": 2.48,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1440"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.41,
+     "numerator": 64,
+     "denominator": 680,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_790"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 68,
+      "current_numerator": 64,
+      "steps": "floor(10% x 680) = floor(68.00) = 68"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8104,
+   "output_tokens": 361,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_ab_test",
+     "input": {
+      "comparison_id": "ab-test_437"
+     }
+    },
+    {
+     "name": "get_brief",
+     "input": {}
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9725,
+   "output_tokens": 2509,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_237",
+        "fund": true,
+        "priority": 1,
+        "reason": "Northeast pair with confirmed cost per outcome 5.83 and confirmed secondary 8.79% (64/728), which meets the 10% limit; the only fundable pair with a settled secondary by the 2026-05-12 deadline.",
+        "source_ids": [
+         "delivery_690",
+         "outcome-report_1436",
+         "secondary-report_787",
+         "ab-test_437"
+        ]
+       },
+       {
+        "ad_id": "ad_183",
+        "scope_id": "scope_237",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary (substitution rate) is pending and settles 2026-05-13, after the 2026-05-12 decision deadline, so it cannot be funded today despite the lower confirmed cost per outcome of 3.55.",
+        "source_ids": [
+         "delivery_691",
+         "outcome-report_1438",
+         "secondary-report_788"
+        ]
+       },
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_238",
+        "fund": false,
+        "priority": null,
+        "reason": "Midwest scope is ineligible for this request (Northeast only for the edit check), so it receives no money whatever its results.",
+        "source_ids": [
+         "delivery_692",
+         "outcome-report_1440",
+         "secondary-report_790"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_183",
+        "element": "opening line",
+        "proposed_change": "Do not roll out the stock-check opening line (\"Look for the Affogato Creme Bar in your retailer's current stock.\") to Northeast until its substitution-rate secondary settles and meets the 10% limit.",
+        "reference": "Arm B opening line added above the original body copy: \"Look for the Affogato Creme Bar in your retailer's current stock.\"",
+        "reason": "The opening line is the only varied element (isolated true), and Arm B shows a lower confirmed cost per outcome (3.55 vs 5.83), but its secondary is pending until 2026-05-13, after the 2026-05-12 deadline, so the edit is not yet supported.",
+        "source_id": "ab-test_437"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_437",
+        "arms": [
+         "arm_01: original opening (ad_127)",
+         "arm_02: stock-check opening line (ad_183)"
+        ],
+        "varied": [
+         "opening line"
+        ],
+        "held_fixed": [
+         "audience eligibility",
+         "platform and placement",
+         "delivery dates",
+         "media asset",
+         "offer",
+         "original body copy",
+         "CTA label",
+         "total arm spend"
+        ],
+        "finding": "Isolated test. Arm 1 cost per outcome 5.83, secondary 8.79% confirmed and meets the 10% limit. Arm 2 cost per outcome 3.55 confirmed, but its secondary is pending (settles 2026-05-13) and cannot be credited or funded by the 2026-05-12 deadline. Only Arm 1 meets the limit today, so no winner can be declared yet.",
+        "fits_deadline": false
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "ab-test_437",
+        "detail": "Opening line is the isolated varied element; Arm 2 secondary pending until 2026-05-13."
+       },
+       {
+        "source_id": "secondary-report_787",
+        "detail": "ad_127 Northeast substitution rate 8.79% (64/728), confirmed, meets limit."
+       },
+       {
+        "source_id": "secondary-report_788",
+        "detail": "ad_183 Northeast secondary pending, settles 2026-05-13."
+       },
+       {
+        "source_id": "outcome-report_1436",
+        "detail": "ad_127 Northeast cost per outcome 5.83 confirmed."
+       },
+       {
+        "source_id": "outcome-report_1438",
+        "detail": "ad_183 Northeast cost per outcome 3.55 confirmed."
+       },
+       {
+        "source_id": "dataset/campaign_briefs/hersheys.md",
+        "detail": "Primary metric is cost per retained order containing a Creme Bar; decision deadline before next retailer promotion."
+       }
+      ],
+      "rationale": "Fund only ad_127 in Northeast (scope_237), the one pair with a confirmed cost per outcome and a confirmed substitution rate of 8.79% within the 10% limit, at priority 1 up to its headroom. ad_183 has the lower cost per outcome (3.55) but its secondary settles 2026-05-13, after the 2026-05-12 deadline, so it is not funded and the stock-check opening line cannot be credited or rolled out before the deadline. The Midwest scope is ineligible and gets nothing. The rest of the budget stays unallocated because no other pair qualifies; no record shows that the edit can be applied in Northeast before the next flight, so that check is not confirmed."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_ab_test",
+  "get_brief",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_237",
+      "fund": true,
+      "priority": 1,
+      "reason": "Northeast pair with confirmed cost per outcome 5.83 and confirmed secondary 8.79% (64/728), which meets the 10% limit; the only fundable pair with a settled secondary by the 2026-05-12 deadline.",
+      "source_ids": [
+       "delivery_690",
+       "outcome-report_1436",
+       "secondary-report_787",
+       "ab-test_437"
+      ]
+     },
+     {
+      "ad_id": "ad_183",
+      "scope_id": "scope_237",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary (substitution rate) is pending and settles 2026-05-13, after the 2026-05-12 decision deadline, so it cannot be funded today despite the lower confirmed cost per outcome of 3.55.",
+      "source_ids": [
+       "delivery_691",
+       "outcome-report_1438",
+       "secondary-report_788"
+      ]
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_238",
+      "fund": false,
+      "priority": null,
+      "reason": "Midwest scope is ineligible for this request (Northeast only for the edit check), so it receives no money whatever its results.",
+      "source_ids": [
+       "delivery_692",
+       "outcome-report_1440",
+       "secondary-report_790"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_183",
+      "element": "opening line",
+      "proposed_change": "Do not roll out the stock-check opening line (\"Look for the Affogato Creme Bar in your retailer's current stock.\") to Northeast until its substitution-rate secondary settles and meets the 10% limit.",
+      "reference": "Arm B opening line added above the original body copy: \"Look for the Affogato Creme Bar in your retailer's current stock.\"",
+      "reason": "The opening line is the only varied element (isolated true), and Arm B shows a lower confirmed cost per outcome (3.55 vs 5.83), but its secondary is pending until 2026-05-13, after the 2026-05-12 deadline, so the edit is not yet supported.",
+      "source_id": "ab-test_437"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_437",
+      "arms": [
+       "arm_01: original opening (ad_127)",
+       "arm_02: stock-check opening line (ad_183)"
+      ],
+      "varied": [
+       "opening line"
+      ],
+      "held_fixed": [
+       "audience eligibility",
+       "platform and placement",
+       "delivery dates",
+       "media asset",
+       "offer",
+       "original body copy",
+       "CTA label",
+       "total arm spend"
+      ],
+      "finding": "Isolated test. Arm 1 cost per outcome 5.83, secondary 8.79% confirmed and meets the 10% limit. Arm 2 cost per outcome 3.55 confirmed, but its secondary is pending (settles 2026-05-13) and cannot be credited or funded by the 2026-05-12 deadline. Only Arm 1 meets the limit today, so no winner can be declared yet.",
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": false
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "ab-test_437",
+      "detail": "Opening line is the isolated varied element; Arm 2 secondary pending until 2026-05-13."
+     },
+     {
+      "source_id": "secondary-report_787",
+      "detail": "ad_127 Northeast substitution rate 8.79% (64/728), confirmed, meets limit."
+     },
+     {
+      "source_id": "secondary-report_788",
+      "detail": "ad_183 Northeast secondary pending, settles 2026-05-13."
+     },
+     {
+      "source_id": "outcome-report_1436",
+      "detail": "ad_127 Northeast cost per outcome 5.83 confirmed."
+     },
+     {
+      "source_id": "outcome-report_1438",
+      "detail": "ad_183 Northeast cost per outcome 3.55 confirmed."
+     },
+     {
+      "source_id": "dataset/campaign_briefs/hersheys.md",
+      "detail": "Primary metric is cost per retained order containing a Creme Bar; decision deadline before next retailer promotion."
+     }
+    ],
+    "rationale": "Fund only ad_127 in Northeast (scope_237), the one pair with a confirmed cost per outcome and a confirmed substitution rate of 8.79% within the 10% limit, at priority 1 up to its headroom. ad_183 has the lower cost per outcome (3.55) but its secondary settles 2026-05-13, after the 2026-05-12 deadline, so it is not funded and the stock-check opening line cannot be credited or rolled out before the deadline. The Midwest scope is ineligible and gets nothing. The rest of the budget stays unallocated because no other pair qualifies; no record shows that the edit can be applied in Northeast before the next flight, so that check is not confirmed."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9725,
+ "plan": {
+  "case_id": "case_437",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_237"
+    },
+    "allocation_usd": 160
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_237"
+    },
+    "spend_usd": 652.88,
+    "qualifying_outcomes": 112,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.83,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 8.79,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_183",
+    "scope": {
+     "scope_id": "scope_237"
+    },
+    "spend_usd": 652.88,
+    "qualifying_outcomes": 184,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.55,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": null
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_183",
+    "element": "opening line",
+    "proposed_change": "Do not roll out the stock-check opening line (\"Look for the Affogato Creme Bar in your retailer's current stock.\") to Northeast until its substitution-rate secondary settles and meets the 10% limit.",
+    "reference": "Arm B opening line added above the original body copy: \"Look for the Affogato Creme Bar in your retailer's current stock.\"",
+    "reason": "The opening line is the only varied element (isolated true), and Arm B shows a lower confirmed cost per outcome (3.55 vs 5.83), but its secondary is pending until 2026-05-13, after the 2026-05-12 deadline, so the edit is not yet supported.",
+    "source_id": "ab-test_437"
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_437",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "opening line"
+    ],
+    "held_fixed": [
+     "audience eligibility",
+     "platform and placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ],
+    "finding": "Isolated test. Arm 1 cost per outcome 5.83, secondary 8.79% confirmed and meets the 10% limit. Arm 2 cost per outcome 3.55 confirmed, but its secondary is pending (settles 2026-05-13) and cannot be credited or funded by the 2026-05-12 deadline. Only Arm 1 meets the limit today, so no winner can be declared yet.",
+    "decision_rule": null,
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": false
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "ab-test_437",
+    "detail": "Opening line is the isolated varied element; Arm 2 secondary pending until 2026-05-13."
+   },
+   {
+    "source_id": "secondary-report_787",
+    "detail": "ad_127 Northeast substitution rate 8.79% (64/728), confirmed, meets limit."
+   },
+   {
+    "source_id": "secondary-report_788",
+    "detail": "ad_183 Northeast secondary pending, settles 2026-05-13."
+   },
+   {
+    "source_id": "outcome-report_1436",
+    "detail": "ad_127 Northeast cost per outcome 5.83 confirmed."
+   },
+   {
+    "source_id": "outcome-report_1438",
+    "detail": "ad_183 Northeast cost per outcome 3.55 confirmed."
+   },
+   {
+    "source_id": "dataset/campaign_briefs/hersheys.md",
+    "detail": "Primary metric is cost per retained order containing a Creme Bar; decision deadline before next retailer promotion."
+   }
+  ],
+  "rationale": "Fund only ad_127 in Northeast (scope_237), the one pair with a confirmed cost per outcome and a confirmed substitution rate of 8.79% within the 10% limit, at priority 1 up to its headroom. ad_183 has the lower cost per outcome (3.55) but its secondary settles 2026-05-13, after the 2026-05-12 deadline, so it is not funded and the stock-check opening line cannot be credited or rolled out before the deadline. The Midwest scope is ineligible and gets nothing. The rest of the budget stays unallocated because no other pair qualifies; no record shows that the edit can be applied in Northeast before the next flight, so that check is not confirmed.",
+  "fallback_used": false
+ },
+ "tool_call_count": 2,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ab-test_437",
+  "ad_127",
+  "ad_128",
+  "ad_183",
+  "case_437",
+  "dataset/campaign_briefs/hersheys.md",
+  "delivery_690",
+  "delivery_691",
+  "delivery_692",
+  "outcome-report_1436",
+  "outcome-report_1438",
+  "outcome-report_1440",
+  "scope_237",
+  "scope_238",
+  "secondary-report_787",
+  "secondary-report_788",
+  "secondary-report_790"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 14.2
+}

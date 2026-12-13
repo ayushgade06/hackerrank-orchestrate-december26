@@ -1,0 +1,788 @@
+{
+ "case_id": "case_543",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Say where the next spend should go, backed by the most efficient qualified delivery for first paid delivered eligible app orders",
+    "quote": {
+     "source_id": "question",
+     "text": "Where would the next spend be backed by the most efficient qualified delivery for first paid delivered eligible app orders?"
+    }
+   },
+   {
+    "kind": "explain_blocker",
+    "detail": "Explain which breakdown matters for the allocation",
+    "quote": {
+     "source_id": "question",
+     "text": "Explain which breakdown matters."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_543",
+   "campaign_id": "campaign_19",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for first paid delivered eligible app orders? Explain which breakdown matters. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+   "as_of": "2026-11-20",
+   "decision_deadline": "2026-11-23",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_paid_delivered_eligible_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_order_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_543",
+  "question": "Where would the next spend be backed by the most efficient qualified delivery for first paid delivered eligible app orders? Explain which breakdown matters. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+  "request": {
+   "campaign_id": "campaign_19",
+   "as_of": "2026-11-20",
+   "decision_deadline": "2026-11-23",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_paid_delivered_eligible_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_order_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Say where the next spend should go, backed by the most efficient qualified delivery for first paid delivered eligible app orders"
+    },
+    {
+     "kind": "explain_blocker",
+     "detail": "Explain which breakdown matters for the allocation"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_85",
+    "scope_id": "scope_1003",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Hyderabad",
+     "audience": "New app shoppers who saved an eligible clothing item",
+     "platform": "Facebook",
+     "channel": "app_acquisition",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1841"
+    ],
+    "spend_usd": 761.2,
+    "qualifying_outcomes": 152,
+    "primary": {
+     "value": 5.01,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3870"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.38,
+     "numerator": 72,
+     "denominator": 976,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1910"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 97,
+      "current_numerator": 72,
+      "steps": "floor(10% x 976) = floor(97.60) = 97"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_86",
+    "scope_id": "scope_1003",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Hyderabad",
+     "audience": "New app shoppers who saved an eligible clothing item",
+     "platform": "Facebook",
+     "channel": "app_acquisition",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1842"
+    ],
+    "spend_usd": 761.2,
+    "qualifying_outcomes": 88,
+    "primary": {
+     "value": 8.65,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3872"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.32,
+     "numerator": 39,
+     "denominator": 533,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1911"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 53,
+      "current_numerator": 39,
+      "steps": "floor(10% x 533) = floor(53.30) = 53"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_85",
+    "scope_id": "scope_1004",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "Hyderabad",
+     "audience": "New app shoppers who saved an eligible clothing item",
+     "platform": "Facebook",
+     "channel": "app_acquisition",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-IN",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1843"
+    ],
+    "spend_usd": 761.2,
+    "qualifying_outcomes": 80,
+    "primary": {
+     "value": 9.52,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3874"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.9,
+     "numerator": 32,
+     "denominator": 464,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1912"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 46,
+      "current_numerator": 32,
+      "steps": "floor(10% x 464) = floor(46.40) = 46"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_86",
+    "scope_id": "scope_1004",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "Hyderabad",
+     "audience": "New app shoppers who saved an eligible clothing item",
+     "platform": "Facebook",
+     "channel": "app_acquisition",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-IN",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1844"
+    ],
+    "spend_usd": 761.2,
+    "qualifying_outcomes": 184,
+    "primary": {
+     "value": 4.14,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3876"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.73,
+     "numerator": 90,
+     "denominator": 1164,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1913"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 116,
+      "current_numerator": 90,
+      "steps": "floor(10% x 1164) = floor(116.40) = 116"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_85",
+    "scope_id": "scope_1005",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "Pune",
+     "audience": "New app shoppers who saved an eligible clothing item",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-IN",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1845"
+    ],
+    "spend_usd": 2029.84,
+    "qualifying_outcomes": 176,
+    "primary": {
+     "value": 11.53,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3878"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.53,
+     "numerator": 112,
+     "denominator": 1488,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1914"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 148,
+      "current_numerator": 112,
+      "steps": "floor(10% x 1488) = floor(148.80) = 148"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_86",
+    "scope_id": "scope_1005",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "Pune",
+     "audience": "New app shoppers who saved an eligible clothing item",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-IN",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1846"
+    ],
+    "spend_usd": 1437.84,
+    "qualifying_outcomes": 248,
+    "primary": {
+     "value": 5.8,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3880"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.11,
+     "numerator": 48,
+     "denominator": 592,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1915"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 59,
+      "current_numerator": 48,
+      "steps": "floor(10% x 592) = floor(59.20) = 59"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 9558,
+   "output_tokens": 2763,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_85",
+        "scope_id": "scope_1003",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope with the lowest cost per first paid delivered eligible app order among eligible pairs (primary confirmed). Secondary first_order_delivery_failure_rate is confirmed at 7.38%, within the 10% limit.",
+        "source_ids": [
+         "delivery_1841",
+         "outcome-report_3870",
+         "secondary-report_1910"
+        ]
+       },
+       {
+        "ad_id": "ad_86",
+        "scope_id": "scope_1003",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and meets the secondary limit (7.32%), but its cost per outcome is higher than ad_85 in the same scope. The shared $120 scope cap is taken by the more efficient ad_85, so no money is left for it.",
+        "source_ids": [
+         "delivery_1842",
+         "outcome-report_3872",
+         "secondary-report_1911"
+        ]
+       },
+       {
+        "ad_id": "ad_85",
+        "scope_id": "scope_1004",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Android, Hyderabad). Cannot receive money despite a confirmed primary and a passing secondary.",
+        "source_ids": [
+         "delivery_1843",
+         "outcome-report_3874",
+         "secondary-report_1912"
+        ]
+       },
+       {
+        "ad_id": "ad_86",
+        "scope_id": "scope_1004",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Android, Hyderabad). Cannot receive money regardless of its results.",
+        "source_ids": [
+         "delivery_1844",
+         "outcome-report_3876",
+         "secondary-report_1913"
+        ]
+       },
+       {
+        "ad_id": "ad_85",
+        "scope_id": "scope_1005",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Pune Facebook feed). Its low cost per outcome cannot be used because the scope is not eligible.",
+        "source_ids": [
+         "delivery_1845",
+         "outcome-report_3878",
+         "secondary-report_1914"
+        ]
+       },
+       {
+        "ad_id": "ad_86",
+        "scope_id": "scope_1005",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Pune Facebook feed). Cannot receive money regardless of its results.",
+        "source_ids": [
+         "delivery_1846",
+         "outcome-report_3880",
+         "secondary-report_1915"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3870",
+        "detail": "ad_85 in scope_1003: 152 qualifying outcomes on $761.2, cost per outcome 5.01, confirmed."
+       },
+       {
+        "source_id": "outcome-report_3872",
+        "detail": "ad_86 in scope_1003: 88 qualifying outcomes on $761.2, cost per outcome 8.65, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1910",
+        "detail": "ad_85 scope_1003 failure rate 7.38% (72/976), confirmed, within the 10% limit; limit boundary 97 failures."
+       },
+       {
+        "source_id": "secondary-report_1911",
+        "detail": "ad_86 scope_1003 failure rate 7.32% (39/533), confirmed, within the 10% limit."
+       },
+       {
+        "source_id": "outcome-report_3878",
+        "detail": "ad_85 in scope_1005 (Pune feed) shows a low cost per outcome but is ineligible, so it cannot be funded."
+       }
+      ],
+      "rationale": "The only eligible scope is scope_1003 (Hyderabad, iOS, Facebook app acquisition). Within it, ad_85 has the lowest cost per first paid delivered eligible app order (5.01 against 8.65 for ad_86), and both pass the 10% delivery-failure limit on confirmed data. The full $120 goes to ad_85 in scope_1003, since the shared scope cap is consumed by it, and ad_86 is not funded. The breakdown that matters is eligibility by scope: the cheapest-looking results in scope_1004 (Android) and scope_1005 (Pune feed) are ineligible and get no money, so the allocation rests on the Hyderabad iOS scope alone."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_85",
+      "scope_id": "scope_1003",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope with the lowest cost per first paid delivered eligible app order among eligible pairs (primary confirmed). Secondary first_order_delivery_failure_rate is confirmed at 7.38%, within the 10% limit.",
+      "source_ids": [
+       "delivery_1841",
+       "outcome-report_3870",
+       "secondary-report_1910"
+      ]
+     },
+     {
+      "ad_id": "ad_86",
+      "scope_id": "scope_1003",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and meets the secondary limit (7.32%), but its cost per outcome is higher than ad_85 in the same scope. The shared $120 scope cap is taken by the more efficient ad_85, so no money is left for it.",
+      "source_ids": [
+       "delivery_1842",
+       "outcome-report_3872",
+       "secondary-report_1911"
+      ]
+     },
+     {
+      "ad_id": "ad_85",
+      "scope_id": "scope_1004",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Android, Hyderabad). Cannot receive money despite a confirmed primary and a passing secondary.",
+      "source_ids": [
+       "delivery_1843",
+       "outcome-report_3874",
+       "secondary-report_1912"
+      ]
+     },
+     {
+      "ad_id": "ad_86",
+      "scope_id": "scope_1004",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Android, Hyderabad). Cannot receive money regardless of its results.",
+      "source_ids": [
+       "delivery_1844",
+       "outcome-report_3876",
+       "secondary-report_1913"
+      ]
+     },
+     {
+      "ad_id": "ad_85",
+      "scope_id": "scope_1005",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Pune Facebook feed). Its low cost per outcome cannot be used because the scope is not eligible.",
+      "source_ids": [
+       "delivery_1845",
+       "outcome-report_3878",
+       "secondary-report_1914"
+      ]
+     },
+     {
+      "ad_id": "ad_86",
+      "scope_id": "scope_1005",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Pune Facebook feed). Cannot receive money regardless of its results.",
+      "source_ids": [
+       "delivery_1846",
+       "outcome-report_3880",
+       "secondary-report_1915"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3870",
+      "detail": "ad_85 in scope_1003: 152 qualifying outcomes on $761.2, cost per outcome 5.01, confirmed."
+     },
+     {
+      "source_id": "outcome-report_3872",
+      "detail": "ad_86 in scope_1003: 88 qualifying outcomes on $761.2, cost per outcome 8.65, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1910",
+      "detail": "ad_85 scope_1003 failure rate 7.38% (72/976), confirmed, within the 10% limit; limit boundary 97 failures."
+     },
+     {
+      "source_id": "secondary-report_1911",
+      "detail": "ad_86 scope_1003 failure rate 7.32% (39/533), confirmed, within the 10% limit."
+     },
+     {
+      "source_id": "outcome-report_3878",
+      "detail": "ad_85 in scope_1005 (Pune feed) shows a low cost per outcome but is ineligible, so it cannot be funded."
+     }
+    ],
+    "rationale": "The only eligible scope is scope_1003 (Hyderabad, iOS, Facebook app acquisition). Within it, ad_85 has the lowest cost per first paid delivered eligible app order (5.01 against 8.65 for ad_86), and both pass the 10% delivery-failure limit on confirmed data. The full $120 goes to ad_85 in scope_1003, since the shared scope cap is consumed by it, and ad_86 is not funded. The breakdown that matters is eligibility by scope: the cheapest-looking results in scope_1004 (Android) and scope_1005 (Pune feed) are ineligible and get no money, so the allocation rests on the Hyderabad iOS scope alone."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9558,
+ "plan": {
+  "case_id": "case_543",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope": {
+     "scope_id": "scope_1003"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope": {
+     "scope_id": "scope_1003"
+    },
+    "spend_usd": 761.2,
+    "qualifying_outcomes": 152,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.01,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 7.38,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_86",
+    "scope": {
+     "scope_id": "scope_1003"
+    },
+    "spend_usd": 761.2,
+    "qualifying_outcomes": 88,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.65,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 7.32,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_3870",
+    "detail": "ad_85 in scope_1003: 152 qualifying outcomes on $761.2, cost per outcome 5.01, confirmed."
+   },
+   {
+    "source_id": "outcome-report_3872",
+    "detail": "ad_86 in scope_1003: 88 qualifying outcomes on $761.2, cost per outcome 8.65, confirmed."
+   },
+   {
+    "source_id": "secondary-report_1910",
+    "detail": "ad_85 scope_1003 failure rate 7.38% (72/976), confirmed, within the 10% limit; limit boundary 97 failures."
+   },
+   {
+    "source_id": "secondary-report_1911",
+    "detail": "ad_86 scope_1003 failure rate 7.32% (39/533), confirmed, within the 10% limit."
+   },
+   {
+    "source_id": "outcome-report_3878",
+    "detail": "ad_85 in scope_1005 (Pune feed) shows a low cost per outcome but is ineligible, so it cannot be funded."
+   }
+  ],
+  "rationale": "The only eligible scope is scope_1003 (Hyderabad, iOS, Facebook app acquisition). Within it, ad_85 has the lowest cost per first paid delivered eligible app order (5.01 against 8.65 for ad_86), and both pass the 10% delivery-failure limit on confirmed data. The full $120 goes to ad_85 in scope_1003, since the shared scope cap is consumed by it, and ad_86 is not funded. The breakdown that matters is eligibility by scope: the cheapest-looking results in scope_1004 (Android) and scope_1005 (Pune feed) are ineligible and get no money, so the allocation rests on the Hyderabad iOS scope alone.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_85",
+  "ad_86",
+  "case_543",
+  "delivery_1841",
+  "delivery_1842",
+  "delivery_1843",
+  "delivery_1844",
+  "delivery_1845",
+  "delivery_1846",
+  "outcome-report_3870",
+  "outcome-report_3872",
+  "outcome-report_3874",
+  "outcome-report_3876",
+  "outcome-report_3878",
+  "outcome-report_3880",
+  "scope_1003",
+  "scope_1004",
+  "scope_1005",
+  "secondary-report_1910",
+  "secondary-report_1911",
+  "secondary-report_1912",
+  "secondary-report_1913",
+  "secondary-report_1914",
+  "secondary-report_1915"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 15.9
+}

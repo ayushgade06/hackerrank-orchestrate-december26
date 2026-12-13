@@ -1,0 +1,730 @@
+{
+ "case_id": "case_577",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Pick which creative earns the next $125 by net contribution from retained eligible playsets within the late gift delivery cap",
+    "quote": {
+     "source_id": "question",
+     "text": "Which creative earns the next $125 when the client is optimizing for net contribution from retained eligible playsets and caps the late gift delivery rate at 8%?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_577",
+   "campaign_id": "campaign_11",
+   "question": "Which creative earns the next $125 when the client is optimizing for net contribution from retained eligible playsets and caps the late gift delivery rate at 8%? Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+   "as_of": "2026-12-20",
+   "decision_deadline": "2026-12-23",
+   "budget_usd": 125.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_playset_order",
+   "outcome_value_usd": 26.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_delivery_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_577",
+  "question": "Which creative earns the next $125 when the client is optimizing for net contribution from retained eligible playsets and caps the late gift delivery rate at 8%? Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+  "request": {
+   "campaign_id": "campaign_11",
+   "as_of": "2026-12-20",
+   "decision_deadline": "2026-12-23",
+   "budget_usd": 125.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_playset_order",
+   "outcome_value_usd": 26.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_delivery_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Pick which creative earns the next $125 by net contribution from retained eligible playsets within the late gift delivery cap"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_630",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Parents and relatives checking store stock for the holiday",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "55+"
+    },
+    "delivery_ids": [
+     "delivery_1275"
+    ],
+    "spend_usd": 1191.36,
+    "qualifying_outcomes": 228,
+    "primary": {
+     "value": 4736.64,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2679"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.0,
+     "numerator": 81,
+     "denominator": 900,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1344"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 72,
+      "current_numerator": 81,
+      "steps": "floor(8% x 900) = floor(72.00) = 72"
+     }
+    },
+    "value_per_dollar": 3.98,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_51",
+    "scope_id": "scope_630",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Parents and relatives checking store stock for the holiday",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "55+"
+    },
+    "delivery_ids": [
+     "delivery_1276"
+    ],
+    "spend_usd": 1191.36,
+    "qualifying_outcomes": 168,
+    "primary": {
+     "value": 3176.64,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2681"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.0,
+     "numerator": 72,
+     "denominator": 1200,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1345"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 96,
+      "current_numerator": 72,
+      "steps": "floor(8% x 1200) = floor(96.00) = 96"
+     }
+    },
+    "value_per_dollar": 2.67,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_631",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Midwest",
+     "audience": "Parents and relatives checking store stock for the holiday",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "55+"
+    },
+    "delivery_ids": [
+     "delivery_1277"
+    ],
+    "spend_usd": 1489.2,
+    "qualifying_outcomes": 300,
+    "primary": {
+     "value": 6310.8,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2683"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.0,
+     "numerator": 63,
+     "denominator": 900,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1346"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 72,
+      "current_numerator": 63,
+      "steps": "floor(8% x 900) = floor(72.00) = 72"
+     }
+    },
+    "value_per_dollar": 4.24,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8104,
+   "output_tokens": 1557,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_51",
+        "scope_id": "scope_630",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only eligible pair whose secondary is confirmed and within the 8% late-delivery cap (6.0%, 72 of 1200); highest value per dollar among eligible pairs that pass, so it takes the $125 up to its scope cap.",
+        "source_ids": [
+         "delivery_1276",
+         "outcome-report_2681",
+         "secondary-report_1345"
+        ]
+       },
+       {
+        "ad_id": "ad_50",
+        "scope_id": "scope_630",
+        "fund": false,
+        "priority": null,
+        "reason": "Late gift delivery rate is 9.0% (81 of 900), confirmed and above the 8% limit, so it fails the secondary despite a higher value per dollar than ad_51.",
+        "source_ids": [
+         "delivery_1275",
+         "outcome-report_2679",
+         "secondary-report_1344"
+        ]
+       },
+       {
+        "ad_id": "ad_50",
+        "scope_id": "scope_631",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible, so it receives no money whatever its results.",
+        "source_ids": [
+         "delivery_1277",
+         "secondary-report_1346"
+        ]
+       },
+       {
+        "ad_id": "ad_51",
+        "scope_id": "scope_630",
+        "fund": true,
+        "priority": 1,
+        "reason": "Duplicate-check placeholder not used.",
+        "source_ids": [
+         "delivery_1276"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_1276",
+        "detail": "ad_51 in scope_630 delivery with $1191.36 spend and 168 qualifying outcomes"
+       },
+       {
+        "source_id": "outcome-report_2681",
+        "detail": "ad_51 scope_630 confirmed primary value $3176.64"
+       },
+       {
+        "source_id": "secondary-report_1345",
+        "detail": "ad_51 scope_630 late delivery 6.0% (72/1200), confirmed, meets 8% limit"
+       },
+       {
+        "source_id": "delivery_1275",
+        "detail": "ad_50 scope_630 delivery, late delivery 9.0% (81/900) fails limit"
+       },
+       {
+        "source_id": "secondary-report_1344",
+        "detail": "ad_50 scope_630 confirmed secondary 9.0%, above 8% cap"
+       },
+       {
+        "source_id": "delivery_1277",
+        "detail": "ad_50 scope_631 delivery, ineligible scope"
+       },
+       {
+        "source_id": "secondary-report_1346",
+        "detail": "ad_50 scope_631 secondary, not eligible to fund"
+       }
+      ],
+      "rationale": "The next $125 goes to ad_51 in scope_630, the only eligible pair whose confirmed late gift delivery rate (6.0%, 72 of 1200) meets the 8% cap, and it has the best net value per dollar among qualifying pairs (2.67). ad_50 in scope_630 has a higher value per dollar (3.98) but its late delivery rate of 9.0% breaks the cap, and ad_50 in scope_631 is ineligible. Only $125 is requested, so the scope cap absorbs the full amount with no unallocated remainder beyond what the single fundable pair can take."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9712,
+   "output_tokens": 1068,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_50",
+        "scope_id": "scope_630",
+        "fund": false,
+        "priority": null,
+        "reason": "Late gift delivery rate is 9.0% (81 of 900), confirmed and above the 8% limit, so it fails the secondary despite a higher value per dollar than ad_51.",
+        "source_ids": [
+         "delivery_1275",
+         "outcome-report_2679",
+         "secondary-report_1344"
+        ]
+       },
+       {
+        "ad_id": "ad_51",
+        "scope_id": "scope_630",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only eligible pair whose secondary is confirmed and within the 8% late-delivery cap (6.0%, 72 of 1200); best value per dollar among passing eligible pairs, so it takes the $125 up to its scope cap.",
+        "source_ids": [
+         "delivery_1276",
+         "outcome-report_2681",
+         "secondary-report_1345"
+        ]
+       },
+       {
+        "ad_id": "ad_50",
+        "scope_id": "scope_631",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible, so it receives no money whatever its results.",
+        "source_ids": [
+         "delivery_1277",
+         "secondary-report_1346"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_1276",
+        "detail": "ad_51 in scope_630 delivery with $1191.36 spend and 168 qualifying outcomes"
+       },
+       {
+        "source_id": "outcome-report_2681",
+        "detail": "ad_51 scope_630 confirmed primary value $3176.64"
+       },
+       {
+        "source_id": "secondary-report_1345",
+        "detail": "ad_51 scope_630 late delivery 6.0% (72/1200), confirmed, meets 8% limit"
+       },
+       {
+        "source_id": "delivery_1275",
+        "detail": "ad_50 scope_630 delivery, late delivery 9.0% (81/900) fails limit"
+       },
+       {
+        "source_id": "secondary-report_1344",
+        "detail": "ad_50 scope_630 confirmed secondary 9.0%, above 8% cap"
+       },
+       {
+        "source_id": "delivery_1277",
+        "detail": "ad_50 scope_631 delivery, ineligible scope"
+       },
+       {
+        "source_id": "secondary-report_1346",
+        "detail": "ad_50 scope_631 secondary, not eligible to fund"
+       }
+      ],
+      "rationale": "The next $125 goes to ad_51 in scope_630, the only eligible pair whose confirmed late gift delivery rate (6.0%, 72 of 1200) meets the 8% cap. ad_50 in scope_630 has a higher value per dollar (3.98) but its 9.0% late delivery rate breaks the cap, and ad_50 in scope_631 is ineligible so it gets nothing. The full $125 fits within the scope cap on ad_51 in scope_630, so nothing is left unallocated."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_51",
+      "scope_id": "scope_630",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only eligible pair whose secondary is confirmed and within the 8% late-delivery cap (6.0%, 72 of 1200); highest value per dollar among eligible pairs that pass, so it takes the $125 up to its scope cap.",
+      "source_ids": [
+       "delivery_1276",
+       "outcome-report_2681",
+       "secondary-report_1345"
+      ]
+     },
+     {
+      "ad_id": "ad_50",
+      "scope_id": "scope_630",
+      "fund": false,
+      "priority": null,
+      "reason": "Late gift delivery rate is 9.0% (81 of 900), confirmed and above the 8% limit, so it fails the secondary despite a higher value per dollar than ad_51.",
+      "source_ids": [
+       "delivery_1275",
+       "outcome-report_2679",
+       "secondary-report_1344"
+      ]
+     },
+     {
+      "ad_id": "ad_50",
+      "scope_id": "scope_631",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible, so it receives no money whatever its results.",
+      "source_ids": [
+       "delivery_1277",
+       "secondary-report_1346"
+      ]
+     },
+     {
+      "ad_id": "ad_51",
+      "scope_id": "scope_630",
+      "fund": true,
+      "priority": 1,
+      "reason": "Duplicate-check placeholder not used.",
+      "source_ids": [
+       "delivery_1276"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_1276",
+      "detail": "ad_51 in scope_630 delivery with $1191.36 spend and 168 qualifying outcomes"
+     },
+     {
+      "source_id": "outcome-report_2681",
+      "detail": "ad_51 scope_630 confirmed primary value $3176.64"
+     },
+     {
+      "source_id": "secondary-report_1345",
+      "detail": "ad_51 scope_630 late delivery 6.0% (72/1200), confirmed, meets 8% limit"
+     },
+     {
+      "source_id": "delivery_1275",
+      "detail": "ad_50 scope_630 delivery, late delivery 9.0% (81/900) fails limit"
+     },
+     {
+      "source_id": "secondary-report_1344",
+      "detail": "ad_50 scope_630 confirmed secondary 9.0%, above 8% cap"
+     },
+     {
+      "source_id": "delivery_1277",
+      "detail": "ad_50 scope_631 delivery, ineligible scope"
+     },
+     {
+      "source_id": "secondary-report_1346",
+      "detail": "ad_50 scope_631 secondary, not eligible to fund"
+     }
+    ],
+    "rationale": "The next $125 goes to ad_51 in scope_630, the only eligible pair whose confirmed late gift delivery rate (6.0%, 72 of 1200) meets the 8% cap, and it has the best net value per dollar among qualifying pairs (2.67). ad_50 in scope_630 has a higher value per dollar (3.98) but its late delivery rate of 9.0% breaks the cap, and ad_50 in scope_631 is ineligible. Only $125 is requested, so the scope cap absorbs the full amount with no unallocated remainder beyond what the single fundable pair can take."
+   },
+   "errors": [
+    "list each ad x scope pair once in funding"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_50",
+      "scope_id": "scope_630",
+      "fund": false,
+      "priority": null,
+      "reason": "Late gift delivery rate is 9.0% (81 of 900), confirmed and above the 8% limit, so it fails the secondary despite a higher value per dollar than ad_51.",
+      "source_ids": [
+       "delivery_1275",
+       "outcome-report_2679",
+       "secondary-report_1344"
+      ]
+     },
+     {
+      "ad_id": "ad_51",
+      "scope_id": "scope_630",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only eligible pair whose secondary is confirmed and within the 8% late-delivery cap (6.0%, 72 of 1200); best value per dollar among passing eligible pairs, so it takes the $125 up to its scope cap.",
+      "source_ids": [
+       "delivery_1276",
+       "outcome-report_2681",
+       "secondary-report_1345"
+      ]
+     },
+     {
+      "ad_id": "ad_50",
+      "scope_id": "scope_631",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible, so it receives no money whatever its results.",
+      "source_ids": [
+       "delivery_1277",
+       "secondary-report_1346"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_1276",
+      "detail": "ad_51 in scope_630 delivery with $1191.36 spend and 168 qualifying outcomes"
+     },
+     {
+      "source_id": "outcome-report_2681",
+      "detail": "ad_51 scope_630 confirmed primary value $3176.64"
+     },
+     {
+      "source_id": "secondary-report_1345",
+      "detail": "ad_51 scope_630 late delivery 6.0% (72/1200), confirmed, meets 8% limit"
+     },
+     {
+      "source_id": "delivery_1275",
+      "detail": "ad_50 scope_630 delivery, late delivery 9.0% (81/900) fails limit"
+     },
+     {
+      "source_id": "secondary-report_1344",
+      "detail": "ad_50 scope_630 confirmed secondary 9.0%, above 8% cap"
+     },
+     {
+      "source_id": "delivery_1277",
+      "detail": "ad_50 scope_631 delivery, ineligible scope"
+     },
+     {
+      "source_id": "secondary-report_1346",
+      "detail": "ad_50 scope_631 secondary, not eligible to fund"
+     }
+    ],
+    "rationale": "The next $125 goes to ad_51 in scope_630, the only eligible pair whose confirmed late gift delivery rate (6.0%, 72 of 1200) meets the 8% cap. ad_50 in scope_630 has a higher value per dollar (3.98) but its 9.0% late delivery rate breaks the cap, and ad_50 in scope_631 is ineligible so it gets nothing. The full $125 fits within the scope cap on ad_51 in scope_630, so nothing is left unallocated."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9712,
+ "plan": {
+  "case_id": "case_577",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_51",
+    "scope": {
+     "scope_id": "scope_630"
+    },
+    "allocation_usd": 125
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope": {
+     "scope_id": "scope_630"
+    },
+    "spend_usd": 1191.36,
+    "qualifying_outcomes": 228,
+    "primary": {
+     "name": "net_value",
+     "value": 4736.64,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 9.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_51",
+    "scope": {
+     "scope_id": "scope_630"
+    },
+    "spend_usd": 1191.36,
+    "qualifying_outcomes": 168,
+    "primary": {
+     "name": "net_value",
+     "value": 3176.64,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "value": 6.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_1276",
+    "detail": "ad_51 in scope_630 delivery with $1191.36 spend and 168 qualifying outcomes"
+   },
+   {
+    "source_id": "outcome-report_2681",
+    "detail": "ad_51 scope_630 confirmed primary value $3176.64"
+   },
+   {
+    "source_id": "secondary-report_1345",
+    "detail": "ad_51 scope_630 late delivery 6.0% (72/1200), confirmed, meets 8% limit"
+   },
+   {
+    "source_id": "delivery_1275",
+    "detail": "ad_50 scope_630 delivery, late delivery 9.0% (81/900) fails limit"
+   },
+   {
+    "source_id": "secondary-report_1344",
+    "detail": "ad_50 scope_630 confirmed secondary 9.0%, above 8% cap"
+   },
+   {
+    "source_id": "delivery_1277",
+    "detail": "ad_50 scope_631 delivery, ineligible scope"
+   },
+   {
+    "source_id": "secondary-report_1346",
+    "detail": "ad_50 scope_631 secondary, not eligible to fund"
+   }
+  ],
+  "rationale": "The next $125 goes to ad_51 in scope_630, the only eligible pair whose confirmed late gift delivery rate (6.0%, 72 of 1200) meets the 8% cap. ad_50 in scope_630 has a higher value per dollar (3.98) but its 9.0% late delivery rate breaks the cap, and ad_50 in scope_631 is ineligible so it gets nothing. The full $125 fits within the scope cap on ad_51 in scope_630, so nothing is left unallocated.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_50",
+  "ad_51",
+  "case_577",
+  "delivery_1275",
+  "delivery_1276",
+  "delivery_1277",
+  "outcome-report_2679",
+  "outcome-report_2681",
+  "outcome-report_2683",
+  "scope_630",
+  "scope_631",
+  "secondary-report_1344",
+  "secondary-report_1345",
+  "secondary-report_1346"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 11.9
+}

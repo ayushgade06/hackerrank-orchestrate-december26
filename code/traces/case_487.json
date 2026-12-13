@@ -1,0 +1,453 @@
+{
+ "case_id": "case_487",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide whether to commit the last $120 today and plan spend for verified eligible kit requests",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $120 today?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+  "min_confirmed_outcomes_unproven": 9,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_487",
+   "campaign_id": "campaign_01",
+   "question": "Can we commit the last $120 today? The client needs verified eligible kit requests and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+   "as_of": "2026-01-27",
+   "decision_deadline": "2026-01-30",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "confirmed_eligible_kit_request",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "kit_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_487",
+  "question": "Can we commit the last $120 today? The client needs verified eligible kit requests and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+  "request": {
+   "campaign_id": "campaign_01",
+   "as_of": "2026-01-27",
+   "decision_deadline": "2026-01-30",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "confirmed_eligible_kit_request",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "kit_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide whether to commit the last $120 today and plan spend for verified eligible kit requests"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 9,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_01",
+    "scope_id": "scope_576",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York City",
+     "audience": "Dresser owners who opened the model checker",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_1190"
+    ],
+    "spend_usd": 89.35,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "pending",
+     "source_ids": [
+      "outcome-report_2491"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.52,
+     "numerator": 10,
+     "denominator": 105,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1259"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 12,
+      "current_numerator": 10,
+      "steps": "floor(12% x 105) = floor(12.60) = 12"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "budget",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "primary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_05",
+    "scope_id": "scope_576",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York City",
+     "audience": "Dresser owners who opened the model checker",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_1191"
+    ],
+    "spend_usd": 89.35,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "value": 8.12,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2490"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.88,
+     "numerator": 8,
+     "denominator": 81,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1260"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 9,
+      "current_numerator": 8,
+      "steps": "floor(12% x 81) = floor(9.72) = 9"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 60.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": null,
+     "ad_limit_usd": 60.0,
+     "ad_limit_id": "ad-limit_114",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7621,
+   "output_tokens": 1577,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_576",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only pair with a confirmed primary (8.12 cost per confirmed eligible kit request), 11 confirmed outcomes (meets the 9 minimum), and a confirmed secondary of 9.88% that meets the 12% limit. Funded up to its 60 USD ad-limit headroom.",
+        "source_ids": [
+         "delivery_1191",
+         "outcome-report_2490",
+         "secondary-report_1260"
+        ]
+       },
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_576",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary metric is pending with no qualifying outcomes reported, so cost per outcome cannot be ranked and it does not meet the 9 confirmed-outcome minimum for an unproven option. Its secondary (9.52%) is confirmed within limit, but that does not prove the objective. Not funded until the primary settles.",
+        "source_ids": [
+         "delivery_1190",
+         "outcome-report_2491",
+         "secondary-report_1259"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2490",
+        "detail": "ad_05 scope_576 confirmed primary 8.12 cost per confirmed eligible kit request on 11 outcomes."
+       },
+       {
+        "source_id": "secondary-report_1260",
+        "detail": "ad_05 scope_576 kit eligibility rejection 8 of 81 (9.88%), confirmed, meets <=12% limit."
+       },
+       {
+        "source_id": "delivery_1191",
+        "detail": "ad_05 scope_576 delivery, 89.35 USD spent so far; ad-limit_114 caps further spend at 60 USD headroom."
+       },
+       {
+        "source_id": "outcome-report_2491",
+        "detail": "ad_01 scope_576 primary pending; no qualifying outcomes reported."
+       },
+       {
+        "source_id": "secondary-report_1259",
+        "detail": "ad_01 scope_576 rejection 10 of 105 (9.52%), confirmed, meets limit; primary still unavailable."
+       },
+       {
+        "source_id": "delivery_1190",
+        "detail": "ad_01 scope_576 delivery, 89.35 USD spent; blocked by primary_unavailable."
+       }
+      ],
+      "rationale": "Commit only the part of the last $120 that the evidence supports: ad_05 in scope_576 is the one pair with a confirmed cost per eligible kit request, 11 confirmed outcomes (above the 9 minimum), and a rejection rate of 9.88% within the 12% limit, so it is funded up to its 60 USD ad-limit headroom. ad_01 is not funded because its primary is pending with no outcomes, so it cannot be ranked on cost per outcome or meet the 9-outcome minimum, and no settlement date is reported. The remaining budget beyond ad_05's headroom stays unallocated until ad_01's primary settles or a new eligible option proves out."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_576",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only pair with a confirmed primary (8.12 cost per confirmed eligible kit request), 11 confirmed outcomes (meets the 9 minimum), and a confirmed secondary of 9.88% that meets the 12% limit. Funded up to its 60 USD ad-limit headroom.",
+      "source_ids": [
+       "delivery_1191",
+       "outcome-report_2490",
+       "secondary-report_1260"
+      ]
+     },
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_576",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary metric is pending with no qualifying outcomes reported, so cost per outcome cannot be ranked and it does not meet the 9 confirmed-outcome minimum for an unproven option. Its secondary (9.52%) is confirmed within limit, but that does not prove the objective. Not funded until the primary settles.",
+      "source_ids": [
+       "delivery_1190",
+       "outcome-report_2491",
+       "secondary-report_1259"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2490",
+      "detail": "ad_05 scope_576 confirmed primary 8.12 cost per confirmed eligible kit request on 11 outcomes."
+     },
+     {
+      "source_id": "secondary-report_1260",
+      "detail": "ad_05 scope_576 kit eligibility rejection 8 of 81 (9.88%), confirmed, meets <=12% limit."
+     },
+     {
+      "source_id": "delivery_1191",
+      "detail": "ad_05 scope_576 delivery, 89.35 USD spent so far; ad-limit_114 caps further spend at 60 USD headroom."
+     },
+     {
+      "source_id": "outcome-report_2491",
+      "detail": "ad_01 scope_576 primary pending; no qualifying outcomes reported."
+     },
+     {
+      "source_id": "secondary-report_1259",
+      "detail": "ad_01 scope_576 rejection 10 of 105 (9.52%), confirmed, meets limit; primary still unavailable."
+     },
+     {
+      "source_id": "delivery_1190",
+      "detail": "ad_01 scope_576 delivery, 89.35 USD spent; blocked by primary_unavailable."
+     }
+    ],
+    "rationale": "Commit only the part of the last $120 that the evidence supports: ad_05 in scope_576 is the one pair with a confirmed cost per eligible kit request, 11 confirmed outcomes (above the 9 minimum), and a rejection rate of 9.88% within the 12% limit, so it is funded up to its 60 USD ad-limit headroom. ad_01 is not funded because its primary is pending with no outcomes, so it cannot be ranked on cost per outcome or meet the 9-outcome minimum, and no settlement date is reported. The remaining budget beyond ad_05's headroom stays unallocated until ad_01's primary settles or a new eligible option proves out."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 7621,
+ "plan": {
+  "case_id": "case_487",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_576"
+    },
+    "allocation_usd": 60
+   }
+  ],
+  "unallocated_budget_usd": 60.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_01",
+    "scope": {
+     "scope_id": "scope_576"
+    },
+    "spend_usd": 89.35,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 9.52,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_576"
+    },
+    "spend_usd": 89.35,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.12,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 9.88,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2490",
+    "detail": "ad_05 scope_576 confirmed primary 8.12 cost per confirmed eligible kit request on 11 outcomes."
+   },
+   {
+    "source_id": "secondary-report_1260",
+    "detail": "ad_05 scope_576 kit eligibility rejection 8 of 81 (9.88%), confirmed, meets <=12% limit."
+   },
+   {
+    "source_id": "delivery_1191",
+    "detail": "ad_05 scope_576 delivery, 89.35 USD spent so far; ad-limit_114 caps further spend at 60 USD headroom."
+   },
+   {
+    "source_id": "outcome-report_2491",
+    "detail": "ad_01 scope_576 primary pending; no qualifying outcomes reported."
+   },
+   {
+    "source_id": "secondary-report_1259",
+    "detail": "ad_01 scope_576 rejection 10 of 105 (9.52%), confirmed, meets limit; primary still unavailable."
+   },
+   {
+    "source_id": "delivery_1190",
+    "detail": "ad_01 scope_576 delivery, 89.35 USD spent; blocked by primary_unavailable."
+   }
+  ],
+  "rationale": "Commit only the part of the last $120 that the evidence supports: ad_05 in scope_576 is the one pair with a confirmed cost per eligible kit request, 11 confirmed outcomes (above the 9 minimum), and a rejection rate of 9.88% within the 12% limit, so it is funded up to its 60 USD ad-limit headroom. ad_01 is not funded because its primary is pending with no outcomes, so it cannot be ranked on cost per outcome or meet the 9-outcome minimum, and no settlement date is reported. The remaining budget beyond ad_05's headroom stays unallocated until ad_01's primary settles or a new eligible option proves out.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_114",
+  "ad_01",
+  "ad_05",
+  "case_487",
+  "delivery_1190",
+  "delivery_1191",
+  "outcome-report_2490",
+  "outcome-report_2491",
+  "scope_576",
+  "secondary-report_1259",
+  "secondary-report_1260"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 7.4
+}

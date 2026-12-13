@@ -1,0 +1,718 @@
+{
+ "case_id": "case_291",
+ "spec": {
+  "booking_mode": "at_most_one_full_budget",
+  "projection_rule": "floor_price_x_outcomes_per_dollar",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "leave the budget unallocated if neither offers positive net value"
+   },
+   {
+    "source_id": "question",
+    "text": "Use the settled historical secondary rate to check eligibility."
+   },
+   {
+    "source_id": "question",
+    "text": "subtract the reservation price from total contribution"
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Choose which Creme Bar placement version to reserve using signed basket contribution, offer credit and media cost, with at most one full-budget reservation",
+    "quote": {
+     "source_id": "question",
+     "text": "Use the signed basket contribution, offer credit and media cost to choose which version to reserve"
+    }
+   }
+  ],
+  "named_markets": [
+   "Northeast"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one paid and fulfilled order if it retains a featured Creme Bar after returns and substitutions.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": "Use the settled historical secondary rate to check eligibility.",
+  "columns": {
+   "case_id": "case_291",
+   "campaign_id": "campaign_27",
+   "question": "A Hershey’s Northeast retail partner has approved one Creme Bar placement. Use the signed basket contribution, offer credit and media cost to choose which version to reserve, while protecting the featured bar substitution rate. Count one paid and fulfilled order if it retains a featured Creme Bar after returns and substitutions. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+   "as_of": "2026-05-07",
+   "decision_deadline": "2026-05-11",
+   "budget_usd": 160.0,
+   "objective": "net_value",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": 0.65,
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [
+   {
+    "limit_id": "ad-limit_761",
+    "ad_id": "ad_127",
+    "term_type": "block_price",
+    "amount": 160.0,
+    "status": "signed",
+    "indivisible": false,
+    "quote": {
+     "source_id": "ad-limit_761",
+     "text": "full $160 booking"
+    },
+    "scope_id": "scope_475",
+    "reported_on": "2026-05-06",
+    "effective_on": "2026-05-06",
+    "grounding_errors": []
+   },
+   {
+    "limit_id": "ad-limit_761",
+    "ad_id": "ad_127",
+    "term_type": "contribution_per_outcome",
+    "amount": 5.2,
+    "status": "signed",
+    "indivisible": false,
+    "quote": {
+     "source_id": "ad-limit_761",
+     "text": "$5.20 per qualifying order"
+    },
+    "scope_id": "scope_475",
+    "reported_on": "2026-05-06",
+    "effective_on": "2026-05-06",
+    "grounding_errors": []
+   },
+   {
+    "limit_id": "ad-limit_763",
+    "ad_id": "ad_128",
+    "term_type": "block_price",
+    "amount": 160.0,
+    "status": "signed",
+    "indivisible": false,
+    "quote": {
+     "source_id": "ad-limit_763",
+     "text": "full $160 booking"
+    },
+    "scope_id": "scope_475",
+    "reported_on": "2026-05-06",
+    "effective_on": "2026-05-06",
+    "grounding_errors": []
+   },
+   {
+    "limit_id": "ad-limit_763",
+    "ad_id": "ad_128",
+    "term_type": "contribution_per_outcome",
+    "amount": 7.55,
+    "status": "signed",
+    "indivisible": false,
+    "quote": {
+     "source_id": "ad-limit_763",
+     "text": "$7.55 per qualifying order"
+    },
+    "scope_id": "scope_475",
+    "reported_on": "2026-05-06",
+    "effective_on": "2026-05-06",
+    "grounding_errors": []
+   }
+  ],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_291",
+  "question": "A Hershey’s Northeast retail partner has approved one Creme Bar placement. Use the signed basket contribution, offer credit and media cost to choose which version to reserve, while protecting the featured bar substitution rate. Count one paid and fulfilled order if it retains a featured Creme Bar after returns and substitutions. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+  "request": {
+   "campaign_id": "campaign_27",
+   "as_of": "2026-05-07",
+   "decision_deadline": "2026-05-11",
+   "budget_usd": 160.0,
+   "objective": "net_value",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": 0.65,
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Choose which Creme Bar placement version to reserve using signed basket contribution, offer credit and media cost, with at most one full-budget reservation"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Northeast"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "at_most_one_full_budget",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "leave the budget unallocated if neither offers positive net value",
+    "Use the settled historical secondary rate to check eligibility.",
+    "subtract the reservation price from total contribution"
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "contribution_per_outcome": [
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_475",
+    "usd": 5.2,
+    "source": "ad-limit_761"
+   },
+   {
+    "ad_id": "ad_128",
+    "scope_id": "scope_475",
+    "usd": 7.55,
+    "source": "ad-limit_763"
+   },
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_476",
+    "usd": null,
+    "source": "none"
+   }
+  ],
+  "note_terms_in_use": [
+   {
+    "limit_id": "ad-limit_761",
+    "ad_id": "ad_127",
+    "scope_id": "scope_475",
+    "term": "block_price",
+    "amount": 160.0,
+    "indivisible": false,
+    "quote": "full $160 booking"
+   },
+   {
+    "limit_id": "ad-limit_761",
+    "ad_id": "ad_127",
+    "scope_id": "scope_475",
+    "term": "contribution_per_outcome",
+    "amount": 5.2,
+    "indivisible": false,
+    "quote": "$5.20 per qualifying order"
+   },
+   {
+    "limit_id": "ad-limit_763",
+    "ad_id": "ad_128",
+    "scope_id": "scope_475",
+    "term": "block_price",
+    "amount": 160.0,
+    "indivisible": false,
+    "quote": "full $160 booking"
+   },
+   {
+    "limit_id": "ad-limit_763",
+    "ad_id": "ad_128",
+    "scope_id": "scope_475",
+    "term": "contribution_per_outcome",
+    "amount": 7.55,
+    "indivisible": false,
+    "quote": "$7.55 per qualifying order"
+   }
+  ],
+  "test_schedules": [],
+  "booking_options": [
+   {
+    "option_id": "ad_127@scope_475",
+    "ad_id": "ad_127",
+    "scope_id": "scope_475",
+    "price_usd": 160.0,
+    "projected_outcomes": 46,
+    "contribution_per_outcome": 5.2,
+    "net_usd": 49.3,
+    "feasible": true,
+    "steps": [
+     "price = 160 (ad limit)",
+     "projected = floor(160 x 308 / 1059.52) = 46",
+     "net = 46 x (5.2 contribution [ad-limit_761] - 0.65 incentive) - 160 = 49.30"
+    ],
+    "legs": []
+   },
+   {
+    "option_id": "ad_128@scope_475",
+    "ad_id": "ad_128",
+    "scope_id": "scope_475",
+    "price_usd": 160.0,
+    "projected_outcomes": 36,
+    "contribution_per_outcome": 7.55,
+    "net_usd": 88.4,
+    "feasible": true,
+    "steps": [
+     "price = 160 (ad limit)",
+     "projected = floor(160 x 242 / 1059.52) = 36",
+     "net = 36 x (7.55 contribution [ad-limit_763] - 0.65 incentive) - 160 = 88.40"
+    ],
+    "legs": []
+   }
+  ],
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_475",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Shoppers browsing both featured Creme Bar flavors",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1037"
+    ],
+    "spend_usd": 1059.52,
+    "qualifying_outcomes": 308,
+    "primary": {
+     "value": 341.88,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2143"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.69,
+     "numerator": 75,
+     "denominator": 975,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1106"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 97,
+      "current_numerator": 75,
+      "steps": "floor(10% x 975) = floor(97.50) = 97"
+     }
+    },
+    "value_per_dollar": 0.32,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": 160.0,
+     "ad_limit_id": "ad-limit_761",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_128",
+    "scope_id": "scope_475",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Shoppers browsing both featured Creme Bar flavors",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1038"
+    ],
+    "spend_usd": 1059.52,
+    "qualifying_outcomes": 242,
+    "primary": {
+     "value": 610.28,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2145"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.46,
+     "numerator": 55,
+     "denominator": 737,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1107"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 73,
+      "current_numerator": 55,
+      "steps": "floor(10% x 737) = floor(73.70) = 73"
+     }
+    },
+    "value_per_dollar": 0.58,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": 160.0,
+     "ad_limit_id": "ad-limit_763",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_476",
+    "eligible": false,
+    "scope": {
+     "country": "CA",
+     "region": "Toronto",
+     "audience": "Shoppers browsing both featured Creme Bar flavors",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1039"
+    ],
+    "spend_usd": 1059.52,
+    "qualifying_outcomes": 363,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": [
+      "outcome-report_2148"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.02,
+     "numerator": 88,
+     "denominator": 1254,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1108"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 125,
+      "current_numerator": 88,
+      "steps": "floor(10% x 1254) = floor(125.40) = 125"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "primary_unavailable"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 9261,
+   "output_tokens": 1648,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_475",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only reservation with positive net value: projected net 88.40 after the $0.65 incentive and $160 price, versus 49.30 for ad_127. Settled substitution rate 7.46% is at or below the 10% limit (confirmed, meets_limit true).",
+        "source_ids": [
+         "ad-limit_763",
+         "delivery_1038",
+         "outcome-report_2145",
+         "secondary-report_1107"
+        ]
+       },
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_475",
+        "fund": false,
+        "priority": null,
+        "reason": "Full-budget alternative to ad_128 and a lower projected net (49.30). Only one reservation can be taken, so it is not funded. Its substitution rate of 7.69% would meet the limit.",
+        "source_ids": [
+         "ad-limit_761",
+         "delivery_1037",
+         "outcome-report_2143",
+         "secondary-report_1106"
+        ]
+       },
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_476",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Toronto, CA; not in the Northeast US market). Primary metric is unavailable, and it has no contribution or headroom.",
+        "source_ids": [
+         "delivery_1039",
+         "outcome-report_2148",
+         "secondary-report_1108"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "ad-limit_763",
+        "detail": "ad_128 at scope_475: $160 full booking, $7.55 contribution per qualifying order"
+       },
+       {
+        "source_id": "ad-limit_761",
+        "detail": "ad_127 at scope_475: $160 full booking, $5.20 contribution per qualifying order"
+       },
+       {
+        "source_id": "secondary-report_1107",
+        "detail": "ad_128 settled substitution rate 7.46% (55/737), within the 10% limit"
+       },
+       {
+        "source_id": "secondary-report_1106",
+        "detail": "ad_127 settled substitution rate 7.69% (75/975), within the 10% limit"
+       },
+       {
+        "source_id": "outcome-report_2145",
+        "detail": "ad_128 confirmed primary outcome at scope_475"
+       },
+       {
+        "source_id": "outcome-report_2148",
+        "detail": "ad_127 at scope_476 primary unavailable; scope ineligible"
+       }
+      ],
+      "rationale": "The two Northeast reservations are full-budget alternatives, so at most one can be taken. ad_128 at scope_475 has the higher projected net (88.40 vs 49.30) and its settled substitution rate of 7.46% meets the 10% limit, so it is the one reservation funded. ad_127 at scope_475 is not funded as the lower-net alternative, and the Toronto scope is ineligible. Because the chosen reservation has positive net value, the remainder of the $160 budget is not spent on the other option."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_475",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only reservation with positive net value: projected net 88.40 after the $0.65 incentive and $160 price, versus 49.30 for ad_127. Settled substitution rate 7.46% is at or below the 10% limit (confirmed, meets_limit true).",
+      "source_ids": [
+       "ad-limit_763",
+       "delivery_1038",
+       "outcome-report_2145",
+       "secondary-report_1107"
+      ]
+     },
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_475",
+      "fund": false,
+      "priority": null,
+      "reason": "Full-budget alternative to ad_128 and a lower projected net (49.30). Only one reservation can be taken, so it is not funded. Its substitution rate of 7.69% would meet the limit.",
+      "source_ids": [
+       "ad-limit_761",
+       "delivery_1037",
+       "outcome-report_2143",
+       "secondary-report_1106"
+      ]
+     },
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_476",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Toronto, CA; not in the Northeast US market). Primary metric is unavailable, and it has no contribution or headroom.",
+      "source_ids": [
+       "delivery_1039",
+       "outcome-report_2148",
+       "secondary-report_1108"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "ad-limit_763",
+      "detail": "ad_128 at scope_475: $160 full booking, $7.55 contribution per qualifying order"
+     },
+     {
+      "source_id": "ad-limit_761",
+      "detail": "ad_127 at scope_475: $160 full booking, $5.20 contribution per qualifying order"
+     },
+     {
+      "source_id": "secondary-report_1107",
+      "detail": "ad_128 settled substitution rate 7.46% (55/737), within the 10% limit"
+     },
+     {
+      "source_id": "secondary-report_1106",
+      "detail": "ad_127 settled substitution rate 7.69% (75/975), within the 10% limit"
+     },
+     {
+      "source_id": "outcome-report_2145",
+      "detail": "ad_128 confirmed primary outcome at scope_475"
+     },
+     {
+      "source_id": "outcome-report_2148",
+      "detail": "ad_127 at scope_476 primary unavailable; scope ineligible"
+     }
+    ],
+    "rationale": "The two Northeast reservations are full-budget alternatives, so at most one can be taken. ad_128 at scope_475 has the higher projected net (88.40 vs 49.30) and its settled substitution rate of 7.46% meets the 10% limit, so it is the one reservation funded. ad_127 at scope_475 is not funded as the lower-net alternative, and the Toronto scope is ineligible. Because the chosen reservation has positive net value, the remainder of the $160 budget is not spent on the other option."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9261,
+ "plan": {
+  "case_id": "case_291",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_475"
+    },
+    "allocation_usd": 160
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_475"
+    },
+    "spend_usd": 1059.52,
+    "qualifying_outcomes": 308,
+    "primary": {
+     "name": "net_value",
+     "value": 341.88,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 7.69,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_475"
+    },
+    "spend_usd": 1059.52,
+    "qualifying_outcomes": 242,
+    "primary": {
+     "name": "net_value",
+     "value": 610.28,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 7.46,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "ad-limit_763",
+    "detail": "ad_128 at scope_475: $160 full booking, $7.55 contribution per qualifying order"
+   },
+   {
+    "source_id": "ad-limit_761",
+    "detail": "ad_127 at scope_475: $160 full booking, $5.20 contribution per qualifying order"
+   },
+   {
+    "source_id": "secondary-report_1107",
+    "detail": "ad_128 settled substitution rate 7.46% (55/737), within the 10% limit"
+   },
+   {
+    "source_id": "secondary-report_1106",
+    "detail": "ad_127 settled substitution rate 7.69% (75/975), within the 10% limit"
+   },
+   {
+    "source_id": "outcome-report_2145",
+    "detail": "ad_128 confirmed primary outcome at scope_475"
+   },
+   {
+    "source_id": "outcome-report_2148",
+    "detail": "ad_127 at scope_476 primary unavailable; scope ineligible"
+   }
+  ],
+  "rationale": "The two Northeast reservations are full-budget alternatives, so at most one can be taken. ad_128 at scope_475 has the higher projected net (88.40 vs 49.30) and its settled substitution rate of 7.46% meets the 10% limit, so it is the one reservation funded. ad_127 at scope_475 is not funded as the lower-net alternative, and the Toronto scope is ineligible. Because the chosen reservation has positive net value, the remainder of the $160 budget is not spent on the other option.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_761",
+  "ad-limit_763",
+  "ad_127",
+  "ad_128",
+  "case_291",
+  "delivery_1037",
+  "delivery_1038",
+  "delivery_1039",
+  "outcome-report_2143",
+  "outcome-report_2145",
+  "outcome-report_2148",
+  "scope_475",
+  "scope_476",
+  "secondary-report_1106",
+  "secondary-report_1107",
+  "secondary-report_1108"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 7.9
+}

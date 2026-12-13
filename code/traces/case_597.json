@@ -1,0 +1,462 @@
+{
+ "case_id": "case_597",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Require at least 10 confirmed outcomes before funding an unproven option."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide whether to commit the last $125 today and plan spend for net fulfilled featured Apple units",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $125 today?"
+    }
+   },
+   {
+    "kind": "booking_order",
+    "detail": "Provide a plan before the booking deadline",
+    "quote": {
+     "source_id": "question",
+     "text": "wants a plan before the booking deadline"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+  "min_confirmed_outcomes_unproven": 10,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_597",
+   "campaign_id": "campaign_02",
+   "question": "Can we commit the last $125 today? The client needs net fulfilled featured Apple units and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+   "as_of": "2026-12-16",
+   "decision_deadline": "2026-12-19",
+   "budget_usd": 125.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "net_fulfilled_featured_apple_unit",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_fulfillment_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 6.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_597",
+  "question": "Can we commit the last $125 today? The client needs net fulfilled featured Apple units and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+  "request": {
+   "campaign_id": "campaign_02",
+   "as_of": "2026-12-16",
+   "decision_deadline": "2026-12-19",
+   "budget_usd": 125.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "net_fulfilled_featured_apple_unit",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "late_gift_fulfillment_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 6.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide whether to commit the last $125 today and plan spend for net fulfilled featured Apple units"
+    },
+    {
+     "kind": "booking_order",
+     "detail": "Provide a plan before the booking deadline"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 10,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Require at least 10 confirmed outcomes before funding an unproven option."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_642",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Twin Cities",
+     "audience": "Target Circle members who saved an Apple item for later",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_1293"
+    ],
+    "spend_usd": 87.76,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "pending",
+     "source_ids": [
+      "outcome-report_2720"
+     ]
+    },
+    "secondary": {
+     "value_pct": 2.96,
+     "numerator": 4,
+     "denominator": 135,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1362"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 8,
+      "current_numerator": 4,
+      "steps": "floor(6% x 135) = floor(8.10) = 8"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "primary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_11",
+    "scope_id": "scope_642",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Twin Cities",
+     "audience": "Target Circle members who saved an Apple item for later",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_1294"
+    ],
+    "spend_usd": 87.76,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "value": 12.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2719"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.54,
+     "numerator": 4,
+     "denominator": 113,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1363"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 6,
+      "current_numerator": 4,
+      "steps": "floor(6% x 113) = floor(6.78) = 6"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 62.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 125.0,
+     "ad_limit_usd": 62.0,
+     "ad_limit_id": "ad-limit_125",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7715,
+   "output_tokens": 1402,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_11",
+        "scope_id": "scope_642",
+        "fund": true,
+        "priority": 1,
+        "reason": "Primary confirmed at 12 net fulfilled featured Apple outcomes (above the 10 minimum), secondary late-gift rate 3.54% confirmed and within the 6% limit; funded up to its ad-limit headroom.",
+        "source_ids": [
+         "delivery_1294",
+         "outcome-report_2719",
+         "secondary-report_1363",
+         "ad-limit_125"
+        ]
+       },
+       {
+        "ad_id": "ad_09",
+        "scope_id": "scope_642",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary outcome is still pending (outcome-report_2720 has no value), so it has zero confirmed outcomes and cannot clear the 10-outcome minimum for an unproven option; secondary is within limit but does not make up for the missing primary.",
+        "source_ids": [
+         "delivery_1293",
+         "outcome-report_2720",
+         "secondary-report_1362"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2719",
+        "detail": "ad_11 in scope_642: 12 confirmed net fulfilled featured Apple units."
+       },
+       {
+        "source_id": "secondary-report_1363",
+        "detail": "ad_11 late-gift fulfillment 4 of 113 (3.54%), confirmed and within the 6% limit."
+       },
+       {
+        "source_id": "ad-limit_125",
+        "detail": "Ad limit caps ad_11 at $62 of further spend, which is the binding constraint."
+       },
+       {
+        "source_id": "outcome-report_2720",
+        "detail": "ad_09 primary metric pending; no confirmed outcomes yet."
+       },
+       {
+        "source_id": "secondary-report_1362",
+        "detail": "ad_09 late-gift fulfillment 4 of 135 (2.96%), confirmed and within limit, but primary is unproven."
+       }
+      ],
+      "rationale": "Fund ad_11 in scope_642 as the only pair that clears every rule: 12 confirmed net fulfilled featured Apple units against the 10-outcome minimum, and late-gift fulfillment confirmed at 3.54% within the 6% limit. Its headroom is capped at $62 by the ad limit, so the full $125 cannot be committed to it. ad_09 is not funded because its primary outcome is still pending and it has no confirmed outcomes. The remaining budget (about $63) stays unallocated rather than being pushed into an unproven option; it can be revisited once ad_09's primary settles or a new eligible option with confirmed outcomes appears."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_11",
+      "scope_id": "scope_642",
+      "fund": true,
+      "priority": 1,
+      "reason": "Primary confirmed at 12 net fulfilled featured Apple outcomes (above the 10 minimum), secondary late-gift rate 3.54% confirmed and within the 6% limit; funded up to its ad-limit headroom.",
+      "source_ids": [
+       "delivery_1294",
+       "outcome-report_2719",
+       "secondary-report_1363",
+       "ad-limit_125"
+      ]
+     },
+     {
+      "ad_id": "ad_09",
+      "scope_id": "scope_642",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary outcome is still pending (outcome-report_2720 has no value), so it has zero confirmed outcomes and cannot clear the 10-outcome minimum for an unproven option; secondary is within limit but does not make up for the missing primary.",
+      "source_ids": [
+       "delivery_1293",
+       "outcome-report_2720",
+       "secondary-report_1362"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2719",
+      "detail": "ad_11 in scope_642: 12 confirmed net fulfilled featured Apple units."
+     },
+     {
+      "source_id": "secondary-report_1363",
+      "detail": "ad_11 late-gift fulfillment 4 of 113 (3.54%), confirmed and within the 6% limit."
+     },
+     {
+      "source_id": "ad-limit_125",
+      "detail": "Ad limit caps ad_11 at $62 of further spend, which is the binding constraint."
+     },
+     {
+      "source_id": "outcome-report_2720",
+      "detail": "ad_09 primary metric pending; no confirmed outcomes yet."
+     },
+     {
+      "source_id": "secondary-report_1362",
+      "detail": "ad_09 late-gift fulfillment 4 of 135 (2.96%), confirmed and within limit, but primary is unproven."
+     }
+    ],
+    "rationale": "Fund ad_11 in scope_642 as the only pair that clears every rule: 12 confirmed net fulfilled featured Apple units against the 10-outcome minimum, and late-gift fulfillment confirmed at 3.54% within the 6% limit. Its headroom is capped at $62 by the ad limit, so the full $125 cannot be committed to it. ad_09 is not funded because its primary outcome is still pending and it has no confirmed outcomes. The remaining budget (about $63) stays unallocated rather than being pushed into an unproven option; it can be revisited once ad_09's primary settles or a new eligible option with confirmed outcomes appears."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 7715,
+ "plan": {
+  "case_id": "case_597",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_11",
+    "scope": {
+     "scope_id": "scope_642"
+    },
+    "allocation_usd": 62
+   }
+  ],
+  "unallocated_budget_usd": 63.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_642"
+    },
+    "spend_usd": 87.76,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": null,
+     "unit": "count",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 2.96,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_11",
+    "scope": {
+     "scope_id": "scope_642"
+    },
+    "spend_usd": 87.76,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 12.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 3.54,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2719",
+    "detail": "ad_11 in scope_642: 12 confirmed net fulfilled featured Apple units."
+   },
+   {
+    "source_id": "secondary-report_1363",
+    "detail": "ad_11 late-gift fulfillment 4 of 113 (3.54%), confirmed and within the 6% limit."
+   },
+   {
+    "source_id": "ad-limit_125",
+    "detail": "Ad limit caps ad_11 at $62 of further spend, which is the binding constraint."
+   },
+   {
+    "source_id": "outcome-report_2720",
+    "detail": "ad_09 primary metric pending; no confirmed outcomes yet."
+   },
+   {
+    "source_id": "secondary-report_1362",
+    "detail": "ad_09 late-gift fulfillment 4 of 135 (2.96%), confirmed and within limit, but primary is unproven."
+   }
+  ],
+  "rationale": "Fund ad_11 in scope_642 as the only pair that clears every rule: 12 confirmed net fulfilled featured Apple units against the 10-outcome minimum, and late-gift fulfillment confirmed at 3.54% within the 6% limit. Its headroom is capped at $62 by the ad limit, so the full $125 cannot be committed to it. ad_09 is not funded because its primary outcome is still pending and it has no confirmed outcomes. The remaining budget (about $63) stays unallocated rather than being pushed into an unproven option; it can be revisited once ad_09's primary settles or a new eligible option with confirmed outcomes appears.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_125",
+  "ad_09",
+  "ad_11",
+  "case_597",
+  "delivery_1293",
+  "delivery_1294",
+  "outcome-report_2719",
+  "outcome-report_2720",
+  "scope_642",
+  "secondary-report_1362",
+  "secondary-report_1363"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 6.8
+}

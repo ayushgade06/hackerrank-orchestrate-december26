@@ -1,0 +1,455 @@
+{
+ "case_id": "case_129",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide whether to commit the last $140 today and plan the spend for unique intended PDF downloads",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $140 today?"
+    }
+   },
+   {
+    "kind": "booking_order",
+    "detail": "Produce a plan before the booking deadline",
+    "quote": {
+     "source_id": "question",
+     "text": "wants a plan before the booking deadline"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+  "min_confirmed_outcomes_unproven": 9,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_129",
+   "campaign_id": "campaign_05",
+   "question": "Can we commit the last $140 today? The client needs unique intended PDF downloads and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+   "as_of": "2026-02-18",
+   "decision_deadline": "2026-02-21",
+   "budget_usd": 140.0,
+   "objective": "cost_per_outcome",
+   "success_event": "unique_confirmed_intended_guide_download",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "failed_guide_delivery_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_129",
+  "question": "Can we commit the last $140 today? The client needs unique intended PDF downloads and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+  "request": {
+   "campaign_id": "campaign_05",
+   "as_of": "2026-02-18",
+   "decision_deadline": "2026-02-21",
+   "budget_usd": 140.0,
+   "objective": "cost_per_outcome",
+   "success_event": "unique_confirmed_intended_guide_download",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "failed_guide_delivery_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide whether to commit the last $140 today and plan the spend for unique intended PDF downloads"
+    },
+    {
+     "kind": "booking_order",
+     "detail": "Produce a plan before the booking deadline"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 9,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_24",
+    "scope_id": "scope_383",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "United States",
+     "audience": "Platform leads building a shortlist for their API catalog",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_896"
+    ],
+    "spend_usd": 108.27,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "pending",
+     "source_ids": [
+      "outcome-report_1820"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.83,
+     "numerator": 7,
+     "denominator": 120,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_965"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 9,
+      "current_numerator": 7,
+      "steps": "floor(8% x 120) = floor(9.60) = 9"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 140.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 140.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "primary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_25",
+    "scope_id": "scope_383",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "United States",
+     "audience": "Platform leads building a shortlist for their API catalog",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_897"
+    ],
+    "spend_usd": 108.27,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "value": 9.84,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1819"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.83,
+     "numerator": 6,
+     "denominator": 103,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_966"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 8,
+      "current_numerator": 6,
+      "steps": "floor(8% x 103) = floor(8.24) = 8"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 70.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 140.0,
+     "ad_limit_usd": 70.0,
+     "ad_limit_id": "ad-limit_84",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7665,
+   "output_tokens": 1484,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_25",
+        "scope_id": "scope_383",
+        "fund": true,
+        "priority": 1,
+        "reason": "Primary is confirmed at 9.84 cost per outcome on 11 confirmed outcomes, which clears the 9-outcome minimum. Secondary failed-delivery rate is confirmed at 5.83%, under the 8% limit. Headroom is capped at $70 by ad-limit_84.",
+        "source_ids": [
+         "delivery_897",
+         "outcome-report_1819",
+         "secondary-report_966",
+         "ad-limit_84"
+        ]
+       },
+       {
+        "ad_id": "ad_24",
+        "scope_id": "scope_383",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary outcome is still pending (outcome-report_1820) and there are no confirmed qualifying outcomes, so it fails the 9-outcome minimum for an unproven option. It is blocked by primary_unavailable despite a confirmed secondary of 5.83%.",
+        "source_ids": [
+         "delivery_896",
+         "outcome-report_1820",
+         "secondary-report_965"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1819",
+        "detail": "ad_25 / scope_383: 11 confirmed qualifying outcomes, cost per outcome 9.84."
+       },
+       {
+        "source_id": "secondary-report_966",
+        "detail": "ad_25 / scope_383: failed guide delivery 6 of 103 (5.83%), meets the <=8% limit, confirmed."
+       },
+       {
+        "source_id": "ad-limit_84",
+        "detail": "Ad limit of $70 on ad_25 is the binding constraint on its headroom."
+       },
+       {
+        "source_id": "outcome-report_1820",
+        "detail": "ad_24 / scope_383: primary pending, no confirmed outcomes yet, so not fundable today."
+       },
+       {
+        "source_id": "secondary-report_965",
+        "detail": "ad_24 / scope_383: failed guide delivery 7 of 120 (5.83%), confirmed, but the primary is unproven."
+       }
+      ],
+      "rationale": "Only ad_25 in scope_383 is fundable today: it has 11 confirmed unique intended downloads at 9.84 cost per outcome, clears the 9-outcome minimum, and its failed-delivery rate of 5.83% meets the 8% limit. Its headroom is limited to $70 by the ad limit, so it can take only half of the $140 requested. ad_24 is not funded because its primary is still pending and it has no confirmed outcomes. The remaining $70 is left unallocated rather than pushed into an unproven pair, and ad_24 can be reconsidered if its primary settles with at least 9 confirmed outcomes and the secondary still meets the limit."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_25",
+      "scope_id": "scope_383",
+      "fund": true,
+      "priority": 1,
+      "reason": "Primary is confirmed at 9.84 cost per outcome on 11 confirmed outcomes, which clears the 9-outcome minimum. Secondary failed-delivery rate is confirmed at 5.83%, under the 8% limit. Headroom is capped at $70 by ad-limit_84.",
+      "source_ids": [
+       "delivery_897",
+       "outcome-report_1819",
+       "secondary-report_966",
+       "ad-limit_84"
+      ]
+     },
+     {
+      "ad_id": "ad_24",
+      "scope_id": "scope_383",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary outcome is still pending (outcome-report_1820) and there are no confirmed qualifying outcomes, so it fails the 9-outcome minimum for an unproven option. It is blocked by primary_unavailable despite a confirmed secondary of 5.83%.",
+      "source_ids": [
+       "delivery_896",
+       "outcome-report_1820",
+       "secondary-report_965"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1819",
+      "detail": "ad_25 / scope_383: 11 confirmed qualifying outcomes, cost per outcome 9.84."
+     },
+     {
+      "source_id": "secondary-report_966",
+      "detail": "ad_25 / scope_383: failed guide delivery 6 of 103 (5.83%), meets the <=8% limit, confirmed."
+     },
+     {
+      "source_id": "ad-limit_84",
+      "detail": "Ad limit of $70 on ad_25 is the binding constraint on its headroom."
+     },
+     {
+      "source_id": "outcome-report_1820",
+      "detail": "ad_24 / scope_383: primary pending, no confirmed outcomes yet, so not fundable today."
+     },
+     {
+      "source_id": "secondary-report_965",
+      "detail": "ad_24 / scope_383: failed guide delivery 7 of 120 (5.83%), confirmed, but the primary is unproven."
+     }
+    ],
+    "rationale": "Only ad_25 in scope_383 is fundable today: it has 11 confirmed unique intended downloads at 9.84 cost per outcome, clears the 9-outcome minimum, and its failed-delivery rate of 5.83% meets the 8% limit. Its headroom is limited to $70 by the ad limit, so it can take only half of the $140 requested. ad_24 is not funded because its primary is still pending and it has no confirmed outcomes. The remaining $70 is left unallocated rather than pushed into an unproven pair, and ad_24 can be reconsidered if its primary settles with at least 9 confirmed outcomes and the secondary still meets the limit."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 7665,
+ "plan": {
+  "case_id": "case_129",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_25",
+    "scope": {
+     "scope_id": "scope_383"
+    },
+    "allocation_usd": 70
+   }
+  ],
+  "unallocated_budget_usd": 70.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_24",
+    "scope": {
+     "scope_id": "scope_383"
+    },
+    "spend_usd": 108.27,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 5.83,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_25",
+    "scope": {
+     "scope_id": "scope_383"
+    },
+    "spend_usd": 108.27,
+    "qualifying_outcomes": 11,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.84,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 5.83,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_1819",
+    "detail": "ad_25 / scope_383: 11 confirmed qualifying outcomes, cost per outcome 9.84."
+   },
+   {
+    "source_id": "secondary-report_966",
+    "detail": "ad_25 / scope_383: failed guide delivery 6 of 103 (5.83%), meets the <=8% limit, confirmed."
+   },
+   {
+    "source_id": "ad-limit_84",
+    "detail": "Ad limit of $70 on ad_25 is the binding constraint on its headroom."
+   },
+   {
+    "source_id": "outcome-report_1820",
+    "detail": "ad_24 / scope_383: primary pending, no confirmed outcomes yet, so not fundable today."
+   },
+   {
+    "source_id": "secondary-report_965",
+    "detail": "ad_24 / scope_383: failed guide delivery 7 of 120 (5.83%), confirmed, but the primary is unproven."
+   }
+  ],
+  "rationale": "Only ad_25 in scope_383 is fundable today: it has 11 confirmed unique intended downloads at 9.84 cost per outcome, clears the 9-outcome minimum, and its failed-delivery rate of 5.83% meets the 8% limit. Its headroom is limited to $70 by the ad limit, so it can take only half of the $140 requested. ad_24 is not funded because its primary is still pending and it has no confirmed outcomes. The remaining $70 is left unallocated rather than pushed into an unproven pair, and ad_24 can be reconsidered if its primary settles with at least 9 confirmed outcomes and the secondary still meets the limit.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_84",
+  "ad_24",
+  "ad_25",
+  "case_129",
+  "delivery_896",
+  "delivery_897",
+  "outcome-report_1819",
+  "outcome-report_1820",
+  "scope_383",
+  "secondary-report_965",
+  "secondary-report_966"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 7.0
+}

@@ -1,0 +1,673 @@
+{
+ "case_id": "case_64",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Placement approval requires the shipped creative to use views-without-conversions creative and copy."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "placement_check",
+    "detail": "Check which existing ad can be funded under the placement review and what must stay visible",
+    "quote": {
+     "source_id": "question",
+     "text": "Which existing ad can we fund under the placement review, and what exactly should we keep visible?"
+    }
+   },
+   {
+    "kind": "creative_brief",
+    "detail": "Advise whether the draft-to-publish step should appear before the high-level benefit",
+    "quote": {
+     "source_id": "question",
+     "text": "Should the draft-to-publish step appear before the high-level benefit?"
+    }
+   },
+   {
+    "kind": "placement_check",
+    "detail": "Confirm placement approval requirement that shipped creative use views-without-conversions creative and copy",
+    "quote": {
+     "source_id": "question",
+     "text": "Placement approval requires the shipped creative to use views-without-conversions creative and copy."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_64",
+   "campaign_id": "campaign_28",
+   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the draft-to-publish step appear before the high-level benefit? Placement approval requires the shipped creative to use views-without-conversions creative and copy. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+   "as_of": "2026-08-27",
+   "decision_deadline": "2026-08-30",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_sandbox_publish_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_64",
+  "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the draft-to-publish step appear before the high-level benefit? Placement approval requires the shipped creative to use views-without-conversions creative and copy. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+  "request": {
+   "campaign_id": "campaign_28",
+   "as_of": "2026-08-27",
+   "decision_deadline": "2026-08-30",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_sandbox_publish_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "placement_check",
+     "detail": "Check which existing ad can be funded under the placement review and what must stay visible"
+    },
+    {
+     "kind": "creative_brief",
+     "detail": "Advise whether the draft-to-publish step should appear before the high-level benefit"
+    },
+    {
+     "kind": "placement_check",
+     "detail": "Confirm placement approval requirement that shipped creative use views-without-conversions creative and copy"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Placement approval requires the shipped creative to use views-without-conversions creative and copy."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_1089",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "Marketing leads who have yet to publish their first sandbox ad",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "macOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1971"
+    ],
+    "spend_usd": 294.12,
+    "qualifying_outcomes": 36,
+    "primary": {
+     "value": 8.17,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4142"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.84,
+     "numerator": 16,
+     "denominator": 204,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2038"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 20,
+      "current_numerator": 16,
+      "steps": "floor(10% x 204) = floor(20.40) = 20"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_132",
+    "scope_id": "scope_1089",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "Marketing leads who have yet to publish their first sandbox ad",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "macOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1972"
+    ],
+    "spend_usd": 294.12,
+    "qualifying_outcomes": 36,
+    "primary": {
+     "value": 8.17,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4144"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.35,
+     "numerator": 16,
+     "denominator": 252,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2039"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 25,
+      "current_numerator": 16,
+      "steps": "floor(10% x 252) = floor(25.20) = 25"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_134",
+    "scope_id": "scope_1090",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Marketing leads who have yet to publish their first sandbox ad",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "macOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1973"
+    ],
+    "spend_usd": 358.24,
+    "qualifying_outcomes": 60,
+    "primary": {
+     "value": 5.97,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4146"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.75,
+     "numerator": 44,
+     "denominator": 568,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2040"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 56,
+      "current_numerator": 44,
+      "steps": "floor(10% x 568) = floor(56.80) = 56"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8245,
+   "output_tokens": 344,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_brief",
+     "input": {}
+    },
+    {
+     "name": "inspect_creative",
+     "input": {
+      "ad_id": "ad_131"
+     }
+    },
+    {
+     "name": "inspect_creative",
+     "input": {
+      "ad_id": "ad_132"
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9909,
+   "output_tokens": 2444,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_1089",
+        "fund": true,
+        "priority": 1,
+        "reason": "Primary is confirmed at 8.17 cost per outcome on 36 outcomes; secondary confirmed at 6.35% failure, within the 10% limit (16 of 252, max 25). It is the only tied ad whose shipped creative and copy are views-without-conversions, which placement approval requires.",
+        "source_ids": [
+         "delivery_1972",
+         "outcome-report_4144",
+         "secondary-report_2039",
+         "dataset/campaign_briefs/linkedin.md"
+        ]
+       },
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_1089",
+        "fund": false,
+        "priority": null,
+        "reason": "Same confirmed primary (8.17, 36 outcomes) and secondary within limit (7.84%), but its creative is not views-without-conversions (designed-to-work image, 'Cut the bull$pend.' headline), so it fails the placement requirement. Not funded because it cannot be shipped under the review.",
+        "source_ids": [
+         "delivery_1971",
+         "outcome-report_4142",
+         "secondary-report_2038"
+        ]
+       },
+       {
+        "ad_id": "ad_134",
+        "scope_id": "scope_1090",
+        "fund": false,
+        "priority": null,
+        "reason": "New York scope is ineligible for this campaign (Texas and New York eligible organizations are named in the brief, but this scope is marked ineligible in the ledger), so it receives no money despite a confirmed 5.97 primary and 7.75% secondary within limit.",
+        "source_ids": [
+         "delivery_1973",
+         "outcome-report_4146",
+         "secondary-report_2040"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_132",
+        "element": "Copy and creative format",
+        "proposed_change": "Ship ad_132 as is: keep the views-without-conversions image and its copy, with the 'Cut the bull$pend.' line and the LinkedIn brand mark end-card text visible as they are.",
+        "reference": "Image: 'Cut the' / 'bull$pend.' headline and 'LinkedIn' end-card mark",
+        "reason": "Placement approval requires views-without-conversions creative and copy, and ad_132 is the only tied ad whose asset meets that rule. No comparison exists that shows the headline or mark should change.",
+        "source_id": "dataset/campaign_briefs/linkedin.md"
+       },
+       {
+        "ad_variant_id": "ad_132",
+        "element": "Draft-to-publish step vs high-level benefit ordering",
+        "proposed_change": "Do not reorder the draft-to-publish step ahead of the benefit line on the basis of this data; no tested variant exists, so keep the current ad order.",
+        "reference": null,
+        "reason": "No comparison or video segment data was provided for this ordering question, so the evidence does not support moving the step.",
+        "source_id": null
+       }
+      ],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_1972",
+        "detail": "ad_132 in scope_1089 delivered; 36 qualifying outcomes at 8.17 confirmed primary"
+       },
+       {
+        "source_id": "outcome-report_4144",
+        "detail": "ad_132 confirmed primary outcome report"
+       },
+       {
+        "source_id": "secondary-report_2039",
+        "detail": "ad_132 confirmed secondary: 6.35% failure (16/252), meets <=10% limit"
+       },
+       {
+        "source_id": "delivery_1971",
+        "detail": "ad_131 same scope, not views-without-conversions creative; not funded on placement grounds"
+       },
+       {
+        "source_id": "outcome-report_4142",
+        "detail": "ad_131 confirmed primary 8.17"
+       },
+       {
+        "source_id": "secondary-report_2038",
+        "detail": "ad_131 confirmed secondary 7.84% (16/204)"
+       },
+       {
+        "source_id": "delivery_1973",
+        "detail": "ad_134 in scope_1090 (New York), ineligible scope, not funded"
+       },
+       {
+        "source_id": "dataset/campaign_briefs/linkedin.md",
+        "detail": "Brief: eligible organizations in Texas and New York; first sandbox campaign published is the success event"
+       }
+      ],
+      "rationale": "Only ad_132 in the eligible Texas scope (scope_1089) can be funded: its primary is confirmed at 8.17 per outcome, its secondary failure rate of 6.35% is within the 10% limit, and it is the only tied ad that uses views-without-conversions creative and copy, which placement approval requires. ad_131 has the same confirmed results but fails the placement requirement, and the New York scope is ineligible, so neither receives money. The remaining budget is not allocated because no other eligible pair qualifies; no comparison supports moving the draft-to-publish step ahead of the benefit line, so the current ordering stays."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_brief",
+  "inspect_creative",
+  "inspect_creative",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_1089",
+      "fund": true,
+      "priority": 1,
+      "reason": "Primary is confirmed at 8.17 cost per outcome on 36 outcomes; secondary confirmed at 6.35% failure, within the 10% limit (16 of 252, max 25). It is the only tied ad whose shipped creative and copy are views-without-conversions, which placement approval requires.",
+      "source_ids": [
+       "delivery_1972",
+       "outcome-report_4144",
+       "secondary-report_2039",
+       "dataset/campaign_briefs/linkedin.md"
+      ]
+     },
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_1089",
+      "fund": false,
+      "priority": null,
+      "reason": "Same confirmed primary (8.17, 36 outcomes) and secondary within limit (7.84%), but its creative is not views-without-conversions (designed-to-work image, 'Cut the bull$pend.' headline), so it fails the placement requirement. Not funded because it cannot be shipped under the review.",
+      "source_ids": [
+       "delivery_1971",
+       "outcome-report_4142",
+       "secondary-report_2038"
+      ]
+     },
+     {
+      "ad_id": "ad_134",
+      "scope_id": "scope_1090",
+      "fund": false,
+      "priority": null,
+      "reason": "New York scope is ineligible for this campaign (Texas and New York eligible organizations are named in the brief, but this scope is marked ineligible in the ledger), so it receives no money despite a confirmed 5.97 primary and 7.75% secondary within limit.",
+      "source_ids": [
+       "delivery_1973",
+       "outcome-report_4146",
+       "secondary-report_2040"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_132",
+      "element": "Copy and creative format",
+      "proposed_change": "Ship ad_132 as is: keep the views-without-conversions image and its copy, with the 'Cut the bull$pend.' line and the LinkedIn brand mark end-card text visible as they are.",
+      "reference": "Image: 'Cut the' / 'bull$pend.' headline and 'LinkedIn' end-card mark",
+      "reason": "Placement approval requires views-without-conversions creative and copy, and ad_132 is the only tied ad whose asset meets that rule. No comparison exists that shows the headline or mark should change.",
+      "source_id": "dataset/campaign_briefs/linkedin.md"
+     },
+     {
+      "ad_variant_id": "ad_132",
+      "element": "Draft-to-publish step vs high-level benefit ordering",
+      "proposed_change": "Do not reorder the draft-to-publish step ahead of the benefit line on the basis of this data; no tested variant exists, so keep the current ad order.",
+      "reference": null,
+      "reason": "No comparison or video segment data was provided for this ordering question, so the evidence does not support moving the step.",
+      "source_id": null
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_1972",
+      "detail": "ad_132 in scope_1089 delivered; 36 qualifying outcomes at 8.17 confirmed primary"
+     },
+     {
+      "source_id": "outcome-report_4144",
+      "detail": "ad_132 confirmed primary outcome report"
+     },
+     {
+      "source_id": "secondary-report_2039",
+      "detail": "ad_132 confirmed secondary: 6.35% failure (16/252), meets <=10% limit"
+     },
+     {
+      "source_id": "delivery_1971",
+      "detail": "ad_131 same scope, not views-without-conversions creative; not funded on placement grounds"
+     },
+     {
+      "source_id": "outcome-report_4142",
+      "detail": "ad_131 confirmed primary 8.17"
+     },
+     {
+      "source_id": "secondary-report_2038",
+      "detail": "ad_131 confirmed secondary 7.84% (16/204)"
+     },
+     {
+      "source_id": "delivery_1973",
+      "detail": "ad_134 in scope_1090 (New York), ineligible scope, not funded"
+     },
+     {
+      "source_id": "dataset/campaign_briefs/linkedin.md",
+      "detail": "Brief: eligible organizations in Texas and New York; first sandbox campaign published is the success event"
+     }
+    ],
+    "rationale": "Only ad_132 in the eligible Texas scope (scope_1089) can be funded: its primary is confirmed at 8.17 per outcome, its secondary failure rate of 6.35% is within the 10% limit, and it is the only tied ad that uses views-without-conversions creative and copy, which placement approval requires. ad_131 has the same confirmed results but fails the placement requirement, and the New York scope is ineligible, so neither receives money. The remaining budget is not allocated because no other eligible pair qualifies; no comparison supports moving the draft-to-publish step ahead of the benefit line, so the current ordering stays."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9909,
+ "plan": {
+  "case_id": "case_64",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_132",
+    "scope": {
+     "scope_id": "scope_1089"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_1089"
+    },
+    "spend_usd": 294.12,
+    "qualifying_outcomes": 36,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.17,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 7.84,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_132",
+    "scope": {
+     "scope_id": "scope_1089"
+    },
+    "spend_usd": 294.12,
+    "qualifying_outcomes": 36,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.17,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 6.35,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_132",
+    "element": "Copy and creative format",
+    "proposed_change": "Ship ad_132 as is: keep the views-without-conversions image and its copy, with the 'Cut the bull$pend.' line and the LinkedIn brand mark end-card text visible as they are.",
+    "reference": "Image: 'Cut the' / 'bull$pend.' headline and 'LinkedIn' end-card mark",
+    "reason": "Placement approval requires views-without-conversions creative and copy, and ad_132 is the only tied ad whose asset meets that rule. No comparison exists that shows the headline or mark should change.",
+    "source_id": "dataset/campaign_briefs/linkedin.md"
+   },
+   {
+    "ad_variant_id": "ad_132",
+    "element": "Draft-to-publish step vs high-level benefit ordering",
+    "proposed_change": "Do not reorder the draft-to-publish step ahead of the benefit line on the basis of this data; no tested variant exists, so keep the current ad order.",
+    "reference": null,
+    "reason": "No comparison or video segment data was provided for this ordering question, so the evidence does not support moving the step.",
+    "source_id": null
+   }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_1972",
+    "detail": "ad_132 in scope_1089 delivered; 36 qualifying outcomes at 8.17 confirmed primary"
+   },
+   {
+    "source_id": "outcome-report_4144",
+    "detail": "ad_132 confirmed primary outcome report"
+   },
+   {
+    "source_id": "secondary-report_2039",
+    "detail": "ad_132 confirmed secondary: 6.35% failure (16/252), meets <=10% limit"
+   },
+   {
+    "source_id": "delivery_1971",
+    "detail": "ad_131 same scope, not views-without-conversions creative; not funded on placement grounds"
+   },
+   {
+    "source_id": "outcome-report_4142",
+    "detail": "ad_131 confirmed primary 8.17"
+   },
+   {
+    "source_id": "secondary-report_2038",
+    "detail": "ad_131 confirmed secondary 7.84% (16/204)"
+   },
+   {
+    "source_id": "delivery_1973",
+    "detail": "ad_134 in scope_1090 (New York), ineligible scope, not funded"
+   },
+   {
+    "source_id": "dataset/campaign_briefs/linkedin.md",
+    "detail": "Brief: eligible organizations in Texas and New York; first sandbox campaign published is the success event"
+   }
+  ],
+  "rationale": "Only ad_132 in the eligible Texas scope (scope_1089) can be funded: its primary is confirmed at 8.17 per outcome, its secondary failure rate of 6.35% is within the 10% limit, and it is the only tied ad that uses views-without-conversions creative and copy, which placement approval requires. ad_131 has the same confirmed results but fails the placement requirement, and the New York scope is ineligible, so neither receives money. The remaining budget is not allocated because no other eligible pair qualifies; no comparison supports moving the draft-to-publish step ahead of the benefit line, so the current ordering stays.",
+  "fallback_used": false
+ },
+ "tool_call_count": 3,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_131",
+  "ad_132",
+  "ad_134",
+  "case_64",
+  "dataset/campaign_briefs/linkedin.md",
+  "delivery_1971",
+  "delivery_1972",
+  "delivery_1973",
+  "outcome-report_4142",
+  "outcome-report_4144",
+  "outcome-report_4146",
+  "scope_1089",
+  "scope_1090",
+  "secondary-report_2038",
+  "secondary-report_2039",
+  "secondary-report_2040"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 19.0
+}

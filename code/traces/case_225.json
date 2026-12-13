@@ -1,0 +1,444 @@
+{
+ "case_id": "case_225",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide whether to commit the last $150 today and plan spend for receipt-verified eligible in-store purchases",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $150 today?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+  "min_confirmed_outcomes_unproven": 8,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_225",
+   "campaign_id": "campaign_16",
+   "question": "Can we commit the last $150 today? The client needs receipt-verified eligible in-store purchases and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+   "as_of": "2026-05-19",
+   "decision_deadline": "2026-05-21",
+   "budget_usd": 150.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_eligible_in_store_purchase",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "invalid_campaign_code_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_225",
+  "question": "Can we commit the last $150 today? The client needs receipt-verified eligible in-store purchases and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+  "request": {
+   "campaign_id": "campaign_16",
+   "as_of": "2026-05-19",
+   "decision_deadline": "2026-05-21",
+   "budget_usd": 150.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_eligible_in_store_purchase",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "invalid_campaign_code_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide whether to commit the last $150 today and plan spend for receipt-verified eligible in-store purchases"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 8,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_72",
+    "scope_id": "scope_431",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Parbhani",
+     "audience": "Nearby customers who opened the Amul parlour menu",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_970"
+    ],
+    "spend_usd": 67.94,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "pending",
+     "source_ids": [
+      "outcome-report_1989"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.56,
+     "numerator": 9,
+     "denominator": 119,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1039"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 11,
+      "current_numerator": 9,
+      "steps": "floor(10% x 119) = floor(11.90) = 11"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 150.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 150.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "primary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_71",
+    "scope_id": "scope_432",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Nashik",
+     "audience": "Nearby customers who opened the Amul parlour menu",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-IN",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_971"
+    ],
+    "spend_usd": 67.94,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "value": 6.79,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1988"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.96,
+     "numerator": 9,
+     "denominator": 113,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1040"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 11,
+      "current_numerator": 9,
+      "steps": "floor(10% x 113) = floor(11.30) = 11"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 75.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 150.0,
+     "ad_limit_usd": 75.0,
+     "ad_limit_id": "ad-limit_91",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7651,
+   "output_tokens": 1499,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_71",
+        "scope_id": "scope_432",
+        "fund": true,
+        "priority": 1,
+        "reason": "Primary is confirmed with 10 verified outcomes (at or above the 8-outcome minimum for unproven options), and the secondary invalid-code rate is confirmed at 7.96%, within the 10% limit. Funded up to the ad limit headroom.",
+        "source_ids": [
+         "delivery_971",
+         "outcome-report_1988",
+         "secondary-report_1040",
+         "ad-limit_91"
+        ]
+       },
+       {
+        "ad_id": "ad_72",
+        "scope_id": "scope_431",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary metric (verified in-store purchases) is still pending with no qualifying outcomes reported, so it cannot be funded today. Its secondary is within limit, but that does not qualify it alone.",
+        "source_ids": [
+         "delivery_970",
+         "outcome-report_1989",
+         "secondary-report_1039"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1988",
+        "detail": "ad_71 in scope_432: 10 confirmed verified eligible purchases, primary cost per outcome confirmed."
+       },
+       {
+        "source_id": "secondary-report_1040",
+        "detail": "ad_71 in scope_432: invalid campaign code rate 9 of 113 (7.96%), confirmed and within the 10% maximum."
+       },
+       {
+        "source_id": "ad-limit_91",
+        "detail": "Ad limit of 75 USD on ad_71, which is the binding cap for this pair."
+       },
+       {
+        "source_id": "outcome-report_1989",
+        "detail": "ad_72 in scope_431: primary outcome pending, no qualifying outcomes yet."
+       },
+       {
+        "source_id": "secondary-report_1039",
+        "detail": "ad_72 in scope_431: invalid code rate 9 of 119 (7.56%), confirmed and within limit, but primary unproven."
+       }
+      ],
+      "rationale": "Fund the Nashik Android pair (ad_71, scope_432) first: it has 10 confirmed verified purchases, clearing the 8-outcome minimum for unproven options, and its invalid-code rate is confirmed within the 10% limit. Its spend is capped by an ad limit, so only that headroom is committed today rather than the full $150. The Parbhani pair (ad_72, scope_431) is not funded because its primary outcome is still pending and its settlement date is not reported. The remaining budget is left unallocated and can be reconsidered once the pending primary settles, rather than being spent to use up the $150."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_71",
+      "scope_id": "scope_432",
+      "fund": true,
+      "priority": 1,
+      "reason": "Primary is confirmed with 10 verified outcomes (at or above the 8-outcome minimum for unproven options), and the secondary invalid-code rate is confirmed at 7.96%, within the 10% limit. Funded up to the ad limit headroom.",
+      "source_ids": [
+       "delivery_971",
+       "outcome-report_1988",
+       "secondary-report_1040",
+       "ad-limit_91"
+      ]
+     },
+     {
+      "ad_id": "ad_72",
+      "scope_id": "scope_431",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary metric (verified in-store purchases) is still pending with no qualifying outcomes reported, so it cannot be funded today. Its secondary is within limit, but that does not qualify it alone.",
+      "source_ids": [
+       "delivery_970",
+       "outcome-report_1989",
+       "secondary-report_1039"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1988",
+      "detail": "ad_71 in scope_432: 10 confirmed verified eligible purchases, primary cost per outcome confirmed."
+     },
+     {
+      "source_id": "secondary-report_1040",
+      "detail": "ad_71 in scope_432: invalid campaign code rate 9 of 113 (7.96%), confirmed and within the 10% maximum."
+     },
+     {
+      "source_id": "ad-limit_91",
+      "detail": "Ad limit of 75 USD on ad_71, which is the binding cap for this pair."
+     },
+     {
+      "source_id": "outcome-report_1989",
+      "detail": "ad_72 in scope_431: primary outcome pending, no qualifying outcomes yet."
+     },
+     {
+      "source_id": "secondary-report_1039",
+      "detail": "ad_72 in scope_431: invalid code rate 9 of 119 (7.56%), confirmed and within limit, but primary unproven."
+     }
+    ],
+    "rationale": "Fund the Nashik Android pair (ad_71, scope_432) first: it has 10 confirmed verified purchases, clearing the 8-outcome minimum for unproven options, and its invalid-code rate is confirmed within the 10% limit. Its spend is capped by an ad limit, so only that headroom is committed today rather than the full $150. The Parbhani pair (ad_72, scope_431) is not funded because its primary outcome is still pending and its settlement date is not reported. The remaining budget is left unallocated and can be reconsidered once the pending primary settles, rather than being spent to use up the $150."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 7651,
+ "plan": {
+  "case_id": "case_225",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_71",
+    "scope": {
+     "scope_id": "scope_432"
+    },
+    "allocation_usd": 75
+   }
+  ],
+  "unallocated_budget_usd": 75.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_72",
+    "scope": {
+     "scope_id": "scope_431"
+    },
+    "spend_usd": 67.94,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "value": 7.56,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_71",
+    "scope": {
+     "scope_id": "scope_432"
+    },
+    "spend_usd": 67.94,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.79,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "value": 7.96,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_1988",
+    "detail": "ad_71 in scope_432: 10 confirmed verified eligible purchases, primary cost per outcome confirmed."
+   },
+   {
+    "source_id": "secondary-report_1040",
+    "detail": "ad_71 in scope_432: invalid campaign code rate 9 of 113 (7.96%), confirmed and within the 10% maximum."
+   },
+   {
+    "source_id": "ad-limit_91",
+    "detail": "Ad limit of 75 USD on ad_71, which is the binding cap for this pair."
+   },
+   {
+    "source_id": "outcome-report_1989",
+    "detail": "ad_72 in scope_431: primary outcome pending, no qualifying outcomes yet."
+   },
+   {
+    "source_id": "secondary-report_1039",
+    "detail": "ad_72 in scope_431: invalid code rate 9 of 119 (7.56%), confirmed and within limit, but primary unproven."
+   }
+  ],
+  "rationale": "Fund the Nashik Android pair (ad_71, scope_432) first: it has 10 confirmed verified purchases, clearing the 8-outcome minimum for unproven options, and its invalid-code rate is confirmed within the 10% limit. Its spend is capped by an ad limit, so only that headroom is committed today rather than the full $150. The Parbhani pair (ad_72, scope_431) is not funded because its primary outcome is still pending and its settlement date is not reported. The remaining budget is left unallocated and can be reconsidered once the pending primary settles, rather than being spent to use up the $150.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_91",
+  "ad_71",
+  "ad_72",
+  "case_225",
+  "delivery_970",
+  "delivery_971",
+  "outcome-report_1988",
+  "outcome-report_1989",
+  "scope_431",
+  "scope_432",
+  "secondary-report_1039",
+  "secondary-report_1040"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 11.8
+}

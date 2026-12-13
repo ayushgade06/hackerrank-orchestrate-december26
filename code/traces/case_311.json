@@ -1,0 +1,455 @@
+{
+ "case_id": "case_311",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide whether to commit the last $120 today and plan spend for verified first sandbox campaigns",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $120 today?"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Plan spend so the client gets verified first sandbox campaigns published before the booking deadline",
+    "quote": {
+     "source_id": "question",
+     "text": "The client needs verified first sandbox campaigns published and wants a plan before the booking deadline."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+  "min_confirmed_outcomes_unproven": 8,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_311",
+   "campaign_id": "campaign_28",
+   "question": "Can we commit the last $120 today? The client needs verified first sandbox campaigns published and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+   "as_of": "2026-08-25",
+   "decision_deadline": "2026-08-28",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_sandbox_publish_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_311",
+  "question": "Can we commit the last $120 today? The client needs verified first sandbox campaigns published and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+  "request": {
+   "campaign_id": "campaign_28",
+   "as_of": "2026-08-25",
+   "decision_deadline": "2026-08-28",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_sandbox_publish_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide whether to commit the last $120 today and plan spend for verified first sandbox campaigns"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Plan spend so the client gets verified first sandbox campaigns published before the booking deadline"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 8,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_486",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "Agency buyers with a first Campaign Manager draft",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1054"
+    ],
+    "spend_usd": 104.7,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "pending",
+     "source_ids": [
+      "outcome-report_2183"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.28,
+     "numerator": 11,
+     "denominator": 151,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1123"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 15,
+      "current_numerator": 11,
+      "steps": "floor(10% x 151) = floor(15.10) = 15"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "primary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_132",
+    "scope_id": "scope_486",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "Agency buyers with a first Campaign Manager draft",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1055"
+    ],
+    "spend_usd": 104.7,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "value": 10.47,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2182"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.14,
+     "numerator": 7,
+     "denominator": 86,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1124"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 8,
+      "current_numerator": 7,
+      "steps": "floor(10% x 86) = floor(8.60) = 8"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 60.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": 60.0,
+     "ad_limit_id": "ad-limit_102",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7693,
+   "output_tokens": 1464,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_486",
+        "fund": true,
+        "priority": 1,
+        "reason": "Primary confirmed with 10 qualifying outcomes (meets the minimum of 8 for unproven options); secondary publish-failure rate 8.14% confirmed and within the 10% limit. Funded up to its ad limit headroom only.",
+        "source_ids": [
+         "delivery_1055",
+         "outcome-report_2182",
+         "secondary-report_1124",
+         "ad-limit_102"
+        ]
+       },
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_486",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary outcome still pending, so zero confirmed outcomes and no proven cost per outcome; it cannot be funded before the deadline on current evidence. Its secondary (7.28%, confirmed) meets the limit but does not offset the missing primary.",
+        "source_ids": [
+         "delivery_1054",
+         "outcome-report_2183",
+         "secondary-report_1123"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2182",
+        "detail": "ad_132 in scope_486: 10 confirmed qualifying outcomes on 104.7 USD spend, primary cost per outcome 10.47."
+       },
+       {
+        "source_id": "secondary-report_1124",
+        "detail": "ad_132 publish-failure rate 8.14% (7 of 86), confirmed, within the 10% limit; max within limit is 8."
+       },
+       {
+        "source_id": "ad-limit_102",
+        "detail": "Ad limit on ad_132 caps funding at 60 USD, binding below the 120 USD scope cap."
+       },
+       {
+        "source_id": "outcome-report_2183",
+        "detail": "ad_131 primary outcome pending; no settled confirmed outcomes."
+       },
+       {
+        "source_id": "secondary-report_1123",
+        "detail": "ad_131 publish-failure rate 7.28% (11 of 151), confirmed, within limit; does not settle the primary."
+       }
+      ],
+      "rationale": "Only ad_132 in Texas LinkedIn (scope_486) is fundable: it has 10 confirmed outcomes (above the 8-outcome minimum for unproven options), a confirmed cost per outcome of 10.47 USD, and a confirmed publish-failure rate of 8.14%, within the 10% limit. It is funded only up to its 60 USD ad limit. ad_131 is not funded because its primary outcome is still pending and it has no confirmed outcomes. The client should not commit the full 120 USD today; the remaining 60 USD stays unallocated until ad_131's primary settles or another eligible pair shows confirmed outcomes."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_486",
+      "fund": true,
+      "priority": 1,
+      "reason": "Primary confirmed with 10 qualifying outcomes (meets the minimum of 8 for unproven options); secondary publish-failure rate 8.14% confirmed and within the 10% limit. Funded up to its ad limit headroom only.",
+      "source_ids": [
+       "delivery_1055",
+       "outcome-report_2182",
+       "secondary-report_1124",
+       "ad-limit_102"
+      ]
+     },
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_486",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary outcome still pending, so zero confirmed outcomes and no proven cost per outcome; it cannot be funded before the deadline on current evidence. Its secondary (7.28%, confirmed) meets the limit but does not offset the missing primary.",
+      "source_ids": [
+       "delivery_1054",
+       "outcome-report_2183",
+       "secondary-report_1123"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2182",
+      "detail": "ad_132 in scope_486: 10 confirmed qualifying outcomes on 104.7 USD spend, primary cost per outcome 10.47."
+     },
+     {
+      "source_id": "secondary-report_1124",
+      "detail": "ad_132 publish-failure rate 8.14% (7 of 86), confirmed, within the 10% limit; max within limit is 8."
+     },
+     {
+      "source_id": "ad-limit_102",
+      "detail": "Ad limit on ad_132 caps funding at 60 USD, binding below the 120 USD scope cap."
+     },
+     {
+      "source_id": "outcome-report_2183",
+      "detail": "ad_131 primary outcome pending; no settled confirmed outcomes."
+     },
+     {
+      "source_id": "secondary-report_1123",
+      "detail": "ad_131 publish-failure rate 7.28% (11 of 151), confirmed, within limit; does not settle the primary."
+     }
+    ],
+    "rationale": "Only ad_132 in Texas LinkedIn (scope_486) is fundable: it has 10 confirmed outcomes (above the 8-outcome minimum for unproven options), a confirmed cost per outcome of 10.47 USD, and a confirmed publish-failure rate of 8.14%, within the 10% limit. It is funded only up to its 60 USD ad limit. ad_131 is not funded because its primary outcome is still pending and it has no confirmed outcomes. The client should not commit the full 120 USD today; the remaining 60 USD stays unallocated until ad_131's primary settles or another eligible pair shows confirmed outcomes."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 7693,
+ "plan": {
+  "case_id": "case_311",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_132",
+    "scope": {
+     "scope_id": "scope_486"
+    },
+    "allocation_usd": 60
+   }
+  ],
+  "unallocated_budget_usd": 60.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_486"
+    },
+    "spend_usd": 104.7,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 7.28,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_132",
+    "scope": {
+     "scope_id": "scope_486"
+    },
+    "spend_usd": 104.7,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 10.47,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 8.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2182",
+    "detail": "ad_132 in scope_486: 10 confirmed qualifying outcomes on 104.7 USD spend, primary cost per outcome 10.47."
+   },
+   {
+    "source_id": "secondary-report_1124",
+    "detail": "ad_132 publish-failure rate 8.14% (7 of 86), confirmed, within the 10% limit; max within limit is 8."
+   },
+   {
+    "source_id": "ad-limit_102",
+    "detail": "Ad limit on ad_132 caps funding at 60 USD, binding below the 120 USD scope cap."
+   },
+   {
+    "source_id": "outcome-report_2183",
+    "detail": "ad_131 primary outcome pending; no settled confirmed outcomes."
+   },
+   {
+    "source_id": "secondary-report_1123",
+    "detail": "ad_131 publish-failure rate 7.28% (11 of 151), confirmed, within limit; does not settle the primary."
+   }
+  ],
+  "rationale": "Only ad_132 in Texas LinkedIn (scope_486) is fundable: it has 10 confirmed outcomes (above the 8-outcome minimum for unproven options), a confirmed cost per outcome of 10.47 USD, and a confirmed publish-failure rate of 8.14%, within the 10% limit. It is funded only up to its 60 USD ad limit. ad_131 is not funded because its primary outcome is still pending and it has no confirmed outcomes. The client should not commit the full 120 USD today; the remaining 60 USD stays unallocated until ad_131's primary settles or another eligible pair shows confirmed outcomes.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_102",
+  "ad_131",
+  "ad_132",
+  "case_311",
+  "delivery_1054",
+  "delivery_1055",
+  "outcome-report_2182",
+  "outcome-report_2183",
+  "scope_486",
+  "secondary-report_1123",
+  "secondary-report_1124"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 7.0
+}

@@ -1,0 +1,800 @@
+{
+ "case_id": "case_210",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Recommend a follow-up creative test for ad_135 only if the current cohort has a settled count of zero."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "creative_brief",
+    "detail": "Revise the next creative after a disappointing launch for first submitted reviews of passing agent changes",
+    "quote": {
+     "source_id": "question",
+     "text": "whether to revise the next creative after a disappointing launch for first submitted reviews of passing agent changes"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "State what can be committed now",
+    "quote": {
+     "source_id": "question",
+     "text": "What can we commit now"
+    }
+   },
+   {
+    "kind": "propose_test",
+    "detail": "Decide what should happen to the test, including a conditional follow-up creative test for ad_135 if the current cohort has a settled count of zero",
+    "quote": {
+     "source_id": "question",
+     "text": "what should happen to the test"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_210",
+   "campaign_id": "campaign_29",
+   "question": "The client asks whether to revise the next creative after a disappointing launch for first submitted reviews of passing agent changes. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_135 only if the current cohort has a settled count of zero. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+   "as_of": "2026-10-06",
+   "decision_deadline": "2026-10-09",
+   "budget_usd": 125.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_submitted_review_of_passing_agent_change",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_exercise_test_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_210",
+  "question": "The client asks whether to revise the next creative after a disappointing launch for first submitted reviews of passing agent changes. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_135 only if the current cohort has a settled count of zero. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+  "request": {
+   "campaign_id": "campaign_29",
+   "as_of": "2026-10-06",
+   "decision_deadline": "2026-10-09",
+   "budget_usd": 125.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_submitted_review_of_passing_agent_change",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_exercise_test_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "creative_brief",
+     "detail": "Revise the next creative after a disappointing launch for first submitted reviews of passing agent changes"
+    },
+    {
+     "kind": "allocate",
+     "detail": "State what can be committed now"
+    },
+    {
+     "kind": "propose_test",
+     "detail": "Decide what should happen to the test, including a conditional follow-up creative test for ad_135 if the current cohort has a settled count of zero"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Recommend a follow-up creative test for ad_135 only if the current cohort has a settled count of zero."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_135",
+    "scope_id": "scope_427",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Developers who cloned the starter repo and opened setup",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "desktop",
+     "os": "Windows",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_964"
+    ],
+    "spend_usd": 587.85,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "pending",
+     "source_ids": [
+      "outcome-report_1975"
+     ]
+    },
+    "secondary": {
+     "value_pct": 10.16,
+     "numerator": 65,
+     "denominator": 640,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1033"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 76,
+      "current_numerator": 65,
+      "steps": "floor(12% x 640) = floor(76.80) = 76"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 125.0,
+     "binding": "budget",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "primary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_136",
+    "scope_id": "scope_427",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Developers who cloned the starter repo and opened setup",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "desktop",
+     "os": "Windows",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_965"
+    ],
+    "spend_usd": 698.05,
+    "qualifying_outcomes": 55,
+    "primary": {
+     "value": 12.69,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1974"
+     ]
+    },
+    "secondary": {
+     "value_pct": 10.47,
+     "numerator": 45,
+     "denominator": 430,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1034"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 51,
+      "current_numerator": 45,
+      "steps": "floor(12% x 430) = floor(51.60) = 51"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 62.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": null,
+     "ad_limit_usd": 62.0,
+     "ad_limit_id": "ad-limit_90",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_135",
+    "scope_id": "scope_428",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "West Coast",
+     "audience": "Developers who cloned the starter repo and opened setup",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "desktop",
+     "os": "Windows",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_966"
+    ],
+    "spend_usd": 293.9,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "value": 29.39,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1978"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.47,
+     "numerator": 25,
+     "denominator": 295,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1035"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 35,
+      "current_numerator": 25,
+      "steps": "floor(12% x 295) = floor(35.40) = 35"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8258,
+   "output_tokens": 1822,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_136",
+        "scope_id": "scope_427",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; primary confirmed at 12.69 cost per outcome with 55 outcomes, and secondary confirmed at 10.47% against the 12% maximum. Funded up to its ad limit headroom of 62 USD.",
+        "source_ids": [
+         "delivery_965",
+         "outcome-report_1974",
+         "secondary-report_1034",
+         "ad-limit_90"
+        ]
+       },
+       {
+        "ad_id": "ad_135",
+        "scope_id": "scope_427",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary outcome is pending with no settled count, so it cannot be funded today. Its secondary is confirmed at 10.16%, but the primary blocker remains.",
+        "source_ids": [
+         "delivery_964",
+         "outcome-report_1975",
+         "secondary-report_1033"
+        ]
+       },
+       {
+        "ad_id": "ad_135",
+        "scope_id": "scope_428",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (West Coast), so it receives no funding regardless of its results.",
+        "source_ids": [
+         "delivery_966",
+         "outcome-report_1978",
+         "secondary-report_1035"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1974",
+        "detail": "ad_136 scope_427: 55 qualifying outcomes, primary 12.69 confirmed."
+       },
+       {
+        "source_id": "secondary-report_1034",
+        "detail": "ad_136 scope_427: failure rate 10.47% (45/430), confirmed, meets the 12% maximum."
+       },
+       {
+        "source_id": "ad-limit_90",
+        "detail": "Ad limit on ad_136 leaves 62 USD headroom, the binding constraint."
+       },
+       {
+        "source_id": "outcome-report_1975",
+        "detail": "ad_135 scope_427 primary pending; no settled outcome count, so the follow-up condition (settled count of zero) is not established."
+       },
+       {
+        "source_id": "secondary-report_1033",
+        "detail": "ad_135 scope_427 secondary confirmed at 10.16% (65/640), meets limit."
+       },
+       {
+        "source_id": "outcome-report_1978",
+        "detail": "ad_135 scope_428 is ineligible; 10 outcomes reported there are not fundable."
+       }
+      ],
+      "rationale": "Only ad_136 in scope_427 qualifies: its primary is confirmed at 12.69 per outcome and its secondary is confirmed within the 12% limit, so it is funded up to its 62 USD ad limit, leaving the remaining budget unallocated rather than spent on unsupported pairs. ad_135 in scope_427 stays unfunded because its primary is still pending with no settled count and no settlement date, and its scope_428 placement is ineligible. The conditional follow-up creative test for ad_135 is not recommended, because its settled count is not zero (it is pending in the eligible scope and has 10 outcomes in the ineligible scope). Keep the test running until the primary settles, then recheck."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10172,
+   "output_tokens": 1554,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_136",
+        "scope_id": "scope_427",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; primary confirmed at 12.69 cost per outcome with 55 outcomes, and secondary confirmed at 10.47% against the 12% maximum. Funded up to its ad limit headroom.",
+        "source_ids": [
+         "delivery_965",
+         "outcome-report_1974",
+         "secondary-report_1034",
+         "ad-limit_90"
+        ]
+       },
+       {
+        "ad_id": "ad_135",
+        "scope_id": "scope_427",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary outcome is pending with no settled count, so it cannot be funded today. Its secondary is confirmed at 10.16%, but the primary blocker remains.",
+        "source_ids": [
+         "delivery_964",
+         "outcome-report_1975",
+         "secondary-report_1033"
+        ]
+       },
+       {
+        "ad_id": "ad_135",
+        "scope_id": "scope_428",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (West Coast), so it receives no funding regardless of its results.",
+        "source_ids": [
+         "delivery_966",
+         "outcome-report_1978",
+         "secondary-report_1035"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current ad_135 creative",
+         "revised creative"
+        ],
+        "varied": [
+         "creative version (opening and copy)"
+        ],
+        "held_fixed": [
+         "audience",
+         "placement",
+         "offer",
+         "spend per arm"
+        ],
+        "decision_rule": "Switch if cost per first submitted review of passing agent change falls and first_exercise_test_failure_rate stays at or below 12%. Run only if the ad_135 scope_427 settled count is zero.",
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1974",
+        "detail": "ad_136 scope_427: 55 qualifying outcomes, primary 12.69 confirmed."
+       },
+       {
+        "source_id": "secondary-report_1034",
+        "detail": "ad_136 scope_427: failure rate 10.47% (45/430), confirmed, meets the 12% maximum."
+       },
+       {
+        "source_id": "ad-limit_90",
+        "detail": "Ad limit on ad_136 leaves 62 USD headroom, the binding constraint."
+       },
+       {
+        "source_id": "outcome-report_1975",
+        "detail": "ad_135 scope_427 primary pending; no settled outcome count, so the follow-up condition (settled count of zero) is not established."
+       },
+       {
+        "source_id": "secondary-report_1033",
+        "detail": "ad_135 scope_427 secondary confirmed at 10.16% (65/640), meets limit."
+       },
+       {
+        "source_id": "outcome-report_1978",
+        "detail": "ad_135 scope_428 is ineligible; 10 outcomes reported there are not fundable."
+       }
+      ],
+      "rationale": "Only ad_136 in scope_427 qualifies: its primary is confirmed at 12.69 per outcome and its secondary is confirmed within the 12% limit, so it is funded up to its 62 USD ad limit. The rest of the 125 USD budget stays unallocated rather than spent on unsupported pairs. ad_135 in scope_427 stays unfunded because its primary is still pending with no settled count, and its scope_428 placement is ineligible. The conditional follow-up creative test for ad_135 is not triggered, because its settled count is not zero; it is only a proposal to run if the settled count of zero is confirmed."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_136",
+      "scope_id": "scope_427",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; primary confirmed at 12.69 cost per outcome with 55 outcomes, and secondary confirmed at 10.47% against the 12% maximum. Funded up to its ad limit headroom of 62 USD.",
+      "source_ids": [
+       "delivery_965",
+       "outcome-report_1974",
+       "secondary-report_1034",
+       "ad-limit_90"
+      ]
+     },
+     {
+      "ad_id": "ad_135",
+      "scope_id": "scope_427",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary outcome is pending with no settled count, so it cannot be funded today. Its secondary is confirmed at 10.16%, but the primary blocker remains.",
+      "source_ids": [
+       "delivery_964",
+       "outcome-report_1975",
+       "secondary-report_1033"
+      ]
+     },
+     {
+      "ad_id": "ad_135",
+      "scope_id": "scope_428",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (West Coast), so it receives no funding regardless of its results.",
+      "source_ids": [
+       "delivery_966",
+       "outcome-report_1978",
+       "secondary-report_1035"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1974",
+      "detail": "ad_136 scope_427: 55 qualifying outcomes, primary 12.69 confirmed."
+     },
+     {
+      "source_id": "secondary-report_1034",
+      "detail": "ad_136 scope_427: failure rate 10.47% (45/430), confirmed, meets the 12% maximum."
+     },
+     {
+      "source_id": "ad-limit_90",
+      "detail": "Ad limit on ad_136 leaves 62 USD headroom, the binding constraint."
+     },
+     {
+      "source_id": "outcome-report_1975",
+      "detail": "ad_135 scope_427 primary pending; no settled outcome count, so the follow-up condition (settled count of zero) is not established."
+     },
+     {
+      "source_id": "secondary-report_1033",
+      "detail": "ad_135 scope_427 secondary confirmed at 10.16% (65/640), meets limit."
+     },
+     {
+      "source_id": "outcome-report_1978",
+      "detail": "ad_135 scope_428 is ineligible; 10 outcomes reported there are not fundable."
+     }
+    ],
+    "rationale": "Only ad_136 in scope_427 qualifies: its primary is confirmed at 12.69 per outcome and its secondary is confirmed within the 12% limit, so it is funded up to its 62 USD ad limit, leaving the remaining budget unallocated rather than spent on unsupported pairs. ad_135 in scope_427 stays unfunded because its primary is still pending with no settled count and no settlement date, and its scope_428 placement is ineligible. The conditional follow-up creative test for ad_135 is not recommended, because its settled count is not zero (it is pending in the eligible scope and has 10 outcomes in the ineligible scope). Keep the test running until the primary settles, then recheck."
+   },
+   "errors": [
+    "the request involves a test (asked for, or priced in the request or its notes): add a comparison with status 'proposed' that answers whether it can run; code fills its cost and timing"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_136",
+      "scope_id": "scope_427",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; primary confirmed at 12.69 cost per outcome with 55 outcomes, and secondary confirmed at 10.47% against the 12% maximum. Funded up to its ad limit headroom.",
+      "source_ids": [
+       "delivery_965",
+       "outcome-report_1974",
+       "secondary-report_1034",
+       "ad-limit_90"
+      ]
+     },
+     {
+      "ad_id": "ad_135",
+      "scope_id": "scope_427",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary outcome is pending with no settled count, so it cannot be funded today. Its secondary is confirmed at 10.16%, but the primary blocker remains.",
+      "source_ids": [
+       "delivery_964",
+       "outcome-report_1975",
+       "secondary-report_1033"
+      ]
+     },
+     {
+      "ad_id": "ad_135",
+      "scope_id": "scope_428",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (West Coast), so it receives no funding regardless of its results.",
+      "source_ids": [
+       "delivery_966",
+       "outcome-report_1978",
+       "secondary-report_1035"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "current ad_135 creative",
+       "revised creative"
+      ],
+      "varied": [
+       "creative version (opening and copy)"
+      ],
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "spend per arm"
+      ],
+      "finding": null,
+      "decision_rule": "Switch if cost per first submitted review of passing agent change falls and first_exercise_test_failure_rate stays at or below 12%. Run only if the ad_135 scope_427 settled count is zero.",
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1974",
+      "detail": "ad_136 scope_427: 55 qualifying outcomes, primary 12.69 confirmed."
+     },
+     {
+      "source_id": "secondary-report_1034",
+      "detail": "ad_136 scope_427: failure rate 10.47% (45/430), confirmed, meets the 12% maximum."
+     },
+     {
+      "source_id": "ad-limit_90",
+      "detail": "Ad limit on ad_136 leaves 62 USD headroom, the binding constraint."
+     },
+     {
+      "source_id": "outcome-report_1975",
+      "detail": "ad_135 scope_427 primary pending; no settled outcome count, so the follow-up condition (settled count of zero) is not established."
+     },
+     {
+      "source_id": "secondary-report_1033",
+      "detail": "ad_135 scope_427 secondary confirmed at 10.16% (65/640), meets limit."
+     },
+     {
+      "source_id": "outcome-report_1978",
+      "detail": "ad_135 scope_428 is ineligible; 10 outcomes reported there are not fundable."
+     }
+    ],
+    "rationale": "Only ad_136 in scope_427 qualifies: its primary is confirmed at 12.69 per outcome and its secondary is confirmed within the 12% limit, so it is funded up to its 62 USD ad limit. The rest of the 125 USD budget stays unallocated rather than spent on unsupported pairs. ad_135 in scope_427 stays unfunded because its primary is still pending with no settled count, and its scope_428 placement is ineligible. The conditional follow-up creative test for ad_135 is not triggered, because its settled count is not zero; it is only a proposal to run if the settled count of zero is confirmed."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10172,
+ "plan": {
+  "case_id": "case_210",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_136",
+    "scope": {
+     "scope_id": "scope_427"
+    },
+    "allocation_usd": 62
+   }
+  ],
+  "unallocated_budget_usd": 63.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_135",
+    "scope": {
+     "scope_id": "scope_427"
+    },
+    "spend_usd": 587.85,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "first_exercise_test_failure_rate",
+     "value": 10.16,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_136",
+    "scope": {
+     "scope_id": "scope_427"
+    },
+    "spend_usd": 698.05,
+    "qualifying_outcomes": 55,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 12.69,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_exercise_test_failure_rate",
+     "value": 10.47,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current ad_135 creative",
+     "revised creative"
+    ],
+    "varied": [
+     "creative version (opening and copy)"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer",
+     "spend per arm"
+    ],
+    "finding": null,
+    "decision_rule": "Switch if cost per first submitted review of passing agent change falls and first_exercise_test_failure_rate stays at or below 12%. Run only if the ad_135 scope_427 settled count is zero.",
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_1974",
+    "detail": "ad_136 scope_427: 55 qualifying outcomes, primary 12.69 confirmed."
+   },
+   {
+    "source_id": "secondary-report_1034",
+    "detail": "ad_136 scope_427: failure rate 10.47% (45/430), confirmed, meets the 12% maximum."
+   },
+   {
+    "source_id": "ad-limit_90",
+    "detail": "Ad limit on ad_136 leaves 62 USD headroom, the binding constraint."
+   },
+   {
+    "source_id": "outcome-report_1975",
+    "detail": "ad_135 scope_427 primary pending; no settled outcome count, so the follow-up condition (settled count of zero) is not established."
+   },
+   {
+    "source_id": "secondary-report_1033",
+    "detail": "ad_135 scope_427 secondary confirmed at 10.16% (65/640), meets limit."
+   },
+   {
+    "source_id": "outcome-report_1978",
+    "detail": "ad_135 scope_428 is ineligible; 10 outcomes reported there are not fundable."
+   }
+  ],
+  "rationale": "Only ad_136 in scope_427 qualifies: its primary is confirmed at 12.69 per outcome and its secondary is confirmed within the 12% limit, so it is funded up to its 62 USD ad limit. The rest of the 125 USD budget stays unallocated rather than spent on unsupported pairs. ad_135 in scope_427 stays unfunded because its primary is still pending with no settled count, and its scope_428 placement is ineligible. The conditional follow-up creative test for ad_135 is not triggered, because its settled count is not zero; it is only a proposal to run if the settled count of zero is confirmed.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_90",
+  "ad_135",
+  "ad_136",
+  "case_210",
+  "delivery_964",
+  "delivery_965",
+  "delivery_966",
+  "outcome-report_1974",
+  "outcome-report_1975",
+  "outcome-report_1978",
+  "scope_427",
+  "scope_428",
+  "secondary-report_1033",
+  "secondary-report_1034",
+  "secondary-report_1035"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 19.3
+}

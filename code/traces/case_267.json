@@ -1,0 +1,849 @@
+{
+ "case_id": "case_267",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Placement approval requires the shipped creative to use cost and capacity sizing guide message."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "placement_check",
+    "detail": "Identify which existing ad can be funded under the placement review and what creative elements must stay visible",
+    "quote": {
+     "source_id": "question",
+     "text": "Which existing ad can we fund under the placement review, and what exactly should we keep visible?"
+    }
+   },
+   {
+    "kind": "creative_brief",
+    "detail": "Advise whether the sizing guide should show its audience more explicitly",
+    "quote": {
+     "source_id": "question",
+     "text": "Should the sizing guide show its audience more explicitly?"
+    }
+   },
+   {
+    "kind": "placement_check",
+    "detail": "Confirm the shipped creative uses the cost and capacity sizing guide message required for placement approval",
+    "quote": {
+     "source_id": "question",
+     "text": "Placement approval requires the shipped creative to use cost and capacity sizing guide message."
+    }
+   },
+   {
+    "kind": "credit_single_element",
+    "detail": "Evaluate crediting the first confirmed delivery of the assigned AI factory guide after an eligible ad click",
+    "quote": {
+     "source_id": "question",
+     "text": "Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_267",
+   "campaign_id": "campaign_10",
+   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the sizing guide show its audience more explicitly? Placement approval requires the shipped creative to use cost and capacity sizing guide message. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+   "as_of": "2026-08-21",
+   "decision_deadline": "2026-08-24",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "unique_confirmed_ai_factory_guide_download",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "failed_guide_delivery_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_267",
+  "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the sizing guide show its audience more explicitly? Placement approval requires the shipped creative to use cost and capacity sizing guide message. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+  "request": {
+   "campaign_id": "campaign_10",
+   "as_of": "2026-08-21",
+   "decision_deadline": "2026-08-24",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "unique_confirmed_ai_factory_guide_download",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "failed_guide_delivery_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "placement_check",
+     "detail": "Identify which existing ad can be funded under the placement review and what creative elements must stay visible"
+    },
+    {
+     "kind": "creative_brief",
+     "detail": "Advise whether the sizing guide should show its audience more explicitly"
+    },
+    {
+     "kind": "placement_check",
+     "detail": "Confirm the shipped creative uses the cost and capacity sizing guide message required for placement approval"
+    },
+    {
+     "kind": "credit_single_element",
+     "detail": "Evaluate crediting the first confirmed delivery of the assigned AI factory guide after an eligible ad click"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Placement approval requires the shipped creative to use cost and capacity sizing guide message."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_46",
+    "scope_id": "scope_1194",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Engineering teams comparing enterprise AI infrastructure",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_2119"
+    ],
+    "spend_usd": 174.39,
+    "qualifying_outcomes": 45,
+    "primary": {
+     "value": 3.88,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4451"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.0,
+     "numerator": 9,
+     "denominator": 180,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2167"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 14,
+      "current_numerator": 9,
+      "steps": "floor(8% x 180) = floor(14.40) = 14"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_47",
+    "scope_id": "scope_1194",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Engineering teams comparing enterprise AI infrastructure",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_2120"
+    ],
+    "spend_usd": 174.39,
+    "qualifying_outcomes": 45,
+    "primary": {
+     "value": 3.88,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4453"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.12,
+     "numerator": 9,
+     "denominator": 147,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2168"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 11,
+      "current_numerator": 9,
+      "steps": "floor(8% x 147) = floor(11.76) = 11"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_49",
+    "scope_id": "scope_1195",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "West Coast",
+     "audience": "Engineering teams comparing enterprise AI infrastructure",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_2121"
+    ],
+    "spend_usd": 197.22,
+    "qualifying_outcomes": 63,
+    "primary": {
+     "value": 3.13,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4455"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.88,
+     "numerator": 13,
+     "denominator": 221,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2169"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 17,
+      "current_numerator": 13,
+      "steps": "floor(8% x 221) = floor(17.68) = 17"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8299,
+   "output_tokens": 335,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_brief",
+     "input": {}
+    },
+    {
+     "name": "inspect_creative",
+     "input": {
+      "ad_id": "ad_46"
+     }
+    },
+    {
+     "name": "inspect_creative",
+     "input": {
+      "ad_id": "ad_47"
+     }
+    },
+    {
+     "name": "get_ad",
+     "input": {
+      "ad_id": "ad_46"
+     }
+    },
+    {
+     "name": "get_ad",
+     "input": {
+      "ad_id": "ad_47"
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10049,
+   "output_tokens": 2502,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_47",
+        "scope_id": "scope_1194",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only ad that carries the required cost and capacity sizing message (copy: 'Download the NVIDIA DGX guide to explore cost and capacity considerations'). Confirmed secondary 6.12% meets the <=8% limit, and primary cost per outcome is confirmed at 3.88. Funded up to the scope cap.",
+        "source_ids": [
+         "outcome-report_4453",
+         "secondary-report_2168",
+         "delivery_2120",
+         "ad_47"
+        ]
+       },
+       {
+        "ad_id": "ad_46",
+        "scope_id": "scope_1194",
+        "fund": false,
+        "priority": null,
+        "reason": "Meets both metrics (same 3.88 primary, 5.0% secondary) but its copy ('Planning an AI factory? Read the NVIDIA DGX guide for an overview...') does not use the cost and capacity sizing message that placement approval requires, so it cannot be the funded placement.",
+        "source_ids": [
+         "outcome-report_4451",
+         "secondary-report_2167",
+         "delivery_2119",
+         "ad_46"
+        ]
+       },
+       {
+        "ad_id": "ad_47",
+        "scope_id": "scope_1195",
+        "fund": false,
+        "priority": null,
+        "reason": "West Coast scope is ineligible for this request (Android placement outside the eligible scope), so it receives no funds despite meeting the secondary limit.",
+        "source_ids": [
+         "outcome-report_4455",
+         "secondary-report_2169",
+         "delivery_2121"
+        ]
+       },
+       {
+        "ad_id": "ad_46",
+        "scope_id": "scope_1195",
+        "fund": false,
+        "priority": null,
+        "reason": "No delivery or ledger row for this pair; not funded. Listed in the ledger as absent, so no allocation.",
+        "source_ids": []
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_47",
+        "element": "Sizing message in ad copy",
+        "proposed_change": "Keep the copy line 'Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations' and the 'Download' CTA unchanged in the shipped creative.",
+        "reference": "ad_47 copy and CTA",
+        "reason": "This line is the only cost and capacity sizing message among the eligible ads and is required for placement approval; it also carries the confirmed 6.12% secondary result.",
+        "source_id": "ad_47"
+       },
+       {
+        "ad_variant_id": "ad_47",
+        "element": "Audience explicitness",
+        "proposed_change": "Optionally name the audience in the copy, e.g. 'for infrastructure architects and engineering leaders', while keeping the sizing line intact. Do not swap out the cost and capacity wording to do this. Treat as an untested edit until it runs.",
+        "reference": "ad_47 copy 'for your infrastructure team'; brief audience: infrastructure architects and engineering leaders",
+        "reason": "The current copy addresses 'your infrastructure team' generically, while the brief targets architects and engineering leaders. No test has measured an explicit-audience version, so this should not be credited with any result.",
+        "source_id": "ad_47"
+       }
+      ],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "dataset/campaign_briefs/nvidia.md",
+        "detail": "Primary metric is cost per unique confirmed AI factory guide download; qualifying outcome is first confirmed delivery after an eligible attributed click; audience is infrastructure architects and engineering leaders in Northeast and West Coast US."
+       },
+       {
+        "source_id": "secondary-report_2168",
+        "detail": "ad_47 in scope_1194: 9 of 147 failed deliveries = 6.12%, confirmed, meets <=8%."
+       },
+       {
+        "source_id": "outcome-report_4453",
+        "detail": "ad_47 in scope_1194: 45 qualifying outcomes, cost per outcome 3.88, confirmed."
+       },
+       {
+        "source_id": "ad_47",
+        "detail": "Copy includes the cost and capacity sizing message; ad_46 copy does not."
+       }
+      ],
+      "rationale": "Only ad_47 in scope_1194 satisfies all three gates: eligible scope, confirmed secondary within the 8% limit (6.12%), and the cost and capacity sizing message required for placement approval. ad_46 performs equally on the primary metric but lacks that message, so it is not funded under the placement review. ad_47's West Coast scope is ineligible, so the budget goes to scope_1194 up to its $120 cap, with the remainder of the request budget left unallocated. The qualifying-outcome definition (first confirmed delivery after an eligible click) is the campaign's own, and no comparison was run to isolate it."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 12645,
+   "output_tokens": 1690,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_47",
+        "scope_id": "scope_1194",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only ad that carries the required cost and capacity sizing message (copy: 'Download the NVIDIA DGX guide to explore cost and capacity considerations'). Confirmed secondary 6.12% meets the <=8% limit, and primary cost per outcome is confirmed at 3.88. Funded up to the scope cap.",
+        "source_ids": [
+         "outcome-report_4453",
+         "secondary-report_2168",
+         "delivery_2120",
+         "ad_47"
+        ]
+       },
+       {
+        "ad_id": "ad_46",
+        "scope_id": "scope_1194",
+        "fund": false,
+        "priority": null,
+        "reason": "Meets both metrics (same 3.88 primary, 5.0% secondary) but its copy ('Planning an AI factory? Read the NVIDIA DGX guide for an overview...') does not use the cost and capacity sizing message that placement approval requires, so it cannot be the funded placement.",
+        "source_ids": [
+         "outcome-report_4451",
+         "secondary-report_2167",
+         "delivery_2119",
+         "ad_46"
+        ]
+       },
+       {
+        "ad_id": "ad_49",
+        "scope_id": "scope_1195",
+        "fund": false,
+        "priority": null,
+        "reason": "West Coast scope is ineligible for this request (Android placement outside the eligible scope), so it receives no funds despite meeting the secondary limit.",
+        "source_ids": [
+         "outcome-report_4455",
+         "secondary-report_2169",
+         "delivery_2121"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_47",
+        "element": "Sizing message in ad copy",
+        "proposed_change": "Keep the copy line 'Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations' and the 'Download' CTA unchanged in the shipped creative.",
+        "reference": "ad_47 copy and CTA",
+        "reason": "This line is the only cost and capacity sizing message among the eligible ads and is required for placement approval; it also carries the confirmed 6.12% secondary result.",
+        "source_id": "ad_47"
+       },
+       {
+        "ad_variant_id": "ad_47",
+        "element": "Audience explicitness",
+        "proposed_change": "Optionally name the audience in the copy, e.g. 'for infrastructure architects and engineering leaders', while keeping the sizing line intact. Do not swap out the cost and capacity wording to do this. Treat as an untested edit until it runs.",
+        "reference": "ad_47 copy 'for your infrastructure team'; brief audience: infrastructure architects and engineering leaders",
+        "reason": "The current copy addresses 'your infrastructure team' generically, while the brief targets architects and engineering leaders. No test has measured an explicit-audience version, so this should not be credited with any result.",
+        "source_id": "ad_47"
+       }
+      ],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "dataset/campaign_briefs/nvidia.md",
+        "detail": "Primary metric is cost per unique confirmed AI factory guide download; qualifying outcome is first confirmed delivery after an eligible attributed click; audience is infrastructure architects and engineering leaders in Northeast and West Coast US."
+       },
+       {
+        "source_id": "secondary-report_2168",
+        "detail": "ad_47 in scope_1194: 9 of 147 failed deliveries = 6.12%, confirmed, meets <=8%."
+       },
+       {
+        "source_id": "outcome-report_4453",
+        "detail": "ad_47 in scope_1194: 45 qualifying outcomes, cost per outcome 3.88, confirmed."
+       },
+       {
+        "source_id": "ad_47",
+        "detail": "Copy includes the cost and capacity sizing message; ad_46 copy does not."
+       }
+      ],
+      "rationale": "Only ad_47 in scope_1194 satisfies all three gates: eligible scope, confirmed secondary within the 8% limit (6.12%), and the cost and capacity sizing message required for placement approval. ad_46 performs equally on the primary metric but lacks that message, so it is not funded under the placement review. ad_49's West Coast scope is ineligible, so the budget goes to scope_1194 up to its $120 cap, with any remainder left unallocated. The qualifying-outcome definition (first confirmed delivery after an eligible click) is the campaign's own, and no comparison was run to isolate it."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_brief",
+  "inspect_creative",
+  "inspect_creative",
+  "get_ad",
+  "get_ad",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_47",
+      "scope_id": "scope_1194",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only ad that carries the required cost and capacity sizing message (copy: 'Download the NVIDIA DGX guide to explore cost and capacity considerations'). Confirmed secondary 6.12% meets the <=8% limit, and primary cost per outcome is confirmed at 3.88. Funded up to the scope cap.",
+      "source_ids": [
+       "outcome-report_4453",
+       "secondary-report_2168",
+       "delivery_2120",
+       "ad_47"
+      ]
+     },
+     {
+      "ad_id": "ad_46",
+      "scope_id": "scope_1194",
+      "fund": false,
+      "priority": null,
+      "reason": "Meets both metrics (same 3.88 primary, 5.0% secondary) but its copy ('Planning an AI factory? Read the NVIDIA DGX guide for an overview...') does not use the cost and capacity sizing message that placement approval requires, so it cannot be the funded placement.",
+      "source_ids": [
+       "outcome-report_4451",
+       "secondary-report_2167",
+       "delivery_2119",
+       "ad_46"
+      ]
+     },
+     {
+      "ad_id": "ad_47",
+      "scope_id": "scope_1195",
+      "fund": false,
+      "priority": null,
+      "reason": "West Coast scope is ineligible for this request (Android placement outside the eligible scope), so it receives no funds despite meeting the secondary limit.",
+      "source_ids": [
+       "outcome-report_4455",
+       "secondary-report_2169",
+       "delivery_2121"
+      ]
+     },
+     {
+      "ad_id": "ad_46",
+      "scope_id": "scope_1195",
+      "fund": false,
+      "priority": null,
+      "reason": "No delivery or ledger row for this pair; not funded. Listed in the ledger as absent, so no allocation.",
+      "source_ids": []
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_47",
+      "element": "Sizing message in ad copy",
+      "proposed_change": "Keep the copy line 'Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations' and the 'Download' CTA unchanged in the shipped creative.",
+      "reference": "ad_47 copy and CTA",
+      "reason": "This line is the only cost and capacity sizing message among the eligible ads and is required for placement approval; it also carries the confirmed 6.12% secondary result.",
+      "source_id": "ad_47"
+     },
+     {
+      "ad_variant_id": "ad_47",
+      "element": "Audience explicitness",
+      "proposed_change": "Optionally name the audience in the copy, e.g. 'for infrastructure architects and engineering leaders', while keeping the sizing line intact. Do not swap out the cost and capacity wording to do this. Treat as an untested edit until it runs.",
+      "reference": "ad_47 copy 'for your infrastructure team'; brief audience: infrastructure architects and engineering leaders",
+      "reason": "The current copy addresses 'your infrastructure team' generically, while the brief targets architects and engineering leaders. No test has measured an explicit-audience version, so this should not be credited with any result.",
+      "source_id": "ad_47"
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "dataset/campaign_briefs/nvidia.md",
+      "detail": "Primary metric is cost per unique confirmed AI factory guide download; qualifying outcome is first confirmed delivery after an eligible attributed click; audience is infrastructure architects and engineering leaders in Northeast and West Coast US."
+     },
+     {
+      "source_id": "secondary-report_2168",
+      "detail": "ad_47 in scope_1194: 9 of 147 failed deliveries = 6.12%, confirmed, meets <=8%."
+     },
+     {
+      "source_id": "outcome-report_4453",
+      "detail": "ad_47 in scope_1194: 45 qualifying outcomes, cost per outcome 3.88, confirmed."
+     },
+     {
+      "source_id": "ad_47",
+      "detail": "Copy includes the cost and capacity sizing message; ad_46 copy does not."
+     }
+    ],
+    "rationale": "Only ad_47 in scope_1194 satisfies all three gates: eligible scope, confirmed secondary within the 8% limit (6.12%), and the cost and capacity sizing message required for placement approval. ad_46 performs equally on the primary metric but lacks that message, so it is not funded under the placement review. ad_47's West Coast scope is ineligible, so the budget goes to scope_1194 up to its $120 cap, with the remainder of the request budget left unallocated. The qualifying-outcome definition (first confirmed delivery after an eligible click) is the campaign's own, and no comparison was run to isolate it."
+   },
+   "errors": [
+    "funding ad_47 x scope_1195: not a pair in this case's ledger table",
+    "funding ad_46 x scope_1195: not a pair in this case's ledger table"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_47",
+      "scope_id": "scope_1194",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only ad that carries the required cost and capacity sizing message (copy: 'Download the NVIDIA DGX guide to explore cost and capacity considerations'). Confirmed secondary 6.12% meets the <=8% limit, and primary cost per outcome is confirmed at 3.88. Funded up to the scope cap.",
+      "source_ids": [
+       "outcome-report_4453",
+       "secondary-report_2168",
+       "delivery_2120",
+       "ad_47"
+      ]
+     },
+     {
+      "ad_id": "ad_46",
+      "scope_id": "scope_1194",
+      "fund": false,
+      "priority": null,
+      "reason": "Meets both metrics (same 3.88 primary, 5.0% secondary) but its copy ('Planning an AI factory? Read the NVIDIA DGX guide for an overview...') does not use the cost and capacity sizing message that placement approval requires, so it cannot be the funded placement.",
+      "source_ids": [
+       "outcome-report_4451",
+       "secondary-report_2167",
+       "delivery_2119",
+       "ad_46"
+      ]
+     },
+     {
+      "ad_id": "ad_49",
+      "scope_id": "scope_1195",
+      "fund": false,
+      "priority": null,
+      "reason": "West Coast scope is ineligible for this request (Android placement outside the eligible scope), so it receives no funds despite meeting the secondary limit.",
+      "source_ids": [
+       "outcome-report_4455",
+       "secondary-report_2169",
+       "delivery_2121"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_47",
+      "element": "Sizing message in ad copy",
+      "proposed_change": "Keep the copy line 'Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations' and the 'Download' CTA unchanged in the shipped creative.",
+      "reference": "ad_47 copy and CTA",
+      "reason": "This line is the only cost and capacity sizing message among the eligible ads and is required for placement approval; it also carries the confirmed 6.12% secondary result.",
+      "source_id": "ad_47"
+     },
+     {
+      "ad_variant_id": "ad_47",
+      "element": "Audience explicitness",
+      "proposed_change": "Optionally name the audience in the copy, e.g. 'for infrastructure architects and engineering leaders', while keeping the sizing line intact. Do not swap out the cost and capacity wording to do this. Treat as an untested edit until it runs.",
+      "reference": "ad_47 copy 'for your infrastructure team'; brief audience: infrastructure architects and engineering leaders",
+      "reason": "The current copy addresses 'your infrastructure team' generically, while the brief targets architects and engineering leaders. No test has measured an explicit-audience version, so this should not be credited with any result.",
+      "source_id": "ad_47"
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "dataset/campaign_briefs/nvidia.md",
+      "detail": "Primary metric is cost per unique confirmed AI factory guide download; qualifying outcome is first confirmed delivery after an eligible attributed click; audience is infrastructure architects and engineering leaders in Northeast and West Coast US."
+     },
+     {
+      "source_id": "secondary-report_2168",
+      "detail": "ad_47 in scope_1194: 9 of 147 failed deliveries = 6.12%, confirmed, meets <=8%."
+     },
+     {
+      "source_id": "outcome-report_4453",
+      "detail": "ad_47 in scope_1194: 45 qualifying outcomes, cost per outcome 3.88, confirmed."
+     },
+     {
+      "source_id": "ad_47",
+      "detail": "Copy includes the cost and capacity sizing message; ad_46 copy does not."
+     }
+    ],
+    "rationale": "Only ad_47 in scope_1194 satisfies all three gates: eligible scope, confirmed secondary within the 8% limit (6.12%), and the cost and capacity sizing message required for placement approval. ad_46 performs equally on the primary metric but lacks that message, so it is not funded under the placement review. ad_49's West Coast scope is ineligible, so the budget goes to scope_1194 up to its $120 cap, with any remainder left unallocated. The qualifying-outcome definition (first confirmed delivery after an eligible click) is the campaign's own, and no comparison was run to isolate it."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 12645,
+ "plan": {
+  "case_id": "case_267",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_47",
+    "scope": {
+     "scope_id": "scope_1194"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_46",
+    "scope": {
+     "scope_id": "scope_1194"
+    },
+    "spend_usd": 174.39,
+    "qualifying_outcomes": 45,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.88,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 5.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_47",
+    "scope": {
+     "scope_id": "scope_1194"
+    },
+    "spend_usd": 174.39,
+    "qualifying_outcomes": 45,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.88,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "value": 6.12,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_47",
+    "element": "Sizing message in ad copy",
+    "proposed_change": "Keep the copy line 'Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations' and the 'Download' CTA unchanged in the shipped creative.",
+    "reference": "ad_47 copy and CTA",
+    "reason": "This line is the only cost and capacity sizing message among the eligible ads and is required for placement approval; it also carries the confirmed 6.12% secondary result.",
+    "source_id": "ad_47"
+   },
+   {
+    "ad_variant_id": "ad_47",
+    "element": "Audience explicitness",
+    "proposed_change": "Optionally name the audience in the copy, e.g. 'for infrastructure architects and engineering leaders', while keeping the sizing line intact. Do not swap out the cost and capacity wording to do this. Treat as an untested edit until it runs.",
+    "reference": "ad_47 copy 'for your infrastructure team'; brief audience: infrastructure architects and engineering leaders",
+    "reason": "The current copy addresses 'your infrastructure team' generically, while the brief targets architects and engineering leaders. No test has measured an explicit-audience version, so this should not be credited with any result.",
+    "source_id": "ad_47"
+   }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "dataset/campaign_briefs/nvidia.md",
+    "detail": "Primary metric is cost per unique confirmed AI factory guide download; qualifying outcome is first confirmed delivery after an eligible attributed click; audience is infrastructure architects and engineering leaders in Northeast and West Coast US."
+   },
+   {
+    "source_id": "secondary-report_2168",
+    "detail": "ad_47 in scope_1194: 9 of 147 failed deliveries = 6.12%, confirmed, meets <=8%."
+   },
+   {
+    "source_id": "outcome-report_4453",
+    "detail": "ad_47 in scope_1194: 45 qualifying outcomes, cost per outcome 3.88, confirmed."
+   },
+   {
+    "source_id": "ad_47",
+    "detail": "Copy includes the cost and capacity sizing message; ad_46 copy does not."
+   }
+  ],
+  "rationale": "Only ad_47 in scope_1194 satisfies all three gates: eligible scope, confirmed secondary within the 8% limit (6.12%), and the cost and capacity sizing message required for placement approval. ad_46 performs equally on the primary metric but lacks that message, so it is not funded under the placement review. ad_49's West Coast scope is ineligible, so the budget goes to scope_1194 up to its $120 cap, with any remainder left unallocated. The qualifying-outcome definition (first confirmed delivery after an eligible click) is the campaign's own, and no comparison was run to isolate it.",
+  "fallback_used": false
+ },
+ "tool_call_count": 5,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_46",
+  "ad_47",
+  "ad_49",
+  "case_267",
+  "dataset/campaign_briefs/nvidia.md",
+  "delivery_2119",
+  "delivery_2120",
+  "delivery_2121",
+  "outcome-report_4451",
+  "outcome-report_4453",
+  "outcome-report_4455",
+  "scope_1194",
+  "scope_1195",
+  "secondary-report_2167",
+  "secondary-report_2168",
+  "secondary-report_2169"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 26.5
+}

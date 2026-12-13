@@ -1,0 +1,668 @@
+{
+ "case_id": "case_361",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Pick which creative earns the next $120 under the first-order delivery failure rate cap",
+    "quote": {
+     "source_id": "question",
+     "text": "Which creative earns the next $120"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_361",
+   "campaign_id": "campaign_19",
+   "question": "Which creative earns the next $120 when the client is optimizing for first paid delivered eligible app orders and caps the first-order delivery failure rate at 10%? A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+   "as_of": "2026-11-21",
+   "decision_deadline": "2026-11-24",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_paid_delivered_eligible_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_order_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_361",
+  "question": "Which creative earns the next $120 when the client is optimizing for first paid delivered eligible app orders and caps the first-order delivery failure rate at 10%? A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+  "request": {
+   "campaign_id": "campaign_19",
+   "as_of": "2026-11-21",
+   "decision_deadline": "2026-11-24",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_paid_delivered_eligible_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_order_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Pick which creative earns the next $120 under the first-order delivery failure rate cap"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_85",
+    "scope_id": "scope_513",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Hyderabad",
+     "audience": "First-time Flipkart customers checking the offer against their postcode",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1095"
+    ],
+    "spend_usd": 708.62,
+    "qualifying_outcomes": 187,
+    "primary": {
+     "value": 3.79,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2276"
+     ]
+    },
+    "secondary": {
+     "value_pct": 10.0,
+     "numerator": 87,
+     "denominator": 870,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1164"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 87,
+      "current_numerator": 87,
+      "steps": "floor(10% x 870) = floor(87.00) = 87"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_86",
+    "scope_id": "scope_513",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Hyderabad",
+     "audience": "First-time Flipkart customers checking the offer against their postcode",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1096"
+    ],
+    "spend_usd": 708.62,
+    "qualifying_outcomes": 132,
+    "primary": {
+     "value": 5.37,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2278"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.0,
+     "numerator": 88,
+     "denominator": 1100,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1165"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 110,
+      "current_numerator": 88,
+      "steps": "floor(10% x 1100) = floor(110.00) = 110"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_85",
+    "scope_id": "scope_514",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "Pune",
+     "audience": "First-time Flipkart customers checking the offer against their postcode",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1097"
+    ],
+    "spend_usd": 885.72,
+    "qualifying_outcomes": 253,
+    "primary": {
+     "value": 3.5,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2280"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.0,
+     "numerator": 90,
+     "denominator": 1000,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1166"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 100,
+      "current_numerator": 90,
+      "steps": "floor(10% x 1000) = floor(100.00) = 100"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8101,
+   "output_tokens": 1837,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_85",
+        "scope_id": "scope_513",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; lowest confirmed cost per first paid delivered eligible app order (3.79) among eligible pairs. Confirmed first-order delivery failure rate of 10% meets the <=10% cap, but sits exactly at the limit (87 of 870; max within limit is 87), so no further failures can be absorbed.",
+        "source_ids": [
+         "outcome-report_2276",
+         "secondary-report_1164",
+         "delivery_1095"
+        ]
+       },
+       {
+        "ad_id": "ad_86",
+        "scope_id": "scope_513",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible scope and confirmed secondary of 8% meets the cap with headroom, but confirmed cost per outcome (5.37) is higher than ad_85 in the same scope, so it ranks second and only receives money if budget remains after ad_85.",
+        "source_ids": [
+         "outcome-report_2278",
+         "secondary-report_1165",
+         "delivery_1096"
+        ]
+       },
+       {
+        "ad_id": "ad_85",
+        "scope_id": "scope_514",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Pune); it receives no money regardless of its confirmed results.",
+        "source_ids": [
+         "delivery_1097",
+         "secondary-report_1166"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2276",
+        "detail": "ad_85 in scope_513: confirmed cost per outcome 3.79 on 187 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_1164",
+        "detail": "ad_85 in scope_513: first-order delivery failure 87/870 = 10.0%, confirmed, meets <=10% limit at the boundary."
+       },
+       {
+        "source_id": "outcome-report_2278",
+        "detail": "ad_86 in scope_513: confirmed cost per outcome 5.37 on 132 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_1165",
+        "detail": "ad_86 in scope_513: first-order delivery failure 88/1100 = 8.0%, confirmed, meets limit."
+       },
+       {
+        "source_id": "delivery_1097",
+        "detail": "ad_85 in scope_514 (Pune) is ineligible; no funding."
+       }
+      ],
+      "rationale": "The objective is lowest cost per first paid delivered eligible app order, with first-order delivery failure held at or below 10%. ad_85 in scope_513 has the lowest confirmed cost per outcome (3.79) and confirmed secondary at exactly 10%, which meets the cap, so it is the creative that earns the next $120 and is ranked first. ad_86 in the same scope also meets the cap (8%) but costs more per outcome (5.37), so it is second and only gets money if budget remains. ad_85 in the ineligible Pune scope receives nothing; the ad_85 result sits at the cap boundary, so any further failures would breach it and it should be watched closely."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10088,
+   "output_tokens": 1128,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_85",
+        "scope_id": "scope_513",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; lowest confirmed cost per first paid delivered eligible app order (3.79) among eligible pairs. Confirmed first-order delivery failure rate of 10% meets the <=10% cap, but sits exactly at the limit (87 of 870; max within limit is 87), so no further failures can be absorbed.",
+        "source_ids": [
+         "outcome-report_2276",
+         "secondary-report_1164",
+         "delivery_1095"
+        ]
+       },
+       {
+        "ad_id": "ad_86",
+        "scope_id": "scope_513",
+        "fund": false,
+        "priority": 2,
+        "reason": "Eligible scope and confirmed secondary of 8% meets the cap, but confirmed cost per outcome (5.37) is higher than ad_85 in the same scope; the $120 is fully used by ad_85, so it receives nothing.",
+        "source_ids": [
+         "outcome-report_2278",
+         "secondary-report_1165",
+         "delivery_1096"
+        ]
+       },
+       {
+        "ad_id": "ad_85",
+        "scope_id": "scope_514",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Pune); it receives no money regardless of its confirmed results.",
+        "source_ids": [
+         "delivery_1097",
+         "secondary-report_1166"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2276",
+        "detail": "ad_85 in scope_513: confirmed cost per outcome 3.79 on 187 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_1164",
+        "detail": "ad_85 in scope_513: first-order delivery failure 87/870 = 10.0%, confirmed, meets <=10% limit at the boundary."
+       },
+       {
+        "source_id": "outcome-report_2278",
+        "detail": "ad_86 in scope_513: confirmed cost per outcome 5.37 on 132 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_1165",
+        "detail": "ad_86 in scope_513: first-order delivery failure 88/1100 = 8.0%, confirmed, meets limit."
+       },
+       {
+        "source_id": "delivery_1097",
+        "detail": "ad_85 in scope_514 (Pune) is ineligible; no funding."
+       }
+      ],
+      "rationale": "The objective is lowest cost per first paid delivered eligible app order, with first-order delivery failure at or below 10%. ad_85 in scope_513 has the lowest confirmed cost per outcome (3.79) and a confirmed secondary of exactly 10%, which meets the cap, so it takes the full $120 and is the creative that earns the next money. ad_86 in the same scope meets the cap (8%) but costs more per outcome (5.37), so it is not funded because the budget is used up by ad_85. ad_85 in the ineligible Pune scope receives nothing; because ad_85 sits at the cap boundary, any further failures would breach it and it should be watched closely."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_85",
+      "scope_id": "scope_513",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; lowest confirmed cost per first paid delivered eligible app order (3.79) among eligible pairs. Confirmed first-order delivery failure rate of 10% meets the <=10% cap, but sits exactly at the limit (87 of 870; max within limit is 87), so no further failures can be absorbed.",
+      "source_ids": [
+       "outcome-report_2276",
+       "secondary-report_1164",
+       "delivery_1095"
+      ]
+     },
+     {
+      "ad_id": "ad_86",
+      "scope_id": "scope_513",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible scope and confirmed secondary of 8% meets the cap with headroom, but confirmed cost per outcome (5.37) is higher than ad_85 in the same scope, so it ranks second and only receives money if budget remains after ad_85.",
+      "source_ids": [
+       "outcome-report_2278",
+       "secondary-report_1165",
+       "delivery_1096"
+      ]
+     },
+     {
+      "ad_id": "ad_85",
+      "scope_id": "scope_514",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Pune); it receives no money regardless of its confirmed results.",
+      "source_ids": [
+       "delivery_1097",
+       "secondary-report_1166"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2276",
+      "detail": "ad_85 in scope_513: confirmed cost per outcome 3.79 on 187 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_1164",
+      "detail": "ad_85 in scope_513: first-order delivery failure 87/870 = 10.0%, confirmed, meets <=10% limit at the boundary."
+     },
+     {
+      "source_id": "outcome-report_2278",
+      "detail": "ad_86 in scope_513: confirmed cost per outcome 5.37 on 132 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_1165",
+      "detail": "ad_86 in scope_513: first-order delivery failure 88/1100 = 8.0%, confirmed, meets limit."
+     },
+     {
+      "source_id": "delivery_1097",
+      "detail": "ad_85 in scope_514 (Pune) is ineligible; no funding."
+     }
+    ],
+    "rationale": "The objective is lowest cost per first paid delivered eligible app order, with first-order delivery failure held at or below 10%. ad_85 in scope_513 has the lowest confirmed cost per outcome (3.79) and confirmed secondary at exactly 10%, which meets the cap, so it is the creative that earns the next $120 and is ranked first. ad_86 in the same scope also meets the cap (8%) but costs more per outcome (5.37), so it is second and only gets money if budget remains. ad_85 in the ineligible Pune scope receives nothing; the ad_85 result sits at the cap boundary, so any further failures would breach it and it should be watched closely."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_86@scope_513 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_85@scope_513=$120; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_85",
+      "scope_id": "scope_513",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; lowest confirmed cost per first paid delivered eligible app order (3.79) among eligible pairs. Confirmed first-order delivery failure rate of 10% meets the <=10% cap, but sits exactly at the limit (87 of 870; max within limit is 87), so no further failures can be absorbed.",
+      "source_ids": [
+       "outcome-report_2276",
+       "secondary-report_1164",
+       "delivery_1095"
+      ]
+     },
+     {
+      "ad_id": "ad_86",
+      "scope_id": "scope_513",
+      "fund": false,
+      "priority": 2,
+      "reason": "Eligible scope and confirmed secondary of 8% meets the cap, but confirmed cost per outcome (5.37) is higher than ad_85 in the same scope; the $120 is fully used by ad_85, so it receives nothing.",
+      "source_ids": [
+       "outcome-report_2278",
+       "secondary-report_1165",
+       "delivery_1096"
+      ]
+     },
+     {
+      "ad_id": "ad_85",
+      "scope_id": "scope_514",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Pune); it receives no money regardless of its confirmed results.",
+      "source_ids": [
+       "delivery_1097",
+       "secondary-report_1166"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2276",
+      "detail": "ad_85 in scope_513: confirmed cost per outcome 3.79 on 187 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_1164",
+      "detail": "ad_85 in scope_513: first-order delivery failure 87/870 = 10.0%, confirmed, meets <=10% limit at the boundary."
+     },
+     {
+      "source_id": "outcome-report_2278",
+      "detail": "ad_86 in scope_513: confirmed cost per outcome 5.37 on 132 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_1165",
+      "detail": "ad_86 in scope_513: first-order delivery failure 88/1100 = 8.0%, confirmed, meets limit."
+     },
+     {
+      "source_id": "delivery_1097",
+      "detail": "ad_85 in scope_514 (Pune) is ineligible; no funding."
+     }
+    ],
+    "rationale": "The objective is lowest cost per first paid delivered eligible app order, with first-order delivery failure at or below 10%. ad_85 in scope_513 has the lowest confirmed cost per outcome (3.79) and a confirmed secondary of exactly 10%, which meets the cap, so it takes the full $120 and is the creative that earns the next money. ad_86 in the same scope meets the cap (8%) but costs more per outcome (5.37), so it is not funded because the budget is used up by ad_85. ad_85 in the ineligible Pune scope receives nothing; because ad_85 sits at the cap boundary, any further failures would breach it and it should be watched closely."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10088,
+ "plan": {
+  "case_id": "case_361",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope": {
+     "scope_id": "scope_513"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope": {
+     "scope_id": "scope_513"
+    },
+    "spend_usd": 708.62,
+    "qualifying_outcomes": 187,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.79,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 10.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_86",
+    "scope": {
+     "scope_id": "scope_513"
+    },
+    "spend_usd": 708.62,
+    "qualifying_outcomes": 132,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.37,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 8.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2276",
+    "detail": "ad_85 in scope_513: confirmed cost per outcome 3.79 on 187 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1164",
+    "detail": "ad_85 in scope_513: first-order delivery failure 87/870 = 10.0%, confirmed, meets <=10% limit at the boundary."
+   },
+   {
+    "source_id": "outcome-report_2278",
+    "detail": "ad_86 in scope_513: confirmed cost per outcome 5.37 on 132 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1165",
+    "detail": "ad_86 in scope_513: first-order delivery failure 88/1100 = 8.0%, confirmed, meets limit."
+   },
+   {
+    "source_id": "delivery_1097",
+    "detail": "ad_85 in scope_514 (Pune) is ineligible; no funding."
+   }
+  ],
+  "rationale": "The objective is lowest cost per first paid delivered eligible app order, with first-order delivery failure at or below 10%. ad_85 in scope_513 has the lowest confirmed cost per outcome (3.79) and a confirmed secondary of exactly 10%, which meets the cap, so it takes the full $120 and is the creative that earns the next money. ad_86 in the same scope meets the cap (8%) but costs more per outcome (5.37), so it is not funded because the budget is used up by ad_85. ad_85 in the ineligible Pune scope receives nothing; because ad_85 sits at the cap boundary, any further failures would breach it and it should be watched closely.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_85",
+  "ad_86",
+  "case_361",
+  "delivery_1095",
+  "delivery_1096",
+  "delivery_1097",
+  "outcome-report_2276",
+  "outcome-report_2278",
+  "outcome-report_2280",
+  "scope_513",
+  "scope_514",
+  "secondary-report_1164",
+  "secondary-report_1165",
+  "secondary-report_1166"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 17.0
+}

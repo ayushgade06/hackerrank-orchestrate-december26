@@ -1,0 +1,668 @@
+{
+ "case_id": "case_243",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide which creative earns the next $155 for net contribution from retained Coastal Collection orders within the 8% return cap",
+    "quote": {
+     "source_id": "question",
+     "text": "Which creative earns the next $155"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_243",
+   "campaign_id": "campaign_26",
+   "question": "Which creative earns the next $155 when the client is optimizing for net contribution from retained Coastal Collection orders and caps the Coastal Collection return rate at 8%? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+   "as_of": "2026-06-21",
+   "decision_deadline": "2026-06-24",
+   "budget_usd": 155.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "outcome_value_usd": 42.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_243",
+  "question": "Which creative earns the next $155 when the client is optimizing for net contribution from retained Coastal Collection orders and caps the Coastal Collection return rate at 8%? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "request": {
+   "campaign_id": "campaign_26",
+   "as_of": "2026-06-21",
+   "decision_deadline": "2026-06-24",
+   "budget_usd": 155.0,
+   "objective": "net_value",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "outcome_value_usd": 42.0,
+   "incentive_cost_usd": null,
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide which creative earns the next $155 for net contribution from retained Coastal Collection orders within the 8% return cap"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_447",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Shoppers looking for Bose Coastal Collection stock",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_994"
+    ],
+    "spend_usd": 969.72,
+    "qualifying_outcomes": 192,
+    "primary": {
+     "value": 7094.28,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2043"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.0,
+     "numerator": 46,
+     "denominator": 575,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1063"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 46,
+      "current_numerator": 46,
+      "steps": "floor(8% x 575) = floor(46.00) = 46"
+     }
+    },
+    "value_per_dollar": 7.32,
+    "caps": {
+     "headroom_usd": 155.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 155.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_124",
+    "scope_id": "scope_447",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Shoppers looking for Bose Coastal Collection stock",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_995"
+    ],
+    "spend_usd": 969.72,
+    "qualifying_outcomes": 132,
+    "primary": {
+     "value": 4574.28,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2045"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.0,
+     "numerator": 27,
+     "denominator": 450,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1064"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 36,
+      "current_numerator": 27,
+      "steps": "floor(8% x 450) = floor(36.00) = 36"
+     }
+    },
+    "value_per_dollar": 4.72,
+    "caps": {
+     "headroom_usd": 155.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 155.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_448",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Massachusetts",
+     "audience": "Shoppers looking for Bose Coastal Collection stock",
+     "platform": "Instagram",
+     "channel": "instagram_feed",
+     "device": "tablet",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_996"
+    ],
+    "spend_usd": 1212.12,
+    "qualifying_outcomes": 264,
+    "primary": {
+     "value": 9875.88,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2047"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.0,
+     "numerator": 49,
+     "denominator": 700,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1065"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 56,
+      "current_numerator": 49,
+      "steps": "floor(8% x 700) = floor(56.00) = 56"
+     }
+    },
+    "value_per_dollar": 8.15,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8111,
+   "output_tokens": 1657,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_447",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; secondary return rate 8.0% (46/575) is confirmed and meets the <=8% cap at the limit boundary; highest net value per dollar (7.32) of the fundable pairs; scope cap headroom of $155 covers the full budget.",
+        "source_ids": [
+         "delivery_994",
+         "outcome-report_2043",
+         "secondary-report_1063"
+        ]
+       },
+       {
+        "ad_id": "ad_124",
+        "scope_id": "scope_447",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible and confirmed within the 8% return cap (6.0%, 27/450), but net value per dollar is lower (4.72) than ad_123; it only receives money if ad_123 headroom is exhausted, which the $155 budget does not allow.",
+        "source_ids": [
+         "delivery_995",
+         "outcome-report_2045",
+         "secondary-report_1064"
+        ]
+       },
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_448",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Massachusetts, tablet/Android); receives no money regardless of its results (7.0% return rate, 8.15 value per dollar).",
+        "source_ids": [
+         "delivery_996",
+         "secondary-report_1065"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2043",
+        "detail": "ad_123 scope_447 primary net value 7094.28 confirmed on 192 outcomes"
+       },
+       {
+        "source_id": "secondary-report_1063",
+        "detail": "ad_123 scope_447 return rate 8.0% (46/575), confirmed, meets <=8% limit at boundary"
+       },
+       {
+        "source_id": "outcome-report_2045",
+        "detail": "ad_124 scope_447 primary net value 4574.28 confirmed on 132 outcomes"
+       },
+       {
+        "source_id": "secondary-report_1064",
+        "detail": "ad_124 scope_447 return rate 6.0% (27/450), confirmed, meets limit"
+       },
+       {
+        "source_id": "secondary-report_1065",
+        "detail": "ad_123 scope_448 return rate 7.0%, confirmed, but scope is ineligible"
+       }
+      ],
+      "rationale": "The full $155 goes to ad_123 in scope_447, the only eligible pair with the highest net value per dollar (7.32) whose confirmed return rate (8.0%, 46/575) meets the <=8% cap. ad_124 in the same scope is also within the cap but ranks lower (4.72 per dollar) and gets nothing because the budget is consumed by priority 1. ad_123 in scope_448 is ineligible and receives no money. No test is proposed since the decision rests on settled results."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9918,
+   "output_tokens": 1042,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_447",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; secondary return rate 8.0% (46/575) is confirmed and meets the <=8% cap at the limit boundary; highest net value per dollar (7.32) of the fundable pairs; scope cap headroom of $155 covers the full budget.",
+        "source_ids": [
+         "delivery_994",
+         "outcome-report_2043",
+         "secondary-report_1063"
+        ]
+       },
+       {
+        "ad_id": "ad_124",
+        "scope_id": "scope_447",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and confirmed within the 8% return cap (6.0%, 27/450), but net value per dollar is lower (4.72) than ad_123 and the $155 budget is fully used by ad_123, so it receives no money.",
+        "source_ids": [
+         "delivery_995",
+         "outcome-report_2045",
+         "secondary-report_1064"
+        ]
+       },
+       {
+        "ad_id": "ad_123",
+        "scope_id": "scope_448",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Massachusetts, tablet/Android); receives no money regardless of its results (7.0% return rate, 8.15 value per dollar).",
+        "source_ids": [
+         "delivery_996",
+         "secondary-report_1065"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2043",
+        "detail": "ad_123 scope_447 primary net value 7094.28 confirmed on 192 outcomes"
+       },
+       {
+        "source_id": "secondary-report_1063",
+        "detail": "ad_123 scope_447 return rate 8.0% (46/575), confirmed, meets <=8% limit at boundary"
+       },
+       {
+        "source_id": "outcome-report_2045",
+        "detail": "ad_124 scope_447 primary net value 4574.28 confirmed on 132 outcomes"
+       },
+       {
+        "source_id": "secondary-report_1064",
+        "detail": "ad_124 scope_447 return rate 6.0% (27/450), confirmed, meets limit"
+       },
+       {
+        "source_id": "secondary-report_1065",
+        "detail": "ad_123 scope_448 return rate 7.0%, confirmed, but scope is ineligible"
+       }
+      ],
+      "rationale": "The full $155 goes to ad_123 in scope_447, the only eligible pair with the highest net value per dollar (7.32) whose confirmed return rate (8.0%, 46/575) meets the <=8% cap. ad_124 in the same scope is within the cap but ranks lower (4.72 per dollar), so it is not funded and receives $0 because the budget is consumed by ad_123. ad_123 in scope_448 is ineligible and receives no money, leaving $0 unallocated."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_447",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; secondary return rate 8.0% (46/575) is confirmed and meets the <=8% cap at the limit boundary; highest net value per dollar (7.32) of the fundable pairs; scope cap headroom of $155 covers the full budget.",
+      "source_ids": [
+       "delivery_994",
+       "outcome-report_2043",
+       "secondary-report_1063"
+      ]
+     },
+     {
+      "ad_id": "ad_124",
+      "scope_id": "scope_447",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible and confirmed within the 8% return cap (6.0%, 27/450), but net value per dollar is lower (4.72) than ad_123; it only receives money if ad_123 headroom is exhausted, which the $155 budget does not allow.",
+      "source_ids": [
+       "delivery_995",
+       "outcome-report_2045",
+       "secondary-report_1064"
+      ]
+     },
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_448",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Massachusetts, tablet/Android); receives no money regardless of its results (7.0% return rate, 8.15 value per dollar).",
+      "source_ids": [
+       "delivery_996",
+       "secondary-report_1065"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2043",
+      "detail": "ad_123 scope_447 primary net value 7094.28 confirmed on 192 outcomes"
+     },
+     {
+      "source_id": "secondary-report_1063",
+      "detail": "ad_123 scope_447 return rate 8.0% (46/575), confirmed, meets <=8% limit at boundary"
+     },
+     {
+      "source_id": "outcome-report_2045",
+      "detail": "ad_124 scope_447 primary net value 4574.28 confirmed on 132 outcomes"
+     },
+     {
+      "source_id": "secondary-report_1064",
+      "detail": "ad_124 scope_447 return rate 6.0% (27/450), confirmed, meets limit"
+     },
+     {
+      "source_id": "secondary-report_1065",
+      "detail": "ad_123 scope_448 return rate 7.0%, confirmed, but scope is ineligible"
+     }
+    ],
+    "rationale": "The full $155 goes to ad_123 in scope_447, the only eligible pair with the highest net value per dollar (7.32) whose confirmed return rate (8.0%, 46/575) meets the <=8% cap. ad_124 in the same scope is also within the cap but ranks lower (4.72 per dollar) and gets nothing because the budget is consumed by priority 1. ad_123 in scope_448 is ineligible and receives no money. No test is proposed since the decision rests on settled results."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_124@scope_447 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_123@scope_447=$155; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_447",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; secondary return rate 8.0% (46/575) is confirmed and meets the <=8% cap at the limit boundary; highest net value per dollar (7.32) of the fundable pairs; scope cap headroom of $155 covers the full budget.",
+      "source_ids": [
+       "delivery_994",
+       "outcome-report_2043",
+       "secondary-report_1063"
+      ]
+     },
+     {
+      "ad_id": "ad_124",
+      "scope_id": "scope_447",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and confirmed within the 8% return cap (6.0%, 27/450), but net value per dollar is lower (4.72) than ad_123 and the $155 budget is fully used by ad_123, so it receives no money.",
+      "source_ids": [
+       "delivery_995",
+       "outcome-report_2045",
+       "secondary-report_1064"
+      ]
+     },
+     {
+      "ad_id": "ad_123",
+      "scope_id": "scope_448",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Massachusetts, tablet/Android); receives no money regardless of its results (7.0% return rate, 8.15 value per dollar).",
+      "source_ids": [
+       "delivery_996",
+       "secondary-report_1065"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2043",
+      "detail": "ad_123 scope_447 primary net value 7094.28 confirmed on 192 outcomes"
+     },
+     {
+      "source_id": "secondary-report_1063",
+      "detail": "ad_123 scope_447 return rate 8.0% (46/575), confirmed, meets <=8% limit at boundary"
+     },
+     {
+      "source_id": "outcome-report_2045",
+      "detail": "ad_124 scope_447 primary net value 4574.28 confirmed on 132 outcomes"
+     },
+     {
+      "source_id": "secondary-report_1064",
+      "detail": "ad_124 scope_447 return rate 6.0% (27/450), confirmed, meets limit"
+     },
+     {
+      "source_id": "secondary-report_1065",
+      "detail": "ad_123 scope_448 return rate 7.0%, confirmed, but scope is ineligible"
+     }
+    ],
+    "rationale": "The full $155 goes to ad_123 in scope_447, the only eligible pair with the highest net value per dollar (7.32) whose confirmed return rate (8.0%, 46/575) meets the <=8% cap. ad_124 in the same scope is within the cap but ranks lower (4.72 per dollar), so it is not funded and receives $0 because the budget is consumed by ad_123. ad_123 in scope_448 is ineligible and receives no money, leaving $0 unallocated."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9918,
+ "plan": {
+  "case_id": "case_243",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope": {
+     "scope_id": "scope_447"
+    },
+    "allocation_usd": 155
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope": {
+     "scope_id": "scope_447"
+    },
+    "spend_usd": 969.72,
+    "qualifying_outcomes": 192,
+    "primary": {
+     "name": "net_value",
+     "value": 7094.28,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 8.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_124",
+    "scope": {
+     "scope_id": "scope_447"
+    },
+    "spend_usd": 969.72,
+    "qualifying_outcomes": 132,
+    "primary": {
+     "name": "net_value",
+     "value": 4574.28,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "value": 6.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2043",
+    "detail": "ad_123 scope_447 primary net value 7094.28 confirmed on 192 outcomes"
+   },
+   {
+    "source_id": "secondary-report_1063",
+    "detail": "ad_123 scope_447 return rate 8.0% (46/575), confirmed, meets <=8% limit at boundary"
+   },
+   {
+    "source_id": "outcome-report_2045",
+    "detail": "ad_124 scope_447 primary net value 4574.28 confirmed on 132 outcomes"
+   },
+   {
+    "source_id": "secondary-report_1064",
+    "detail": "ad_124 scope_447 return rate 6.0% (27/450), confirmed, meets limit"
+   },
+   {
+    "source_id": "secondary-report_1065",
+    "detail": "ad_123 scope_448 return rate 7.0%, confirmed, but scope is ineligible"
+   }
+  ],
+  "rationale": "The full $155 goes to ad_123 in scope_447, the only eligible pair with the highest net value per dollar (7.32) whose confirmed return rate (8.0%, 46/575) meets the <=8% cap. ad_124 in the same scope is within the cap but ranks lower (4.72 per dollar), so it is not funded and receives $0 because the budget is consumed by ad_123. ad_123 in scope_448 is ineligible and receives no money, leaving $0 unallocated.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_123",
+  "ad_124",
+  "case_243",
+  "delivery_994",
+  "delivery_995",
+  "delivery_996",
+  "outcome-report_2043",
+  "outcome-report_2045",
+  "outcome-report_2047",
+  "scope_447",
+  "scope_448",
+  "secondary-report_1063",
+  "secondary-report_1064",
+  "secondary-report_1065"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 17.3
+}

@@ -1,0 +1,544 @@
+{
+ "case_id": "case_360",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Pick which creative earns the next $145 for fulfilled featured multipack orders",
+    "quote": {
+     "source_id": "question",
+     "text": "Which creative earns the next $145"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count each paid order for the featured multipack once it is fulfilled.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_360",
+   "campaign_id": "campaign_15",
+   "question": "Which creative earns the next $145 when the client is optimizing for fulfilled featured multipack orders and caps the stock-related cancellation rate at 8%? Count each paid order for the featured multipack once it is fulfilled.",
+   "as_of": "2026-12-20",
+   "decision_deadline": "2026-12-23",
+   "budget_usd": 145.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_featured_multipack_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "stock_related_cancellation_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_360",
+  "question": "Which creative earns the next $145 when the client is optimizing for fulfilled featured multipack orders and caps the stock-related cancellation rate at 8%? Count each paid order for the featured multipack once it is fulfilled.",
+  "request": {
+   "campaign_id": "campaign_15",
+   "as_of": "2026-12-20",
+   "decision_deadline": "2026-12-23",
+   "budget_usd": 145.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_featured_multipack_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "stock_related_cancellation_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Pick which creative earns the next $145 for fulfilled featured multipack orders"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_67",
+    "scope_id": "scope_511",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "Shoppers adding drinks to a festive grocery order",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1092"
+    ],
+    "spend_usd": 786.76,
+    "qualifying_outcomes": 312,
+    "primary": {
+     "value": 2.52,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2270"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.0,
+     "numerator": 72,
+     "denominator": 800,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1161"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 64,
+      "current_numerator": 72,
+      "steps": "floor(8% x 800) = floor(64.00) = 64"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 145.0,
+     "binding": "budget",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_68",
+    "scope_id": "scope_511",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "Shoppers adding drinks to a festive grocery order",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1093"
+    ],
+    "spend_usd": 786.76,
+    "qualifying_outcomes": 247,
+    "primary": {
+     "value": 3.19,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2272"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.0,
+     "numerator": 39,
+     "denominator": 650,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1162"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 52,
+      "current_numerator": 39,
+      "steps": "floor(8% x 650) = floor(52.00) = 52"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 145.0,
+     "binding": "budget",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_67",
+    "scope_id": "scope_512",
+    "eligible": false,
+    "scope": {
+     "country": "GB",
+     "region": "West Midlands",
+     "audience": "Shoppers adding drinks to a festive grocery order",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-GB",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1094"
+    ],
+    "spend_usd": 983.45,
+    "qualifying_outcomes": 390,
+    "primary": {
+     "value": 2.52,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2274"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.0,
+     "numerator": 35,
+     "denominator": 500,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1163"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 40,
+      "current_numerator": 35,
+      "steps": "floor(8% x 500) = floor(40.00) = 40"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8083,
+   "output_tokens": 1628,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_68",
+        "scope_id": "scope_511",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only eligible pair that meets the 8% stock-cancellation limit on confirmed data (6%, 39 of 650 against a 52-order maximum), with a confirmed cost per fulfilled multipack order of 3.19. Takes the full $145 headroom.",
+        "source_ids": [
+         "outcome-report_2272",
+         "secondary-report_1162"
+        ]
+       },
+       {
+        "ad_id": "ad_67",
+        "scope_id": "scope_511",
+        "fund": false,
+        "priority": null,
+        "reason": "Fails the secondary limit: stock-related cancellation is 9% (72 of 800) against a maximum of 8% (64 allowed). Not funded despite a lower primary cost of 2.52.",
+        "source_ids": [
+         "outcome-report_2270",
+         "secondary-report_1161"
+        ]
+       },
+       {
+        "ad_id": "ad_67",
+        "scope_id": "scope_512",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (West Midlands, Android), so it receives no money whatever its results. Its 7% secondary result is not relevant to funding.",
+        "source_ids": [
+         "secondary-report_1163"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_67",
+        "element": "stock-cancellation performance in scope_511",
+        "proposed_change": "Do not scale ad_67 in scope_511 until its stock-related cancellation rate is at or below 8%; investigate the stock availability of the featured multipack for that audience before rerunning.",
+        "reference": "ad_67 scope_511: 72 of 800 cancelled (9%) vs 8% limit",
+        "reason": "ad_67 has the lower primary cost but breaches the cancellation cap, so its cheaper orders are not usable under the client's constraint.",
+        "source_id": "secondary-report_1161"
+       }
+      ],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2272",
+        "detail": "ad_68 scope_511 confirmed primary cost per fulfilled featured multipack order 3.19 on 247 outcomes"
+       },
+       {
+        "source_id": "secondary-report_1162",
+        "detail": "ad_68 scope_511 stock-related cancellation 6% (39/650), meets the <=8% limit; limit boundary 52"
+       },
+       {
+        "source_id": "outcome-report_2270",
+        "detail": "ad_67 scope_511 confirmed primary 2.52 but secondary fails"
+       },
+       {
+        "source_id": "secondary-report_1161",
+        "detail": "ad_67 scope_511 stock-related cancellation 9% (72/800), fails the <=8% limit; max within limit 64"
+       },
+       {
+        "source_id": "secondary-report_1163",
+        "detail": "ad_67 scope_512 is ineligible; not funded"
+       }
+      ],
+      "rationale": "The objective is the lowest cost per fulfilled featured multipack order, subject to stock-related cancellations at or below 8%. ad_68 in scope_511 is the only eligible pair that meets that limit on confirmed data, so it takes the $145. ad_67 in scope_511 has a lower primary cost but fails the cancellation cap at 9%, and ad_67 in scope_512 is ineligible, so neither is funded. Money is not spent on the failing pairs."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_68",
+      "scope_id": "scope_511",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only eligible pair that meets the 8% stock-cancellation limit on confirmed data (6%, 39 of 650 against a 52-order maximum), with a confirmed cost per fulfilled multipack order of 3.19. Takes the full $145 headroom.",
+      "source_ids": [
+       "outcome-report_2272",
+       "secondary-report_1162"
+      ]
+     },
+     {
+      "ad_id": "ad_67",
+      "scope_id": "scope_511",
+      "fund": false,
+      "priority": null,
+      "reason": "Fails the secondary limit: stock-related cancellation is 9% (72 of 800) against a maximum of 8% (64 allowed). Not funded despite a lower primary cost of 2.52.",
+      "source_ids": [
+       "outcome-report_2270",
+       "secondary-report_1161"
+      ]
+     },
+     {
+      "ad_id": "ad_67",
+      "scope_id": "scope_512",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (West Midlands, Android), so it receives no money whatever its results. Its 7% secondary result is not relevant to funding.",
+      "source_ids": [
+       "secondary-report_1163"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_67",
+      "element": "stock-cancellation performance in scope_511",
+      "proposed_change": "Do not scale ad_67 in scope_511 until its stock-related cancellation rate is at or below 8%; investigate the stock availability of the featured multipack for that audience before rerunning.",
+      "reference": "ad_67 scope_511: 72 of 800 cancelled (9%) vs 8% limit",
+      "reason": "ad_67 has the lower primary cost but breaches the cancellation cap, so its cheaper orders are not usable under the client's constraint.",
+      "source_id": "secondary-report_1161"
+     }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2272",
+      "detail": "ad_68 scope_511 confirmed primary cost per fulfilled featured multipack order 3.19 on 247 outcomes"
+     },
+     {
+      "source_id": "secondary-report_1162",
+      "detail": "ad_68 scope_511 stock-related cancellation 6% (39/650), meets the <=8% limit; limit boundary 52"
+     },
+     {
+      "source_id": "outcome-report_2270",
+      "detail": "ad_67 scope_511 confirmed primary 2.52 but secondary fails"
+     },
+     {
+      "source_id": "secondary-report_1161",
+      "detail": "ad_67 scope_511 stock-related cancellation 9% (72/800), fails the <=8% limit; max within limit 64"
+     },
+     {
+      "source_id": "secondary-report_1163",
+      "detail": "ad_67 scope_512 is ineligible; not funded"
+     }
+    ],
+    "rationale": "The objective is the lowest cost per fulfilled featured multipack order, subject to stock-related cancellations at or below 8%. ad_68 in scope_511 is the only eligible pair that meets that limit on confirmed data, so it takes the $145. ad_67 in scope_511 has a lower primary cost but fails the cancellation cap at 9%, and ad_67 in scope_512 is ineligible, so neither is funded. Money is not spent on the failing pairs."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 8083,
+ "plan": {
+  "case_id": "case_360",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_68",
+    "scope": {
+     "scope_id": "scope_511"
+    },
+    "allocation_usd": 145
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_67",
+    "scope": {
+     "scope_id": "scope_511"
+    },
+    "spend_usd": 786.76,
+    "qualifying_outcomes": 312,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.52,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "stock_related_cancellation_rate",
+     "value": 9.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_68",
+    "scope": {
+     "scope_id": "scope_511"
+    },
+    "spend_usd": 786.76,
+    "qualifying_outcomes": 247,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.19,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "stock_related_cancellation_rate",
+     "value": 6.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_67",
+    "element": "stock-cancellation performance in scope_511",
+    "proposed_change": "Do not scale ad_67 in scope_511 until its stock-related cancellation rate is at or below 8%; investigate the stock availability of the featured multipack for that audience before rerunning.",
+    "reference": "ad_67 scope_511: 72 of 800 cancelled (9%) vs 8% limit",
+    "reason": "ad_67 has the lower primary cost but breaches the cancellation cap, so its cheaper orders are not usable under the client's constraint.",
+    "source_id": "secondary-report_1161"
+   }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2272",
+    "detail": "ad_68 scope_511 confirmed primary cost per fulfilled featured multipack order 3.19 on 247 outcomes"
+   },
+   {
+    "source_id": "secondary-report_1162",
+    "detail": "ad_68 scope_511 stock-related cancellation 6% (39/650), meets the <=8% limit; limit boundary 52"
+   },
+   {
+    "source_id": "outcome-report_2270",
+    "detail": "ad_67 scope_511 confirmed primary 2.52 but secondary fails"
+   },
+   {
+    "source_id": "secondary-report_1161",
+    "detail": "ad_67 scope_511 stock-related cancellation 9% (72/800), fails the <=8% limit; max within limit 64"
+   },
+   {
+    "source_id": "secondary-report_1163",
+    "detail": "ad_67 scope_512 is ineligible; not funded"
+   }
+  ],
+  "rationale": "The objective is the lowest cost per fulfilled featured multipack order, subject to stock-related cancellations at or below 8%. ad_68 in scope_511 is the only eligible pair that meets that limit on confirmed data, so it takes the $145. ad_67 in scope_511 has a lower primary cost but fails the cancellation cap at 9%, and ad_67 in scope_512 is ineligible, so neither is funded. Money is not spent on the failing pairs.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_67",
+  "ad_68",
+  "case_360",
+  "delivery_1092",
+  "delivery_1093",
+  "delivery_1094",
+  "outcome-report_2270",
+  "outcome-report_2272",
+  "outcome-report_2274",
+  "scope_511",
+  "scope_512",
+  "secondary-report_1161",
+  "secondary-report_1162",
+  "secondary-report_1163"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 7.7
+}

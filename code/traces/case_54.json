@@ -1,0 +1,734 @@
+{
+ "case_id": "case_54",
+ "spec": {
+  "booking_mode": "at_most_one_full_budget",
+  "projection_rule": "floor_price_x_outcomes_per_dollar",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Samsung can take one California Fold8 switcher booking before the return-window review."
+   },
+   {
+    "source_id": "question",
+    "text": "Use the settled historical secondary rate to check eligibility."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Choose which single signed California Fold8 switcher booking supports more retained orders, after checking the returns ceiling",
+    "quote": {
+     "source_id": "question",
+     "text": "Which signed booking supports more retained orders after you check the returns ceiling?"
+    }
+   },
+   {
+    "kind": "max_tolerable_count",
+    "detail": "Check the returns ceiling against the settled historical secondary rate for eligibility",
+    "quote": {
+     "source_id": "question",
+     "text": "Use the settled historical secondary rate to check eligibility."
+    }
+   }
+  ],
+  "named_markets": [
+   "California"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one paid and fulfilled Fold8 switcher order per eligible household if kept through the return window.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": "Use the settled historical secondary rate to check eligibility.",
+  "columns": {
+   "case_id": "case_54",
+   "campaign_id": "campaign_09",
+   "question": "Samsung can take one California Fold8 switcher booking before the return-window review. Which signed booking supports more retained orders after you check the returns ceiling? Count one paid and fulfilled Fold8 switcher order per eligible household if kept through the return window. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+   "as_of": "2026-03-26",
+   "decision_deadline": "2026-03-29",
+   "budget_usd": 160.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "retained_eligible_fold8_switcher_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "eligible_fold8_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [
+   {
+    "limit_id": "ad-limit_713",
+    "ad_id": "ad_41",
+    "term_type": "block_price",
+    "amount": 150.0,
+    "status": "signed",
+    "indivisible": true,
+    "quote": {
+     "source_id": "ad-limit_713",
+     "text": "$150 total"
+    },
+    "scope_id": "scope_336",
+    "reported_on": "2026-03-25",
+    "effective_on": "2026-03-25",
+    "grounding_errors": []
+   },
+   {
+    "limit_id": "ad-limit_715",
+    "ad_id": "ad_42",
+    "term_type": "block_price",
+    "amount": 71.0,
+    "status": "signed",
+    "indivisible": true,
+    "quote": {
+     "source_id": "ad-limit_715",
+     "text": "$71 total"
+    },
+    "scope_id": "scope_336",
+    "reported_on": "2026-03-25",
+    "effective_on": "2026-03-25",
+    "grounding_errors": []
+   }
+  ],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_54",
+  "question": "Samsung can take one California Fold8 switcher booking before the return-window review. Which signed booking supports more retained orders after you check the returns ceiling? Count one paid and fulfilled Fold8 switcher order per eligible household if kept through the return window. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+  "request": {
+   "campaign_id": "campaign_09",
+   "as_of": "2026-03-26",
+   "decision_deadline": "2026-03-29",
+   "budget_usd": 160.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "retained_eligible_fold8_switcher_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "eligible_fold8_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Choose which single signed California Fold8 switcher booking supports more retained orders, after checking the returns ceiling"
+    },
+    {
+     "kind": "max_tolerable_count",
+     "detail": "Check the returns ceiling against the settled historical secondary rate for eligibility"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "California"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "at_most_one_full_budget",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Samsung can take one California Fold8 switcher booking before the return-window review.",
+    "Use the settled historical secondary rate to check eligibility."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [
+   {
+    "limit_id": "ad-limit_713",
+    "ad_id": "ad_41",
+    "scope_id": "scope_336",
+    "term": "block_price",
+    "amount": 150.0,
+    "indivisible": true,
+    "quote": "$150 total"
+   },
+   {
+    "limit_id": "ad-limit_715",
+    "ad_id": "ad_42",
+    "scope_id": "scope_336",
+    "term": "block_price",
+    "amount": 71.0,
+    "indivisible": true,
+    "quote": "$71 total"
+   }
+  ],
+  "test_schedules": [],
+  "booking_options": [
+   {
+    "option_id": "ad_41@scope_336",
+    "ad_id": "ad_41",
+    "scope_id": "scope_336",
+    "price_usd": 150.0,
+    "projected_outcomes": 11,
+    "contribution_per_outcome": null,
+    "net_usd": null,
+    "feasible": true,
+    "steps": [
+     "price = 150 (signed block)",
+     "projected = floor(150 x 108 / 1453.08) = 11"
+    ],
+    "legs": []
+   },
+   {
+    "option_id": "ad_42@scope_336",
+    "ad_id": "ad_42",
+    "scope_id": "scope_336",
+    "price_usd": 71.0,
+    "projected_outcomes": 7,
+    "contribution_per_outcome": null,
+    "net_usd": null,
+    "feasible": true,
+    "steps": [
+     "price = 71 (signed block)",
+     "projected = floor(71 x 156 / 1453.08) = 7"
+    ],
+    "legs": []
+   }
+  ],
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_41",
+    "scope_id": "scope_336",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "Phone switchers checking whether their chats and photos will transfer",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_825"
+    ],
+    "spend_usd": 1453.08,
+    "qualifying_outcomes": 108,
+    "primary": {
+     "value": 108.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1654"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.63,
+     "numerator": 90,
+     "denominator": 1180,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_894"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 118,
+      "current_numerator": 90,
+      "steps": "floor(10% x 1180) = floor(118.00) = 118"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 150.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": 150.0,
+     "ad_limit_id": "ad-limit_713",
+     "block_usd": 150.0
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_42",
+    "scope_id": "scope_336",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "Phone switchers checking whether their chats and photos will transfer",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_826"
+    ],
+    "spend_usd": 1453.08,
+    "qualifying_outcomes": 156,
+    "primary": {
+     "value": 156.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1653"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.41,
+     "numerator": 72,
+     "denominator": 972,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_895"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 97,
+      "current_numerator": 72,
+      "steps": "floor(10% x 972) = floor(97.20) = 97"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 71.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": 71.0,
+     "ad_limit_id": "ad-limit_715",
+     "block_usd": 71.0
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_41",
+    "scope_id": "scope_337",
+    "eligible": false,
+    "scope": {
+     "country": "KR",
+     "region": "Seoul",
+     "audience": "Phone switchers checking whether their chats and photos will transfer",
+     "platform": "YouTube",
+     "channel": "youtube_in_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "35-54"
+    },
+    "delivery_ids": [
+     "delivery_827"
+    ],
+    "spend_usd": 1453.08,
+    "qualifying_outcomes": 288,
+    "primary": {
+     "value": 288.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1656"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.02,
+     "numerator": 60,
+     "denominator": 855,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_896"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 85,
+      "current_numerator": 60,
+      "steps": "floor(10% x 855) = floor(85.50) = 85"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8766,
+   "output_tokens": 2528,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_41",
+        "scope_id": "scope_336",
+        "fund": true,
+        "priority": 1,
+        "reason": "Signed $150 block gives the higher projected retained count (11 vs 7). Confirmed secondary return rate 7.63% is at or below the 10% limit, with 118 as the maximum returns within limit against 90 observed.",
+        "source_ids": [
+         "outcome-report_1654",
+         "secondary-report_894",
+         "ad-limit_713",
+         "delivery_825"
+        ]
+       },
+       {
+        "ad_id": "ad_42",
+        "scope_id": "scope_336",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and within the returns limit (7.41%), but its $71 block projects only 7 retained orders. At most one booking is allowed, and the ad_41 block projects more.",
+        "source_ids": [
+         "outcome-report_1653",
+         "secondary-report_895",
+         "ad-limit_715",
+         "delivery_826"
+        ]
+       },
+       {
+        "ad_id": "ad_41",
+        "scope_id": "scope_337",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Korea, Seoul, Android). Receives no funding regardless of its results.",
+        "source_ids": [
+         "secondary-report_896",
+         "delivery_827"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1654",
+        "detail": "ad_41 in California: 108 confirmed qualifying outcomes on $1,453.08 historical spend."
+       },
+       {
+        "source_id": "outcome-report_1653",
+        "detail": "ad_42 in California: 156 confirmed qualifying outcomes on $1,453.08 historical spend."
+       },
+       {
+        "source_id": "secondary-report_894",
+        "detail": "ad_41 California return rate 90/1180 = 7.63%, confirmed, meets the 10% limit."
+       },
+       {
+        "source_id": "secondary-report_895",
+        "detail": "ad_42 California return rate 72/972 = 7.41%, confirmed, meets the 10% limit."
+       },
+       {
+        "source_id": "ad-limit_713",
+        "detail": "ad_41 signed indivisible block of $150 total, the binding cap for scope_336."
+       },
+       {
+        "source_id": "ad-limit_715",
+        "detail": "ad_42 signed indivisible block of $71 total."
+       }
+      ],
+      "rationale": "Two California Fold8 switcher blocks are eligible: both have confirmed settled return rates under the 10% ceiling (7.63% and 7.41%). Projected retained orders are 11 for the $150 ad_41 block and 7 for the $71 ad_42 block, so ad_41 at scope_336 is the one booking to take. Only one full block is allowed, so ad_42 is not funded. The ineligible Korea scope gets nothing, and the remaining $10 of the $160 scope cap is left unallocated since no other eligible pair supports it."
+     }
+    },
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_41",
+        "scope_id": "scope_336",
+        "fund": true,
+        "priority": 1,
+        "reason": "Signed $150 block gives the higher projected retained count (11 vs 7). Confirmed secondary return rate 7.63% is at or below the 10% limit, with 118 as the maximum returns within limit against 90 observed.",
+        "source_ids": [
+         "outcome-report_1654",
+         "secondary-report_894",
+         "ad-limit_713",
+         "delivery_825"
+        ]
+       },
+       {
+        "ad_id": "ad_42",
+        "scope_id": "scope_336",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and within the returns limit (7.41%), but its $71 block projects only 7 retained orders. At most one booking is allowed, and the ad_41 block projects more.",
+        "source_ids": [
+         "outcome-report_1653",
+         "secondary-report_895",
+         "ad-limit_715",
+         "delivery_826"
+        ]
+       },
+       {
+        "ad_id": "ad_41",
+        "scope_id": "scope_337",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Korea, Seoul, Android). Receives no funding regardless of its results.",
+        "source_ids": [
+         "secondary-report_896",
+         "delivery_827"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1654",
+        "detail": "ad_41 in California: 108 confirmed qualifying outcomes on $1,453.08 historical spend."
+       },
+       {
+        "source_id": "outcome-report_1653",
+        "detail": "ad_42 in California: 156 confirmed qualifying outcomes on $1,453.08 historical spend."
+       },
+       {
+        "source_id": "secondary-report_894",
+        "detail": "ad_41 California return rate 90/1180 = 7.63%, confirmed, meets the 10% limit."
+       },
+       {
+        "source_id": "secondary-report_895",
+        "detail": "ad_42 California return rate 72/972 = 7.41%, confirmed, meets the 10% limit."
+       },
+       {
+        "source_id": "ad-limit_713",
+        "detail": "ad_41 signed indivisible block of $150 total, the binding cap for scope_336."
+       },
+       {
+        "source_id": "ad-limit_715",
+        "detail": "ad_42 signed indivisible block of $71 total."
+       }
+      ],
+      "rationale": "Two California Fold8 switcher blocks are eligible: both have confirmed settled return rates under the 10% ceiling (7.63% and 7.41%). Projected retained orders are 11 for the $150 ad_41 block and 7 for the $71 ad_42 block, so ad_41 at scope_336 is the one booking to take. Only one full block is allowed, so ad_42 is not funded. The ineligible Korea scope gets nothing, and the remaining $10 of the $160 scope cap is left unallocated since no other eligible pair supports it."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_41",
+      "scope_id": "scope_336",
+      "fund": true,
+      "priority": 1,
+      "reason": "Signed $150 block gives the higher projected retained count (11 vs 7). Confirmed secondary return rate 7.63% is at or below the 10% limit, with 118 as the maximum returns within limit against 90 observed.",
+      "source_ids": [
+       "outcome-report_1654",
+       "secondary-report_894",
+       "ad-limit_713",
+       "delivery_825"
+      ]
+     },
+     {
+      "ad_id": "ad_42",
+      "scope_id": "scope_336",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and within the returns limit (7.41%), but its $71 block projects only 7 retained orders. At most one booking is allowed, and the ad_41 block projects more.",
+      "source_ids": [
+       "outcome-report_1653",
+       "secondary-report_895",
+       "ad-limit_715",
+       "delivery_826"
+      ]
+     },
+     {
+      "ad_id": "ad_41",
+      "scope_id": "scope_337",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Korea, Seoul, Android). Receives no funding regardless of its results.",
+      "source_ids": [
+       "secondary-report_896",
+       "delivery_827"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1654",
+      "detail": "ad_41 in California: 108 confirmed qualifying outcomes on $1,453.08 historical spend."
+     },
+     {
+      "source_id": "outcome-report_1653",
+      "detail": "ad_42 in California: 156 confirmed qualifying outcomes on $1,453.08 historical spend."
+     },
+     {
+      "source_id": "secondary-report_894",
+      "detail": "ad_41 California return rate 90/1180 = 7.63%, confirmed, meets the 10% limit."
+     },
+     {
+      "source_id": "secondary-report_895",
+      "detail": "ad_42 California return rate 72/972 = 7.41%, confirmed, meets the 10% limit."
+     },
+     {
+      "source_id": "ad-limit_713",
+      "detail": "ad_41 signed indivisible block of $150 total, the binding cap for scope_336."
+     },
+     {
+      "source_id": "ad-limit_715",
+      "detail": "ad_42 signed indivisible block of $71 total."
+     }
+    ],
+    "rationale": "Two California Fold8 switcher blocks are eligible: both have confirmed settled return rates under the 10% ceiling (7.63% and 7.41%). Projected retained orders are 11 for the $150 ad_41 block and 7 for the $71 ad_42 block, so ad_41 at scope_336 is the one booking to take. Only one full block is allowed, so ad_42 is not funded. The ineligible Korea scope gets nothing, and the remaining $10 of the $160 scope cap is left unallocated since no other eligible pair supports it."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 8766,
+ "plan": {
+  "case_id": "case_54",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_336"
+    },
+    "allocation_usd": 150
+   }
+  ],
+  "unallocated_budget_usd": 10.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_336"
+    },
+    "spend_usd": 1453.08,
+    "qualifying_outcomes": 108,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 108.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_fold8_return_rate",
+     "value": 7.63,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_42",
+    "scope": {
+     "scope_id": "scope_336"
+    },
+    "spend_usd": 1453.08,
+    "qualifying_outcomes": 156,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 156.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_fold8_return_rate",
+     "value": 7.41,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_1654",
+    "detail": "ad_41 in California: 108 confirmed qualifying outcomes on $1,453.08 historical spend."
+   },
+   {
+    "source_id": "outcome-report_1653",
+    "detail": "ad_42 in California: 156 confirmed qualifying outcomes on $1,453.08 historical spend."
+   },
+   {
+    "source_id": "secondary-report_894",
+    "detail": "ad_41 California return rate 90/1180 = 7.63%, confirmed, meets the 10% limit."
+   },
+   {
+    "source_id": "secondary-report_895",
+    "detail": "ad_42 California return rate 72/972 = 7.41%, confirmed, meets the 10% limit."
+   },
+   {
+    "source_id": "ad-limit_713",
+    "detail": "ad_41 signed indivisible block of $150 total, the binding cap for scope_336."
+   },
+   {
+    "source_id": "ad-limit_715",
+    "detail": "ad_42 signed indivisible block of $71 total."
+   }
+  ],
+  "rationale": "Two California Fold8 switcher blocks are eligible: both have confirmed settled return rates under the 10% ceiling (7.63% and 7.41%). Projected retained orders are 11 for the $150 ad_41 block and 7 for the $71 ad_42 block, so ad_41 at scope_336 is the one booking to take. Only one full block is allowed, so ad_42 is not funded. The ineligible Korea scope gets nothing, and the remaining $10 of the $160 scope cap is left unallocated since no other eligible pair supports it.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [
+  [
+   "scope_336",
+   "ad_41",
+   150.0
+  ],
+  [
+   "scope_336",
+   "ad_42",
+   71.0
+  ]
+ ],
+ "seen_ids": [
+  "ad-limit_713",
+  "ad-limit_715",
+  "ad_41",
+  "ad_42",
+  "case_54",
+  "delivery_825",
+  "delivery_826",
+  "delivery_827",
+  "outcome-report_1653",
+  "outcome-report_1654",
+  "outcome-report_1656",
+  "scope_336",
+  "scope_337",
+  "secondary-report_894",
+  "secondary-report_895",
+  "secondary-report_896"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 12.0
+}

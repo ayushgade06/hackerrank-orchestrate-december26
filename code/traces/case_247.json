@@ -1,0 +1,646 @@
+{
+ "case_id": "case_247",
+ "spec": {
+  "booking_mode": "at_most_one_full_budget",
+  "projection_rule": "floor_price_x_outcomes_per_dollar",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Use the settled historical secondary rate to check eligibility."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Pick which signed Texas placement block to reserve for the next Campaign Manager exercise to maximize organizations reaching first verified sandbox publish",
+    "quote": {
+     "source_id": "question",
+     "text": "Which signed block should it reserve to get more organizations to their first verified sandbox publish?"
+    }
+   }
+  ],
+  "named_markets": [
+   "Texas"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count each eligible organization once when its first sandbox campaign is verified as published.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": "Use the settled historical secondary rate to check eligibility.",
+  "columns": {
+   "case_id": "case_247",
+   "campaign_id": "campaign_28",
+   "question": "LinkedIn can buy one Texas placement block for the next Campaign Manager exercise. Which signed block should it reserve to get more organizations to their first verified sandbox publish? Count each eligible organization once when its first sandbox campaign is verified as published. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+   "as_of": "2026-08-27",
+   "decision_deadline": "2026-08-30",
+   "budget_usd": 120.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_sandbox_publish_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [
+   {
+    "limit_id": "ad-limit_731",
+    "ad_id": "ad_131",
+    "term_type": "block_price",
+    "amount": 53.0,
+    "status": "signed",
+    "indivisible": true,
+    "quote": {
+     "source_id": "ad-limit_731",
+     "text": "$53 total"
+    },
+    "scope_id": "scope_451",
+    "reported_on": "2026-08-26",
+    "effective_on": "2026-08-26",
+    "grounding_errors": []
+   },
+   {
+    "limit_id": "ad-limit_733",
+    "ad_id": "ad_132",
+    "term_type": "block_price",
+    "amount": 107.0,
+    "status": "signed",
+    "indivisible": true,
+    "quote": {
+     "source_id": "ad-limit_733",
+     "text": "$107 total"
+    },
+    "scope_id": "scope_451",
+    "reported_on": "2026-08-26",
+    "effective_on": "2026-08-26",
+    "grounding_errors": []
+   }
+  ],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_247",
+  "question": "LinkedIn can buy one Texas placement block for the next Campaign Manager exercise. Which signed block should it reserve to get more organizations to their first verified sandbox publish? Count each eligible organization once when its first sandbox campaign is verified as published. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+  "request": {
+   "campaign_id": "campaign_28",
+   "as_of": "2026-08-27",
+   "decision_deadline": "2026-08-30",
+   "budget_usd": 120.0,
+   "objective": "max_confirmed_outcomes",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_sandbox_publish_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Pick which signed Texas placement block to reserve for the next Campaign Manager exercise to maximize organizations reaching first verified sandbox publish"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Texas"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "at_most_one_full_budget",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Use the settled historical secondary rate to check eligibility."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [
+   {
+    "limit_id": "ad-limit_731",
+    "ad_id": "ad_131",
+    "scope_id": "scope_451",
+    "term": "block_price",
+    "amount": 53.0,
+    "indivisible": true,
+    "quote": "$53 total"
+   },
+   {
+    "limit_id": "ad-limit_733",
+    "ad_id": "ad_132",
+    "scope_id": "scope_451",
+    "term": "block_price",
+    "amount": 107.0,
+    "indivisible": true,
+    "quote": "$107 total"
+   }
+  ],
+  "test_schedules": [],
+  "booking_options": [
+   {
+    "option_id": "ad_131@scope_451",
+    "ad_id": "ad_131",
+    "scope_id": "scope_451",
+    "price_usd": 53.0,
+    "projected_outcomes": 12,
+    "contribution_per_outcome": null,
+    "net_usd": null,
+    "feasible": true,
+    "steps": [
+     "price = 53 (signed block)",
+     "projected = floor(53 x 140 / 590.1) = 12"
+    ],
+    "legs": []
+   },
+   {
+    "option_id": "ad_132@scope_451",
+    "ad_id": "ad_132",
+    "scope_id": "scope_451",
+    "price_usd": 107.0,
+    "projected_outcomes": 17,
+    "contribution_per_outcome": null,
+    "net_usd": null,
+    "feasible": true,
+    "steps": [
+     "price = 107 (signed block)",
+     "projected = floor(107 x 98 / 590.1) = 17"
+    ],
+    "legs": []
+   }
+  ],
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_451",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "New advertiser teams who opened the setup checklist",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "Windows",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_1000"
+    ],
+    "spend_usd": 590.1,
+    "qualifying_outcomes": 140,
+    "primary": {
+     "value": 140.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2056"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.92,
+     "numerator": 16,
+     "denominator": 202,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1069"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 20,
+      "current_numerator": 16,
+      "steps": "floor(10% x 202) = floor(20.20) = 20"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 53.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": 53.0,
+     "ad_limit_id": "ad-limit_731",
+     "block_usd": 53.0
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_132",
+    "scope_id": "scope_451",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "New advertiser teams who opened the setup checklist",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "Windows",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_1001"
+    ],
+    "spend_usd": 590.1,
+    "qualifying_outcomes": 98,
+    "primary": {
+     "value": 98.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2058"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.04,
+     "numerator": 30,
+     "denominator": 426,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1070"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 42,
+      "current_numerator": 30,
+      "steps": "floor(10% x 426) = floor(42.60) = 42"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 107.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": 107.0,
+     "ad_limit_id": "ad-limit_733",
+     "block_usd": 107.0
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_452",
+    "eligible": false,
+    "scope": {
+     "country": "AU",
+     "region": "Sydney",
+     "audience": "New advertiser teams who opened the setup checklist",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "Windows",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_1002"
+    ],
+    "spend_usd": 590.1,
+    "qualifying_outcomes": 175,
+    "primary": {
+     "value": 175.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2061"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.14,
+     "numerator": 20,
+     "denominator": 280,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1071"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 28,
+      "current_numerator": 20,
+      "steps": "floor(10% x 280) = floor(28.00) = 28"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8703,
+   "output_tokens": 1556,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_451",
+        "fund": true,
+        "priority": 1,
+        "reason": "Signed $107 Texas block projects 17 verified first sandbox publishes, the most of the two blocks. Settled secondary failure rate 7.04% (30/426) is within the 10% limit, and the block fits the $120 budget.",
+        "source_ids": [
+         "delivery_1001",
+         "outcome-report_2058",
+         "secondary-report_1070",
+         "ad-limit_733"
+        ]
+       },
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_451",
+        "fund": false,
+        "priority": null,
+        "reason": "Signed $53 Texas block projects only 12 outcomes, fewer than the $107 block. Only one block can be booked, so this one is not reserved.",
+        "source_ids": [
+         "delivery_1000",
+         "outcome-report_2056",
+         "secondary-report_1069",
+         "ad-limit_731"
+        ]
+       },
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_452",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Sydney, AU, not in the Texas request), so it receives no funding.",
+        "source_ids": [
+         "delivery_1002",
+         "outcome-report_2061",
+         "secondary-report_1071"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2058",
+        "detail": "ad_132 in scope_451 has 98 qualifying outcomes on $590.1 spend."
+       },
+       {
+        "source_id": "secondary-report_1070",
+        "detail": "ad_132 in scope_451 failure rate 7.04% (30/426), confirmed and within the 10% limit."
+       },
+       {
+        "source_id": "ad-limit_733",
+        "detail": "ad_132 signed block price $107, indivisible."
+       },
+       {
+        "source_id": "outcome-report_2056",
+        "detail": "ad_131 in scope_451 has 140 qualifying outcomes on $590.1 spend."
+       },
+       {
+        "source_id": "secondary-report_1069",
+        "detail": "ad_131 in scope_451 failure rate 7.92% (16/202), confirmed and within the 10% limit."
+       },
+       {
+        "source_id": "ad-limit_731",
+        "detail": "ad_131 signed block price $53, indivisible."
+       }
+      ],
+      "rationale": "The objective is the most verified first sandbox publishes from one signed Texas block, and at most one block can be booked. Projected from each delivery's spend and outcomes, the $107 ad_132 block gives 17 outcomes versus 12 for the $53 ad_131 block. Both have confirmed secondary rates within the 10% limit, so the $107 ad_132 block in scope_451 is reserved. The ad_131 Texas block and the Sydney scope are not funded, and the remaining $13 of the $120 budget stays unallocated."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_451",
+      "fund": true,
+      "priority": 1,
+      "reason": "Signed $107 Texas block projects 17 verified first sandbox publishes, the most of the two blocks. Settled secondary failure rate 7.04% (30/426) is within the 10% limit, and the block fits the $120 budget.",
+      "source_ids": [
+       "delivery_1001",
+       "outcome-report_2058",
+       "secondary-report_1070",
+       "ad-limit_733"
+      ]
+     },
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_451",
+      "fund": false,
+      "priority": null,
+      "reason": "Signed $53 Texas block projects only 12 outcomes, fewer than the $107 block. Only one block can be booked, so this one is not reserved.",
+      "source_ids": [
+       "delivery_1000",
+       "outcome-report_2056",
+       "secondary-report_1069",
+       "ad-limit_731"
+      ]
+     },
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_452",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Sydney, AU, not in the Texas request), so it receives no funding.",
+      "source_ids": [
+       "delivery_1002",
+       "outcome-report_2061",
+       "secondary-report_1071"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2058",
+      "detail": "ad_132 in scope_451 has 98 qualifying outcomes on $590.1 spend."
+     },
+     {
+      "source_id": "secondary-report_1070",
+      "detail": "ad_132 in scope_451 failure rate 7.04% (30/426), confirmed and within the 10% limit."
+     },
+     {
+      "source_id": "ad-limit_733",
+      "detail": "ad_132 signed block price $107, indivisible."
+     },
+     {
+      "source_id": "outcome-report_2056",
+      "detail": "ad_131 in scope_451 has 140 qualifying outcomes on $590.1 spend."
+     },
+     {
+      "source_id": "secondary-report_1069",
+      "detail": "ad_131 in scope_451 failure rate 7.92% (16/202), confirmed and within the 10% limit."
+     },
+     {
+      "source_id": "ad-limit_731",
+      "detail": "ad_131 signed block price $53, indivisible."
+     }
+    ],
+    "rationale": "The objective is the most verified first sandbox publishes from one signed Texas block, and at most one block can be booked. Projected from each delivery's spend and outcomes, the $107 ad_132 block gives 17 outcomes versus 12 for the $53 ad_131 block. Both have confirmed secondary rates within the 10% limit, so the $107 ad_132 block in scope_451 is reserved. The ad_131 Texas block and the Sydney scope are not funded, and the remaining $13 of the $120 budget stays unallocated."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 8703,
+ "plan": {
+  "case_id": "case_247",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_132",
+    "scope": {
+     "scope_id": "scope_451"
+    },
+    "allocation_usd": 107
+   }
+  ],
+  "unallocated_budget_usd": 13.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_451"
+    },
+    "spend_usd": 590.1,
+    "qualifying_outcomes": 140,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 140.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 7.92,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_132",
+    "scope": {
+     "scope_id": "scope_451"
+    },
+    "spend_usd": 590.1,
+    "qualifying_outcomes": 98,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "value": 98.0,
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 7.04,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2058",
+    "detail": "ad_132 in scope_451 has 98 qualifying outcomes on $590.1 spend."
+   },
+   {
+    "source_id": "secondary-report_1070",
+    "detail": "ad_132 in scope_451 failure rate 7.04% (30/426), confirmed and within the 10% limit."
+   },
+   {
+    "source_id": "ad-limit_733",
+    "detail": "ad_132 signed block price $107, indivisible."
+   },
+   {
+    "source_id": "outcome-report_2056",
+    "detail": "ad_131 in scope_451 has 140 qualifying outcomes on $590.1 spend."
+   },
+   {
+    "source_id": "secondary-report_1069",
+    "detail": "ad_131 in scope_451 failure rate 7.92% (16/202), confirmed and within the 10% limit."
+   },
+   {
+    "source_id": "ad-limit_731",
+    "detail": "ad_131 signed block price $53, indivisible."
+   }
+  ],
+  "rationale": "The objective is the most verified first sandbox publishes from one signed Texas block, and at most one block can be booked. Projected from each delivery's spend and outcomes, the $107 ad_132 block gives 17 outcomes versus 12 for the $53 ad_131 block. Both have confirmed secondary rates within the 10% limit, so the $107 ad_132 block in scope_451 is reserved. The ad_131 Texas block and the Sydney scope are not funded, and the remaining $13 of the $120 budget stays unallocated.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [
+  [
+   "scope_451",
+   "ad_131",
+   53.0
+  ],
+  [
+   "scope_451",
+   "ad_132",
+   107.0
+  ]
+ ],
+ "seen_ids": [
+  "ad-limit_731",
+  "ad-limit_733",
+  "ad_131",
+  "ad_132",
+  "case_247",
+  "delivery_1000",
+  "delivery_1001",
+  "delivery_1002",
+  "outcome-report_2056",
+  "outcome-report_2058",
+  "outcome-report_2061",
+  "scope_451",
+  "scope_452",
+  "secondary-report_1069",
+  "secondary-report_1070",
+  "secondary-report_1071"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 15.9
+}

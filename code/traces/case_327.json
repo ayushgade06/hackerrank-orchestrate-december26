@@ -1,0 +1,455 @@
+{
+ "case_id": "case_327",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide whether to commit the last $120 today and plan its use for first paid delivered eligible app orders",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $120 today?"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Provide a plan for first paid delivered eligible app orders before the booking deadline",
+    "quote": {
+     "source_id": "question",
+     "text": "wants a plan before the booking deadline"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+  "min_confirmed_outcomes_unproven": 11,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_327",
+   "campaign_id": "campaign_19",
+   "question": "Can we commit the last $120 today? The client needs first paid delivered eligible app orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+   "as_of": "2026-11-17",
+   "decision_deadline": "2026-11-20",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_paid_delivered_eligible_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_order_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_327",
+  "question": "Can we commit the last $120 today? The client needs first paid delivered eligible app orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+  "request": {
+   "campaign_id": "campaign_19",
+   "as_of": "2026-11-17",
+   "decision_deadline": "2026-11-20",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_paid_delivered_eligible_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_order_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide whether to commit the last $120 today and plan its use for first paid delivered eligible app orders"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Provide a plan for first paid delivered eligible app orders before the booking deadline"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 11,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_85",
+    "scope_id": "scope_492",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Hyderabad",
+     "audience": "New app shoppers who saved an eligible clothing item",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1064"
+    ],
+    "spend_usd": 82.23,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "pending",
+     "source_ids": [
+      "outcome-report_2206"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.08,
+     "numerator": 8,
+     "denominator": 113,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1133"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 11,
+      "current_numerator": 8,
+      "steps": "floor(10% x 113) = floor(11.30) = 11"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "primary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_86",
+    "scope_id": "scope_492",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Hyderabad",
+     "audience": "New app shoppers who saved an eligible clothing item",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_1065"
+    ],
+    "spend_usd": 82.23,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "value": 6.33,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2205"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.22,
+     "numerator": 6,
+     "denominator": 73,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1134"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 7,
+      "current_numerator": 6,
+      "steps": "floor(10% x 73) = floor(7.30) = 7"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 60.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": 60.0,
+     "ad_limit_id": "ad-limit_104",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7701,
+   "output_tokens": 1544,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_86",
+        "scope_id": "scope_492",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only fundable pair: 13 confirmed outcomes (meets the 11 minimum), primary confirmed, and the delivery-failure secondary is confirmed within the 10% limit. Funded up to the $60 ad limit (ad-limit_104), which is the binding cap.",
+        "source_ids": [
+         "delivery_1065",
+         "outcome-report_2205",
+         "secondary-report_1134",
+         "ad-limit_104"
+        ]
+       },
+       {
+        "ad_id": "ad_85",
+        "scope_id": "scope_492",
+        "fund": false,
+        "priority": null,
+        "reason": "Not fundable today: the primary metric (first paid delivered eligible app orders) is pending, so there are no confirmed outcomes. Its secondary is within limit, but that does not qualify it on its own.",
+        "source_ids": [
+         "delivery_1064",
+         "outcome-report_2206",
+         "secondary-report_1133"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2205",
+        "detail": "ad_86 in scope_492: primary confirmed with 13 qualifying outcomes, above the 11 minimum."
+       },
+       {
+        "source_id": "secondary-report_1134",
+        "detail": "ad_86 delivery-failure rate confirmed at 6 of 73, within the 10% limit."
+       },
+       {
+        "source_id": "ad-limit_104",
+        "detail": "Ad limit on ad_86 caps further funding at the $60 headroom."
+       },
+       {
+        "source_id": "outcome-report_2206",
+        "detail": "ad_85 primary still pending, so it cannot be funded today."
+       },
+       {
+        "source_id": "secondary-report_1133",
+        "detail": "ad_85 secondary confirmed within limit, but the primary is unresolved."
+       }
+      ],
+      "rationale": "Commit only the part of the $120 that the evidence supports. ad_86 in scope_492 is the only pair with confirmed primary outcomes (13, above the 11 minimum) and a confirmed delivery-failure rate within the 10% limit, so it is funded up to its $60 ad limit. ad_85 in the same scope has a pending primary, so it is not funded today. The remaining $60 stays unallocated, since no other eligible pair qualifies, and it should be reconsidered once ad_85's primary settles or new eligible delivery is reported."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_86",
+      "scope_id": "scope_492",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only fundable pair: 13 confirmed outcomes (meets the 11 minimum), primary confirmed, and the delivery-failure secondary is confirmed within the 10% limit. Funded up to the $60 ad limit (ad-limit_104), which is the binding cap.",
+      "source_ids": [
+       "delivery_1065",
+       "outcome-report_2205",
+       "secondary-report_1134",
+       "ad-limit_104"
+      ]
+     },
+     {
+      "ad_id": "ad_85",
+      "scope_id": "scope_492",
+      "fund": false,
+      "priority": null,
+      "reason": "Not fundable today: the primary metric (first paid delivered eligible app orders) is pending, so there are no confirmed outcomes. Its secondary is within limit, but that does not qualify it on its own.",
+      "source_ids": [
+       "delivery_1064",
+       "outcome-report_2206",
+       "secondary-report_1133"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2205",
+      "detail": "ad_86 in scope_492: primary confirmed with 13 qualifying outcomes, above the 11 minimum."
+     },
+     {
+      "source_id": "secondary-report_1134",
+      "detail": "ad_86 delivery-failure rate confirmed at 6 of 73, within the 10% limit."
+     },
+     {
+      "source_id": "ad-limit_104",
+      "detail": "Ad limit on ad_86 caps further funding at the $60 headroom."
+     },
+     {
+      "source_id": "outcome-report_2206",
+      "detail": "ad_85 primary still pending, so it cannot be funded today."
+     },
+     {
+      "source_id": "secondary-report_1133",
+      "detail": "ad_85 secondary confirmed within limit, but the primary is unresolved."
+     }
+    ],
+    "rationale": "Commit only the part of the $120 that the evidence supports. ad_86 in scope_492 is the only pair with confirmed primary outcomes (13, above the 11 minimum) and a confirmed delivery-failure rate within the 10% limit, so it is funded up to its $60 ad limit. ad_85 in the same scope has a pending primary, so it is not funded today. The remaining $60 stays unallocated, since no other eligible pair qualifies, and it should be reconsidered once ad_85's primary settles or new eligible delivery is reported."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 7701,
+ "plan": {
+  "case_id": "case_327",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_86",
+    "scope": {
+     "scope_id": "scope_492"
+    },
+    "allocation_usd": 60
+   }
+  ],
+  "unallocated_budget_usd": 60.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope": {
+     "scope_id": "scope_492"
+    },
+    "spend_usd": 82.23,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 7.08,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_86",
+    "scope": {
+     "scope_id": "scope_492"
+    },
+    "spend_usd": 82.23,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.33,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 8.22,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2205",
+    "detail": "ad_86 in scope_492: primary confirmed with 13 qualifying outcomes, above the 11 minimum."
+   },
+   {
+    "source_id": "secondary-report_1134",
+    "detail": "ad_86 delivery-failure rate confirmed at 6 of 73, within the 10% limit."
+   },
+   {
+    "source_id": "ad-limit_104",
+    "detail": "Ad limit on ad_86 caps further funding at the $60 headroom."
+   },
+   {
+    "source_id": "outcome-report_2206",
+    "detail": "ad_85 primary still pending, so it cannot be funded today."
+   },
+   {
+    "source_id": "secondary-report_1133",
+    "detail": "ad_85 secondary confirmed within limit, but the primary is unresolved."
+   }
+  ],
+  "rationale": "Commit only the part of the $120 that the evidence supports. ad_86 in scope_492 is the only pair with confirmed primary outcomes (13, above the 11 minimum) and a confirmed delivery-failure rate within the 10% limit, so it is funded up to its $60 ad limit. ad_85 in the same scope has a pending primary, so it is not funded today. The remaining $60 stays unallocated, since no other eligible pair qualifies, and it should be reconsidered once ad_85's primary settles or new eligible delivery is reported.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_104",
+  "ad_85",
+  "ad_86",
+  "case_327",
+  "delivery_1064",
+  "delivery_1065",
+  "outcome-report_2205",
+  "outcome-report_2206",
+  "scope_492",
+  "secondary-report_1133",
+  "secondary-report_1134"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 11.4
+}

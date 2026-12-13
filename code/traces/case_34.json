@@ -1,0 +1,682 @@
+{
+ "case_id": "case_34",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Seattle has already assigned the Starbucks spend."
+   },
+   {
+    "source_id": "question",
+    "text": "Judge the edit on fulfilled first paid orders from new customers who installed after clicking the ad."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "analyze_comparison",
+    "detail": "Compare CTA clicks per 100 playbacks at the start of the current opening and the later pickup-time selector",
+    "quote": {
+     "source_id": "question",
+     "text": "Compare CTA clicks per 100 playbacks at the start of the current opening and the later pickup-time selector."
+    }
+   },
+   {
+    "kind": "propose_test",
+    "detail": "Recommend a single opening edit for a future test and how to evaluate the result once fulfilled orders and uninstalls settle",
+    "quote": {
+     "source_id": "question",
+     "text": "Recommend a single opening edit for a future test, give its timestamp, and state how you would evaluate the result once fulfilled orders and uninstalls settle."
+    }
+   },
+   {
+    "kind": "creative_brief",
+    "detail": "Recommend a single opening edit with its timestamp",
+    "quote": {
+     "source_id": "question",
+     "text": "Recommend a single opening edit for a future test, give its timestamp"
+    }
+   }
+  ],
+  "named_markets": [
+   "Seattle"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Judge the edit on fulfilled first paid orders from new customers who installed after clicking the ad.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_34",
+   "campaign_id": "campaign_03",
+   "question": "Seattle has already assigned the Starbucks spend. Compare CTA clicks per 100 playbacks at the start of the current opening and the later pickup-time selector. Recommend a single opening edit for a future test, give its timestamp, and state how you would evaluate the result once fulfilled orders and uninstalls settle. Judge the edit on fulfilled first paid orders from new customers who installed after clicking the ad.",
+   "as_of": "2026-06-15",
+   "decision_deadline": "2026-06-17",
+   "budget_usd": 0.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_fulfilled_attributed_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": false
+ },
+ "summary": {
+  "case_id": "case_34",
+  "question": "Seattle has already assigned the Starbucks spend. Compare CTA clicks per 100 playbacks at the start of the current opening and the later pickup-time selector. Recommend a single opening edit for a future test, give its timestamp, and state how you would evaluate the result once fulfilled orders and uninstalls settle. Judge the edit on fulfilled first paid orders from new customers who installed after clicking the ad.",
+  "request": {
+   "campaign_id": "campaign_03",
+   "as_of": "2026-06-15",
+   "decision_deadline": "2026-06-17",
+   "budget_usd": 0.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_fulfilled_attributed_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "analyze_comparison",
+     "detail": "Compare CTA clicks per 100 playbacks at the start of the current opening and the later pickup-time selector"
+    },
+    {
+     "kind": "propose_test",
+     "detail": "Recommend a single opening edit for a future test and how to evaluate the result once fulfilled orders and uninstalls settle"
+    },
+    {
+     "kind": "creative_brief",
+     "detail": "Recommend a single opening edit with its timestamp"
+    }
+   ],
+   "allocation_on_table": false,
+   "named_markets": [
+    "Seattle"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Seattle has already assigned the Starbucks spend.",
+    "Judge the edit on fulfilled first paid orders from new customers who installed after clicking the ad."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_13",
+    "scope_id": "scope_125",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Seattle",
+     "audience": "new eligible iPhone customers",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_520"
+    ],
+    "spend_usd": 54.0,
+    "qualifying_outcomes": 9,
+    "primary": {
+     "value": 6.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1040"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.14,
+     "numerator": 3,
+     "denominator": 42,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_581"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 4,
+      "current_numerator": 3,
+      "steps": "floor(10% x 42) = floor(4.20) = 4"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7228,
+   "output_tokens": 207,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_ab_test",
+     "input": {}
+    },
+    {
+     "name": "get_brief",
+     "input": {}
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 7970,
+   "output_tokens": 171,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_video_segments",
+     "input": {
+      "delivery_id": "delivery_520"
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9923,
+   "output_tokens": 2726,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_13",
+        "scope_id": "scope_125",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope cap is zero (closed) and the request budget is $0, so no money can go here even though the 7-day uninstall rate of 7.14% meets the 10% limit on confirmed data.",
+        "source_ids": [
+         "outcome-report_1040",
+         "secondary-report_581",
+         "delivery_520"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_13",
+        "element": "opening shot (0-4.0s)",
+        "proposed_change": "Open on the pickup-time selector ('Pick the time that works for you' with the pickup time UI) at 00:00 instead of the brand scene that runs 00:00-00:04.0, and keep the same copy and terms line.",
+        "reference": "video-segment_473 (4000-7800 ms): 5.28 CTA clicks per 100 playbacks; video-segment_443 (0-3000 ms): 0.71 per 100 at the current opening",
+        "reason": "In delivery_520 the selector segment drew about 7.4 times the CTA clicks per 100 playbacks of the current opening's first segment, and it is the highest CTA-rate segment in that delivery. Moving it earlier tests whether viewers act sooner. These are segment-level rates from one delivery, not a randomized result, so the test below is needed before switching.",
+        "source_id": "video-segment_473"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "Current opening (brand scene first)",
+         "Pickup-selector opening"
+        ],
+        "varied": [
+         "opening shot (0-4.0s): brand scene vs pickup-time selector first"
+        ],
+        "held_fixed": [
+         "Seattle market",
+         "new eligible iPhone customers audience",
+         "facebook_feed placement",
+         "offer and Starbucks Rewards copy",
+         "terms line",
+         "remaining video edit after the opening",
+         "equal spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch if cost per fulfilled first paid order from new installs falls versus the current opening and seven-day uninstall rate stays at or below 10.0%.",
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "video-segment_473",
+        "detail": "Pickup-time selector segment 4000-7800 ms in delivery_520: 5.28 CTA clicks per 100 playbacks, highest in the delivery."
+       },
+       {
+        "source_id": "video-segment_443",
+        "detail": "Current opening segment 0-3000 ms in delivery_520: 0.71 CTA clicks per 100 playbacks."
+       },
+       {
+        "source_id": "delivery_520",
+        "detail": "Seattle delivery for ad_13 at scope_125; segment rates from one delivery, not a comparison arm."
+       },
+       {
+        "source_id": "secondary-report_581",
+        "detail": "7-day uninstall 3 of 42 (7.14%), confirmed and within the 10% limit, but scope_125 is closed."
+       },
+       {
+        "source_id": "outcome-report_1040",
+        "detail": "Confirmed primary of 6.0 at scope_125 on $54 spend; scope cap zero, so not fundable."
+       }
+      ],
+      "rationale": "Nothing is funded: the Seattle scope cap is zero and the request budget is $0, so ad_13 at scope_125 stays unfunded even though its 7.14% uninstall rate meets the limit. The only evidence on the opening is segment-level CTA rates from one delivery, where the pickup-time selector (5.28 per 100 playbacks, 4.0-7.8s) far outperformed the current opening (0.71 per 100, 0-3.0s), so I propose moving the selector to 00:00 in a randomized test. Judge it on cost per fulfilled first paid order from new installs after click, with seven-day uninstall at or below 10%, once the orders and uninstalls settle, and only after that consider switching."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 12749,
+   "output_tokens": 1448,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_13",
+        "scope_id": "scope_125",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope cap is zero (closed) and the request budget is $0, so no money can go here even though the 7-day uninstall rate of 7.14% meets the 10% limit on confirmed data.",
+        "source_ids": [
+         "outcome-report_1040",
+         "secondary-report_581",
+         "delivery_520"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_13",
+        "element": "opening shot (0-4.0s)",
+        "proposed_change": "Open on the pickup-time selector ('Pick the time that works for you' with the pickup time UI) at 00:00 instead of the brand scene that runs 00:00-00:04.0, and keep the same copy and terms line.",
+        "reference": "video-segment_473 (4000-7800 ms): 5.28 CTA clicks per 100 playbacks; video-segment_443 (0-3000 ms): 0.71 per 100 at the current opening",
+        "reason": "In delivery_520 the selector segment drew about 7.4 times the CTA clicks per 100 playbacks of the current opening's first segment, and it is the highest CTA-rate segment in that delivery. Moving it earlier tests whether viewers act sooner. These are segment-level rates from one delivery, not a randomized result, so the test below is needed before switching.",
+        "source_id": "video-segment_473"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "Current opening (brand scene first)",
+         "Pickup-selector opening"
+        ],
+        "varied": [
+         "opening shot (0-4.0s): brand scene vs pickup-time selector first"
+        ],
+        "held_fixed": [
+         "Seattle market",
+         "new eligible iPhone customers audience",
+         "facebook_feed placement",
+         "offer and Starbucks Rewards copy",
+         "terms line",
+         "remaining video edit after the opening",
+         "equal spend per arm"
+        ],
+        "finding": null,
+        "decision_rule": "Switch if cost per fulfilled first paid order from new installs falls versus the current opening and seven-day uninstall rate stays at or below 10.0%, i.e. the secondary limit of <= 10%.",
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "video-segment_473",
+        "detail": "Pickup-time selector segment 4000-7800 ms in delivery_520: 5.28 CTA clicks per 100 playbacks, highest in the delivery."
+       },
+       {
+        "source_id": "video-segment_443",
+        "detail": "Current opening segment 0-3000 ms in delivery_520: 0.71 CTA clicks per 100 playbacks."
+       },
+       {
+        "source_id": "delivery_520",
+        "detail": "Seattle delivery for ad_13 at scope_125; segment rates from one delivery, not a comparison arm."
+       },
+       {
+        "source_id": "secondary-report_581",
+        "detail": "7-day uninstall 3 of 42 (7.14%), confirmed and within the 10% limit, but scope_125 is closed."
+       },
+       {
+        "source_id": "outcome-report_1040",
+        "detail": "Confirmed primary of 6.0 at scope_125 on $54 spend; scope cap zero, so not fundable."
+       }
+      ],
+      "rationale": "Nothing is funded: the Seattle scope cap is zero and the request budget is $0, so ad_13 at scope_125 stays unfunded even though its 7.14% uninstall rate meets the limit. The only evidence on the opening is segment-level CTA rates from one delivery, where the pickup-time selector (5.28 per 100 playbacks, 4.0-7.8s) far outperformed the current opening (0.71 per 100, 0-3.0s), so I propose moving the selector to 00:00 in a randomized test. Judge it on cost per fulfilled first paid order from new installs after click, with seven-day uninstall at or below 10%, once the orders and uninstalls settle, and only after that consider switching."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_ab_test",
+  "get_brief",
+  "get_video_segments",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_13",
+      "scope_id": "scope_125",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope cap is zero (closed) and the request budget is $0, so no money can go here even though the 7-day uninstall rate of 7.14% meets the 10% limit on confirmed data.",
+      "source_ids": [
+       "outcome-report_1040",
+       "secondary-report_581",
+       "delivery_520"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_13",
+      "element": "opening shot (0-4.0s)",
+      "proposed_change": "Open on the pickup-time selector ('Pick the time that works for you' with the pickup time UI) at 00:00 instead of the brand scene that runs 00:00-00:04.0, and keep the same copy and terms line.",
+      "reference": "video-segment_473 (4000-7800 ms): 5.28 CTA clicks per 100 playbacks; video-segment_443 (0-3000 ms): 0.71 per 100 at the current opening",
+      "reason": "In delivery_520 the selector segment drew about 7.4 times the CTA clicks per 100 playbacks of the current opening's first segment, and it is the highest CTA-rate segment in that delivery. Moving it earlier tests whether viewers act sooner. These are segment-level rates from one delivery, not a randomized result, so the test below is needed before switching.",
+      "source_id": "video-segment_473"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "Current opening (brand scene first)",
+       "Pickup-selector opening"
+      ],
+      "varied": [
+       "opening shot (0-4.0s): brand scene vs pickup-time selector first"
+      ],
+      "held_fixed": [
+       "Seattle market",
+       "new eligible iPhone customers audience",
+       "facebook_feed placement",
+       "offer and Starbucks Rewards copy",
+       "terms line",
+       "remaining video edit after the opening",
+       "equal spend per arm"
+      ],
+      "finding": null,
+      "decision_rule": "Switch if cost per fulfilled first paid order from new installs falls versus the current opening and seven-day uninstall rate stays at or below 10.0%.",
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "video-segment_473",
+      "detail": "Pickup-time selector segment 4000-7800 ms in delivery_520: 5.28 CTA clicks per 100 playbacks, highest in the delivery."
+     },
+     {
+      "source_id": "video-segment_443",
+      "detail": "Current opening segment 0-3000 ms in delivery_520: 0.71 CTA clicks per 100 playbacks."
+     },
+     {
+      "source_id": "delivery_520",
+      "detail": "Seattle delivery for ad_13 at scope_125; segment rates from one delivery, not a comparison arm."
+     },
+     {
+      "source_id": "secondary-report_581",
+      "detail": "7-day uninstall 3 of 42 (7.14%), confirmed and within the 10% limit, but scope_125 is closed."
+     },
+     {
+      "source_id": "outcome-report_1040",
+      "detail": "Confirmed primary of 6.0 at scope_125 on $54 spend; scope cap zero, so not fundable."
+     }
+    ],
+    "rationale": "Nothing is funded: the Seattle scope cap is zero and the request budget is $0, so ad_13 at scope_125 stays unfunded even though its 7.14% uninstall rate meets the limit. The only evidence on the opening is segment-level CTA rates from one delivery, where the pickup-time selector (5.28 per 100 playbacks, 4.0-7.8s) far outperformed the current opening (0.71 per 100, 0-3.0s), so I propose moving the selector to 00:00 in a randomized test. Judge it on cost per fulfilled first paid order from new installs after click, with seven-day uninstall at or below 10%, once the orders and uninstalls settle, and only after that consider switching."
+   },
+   "errors": [
+    "proposed test: decision_rule must name the primary condition and the secondary limit (<= 10%), e.g. 'Switch if <primary> improves and <secondary> stays at or below 10%'"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_13",
+      "scope_id": "scope_125",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope cap is zero (closed) and the request budget is $0, so no money can go here even though the 7-day uninstall rate of 7.14% meets the 10% limit on confirmed data.",
+      "source_ids": [
+       "outcome-report_1040",
+       "secondary-report_581",
+       "delivery_520"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_13",
+      "element": "opening shot (0-4.0s)",
+      "proposed_change": "Open on the pickup-time selector ('Pick the time that works for you' with the pickup time UI) at 00:00 instead of the brand scene that runs 00:00-00:04.0, and keep the same copy and terms line.",
+      "reference": "video-segment_473 (4000-7800 ms): 5.28 CTA clicks per 100 playbacks; video-segment_443 (0-3000 ms): 0.71 per 100 at the current opening",
+      "reason": "In delivery_520 the selector segment drew about 7.4 times the CTA clicks per 100 playbacks of the current opening's first segment, and it is the highest CTA-rate segment in that delivery. Moving it earlier tests whether viewers act sooner. These are segment-level rates from one delivery, not a randomized result, so the test below is needed before switching.",
+      "source_id": "video-segment_473"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "Current opening (brand scene first)",
+       "Pickup-selector opening"
+      ],
+      "varied": [
+       "opening shot (0-4.0s): brand scene vs pickup-time selector first"
+      ],
+      "held_fixed": [
+       "Seattle market",
+       "new eligible iPhone customers audience",
+       "facebook_feed placement",
+       "offer and Starbucks Rewards copy",
+       "terms line",
+       "remaining video edit after the opening",
+       "equal spend per arm"
+      ],
+      "finding": null,
+      "decision_rule": "Switch if cost per fulfilled first paid order from new installs falls versus the current opening and seven-day uninstall rate stays at or below 10.0%, i.e. the secondary limit of <= 10%.",
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "video-segment_473",
+      "detail": "Pickup-time selector segment 4000-7800 ms in delivery_520: 5.28 CTA clicks per 100 playbacks, highest in the delivery."
+     },
+     {
+      "source_id": "video-segment_443",
+      "detail": "Current opening segment 0-3000 ms in delivery_520: 0.71 CTA clicks per 100 playbacks."
+     },
+     {
+      "source_id": "delivery_520",
+      "detail": "Seattle delivery for ad_13 at scope_125; segment rates from one delivery, not a comparison arm."
+     },
+     {
+      "source_id": "secondary-report_581",
+      "detail": "7-day uninstall 3 of 42 (7.14%), confirmed and within the 10% limit, but scope_125 is closed."
+     },
+     {
+      "source_id": "outcome-report_1040",
+      "detail": "Confirmed primary of 6.0 at scope_125 on $54 spend; scope cap zero, so not fundable."
+     }
+    ],
+    "rationale": "Nothing is funded: the Seattle scope cap is zero and the request budget is $0, so ad_13 at scope_125 stays unfunded even though its 7.14% uninstall rate meets the limit. The only evidence on the opening is segment-level CTA rates from one delivery, where the pickup-time selector (5.28 per 100 playbacks, 4.0-7.8s) far outperformed the current opening (0.71 per 100, 0-3.0s), so I propose moving the selector to 00:00 in a randomized test. Judge it on cost per fulfilled first paid order from new installs after click, with seven-day uninstall at or below 10%, once the orders and uninstalls settle, and only after that consider switching."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 12749,
+ "plan": {
+  "case_id": "case_34",
+  "allocations": [],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_125"
+    },
+    "spend_usd": 54.0,
+    "qualifying_outcomes": 9,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_13",
+    "element": "opening shot (0-4.0s)",
+    "proposed_change": "Open on the pickup-time selector ('Pick the time that works for you' with the pickup time UI) at 00:00 instead of the brand scene that runs 00:00-00:04.0, and keep the same copy and terms line.",
+    "reference": "video-segment_473 (4000-7800 ms): 5.28 CTA clicks per 100 playbacks; video-segment_443 (0-3000 ms): 0.71 per 100 at the current opening",
+    "reason": "In delivery_520 the selector segment drew about 7.4 times the CTA clicks per 100 playbacks of the current opening's first segment, and it is the highest CTA-rate segment in that delivery. Moving it earlier tests whether viewers act sooner. These are segment-level rates from one delivery, not a randomized result, so the test below is needed before switching.",
+    "source_id": "video-segment_473"
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "Current opening (brand scene first)",
+     "Pickup-selector opening"
+    ],
+    "varied": [
+     "opening shot (0-4.0s): brand scene vs pickup-time selector first"
+    ],
+    "held_fixed": [
+     "Seattle market",
+     "new eligible iPhone customers audience",
+     "facebook_feed placement",
+     "offer and Starbucks Rewards copy",
+     "terms line",
+     "remaining video edit after the opening",
+     "equal spend per arm"
+    ],
+    "finding": null,
+    "decision_rule": "Switch if cost per fulfilled first paid order from new installs falls versus the current opening and seven-day uninstall rate stays at or below 10.0%, i.e. the secondary limit of <= 10%.",
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "video-segment_473",
+    "detail": "Pickup-time selector segment 4000-7800 ms in delivery_520: 5.28 CTA clicks per 100 playbacks, highest in the delivery."
+   },
+   {
+    "source_id": "video-segment_443",
+    "detail": "Current opening segment 0-3000 ms in delivery_520: 0.71 CTA clicks per 100 playbacks."
+   },
+   {
+    "source_id": "delivery_520",
+    "detail": "Seattle delivery for ad_13 at scope_125; segment rates from one delivery, not a comparison arm."
+   },
+   {
+    "source_id": "secondary-report_581",
+    "detail": "7-day uninstall 3 of 42 (7.14%), confirmed and within the 10% limit, but scope_125 is closed."
+   },
+   {
+    "source_id": "outcome-report_1040",
+    "detail": "Confirmed primary of 6.0 at scope_125 on $54 spend; scope cap zero, so not fundable."
+   }
+  ],
+  "rationale": "Nothing is funded: the Seattle scope cap is zero and the request budget is $0, so ad_13 at scope_125 stays unfunded even though its 7.14% uninstall rate meets the limit. The only evidence on the opening is segment-level CTA rates from one delivery, where the pickup-time selector (5.28 per 100 playbacks, 4.0-7.8s) far outperformed the current opening (0.71 per 100, 0-3.0s), so I propose moving the selector to 00:00 in a randomized test. Judge it on cost per fulfilled first paid order from new installs after click, with seven-day uninstall at or below 10%, once the orders and uninstalls settle, and only after that consider switching.",
+  "fallback_used": false
+ },
+ "tool_call_count": 3,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_13",
+  "case_34",
+  "dataset/campaign_briefs/starbucks.md",
+  "delivery_520",
+  "outcome-report_1040",
+  "scope_125",
+  "secondary-report_581",
+  "video-segment_443",
+  "video-segment_444",
+  "video-segment_473",
+  "video-segment_474"
+ ],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 25.9
+}

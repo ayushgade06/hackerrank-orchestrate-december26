@@ -1,0 +1,1791 @@
+{
+ "case_id": "case_10",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "if the local evidence supports it"
+   },
+   {
+    "source_id": "question",
+    "text": "Use the approved return cohorts in both markets."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Commit the current budget by market across both bookings",
+    "quote": {
+     "source_id": "question",
+     "text": "Commit the current budget by market"
+    }
+   },
+   {
+    "kind": "explain_blocker",
+    "detail": "Identify which placement would still have room if finance released another dollar",
+    "quote": {
+     "source_id": "question",
+     "text": "tell me exactly which placement would still have room if finance released another dollar"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_10",
+   "campaign_id": "campaign_09",
+   "question": "A regional buyer can keep the Fold8 creative the same across both bookings if the local evidence supports it. Commit the current budget by market and tell me exactly which placement would still have room if finance released another dollar. Use the approved return cohorts in both markets. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
+   "as_of": "2026-03-21",
+   "decision_deadline": "2026-03-24",
+   "budget_usd": 177.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_eligible_fold8_switcher_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "fold8_switcher_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_10",
+  "question": "A regional buyer can keep the Fold8 creative the same across both bookings if the local evidence supports it. Commit the current budget by market and tell me exactly which placement would still have room if finance released another dollar. Use the approved return cohorts in both markets. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
+  "request": {
+   "campaign_id": "campaign_09",
+   "as_of": "2026-03-21",
+   "decision_deadline": "2026-03-24",
+   "budget_usd": 177.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_eligible_fold8_switcher_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "fold8_switcher_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Commit the current budget by market across both bookings"
+    },
+    {
+     "kind": "explain_blocker",
+     "detail": "Identify which placement would still have room if finance released another dollar"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "if the local evidence supports it",
+    "Use the approved return cohorts in both markets."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_41",
+    "scope_id": "scope_01",
+    "eligible": false,
+    "scope": {
+     "country": "KR",
+     "region": "Seoul",
+     "audience": "working professionals considering a foldable phone",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "ko-KR",
+     "age_band": "25–44"
+    },
+    "delivery_ids": [
+     "delivery_159"
+    ],
+    "spend_usd": 61.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "value": 3.05,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_318"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.76,
+     "numerator": 1,
+     "denominator": 21,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_177"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(8% x 21) = floor(1.68) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_42",
+    "scope_id": "scope_01",
+    "eligible": false,
+    "scope": {
+     "country": "KR",
+     "region": "Seoul",
+     "audience": "working professionals considering a foldable phone",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "ko-KR",
+     "age_band": "25–44"
+    },
+    "delivery_ids": [
+     "delivery_160"
+    ],
+    "spend_usd": 54.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "value": 3.18,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_320"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.56,
+     "numerator": 1,
+     "denominator": 18,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_178"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(8% x 18) = floor(1.44) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_43",
+    "scope_id": "scope_01",
+    "eligible": false,
+    "scope": {
+     "country": "KR",
+     "region": "Seoul",
+     "audience": "working professionals considering a foldable phone",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "ko-KR",
+     "age_band": "25–44"
+    },
+    "delivery_ids": [
+     "delivery_158"
+    ],
+    "spend_usd": 68.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "value": 3.09,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_316"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.35,
+     "numerator": 1,
+     "denominator": 23,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_176"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(8% x 23) = floor(1.84) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_45",
+    "scope_id": "scope_01",
+    "eligible": false,
+    "scope": {
+     "country": "KR",
+     "region": "Seoul",
+     "audience": "working professionals considering a foldable phone",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "ko-KR",
+     "age_band": "25–44"
+    },
+    "delivery_ids": [
+     "delivery_157"
+    ],
+    "spend_usd": 59.0,
+    "qualifying_outcomes": 26,
+    "primary": {
+     "value": 2.27,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_314"
+     ]
+    },
+    "secondary": {
+     "value_pct": 18.75,
+     "numerator": 6,
+     "denominator": 32,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_175"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 6,
+      "steps": "floor(8% x 32) = floor(2.56) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_41",
+    "scope_id": "scope_36",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "eligible phone switcher households",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_162"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "value": 4.92,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_324"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.14,
+     "numerator": 1,
+     "denominator": 14,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_180"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(8% x 14) = floor(1.12) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 77.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 77.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_42",
+    "scope_id": "scope_36",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "eligible phone switcher households",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_164"
+    ],
+    "spend_usd": 59.0,
+    "qualifying_outcomes": 7,
+    "primary": {
+     "value": 8.43,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_328"
+     ]
+    },
+    "secondary": {
+     "value_pct": 12.5,
+     "numerator": 1,
+     "denominator": 8,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_183"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 0,
+      "current_numerator": 1,
+      "steps": "floor(8% x 8) = floor(0.64) = 0"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 77.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 77.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_43",
+    "scope_id": "scope_36",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "eligible phone switcher households",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_161"
+    ],
+    "spend_usd": 62.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "value": 3.65,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_322"
+     ]
+    },
+    "secondary": {
+     "value_pct": 19.05,
+     "numerator": 4,
+     "denominator": 21,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_179"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 4,
+      "steps": "floor(8% x 21) = floor(1.68) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 77.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 77.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_45",
+    "scope_id": "scope_36",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "eligible phone switcher households",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_163"
+    ],
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 9,
+    "primary": {
+     "value": 8.56,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_326"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 10,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-03-22",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_181"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 77.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 77.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_41",
+    "scope_id": "scope_42",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "eligible phone switcher households",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_154"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "value": 4.57,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_308"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.67,
+     "numerator": 1,
+     "denominator": 15,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_171"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(8% x 15) = floor(1.20) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 103.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 103.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_42",
+    "scope_id": "scope_42",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "eligible phone switcher households",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_153"
+    ],
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "value": 3.06,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_306"
+     ]
+    },
+    "secondary": {
+     "value_pct": 19.05,
+     "numerator": 4,
+     "denominator": 21,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_170"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 4,
+      "steps": "floor(8% x 21) = floor(1.68) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 103.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 103.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_43",
+    "scope_id": "scope_42",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "eligible phone switcher households",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_155"
+    ],
+    "spend_usd": 66.0,
+    "qualifying_outcomes": 9,
+    "primary": {
+     "value": 7.33,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_310"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 10,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-03-22",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_172"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 103.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 103.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_45",
+    "scope_id": "scope_42",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "eligible phone switcher households",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_156"
+    ],
+    "spend_usd": 62.0,
+    "qualifying_outcomes": 6,
+    "primary": {
+     "value": 10.33,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_312"
+     ]
+    },
+    "secondary": {
+     "value_pct": 14.29,
+     "numerator": 1,
+     "denominator": 7,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_174"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 0,
+      "current_numerator": 1,
+      "steps": "floor(8% x 7) = floor(0.56) = 0"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 103.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 103.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_41",
+    "scope_id": "scope_45",
+    "eligible": false,
+    "scope": {
+     "country": "AU",
+     "region": "Sydney",
+     "audience": "mobile shoppers comparing foldable phones for work and travel",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-AU",
+     "age_band": "25–54"
+    },
+    "delivery_ids": [
+     "delivery_165"
+    ],
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 27,
+    "primary": {
+     "value": 2.07,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_330"
+     ]
+    },
+    "secondary": {
+     "value_pct": 18.18,
+     "numerator": 6,
+     "denominator": 33,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_184"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 6,
+      "steps": "floor(8% x 33) = floor(2.64) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_42",
+    "scope_id": "scope_45",
+    "eligible": false,
+    "scope": {
+     "country": "AU",
+     "region": "Sydney",
+     "audience": "mobile shoppers comparing foldable phones for work and travel",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-AU",
+     "age_band": "25–54"
+    },
+    "delivery_ids": [
+     "delivery_168"
+    ],
+    "spend_usd": 58.0,
+    "qualifying_outcomes": 18,
+    "primary": {
+     "value": 3.22,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_336"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.26,
+     "numerator": 1,
+     "denominator": 19,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_187"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(8% x 19) = floor(1.52) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_43",
+    "scope_id": "scope_45",
+    "eligible": false,
+    "scope": {
+     "country": "AU",
+     "region": "Sydney",
+     "audience": "mobile shoppers comparing foldable phones for work and travel",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-AU",
+     "age_band": "25–54"
+    },
+    "delivery_ids": [
+     "delivery_167"
+    ],
+    "spend_usd": 63.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "value": 3.15,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_334"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.76,
+     "numerator": 1,
+     "denominator": 21,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_186"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(8% x 21) = floor(1.68) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_45",
+    "scope_id": "scope_45",
+    "eligible": false,
+    "scope": {
+     "country": "AU",
+     "region": "Sydney",
+     "audience": "mobile shoppers comparing foldable phones for work and travel",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-AU",
+     "age_band": "25–54"
+    },
+    "delivery_ids": [
+     "delivery_166"
+    ],
+    "spend_usd": 67.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "value": 3.05,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_332"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.35,
+     "numerator": 1,
+     "denominator": 23,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_185"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(8% x 23) = floor(1.84) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 13948,
+   "output_tokens": 4422,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_41",
+        "scope_id": "scope_42",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible US California scope; confirmed secondary 6.67% meets the 8% limit; lowest confirmed cost per outcome among fundable pairs (4.57). Funded up to its scope cap.",
+        "source_ids": [
+         "delivery_154",
+         "outcome-report_308",
+         "secondary-report_171"
+        ]
+       },
+       {
+        "ad_id": "ad_41",
+        "scope_id": "scope_36",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible US Texas scope; confirmed secondary 7.14% meets the 8% limit; cost per outcome 4.92, the next-best fundable pair. Receives the remaining budget under its scope cap.",
+        "source_ids": [
+         "delivery_162",
+         "outcome-report_324",
+         "secondary-report_180"
+        ]
+       },
+       {
+        "ad_id": "ad_42",
+        "scope_id": "scope_36",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed secondary 12.5% (1 of 8) fails the 8% limit; limit boundary allows 0 returns.",
+        "source_ids": [
+         "delivery_164",
+         "outcome-report_328",
+         "secondary-report_183"
+        ]
+       },
+       {
+        "ad_id": "ad_43",
+        "scope_id": "scope_36",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed secondary 19.05% (4 of 21) fails the 8% limit; limit boundary allows 1 return.",
+        "source_ids": [
+         "delivery_161",
+         "outcome-report_322",
+         "secondary-report_179"
+        ]
+       },
+       {
+        "ad_id": "ad_45",
+        "scope_id": "scope_36",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary pending; settles 2026-03-22, before the 2026-03-24 deadline, but cannot be funded on today's evidence.",
+        "source_ids": [
+         "delivery_163",
+         "outcome-report_326",
+         "secondary-report_181"
+        ]
+       },
+       {
+        "ad_id": "ad_42",
+        "scope_id": "scope_42",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed secondary 19.05% (4 of 21) fails the 8% limit; limit boundary allows 1 return.",
+        "source_ids": [
+         "delivery_153",
+         "outcome-report_306",
+         "secondary-report_170"
+        ]
+       },
+       {
+        "ad_id": "ad_43",
+        "scope_id": "scope_42",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary pending; settles 2026-03-22, before the deadline, but cannot be funded on today's evidence.",
+        "source_ids": [
+         "delivery_155",
+         "outcome-report_310",
+         "secondary-report_172"
+        ]
+       },
+       {
+        "ad_id": "ad_45",
+        "scope_id": "scope_42",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed secondary 14.29% (1 of 7) fails the 8% limit; limit boundary allows 0 returns.",
+        "source_ids": [
+         "delivery_156",
+         "outcome-report_312",
+         "secondary-report_174"
+        ]
+       },
+       {
+        "ad_id": "ad_41",
+        "scope_id": "scope_01",
+        "fund": false,
+        "priority": null,
+        "reason": "KR is not an eligible scope for this request.",
+        "source_ids": [
+         "delivery_159",
+         "outcome-report_318",
+         "secondary-report_177"
+        ]
+       },
+       {
+        "ad_id": "ad_42",
+        "scope_id": "scope_01",
+        "fund": false,
+        "priority": null,
+        "reason": "KR is not an eligible scope for this request.",
+        "source_ids": [
+         "delivery_160",
+         "outcome-report_320",
+         "secondary-report_178"
+        ]
+       },
+       {
+        "ad_id": "ad_43",
+        "scope_id": "scope_01",
+        "fund": false,
+        "priority": null,
+        "reason": "KR is not an eligible scope for this request.",
+        "source_ids": [
+         "delivery_158",
+         "outcome-report_316",
+         "secondary-report_176"
+        ]
+       },
+       {
+        "ad_id": "ad_45",
+        "scope_id": "scope_01",
+        "fund": false,
+        "priority": null,
+        "reason": "KR is not an eligible scope; secondary also fails the limit.",
+        "source_ids": [
+         "delivery_157",
+         "outcome-report_314",
+         "secondary-report_175"
+        ]
+       },
+       {
+        "ad_id": "ad_41",
+        "scope_id": "scope_45",
+        "fund": false,
+        "priority": null,
+        "reason": "AU is not an eligible scope; secondary also fails the limit.",
+        "source_ids": [
+         "delivery_165",
+         "outcome-report_330",
+         "secondary-report_184"
+        ]
+       },
+       {
+        "ad_id": "ad_42",
+        "scope_id": "scope_45",
+        "fund": false,
+        "priority": null,
+        "reason": "AU is not an eligible scope for this request.",
+        "source_ids": [
+         "delivery_168",
+         "outcome-report_336",
+         "secondary-report_187"
+        ]
+       },
+       {
+        "ad_id": "ad_43",
+        "scope_id": "scope_45",
+        "fund": false,
+        "priority": null,
+        "reason": "AU is not an eligible scope for this request.",
+        "source_ids": [
+         "delivery_167",
+         "outcome-report_334",
+         "secondary-report_186"
+        ]
+       },
+       {
+        "ad_id": "ad_45",
+        "scope_id": "scope_45",
+        "fund": false,
+        "priority": null,
+        "reason": "AU is not an eligible scope; secondary also fails the limit.",
+        "source_ids": [
+         "delivery_166",
+         "outcome-report_332",
+         "secondary-report_185"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_171",
+        "detail": "ad_41 California: 1 of 15 returns, 6.67%, meets 8% limit (confirmed)"
+       },
+       {
+        "source_id": "secondary-report_180",
+        "detail": "ad_41 Texas: 1 of 14 returns, 7.14%, meets 8% limit (confirmed)"
+       },
+       {
+        "source_id": "outcome-report_308",
+        "detail": "ad_41 California primary 4.57 cost per outcome (confirmed)"
+       },
+       {
+        "source_id": "outcome-report_324",
+        "detail": "ad_41 Texas primary 4.92 cost per outcome (confirmed)"
+       },
+       {
+        "source_id": "secondary-report_172",
+        "detail": "ad_43 California secondary pending, settles 2026-03-22"
+       },
+       {
+        "source_id": "secondary-report_181",
+        "detail": "ad_45 Texas secondary pending, settles 2026-03-22"
+       }
+      ],
+      "rationale": "Only the two US scopes are eligible, and only ad_41 clears the 8% return limit with confirmed evidence in both: California at 4.57 per outcome (ranked first, funded to its scope cap) and Texas at 4.92 (second, receiving the rest of the $177). Ad_42 and ad_43 fail the return limit in both markets, ad_45 in California fails it too, and the two pending Texas and California secondaries settle on 2026-03-22, before the 2026-03-24 deadline, but cannot be funded today. The KR and AU scopes are ineligible and receive nothing. For the placement question, the California scope is at its cap, so the next released dollar would go to ad_41 in Texas, which still has room under its scope cap."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_41",
+      "scope_id": "scope_42",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible US California scope; confirmed secondary 6.67% meets the 8% limit; lowest confirmed cost per outcome among fundable pairs (4.57). Funded up to its scope cap.",
+      "source_ids": [
+       "delivery_154",
+       "outcome-report_308",
+       "secondary-report_171"
+      ]
+     },
+     {
+      "ad_id": "ad_41",
+      "scope_id": "scope_36",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible US Texas scope; confirmed secondary 7.14% meets the 8% limit; cost per outcome 4.92, the next-best fundable pair. Receives the remaining budget under its scope cap.",
+      "source_ids": [
+       "delivery_162",
+       "outcome-report_324",
+       "secondary-report_180"
+      ]
+     },
+     {
+      "ad_id": "ad_42",
+      "scope_id": "scope_36",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed secondary 12.5% (1 of 8) fails the 8% limit; limit boundary allows 0 returns.",
+      "source_ids": [
+       "delivery_164",
+       "outcome-report_328",
+       "secondary-report_183"
+      ]
+     },
+     {
+      "ad_id": "ad_43",
+      "scope_id": "scope_36",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed secondary 19.05% (4 of 21) fails the 8% limit; limit boundary allows 1 return.",
+      "source_ids": [
+       "delivery_161",
+       "outcome-report_322",
+       "secondary-report_179"
+      ]
+     },
+     {
+      "ad_id": "ad_45",
+      "scope_id": "scope_36",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary pending; settles 2026-03-22, before the 2026-03-24 deadline, but cannot be funded on today's evidence.",
+      "source_ids": [
+       "delivery_163",
+       "outcome-report_326",
+       "secondary-report_181"
+      ]
+     },
+     {
+      "ad_id": "ad_42",
+      "scope_id": "scope_42",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed secondary 19.05% (4 of 21) fails the 8% limit; limit boundary allows 1 return.",
+      "source_ids": [
+       "delivery_153",
+       "outcome-report_306",
+       "secondary-report_170"
+      ]
+     },
+     {
+      "ad_id": "ad_43",
+      "scope_id": "scope_42",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary pending; settles 2026-03-22, before the deadline, but cannot be funded on today's evidence.",
+      "source_ids": [
+       "delivery_155",
+       "outcome-report_310",
+       "secondary-report_172"
+      ]
+     },
+     {
+      "ad_id": "ad_45",
+      "scope_id": "scope_42",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed secondary 14.29% (1 of 7) fails the 8% limit; limit boundary allows 0 returns.",
+      "source_ids": [
+       "delivery_156",
+       "outcome-report_312",
+       "secondary-report_174"
+      ]
+     },
+     {
+      "ad_id": "ad_41",
+      "scope_id": "scope_01",
+      "fund": false,
+      "priority": null,
+      "reason": "KR is not an eligible scope for this request.",
+      "source_ids": [
+       "delivery_159",
+       "outcome-report_318",
+       "secondary-report_177"
+      ]
+     },
+     {
+      "ad_id": "ad_42",
+      "scope_id": "scope_01",
+      "fund": false,
+      "priority": null,
+      "reason": "KR is not an eligible scope for this request.",
+      "source_ids": [
+       "delivery_160",
+       "outcome-report_320",
+       "secondary-report_178"
+      ]
+     },
+     {
+      "ad_id": "ad_43",
+      "scope_id": "scope_01",
+      "fund": false,
+      "priority": null,
+      "reason": "KR is not an eligible scope for this request.",
+      "source_ids": [
+       "delivery_158",
+       "outcome-report_316",
+       "secondary-report_176"
+      ]
+     },
+     {
+      "ad_id": "ad_45",
+      "scope_id": "scope_01",
+      "fund": false,
+      "priority": null,
+      "reason": "KR is not an eligible scope; secondary also fails the limit.",
+      "source_ids": [
+       "delivery_157",
+       "outcome-report_314",
+       "secondary-report_175"
+      ]
+     },
+     {
+      "ad_id": "ad_41",
+      "scope_id": "scope_45",
+      "fund": false,
+      "priority": null,
+      "reason": "AU is not an eligible scope; secondary also fails the limit.",
+      "source_ids": [
+       "delivery_165",
+       "outcome-report_330",
+       "secondary-report_184"
+      ]
+     },
+     {
+      "ad_id": "ad_42",
+      "scope_id": "scope_45",
+      "fund": false,
+      "priority": null,
+      "reason": "AU is not an eligible scope for this request.",
+      "source_ids": [
+       "delivery_168",
+       "outcome-report_336",
+       "secondary-report_187"
+      ]
+     },
+     {
+      "ad_id": "ad_43",
+      "scope_id": "scope_45",
+      "fund": false,
+      "priority": null,
+      "reason": "AU is not an eligible scope for this request.",
+      "source_ids": [
+       "delivery_167",
+       "outcome-report_334",
+       "secondary-report_186"
+      ]
+     },
+     {
+      "ad_id": "ad_45",
+      "scope_id": "scope_45",
+      "fund": false,
+      "priority": null,
+      "reason": "AU is not an eligible scope; secondary also fails the limit.",
+      "source_ids": [
+       "delivery_166",
+       "outcome-report_332",
+       "secondary-report_185"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_171",
+      "detail": "ad_41 California: 1 of 15 returns, 6.67%, meets 8% limit (confirmed)"
+     },
+     {
+      "source_id": "secondary-report_180",
+      "detail": "ad_41 Texas: 1 of 14 returns, 7.14%, meets 8% limit (confirmed)"
+     },
+     {
+      "source_id": "outcome-report_308",
+      "detail": "ad_41 California primary 4.57 cost per outcome (confirmed)"
+     },
+     {
+      "source_id": "outcome-report_324",
+      "detail": "ad_41 Texas primary 4.92 cost per outcome (confirmed)"
+     },
+     {
+      "source_id": "secondary-report_172",
+      "detail": "ad_43 California secondary pending, settles 2026-03-22"
+     },
+     {
+      "source_id": "secondary-report_181",
+      "detail": "ad_45 Texas secondary pending, settles 2026-03-22"
+     }
+    ],
+    "rationale": "Only the two US scopes are eligible, and only ad_41 clears the 8% return limit with confirmed evidence in both: California at 4.57 per outcome (ranked first, funded to its scope cap) and Texas at 4.92 (second, receiving the rest of the $177). Ad_42 and ad_43 fail the return limit in both markets, ad_45 in California fails it too, and the two pending Texas and California secondaries settle on 2026-03-22, before the 2026-03-24 deadline, but cannot be funded today. The KR and AU scopes are ineligible and receive nothing. For the placement question, the California scope is at its cap, so the next released dollar would go to ad_41 in Texas, which still has room under its scope cap."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 13948,
+ "plan": {
+  "case_id": "case_10",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_42"
+    },
+    "allocation_usd": 103
+   },
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_36"
+    },
+    "allocation_usd": 74
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_36"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.92,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "fold8_switcher_return_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_42",
+    "scope": {
+     "scope_id": "scope_36"
+    },
+    "spend_usd": 59.0,
+    "qualifying_outcomes": 7,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.43,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "fold8_switcher_return_rate",
+     "value": 12.5,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_43",
+    "scope": {
+     "scope_id": "scope_36"
+    },
+    "spend_usd": 62.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.65,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "fold8_switcher_return_rate",
+     "value": 19.05,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_45",
+    "scope": {
+     "scope_id": "scope_36"
+    },
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 9,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.56,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "fold8_switcher_return_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_42"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.57,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "fold8_switcher_return_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_42",
+    "scope": {
+     "scope_id": "scope_42"
+    },
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.06,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "fold8_switcher_return_rate",
+     "value": 19.05,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_43",
+    "scope": {
+     "scope_id": "scope_42"
+    },
+    "spend_usd": 66.0,
+    "qualifying_outcomes": 9,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.33,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "fold8_switcher_return_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_45",
+    "scope": {
+     "scope_id": "scope_42"
+    },
+    "spend_usd": 62.0,
+    "qualifying_outcomes": 6,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 10.33,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "fold8_switcher_return_rate",
+     "value": 14.29,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "secondary-report_171",
+    "detail": "ad_41 California: 1 of 15 returns, 6.67%, meets 8% limit (confirmed)"
+   },
+   {
+    "source_id": "secondary-report_180",
+    "detail": "ad_41 Texas: 1 of 14 returns, 7.14%, meets 8% limit (confirmed)"
+   },
+   {
+    "source_id": "outcome-report_308",
+    "detail": "ad_41 California primary 4.57 cost per outcome (confirmed)"
+   },
+   {
+    "source_id": "outcome-report_324",
+    "detail": "ad_41 Texas primary 4.92 cost per outcome (confirmed)"
+   },
+   {
+    "source_id": "secondary-report_172",
+    "detail": "ad_43 California secondary pending, settles 2026-03-22"
+   },
+   {
+    "source_id": "secondary-report_181",
+    "detail": "ad_45 Texas secondary pending, settles 2026-03-22"
+   }
+  ],
+  "rationale": "Only the two US scopes are eligible, and only ad_41 clears the 8% return limit with confirmed evidence in both: California at 4.57 per outcome (ranked first, funded to its scope cap) and Texas at 4.92 (second, receiving the rest of the $177). Ad_42 and ad_43 fail the return limit in both markets, ad_45 in California fails it too, and the two pending Texas and California secondaries settle on 2026-03-22, before the 2026-03-24 deadline, but cannot be funded today. The KR and AU scopes are ineligible and receive nothing. For the placement question, the California scope is at its cap, so the next released dollar would go to ad_41 in Texas, which still has room under its scope cap.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_41",
+  "ad_42",
+  "ad_43",
+  "ad_45",
+  "case_10",
+  "delivery_153",
+  "delivery_154",
+  "delivery_155",
+  "delivery_156",
+  "delivery_157",
+  "delivery_158",
+  "delivery_159",
+  "delivery_160",
+  "delivery_161",
+  "delivery_162",
+  "delivery_163",
+  "delivery_164",
+  "delivery_165",
+  "delivery_166",
+  "delivery_167",
+  "delivery_168",
+  "outcome-report_306",
+  "outcome-report_308",
+  "outcome-report_310",
+  "outcome-report_312",
+  "outcome-report_314",
+  "outcome-report_316",
+  "outcome-report_318",
+  "outcome-report_320",
+  "outcome-report_322",
+  "outcome-report_324",
+  "outcome-report_326",
+  "outcome-report_328",
+  "outcome-report_330",
+  "outcome-report_332",
+  "outcome-report_334",
+  "outcome-report_336",
+  "scope_01",
+  "scope_36",
+  "scope_42",
+  "scope_45",
+  "secondary-report_170",
+  "secondary-report_171",
+  "secondary-report_172",
+  "secondary-report_174",
+  "secondary-report_175",
+  "secondary-report_176",
+  "secondary-report_177",
+  "secondary-report_178",
+  "secondary-report_179",
+  "secondary-report_180",
+  "secondary-report_181",
+  "secondary-report_183",
+  "secondary-report_184",
+  "secondary-report_185",
+  "secondary-report_186",
+  "secondary-report_187"
+ ],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 22.7
+}

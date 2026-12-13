@@ -1,0 +1,797 @@
+{
+ "case_id": "case_263",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Recommend a follow-up creative test for ad_58 only if the current cohort has a settled count of zero."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Say what budget can be committed now",
+    "quote": {
+     "source_id": "question",
+     "text": "What can we commit now"
+    }
+   },
+   {
+    "kind": "creative_brief",
+    "detail": "Advise whether to revise the next creative after the disappointing launch",
+    "quote": {
+     "source_id": "question",
+     "text": "whether to revise the next creative"
+    }
+   },
+   {
+    "kind": "propose_test",
+    "detail": "Decide what should happen to the current test",
+    "quote": {
+     "source_id": "question",
+     "text": "what should happen to the test"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "A workspace counts once its first announcement is confirmed live on both assigned channels.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_263",
+   "campaign_id": "campaign_13",
+   "question": "The client asks whether to revise the next creative after a disappointing launch for first verified two-channel cross-posts. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_58 only if the current cohort has a settled count of zero. A workspace counts once its first announcement is confirmed live on both assigned channels.",
+   "as_of": "2026-04-07",
+   "decision_deadline": "2026-04-10",
+   "budget_usd": 135.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_confirmed_two_channel_cross_post",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "two_channel_publication_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_263",
+  "question": "The client asks whether to revise the next creative after a disappointing launch for first verified two-channel cross-posts. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_58 only if the current cohort has a settled count of zero. A workspace counts once its first announcement is confirmed live on both assigned channels.",
+  "request": {
+   "campaign_id": "campaign_13",
+   "as_of": "2026-04-07",
+   "decision_deadline": "2026-04-10",
+   "budget_usd": 135.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_confirmed_two_channel_cross_post",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "two_channel_publication_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Say what budget can be committed now"
+    },
+    {
+     "kind": "creative_brief",
+     "detail": "Advise whether to revise the next creative after the disappointing launch"
+    },
+    {
+     "kind": "propose_test",
+     "detail": "Decide what should happen to the current test"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Recommend a follow-up creative test for ad_58 only if the current cohort has a settled count of zero."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_58",
+    "scope_id": "scope_459",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "US Eastern",
+     "audience": "Small teams with a launch post saved in their workspace",
+     "platform": "Fanout",
+     "channel": "publishing_checklist",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1013"
+    ],
+    "spend_usd": 265.16,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "pending",
+     "source_ids": [
+      "outcome-report_2090"
+     ]
+    },
+    "secondary": {
+     "value_pct": 10.32,
+     "numerator": 26,
+     "denominator": 252,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1082"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 30,
+      "current_numerator": 26,
+      "steps": "floor(12% x 252) = floor(30.24) = 30"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 135.0,
+     "binding": "budget",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "primary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_61",
+    "scope_id": "scope_459",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "US Eastern",
+     "audience": "Small teams with a launch post saved in their workspace",
+     "platform": "Fanout",
+     "channel": "publishing_checklist",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1014"
+    ],
+    "spend_usd": 314.84,
+    "qualifying_outcomes": 44,
+    "primary": {
+     "value": 7.16,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2089"
+     ]
+    },
+    "secondary": {
+     "value_pct": 10.11,
+     "numerator": 36,
+     "denominator": 356,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1083"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 42,
+      "current_numerator": 36,
+      "steps": "floor(12% x 356) = floor(42.72) = 42"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 67.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": null,
+     "ad_limit_usd": 67.0,
+     "ad_limit_id": "ad-limit_99",
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_58",
+    "scope_id": "scope_460",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "US Pacific",
+     "audience": "Small teams with a launch post saved in their workspace",
+     "platform": "Fanout",
+     "channel": "publishing_checklist",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1015"
+    ],
+    "spend_usd": 132.56,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "value": 16.57,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2093"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.77,
+     "numerator": 20,
+     "denominator": 228,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1084"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 27,
+      "current_numerator": 20,
+      "steps": "floor(12% x 228) = floor(27.36) = 27"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8204,
+   "output_tokens": 2063,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_61",
+        "scope_id": "scope_459",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only pair that is eligible, has a confirmed primary result (cost per outcome) and a confirmed secondary within the 12% failure limit. Funded up to its ad-limit headroom, which is the binding cap.",
+        "source_ids": [
+         "outcome-report_2089",
+         "secondary-report_1083",
+         "ad-limit_99",
+         "delivery_1014"
+        ]
+       },
+       {
+        "ad_id": "ad_58",
+        "scope_id": "scope_459",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary success event is still pending (outcome-report_2090), so cost per outcome cannot be ranked or confirmed. Its secondary passes, but that does not qualify it for funding today.",
+        "source_ids": [
+         "outcome-report_2090",
+         "secondary-report_1082",
+         "delivery_1013"
+        ]
+       },
+       {
+        "ad_id": "ad_58",
+        "scope_id": "scope_460",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (US Pacific), so it receives no money whatever its results.",
+        "source_ids": [
+         "delivery_1015",
+         "secondary-report_1084"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2089",
+        "detail": "ad_61 in scope_459: confirmed primary cost per outcome, 44 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_1083",
+        "detail": "ad_61 in scope_459: two-channel failure rate 10.11% (36/356), confirmed and within the 12% limit."
+       },
+       {
+        "source_id": "ad-limit_99",
+        "detail": "Ad-level spend limit on ad_61 that binds its headroom."
+       },
+       {
+        "source_id": "outcome-report_2090",
+        "detail": "ad_58 in scope_459: primary outcome still pending, no settled count yet."
+       },
+       {
+        "source_id": "secondary-report_1082",
+        "detail": "ad_58 in scope_459: failure rate confirmed within limit, but primary is pending."
+       },
+       {
+        "source_id": "secondary-report_1084",
+        "detail": "ad_58 in scope_460 (ineligible): failure rate confirmed, but scope receives no funding."
+       }
+      ],
+      "rationale": "Commit budget only to ad_61 in scope_459, which has a confirmed cost per outcome and a confirmed two-channel failure rate within the 12% limit; cap it at its ad-limit headroom. Do not fund ad_58 in scope_459 because its primary result is still pending, and do not fund ad_58 in scope_460 because that scope is ineligible. The remaining budget stays unallocated. No follow-up creative test for ad_58 is recommended: its eligible cohort has no settled outcome count (it is pending, not zero), so the account condition for a test is not met. Revisit once outcome-report_2090 settles."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10384,
+   "output_tokens": 1440,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_61",
+        "scope_id": "scope_459",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only pair that is eligible, has a confirmed primary result (cost per outcome) and a confirmed secondary within the 12% failure limit. Funded up to its ad-limit headroom, which is the binding cap.",
+        "source_ids": [
+         "outcome-report_2089",
+         "secondary-report_1083",
+         "ad-limit_99",
+         "delivery_1014"
+        ]
+       },
+       {
+        "ad_id": "ad_58",
+        "scope_id": "scope_459",
+        "fund": false,
+        "priority": null,
+        "reason": "Primary success event is still pending (outcome-report_2090), so cost per outcome cannot be ranked or confirmed. Its secondary passes, but that does not qualify it for funding today.",
+        "source_ids": [
+         "outcome-report_2090",
+         "secondary-report_1082",
+         "delivery_1013"
+        ]
+       },
+       {
+        "ad_id": "ad_58",
+        "scope_id": "scope_460",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (US Pacific), so it receives no money whatever its results.",
+        "source_ids": [
+         "delivery_1015",
+         "secondary-report_1084"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current ad_58 version",
+         "revised ad_58 creative"
+        ],
+        "varied": [
+         "creative"
+        ],
+        "held_fixed": [
+         "audience",
+         "placement",
+         "offer",
+         "spend per arm"
+        ],
+        "finding": "Cannot run now: the account condition requires a settled outcome count of zero for the current cohort, and ad_58 in scope_459 is still pending, not zero.",
+        "decision_rule": "Switch to the revised creative if cost per confirmed two-channel cross-post falls and two-channel failure rate stays at or below 12%.",
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2089",
+        "detail": "ad_61 in scope_459: confirmed primary cost per outcome, 44 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_1083",
+        "detail": "ad_61 in scope_459: two-channel failure rate 10.11% (36/356), confirmed and within the 12% limit."
+       },
+       {
+        "source_id": "ad-limit_99",
+        "detail": "Ad-level spend limit on ad_61 that binds its headroom."
+       },
+       {
+        "source_id": "outcome-report_2090",
+        "detail": "ad_58 in scope_459: primary outcome still pending, no settled count yet."
+       },
+       {
+        "source_id": "secondary-report_1082",
+        "detail": "ad_58 in scope_459: failure rate confirmed within limit, but primary is pending."
+       },
+       {
+        "source_id": "secondary-report_1084",
+        "detail": "ad_58 in scope_460 (ineligible): failure rate confirmed, but scope receives no funding."
+       }
+      ],
+      "rationale": "Commit budget only to ad_61 in scope_459, which has a confirmed cost per outcome and a failure rate within the 12% limit, capped at its ad-limit headroom. Ad_58 in scope_459 is unfunded because its primary result is pending, and ad_58 in scope_460 is ineligible. The rest of the budget stays unallocated. No follow-up creative test for ad_58 runs now, because its settled count is pending rather than zero; revisit after outcome-report_2090 settles."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_61",
+      "scope_id": "scope_459",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only pair that is eligible, has a confirmed primary result (cost per outcome) and a confirmed secondary within the 12% failure limit. Funded up to its ad-limit headroom, which is the binding cap.",
+      "source_ids": [
+       "outcome-report_2089",
+       "secondary-report_1083",
+       "ad-limit_99",
+       "delivery_1014"
+      ]
+     },
+     {
+      "ad_id": "ad_58",
+      "scope_id": "scope_459",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary success event is still pending (outcome-report_2090), so cost per outcome cannot be ranked or confirmed. Its secondary passes, but that does not qualify it for funding today.",
+      "source_ids": [
+       "outcome-report_2090",
+       "secondary-report_1082",
+       "delivery_1013"
+      ]
+     },
+     {
+      "ad_id": "ad_58",
+      "scope_id": "scope_460",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (US Pacific), so it receives no money whatever its results.",
+      "source_ids": [
+       "delivery_1015",
+       "secondary-report_1084"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2089",
+      "detail": "ad_61 in scope_459: confirmed primary cost per outcome, 44 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_1083",
+      "detail": "ad_61 in scope_459: two-channel failure rate 10.11% (36/356), confirmed and within the 12% limit."
+     },
+     {
+      "source_id": "ad-limit_99",
+      "detail": "Ad-level spend limit on ad_61 that binds its headroom."
+     },
+     {
+      "source_id": "outcome-report_2090",
+      "detail": "ad_58 in scope_459: primary outcome still pending, no settled count yet."
+     },
+     {
+      "source_id": "secondary-report_1082",
+      "detail": "ad_58 in scope_459: failure rate confirmed within limit, but primary is pending."
+     },
+     {
+      "source_id": "secondary-report_1084",
+      "detail": "ad_58 in scope_460 (ineligible): failure rate confirmed, but scope receives no funding."
+     }
+    ],
+    "rationale": "Commit budget only to ad_61 in scope_459, which has a confirmed cost per outcome and a confirmed two-channel failure rate within the 12% limit; cap it at its ad-limit headroom. Do not fund ad_58 in scope_459 because its primary result is still pending, and do not fund ad_58 in scope_460 because that scope is ineligible. The remaining budget stays unallocated. No follow-up creative test for ad_58 is recommended: its eligible cohort has no settled outcome count (it is pending, not zero), so the account condition for a test is not met. Revisit once outcome-report_2090 settles."
+   },
+   "errors": [
+    "the request involves a test (asked for, or priced in the request or its notes): add a comparison with status 'proposed' that answers whether it can run; code fills its cost and timing",
+    "rationale has 5 sentences; write 2-4 plain sentences"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_61",
+      "scope_id": "scope_459",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only pair that is eligible, has a confirmed primary result (cost per outcome) and a confirmed secondary within the 12% failure limit. Funded up to its ad-limit headroom, which is the binding cap.",
+      "source_ids": [
+       "outcome-report_2089",
+       "secondary-report_1083",
+       "ad-limit_99",
+       "delivery_1014"
+      ]
+     },
+     {
+      "ad_id": "ad_58",
+      "scope_id": "scope_459",
+      "fund": false,
+      "priority": null,
+      "reason": "Primary success event is still pending (outcome-report_2090), so cost per outcome cannot be ranked or confirmed. Its secondary passes, but that does not qualify it for funding today.",
+      "source_ids": [
+       "outcome-report_2090",
+       "secondary-report_1082",
+       "delivery_1013"
+      ]
+     },
+     {
+      "ad_id": "ad_58",
+      "scope_id": "scope_460",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (US Pacific), so it receives no money whatever its results.",
+      "source_ids": [
+       "delivery_1015",
+       "secondary-report_1084"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "current ad_58 version",
+       "revised ad_58 creative"
+      ],
+      "varied": [
+       "creative"
+      ],
+      "held_fixed": [
+       "audience",
+       "placement",
+       "offer",
+       "spend per arm"
+      ],
+      "finding": "Cannot run now: the account condition requires a settled outcome count of zero for the current cohort, and ad_58 in scope_459 is still pending, not zero.",
+      "decision_rule": "Switch to the revised creative if cost per confirmed two-channel cross-post falls and two-channel failure rate stays at or below 12%.",
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2089",
+      "detail": "ad_61 in scope_459: confirmed primary cost per outcome, 44 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_1083",
+      "detail": "ad_61 in scope_459: two-channel failure rate 10.11% (36/356), confirmed and within the 12% limit."
+     },
+     {
+      "source_id": "ad-limit_99",
+      "detail": "Ad-level spend limit on ad_61 that binds its headroom."
+     },
+     {
+      "source_id": "outcome-report_2090",
+      "detail": "ad_58 in scope_459: primary outcome still pending, no settled count yet."
+     },
+     {
+      "source_id": "secondary-report_1082",
+      "detail": "ad_58 in scope_459: failure rate confirmed within limit, but primary is pending."
+     },
+     {
+      "source_id": "secondary-report_1084",
+      "detail": "ad_58 in scope_460 (ineligible): failure rate confirmed, but scope receives no funding."
+     }
+    ],
+    "rationale": "Commit budget only to ad_61 in scope_459, which has a confirmed cost per outcome and a failure rate within the 12% limit, capped at its ad-limit headroom. Ad_58 in scope_459 is unfunded because its primary result is pending, and ad_58 in scope_460 is ineligible. The rest of the budget stays unallocated. No follow-up creative test for ad_58 runs now, because its settled count is pending rather than zero; revisit after outcome-report_2090 settles."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10384,
+ "plan": {
+  "case_id": "case_263",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_61",
+    "scope": {
+     "scope_id": "scope_459"
+    },
+    "allocation_usd": 67
+   }
+  ],
+  "unallocated_budget_usd": 68.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_58",
+    "scope": {
+     "scope_id": "scope_459"
+    },
+    "spend_usd": 265.16,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "two_channel_publication_failure_rate",
+     "value": 10.32,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_61",
+    "scope": {
+     "scope_id": "scope_459"
+    },
+    "spend_usd": 314.84,
+    "qualifying_outcomes": 44,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.16,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "two_channel_publication_failure_rate",
+     "value": 10.11,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current ad_58 version",
+     "revised ad_58 creative"
+    ],
+    "varied": [
+     "creative"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer",
+     "spend per arm"
+    ],
+    "finding": "Cannot run now: the account condition requires a settled outcome count of zero for the current cohort, and ad_58 in scope_459 is still pending, not zero.",
+    "decision_rule": "Switch to the revised creative if cost per confirmed two-channel cross-post falls and two-channel failure rate stays at or below 12%.",
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2089",
+    "detail": "ad_61 in scope_459: confirmed primary cost per outcome, 44 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1083",
+    "detail": "ad_61 in scope_459: two-channel failure rate 10.11% (36/356), confirmed and within the 12% limit."
+   },
+   {
+    "source_id": "ad-limit_99",
+    "detail": "Ad-level spend limit on ad_61 that binds its headroom."
+   },
+   {
+    "source_id": "outcome-report_2090",
+    "detail": "ad_58 in scope_459: primary outcome still pending, no settled count yet."
+   },
+   {
+    "source_id": "secondary-report_1082",
+    "detail": "ad_58 in scope_459: failure rate confirmed within limit, but primary is pending."
+   },
+   {
+    "source_id": "secondary-report_1084",
+    "detail": "ad_58 in scope_460 (ineligible): failure rate confirmed, but scope receives no funding."
+   }
+  ],
+  "rationale": "Commit budget only to ad_61 in scope_459, which has a confirmed cost per outcome and a failure rate within the 12% limit, capped at its ad-limit headroom. Ad_58 in scope_459 is unfunded because its primary result is pending, and ad_58 in scope_460 is ineligible. The rest of the budget stays unallocated. No follow-up creative test for ad_58 runs now, because its settled count is pending rather than zero; revisit after outcome-report_2090 settles.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_99",
+  "ad_58",
+  "ad_61",
+  "case_263",
+  "delivery_1013",
+  "delivery_1014",
+  "delivery_1015",
+  "outcome-report_2089",
+  "outcome-report_2090",
+  "outcome-report_2093",
+  "scope_459",
+  "scope_460",
+  "secondary-report_1082",
+  "secondary-report_1083",
+  "secondary-report_1084"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 15.5
+}

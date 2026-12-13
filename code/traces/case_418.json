@@ -1,0 +1,569 @@
+{
+ "case_id": "case_418",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide whether to commit the last $150 today and plan spend for receipt-verified eligible in-store purchases",
+    "quote": {
+     "source_id": "question",
+     "text": "Can we commit the last $150 today?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+  "min_confirmed_outcomes_unproven": 8,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_418",
+   "campaign_id": "campaign_16",
+   "question": "Can we commit the last $150 today? The client needs receipt-verified eligible in-store purchases and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+   "as_of": "2026-05-19",
+   "decision_deadline": "2026-05-21",
+   "budget_usd": 150.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_eligible_in_store_purchase",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "invalid_campaign_code_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_418",
+  "question": "Can we commit the last $150 today? The client needs receipt-verified eligible in-store purchases and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+  "request": {
+   "campaign_id": "campaign_16",
+   "as_of": "2026-05-19",
+   "decision_deadline": "2026-05-21",
+   "budget_usd": 150.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_eligible_in_store_purchase",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "invalid_campaign_code_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide whether to commit the last $150 today and plan spend for receipt-verified eligible in-store purchases"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": 8,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_72",
+    "scope_id": "scope_542",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Parbhani",
+     "audience": "Nearby customers who opened the Amul parlour menu",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_1139"
+    ],
+    "spend_usd": 71.84,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "value": 3.78,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2377"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.56,
+     "numerator": 9,
+     "denominator": 119,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1208"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 11,
+      "current_numerator": 9,
+      "steps": "floor(10% x 119) = floor(11.90) = 11"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 150.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 150.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_71",
+    "scope_id": "scope_543",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Nashik",
+     "audience": "Nearby customers who opened the Amul parlour menu",
+     "platform": "Google Ads",
+     "channel": "google_display",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-IN",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_1140"
+    ],
+    "spend_usd": 71.84,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "value": 7.18,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2375"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.96,
+     "numerator": 9,
+     "denominator": 113,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1209"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 11,
+      "current_numerator": 9,
+      "steps": "floor(10% x 113) = floor(11.30) = 11"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 75.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 150.0,
+     "ad_limit_usd": 75.0,
+     "ad_limit_id": "ad-limit_109",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7649,
+   "output_tokens": 1700,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_72",
+        "scope_id": "scope_542",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per verified eligible purchase (3.78) with 19 confirmed outcomes, above the 8-outcome minimum; invalid campaign code rate 7.56% meets the <=10% limit (confirmed). Headroom is the full $150 scope cap, so it can absorb the whole budget.",
+        "source_ids": [
+         "delivery_1139",
+         "outcome-report_2377",
+         "secondary-report_1208"
+        ]
+       },
+       {
+        "ad_id": "ad_71",
+        "scope_id": "scope_543",
+        "fund": true,
+        "priority": 2,
+        "reason": "Qualifies: 10 confirmed outcomes (meets the 8 minimum), invalid code rate 7.96% confirmed within the 10% limit. Higher cost per outcome (7.18) than ad_72, so it ranks second and only receives money if budget remains after ad_72; its headroom is capped at 75 by ad-limit_109.",
+        "source_ids": [
+         "delivery_1140",
+         "outcome-report_2375",
+         "secondary-report_1209",
+         "ad-limit_109"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2377",
+        "detail": "ad_72 / scope_542: 19 qualifying outcomes, cost per outcome 3.78, confirmed"
+       },
+       {
+        "source_id": "secondary-report_1208",
+        "detail": "ad_72 invalid code rate 9 of 119 (7.56%), confirmed, meets <=10%; limit allows up to 11"
+       },
+       {
+        "source_id": "outcome-report_2375",
+        "detail": "ad_71 / scope_543: 10 qualifying outcomes, cost per outcome 7.18, confirmed"
+       },
+       {
+        "source_id": "secondary-report_1209",
+        "detail": "ad_71 invalid code rate 9 of 113 (7.96%), confirmed, meets <=10%; limit allows up to 11"
+       },
+       {
+        "source_id": "ad-limit_109",
+        "detail": "ad_71 ad-level limit of 75 USD binding its headroom"
+       }
+      ],
+      "rationale": "Yes, commit the $150: both eligible pairs have confirmed primary and secondary results meeting the limit and clear the 8-outcome minimum. Ranked by lowest cost per verified purchase, ad_72 in scope_542 (3.78) comes first and its $150 scope headroom can absorb the entire budget, so ad_71 in scope_543 (7.18) is ranked second and receives money only if budget remains. No pair is pending or blocked, and no money is held back beyond what the rules leave unsupported."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 9522,
+   "output_tokens": 937,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_72",
+        "scope_id": "scope_542",
+        "fund": true,
+        "priority": 1,
+        "reason": "Lowest cost per verified eligible purchase (3.78) with 19 confirmed outcomes, above the 8-outcome minimum; invalid campaign code rate 7.56% meets the <=10% limit (confirmed). Headroom is the full $150 scope cap, so it absorbs the whole budget.",
+        "source_ids": [
+         "delivery_1139",
+         "outcome-report_2377",
+         "secondary-report_1208"
+        ]
+       },
+       {
+        "ad_id": "ad_71",
+        "scope_id": "scope_543",
+        "fund": false,
+        "priority": 2,
+        "reason": "Qualifies (10 confirmed outcomes, invalid code rate 7.96% within the 10% limit), but its cost per outcome (7.18) ranks below ad_72, and the $150 budget is used up by ad_72, so it receives $0 today.",
+        "source_ids": [
+         "delivery_1140",
+         "outcome-report_2375",
+         "secondary-report_1209",
+         "ad-limit_109"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_2377",
+        "detail": "ad_72 / scope_542: 19 qualifying outcomes, cost per outcome 3.78, confirmed"
+       },
+       {
+        "source_id": "secondary-report_1208",
+        "detail": "ad_72 invalid code rate 9 of 119 (7.56%), confirmed, meets <=10%"
+       },
+       {
+        "source_id": "outcome-report_2375",
+        "detail": "ad_71 / scope_543: 10 qualifying outcomes, cost per outcome 7.18, confirmed"
+       },
+       {
+        "source_id": "secondary-report_1209",
+        "detail": "ad_71 invalid code rate 9 of 113 (7.96%), confirmed, meets <=10%"
+       },
+       {
+        "source_id": "ad-limit_109",
+        "detail": "ad_71 ad-level limit of 75 USD"
+       }
+      ],
+      "rationale": "Commit the full $150 to ad_72 in scope_542, which has the lowest cost per verified eligible purchase (3.78), 19 confirmed outcomes and a confirmed invalid code rate of 7.56% within the 10% limit. ad_71 in scope_543 also qualifies but costs 7.18 per outcome, so it receives $0 today because the budget is used up by ad_72. It stays eligible as the next option if more budget is released later."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_72",
+      "scope_id": "scope_542",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per verified eligible purchase (3.78) with 19 confirmed outcomes, above the 8-outcome minimum; invalid campaign code rate 7.56% meets the <=10% limit (confirmed). Headroom is the full $150 scope cap, so it can absorb the whole budget.",
+      "source_ids": [
+       "delivery_1139",
+       "outcome-report_2377",
+       "secondary-report_1208"
+      ]
+     },
+     {
+      "ad_id": "ad_71",
+      "scope_id": "scope_543",
+      "fund": true,
+      "priority": 2,
+      "reason": "Qualifies: 10 confirmed outcomes (meets the 8 minimum), invalid code rate 7.96% confirmed within the 10% limit. Higher cost per outcome (7.18) than ad_72, so it ranks second and only receives money if budget remains after ad_72; its headroom is capped at 75 by ad-limit_109.",
+      "source_ids": [
+       "delivery_1140",
+       "outcome-report_2375",
+       "secondary-report_1209",
+       "ad-limit_109"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2377",
+      "detail": "ad_72 / scope_542: 19 qualifying outcomes, cost per outcome 3.78, confirmed"
+     },
+     {
+      "source_id": "secondary-report_1208",
+      "detail": "ad_72 invalid code rate 9 of 119 (7.56%), confirmed, meets <=10%; limit allows up to 11"
+     },
+     {
+      "source_id": "outcome-report_2375",
+      "detail": "ad_71 / scope_543: 10 qualifying outcomes, cost per outcome 7.18, confirmed"
+     },
+     {
+      "source_id": "secondary-report_1209",
+      "detail": "ad_71 invalid code rate 9 of 113 (7.96%), confirmed, meets <=10%; limit allows up to 11"
+     },
+     {
+      "source_id": "ad-limit_109",
+      "detail": "ad_71 ad-level limit of 75 USD binding its headroom"
+     }
+    ],
+    "rationale": "Yes, commit the $150: both eligible pairs have confirmed primary and secondary results meeting the limit and clear the 8-outcome minimum. Ranked by lowest cost per verified purchase, ad_72 in scope_542 (3.78) comes first and its $150 scope headroom can absorb the entire budget, so ad_71 in scope_543 (7.18) is ranked second and receives money only if budget remains. No pair is pending or blocked, and no money is held back beyond what the rules leave unsupported."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_71@scope_543 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_72@scope_542=$150; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_72",
+      "scope_id": "scope_542",
+      "fund": true,
+      "priority": 1,
+      "reason": "Lowest cost per verified eligible purchase (3.78) with 19 confirmed outcomes, above the 8-outcome minimum; invalid campaign code rate 7.56% meets the <=10% limit (confirmed). Headroom is the full $150 scope cap, so it absorbs the whole budget.",
+      "source_ids": [
+       "delivery_1139",
+       "outcome-report_2377",
+       "secondary-report_1208"
+      ]
+     },
+     {
+      "ad_id": "ad_71",
+      "scope_id": "scope_543",
+      "fund": false,
+      "priority": 2,
+      "reason": "Qualifies (10 confirmed outcomes, invalid code rate 7.96% within the 10% limit), but its cost per outcome (7.18) ranks below ad_72, and the $150 budget is used up by ad_72, so it receives $0 today.",
+      "source_ids": [
+       "delivery_1140",
+       "outcome-report_2375",
+       "secondary-report_1209",
+       "ad-limit_109"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_2377",
+      "detail": "ad_72 / scope_542: 19 qualifying outcomes, cost per outcome 3.78, confirmed"
+     },
+     {
+      "source_id": "secondary-report_1208",
+      "detail": "ad_72 invalid code rate 9 of 119 (7.56%), confirmed, meets <=10%"
+     },
+     {
+      "source_id": "outcome-report_2375",
+      "detail": "ad_71 / scope_543: 10 qualifying outcomes, cost per outcome 7.18, confirmed"
+     },
+     {
+      "source_id": "secondary-report_1209",
+      "detail": "ad_71 invalid code rate 9 of 113 (7.96%), confirmed, meets <=10%"
+     },
+     {
+      "source_id": "ad-limit_109",
+      "detail": "ad_71 ad-level limit of 75 USD"
+     }
+    ],
+    "rationale": "Commit the full $150 to ad_72 in scope_542, which has the lowest cost per verified eligible purchase (3.78), 19 confirmed outcomes and a confirmed invalid code rate of 7.56% within the 10% limit. ad_71 in scope_543 also qualifies but costs 7.18 per outcome, so it receives $0 today because the budget is used up by ad_72. It stays eligible as the next option if more budget is released later."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9522,
+ "plan": {
+  "case_id": "case_418",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_72",
+    "scope": {
+     "scope_id": "scope_542"
+    },
+    "allocation_usd": 150
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_72",
+    "scope": {
+     "scope_id": "scope_542"
+    },
+    "spend_usd": 71.84,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.78,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "value": 7.56,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_71",
+    "scope": {
+     "scope_id": "scope_543"
+    },
+    "spend_usd": 71.84,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.18,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "value": 7.96,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2377",
+    "detail": "ad_72 / scope_542: 19 qualifying outcomes, cost per outcome 3.78, confirmed"
+   },
+   {
+    "source_id": "secondary-report_1208",
+    "detail": "ad_72 invalid code rate 9 of 119 (7.56%), confirmed, meets <=10%"
+   },
+   {
+    "source_id": "outcome-report_2375",
+    "detail": "ad_71 / scope_543: 10 qualifying outcomes, cost per outcome 7.18, confirmed"
+   },
+   {
+    "source_id": "secondary-report_1209",
+    "detail": "ad_71 invalid code rate 9 of 113 (7.96%), confirmed, meets <=10%"
+   },
+   {
+    "source_id": "ad-limit_109",
+    "detail": "ad_71 ad-level limit of 75 USD"
+   }
+  ],
+  "rationale": "Commit the full $150 to ad_72 in scope_542, which has the lowest cost per verified eligible purchase (3.78), 19 confirmed outcomes and a confirmed invalid code rate of 7.56% within the 10% limit. ad_71 in scope_543 also qualifies but costs 7.18 per outcome, so it receives $0 today because the budget is used up by ad_72. It stays eligible as the next option if more budget is released later.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_109",
+  "ad_71",
+  "ad_72",
+  "case_418",
+  "delivery_1139",
+  "delivery_1140",
+  "outcome-report_2375",
+  "outcome-report_2377",
+  "scope_542",
+  "scope_543",
+  "secondary-report_1208",
+  "secondary-report_1209"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 12.4
+}

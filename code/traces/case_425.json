@@ -1,0 +1,838 @@
+{
+ "case_id": "case_425",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "benchmark_check",
+    "detail": "Say whether the past campaign report is a usable benchmark for this client",
+    "quote": {
+     "source_id": "question",
+     "text": "Does it give us a usable benchmark for this client"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Allocate spend for fulfilled first app orders",
+    "quote": {
+     "source_id": "question",
+     "text": "where should we spend for fulfilled first app orders"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [
+   "delivery_2248"
+  ],
+  "qualifying_outcome_text": "Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_425",
+   "campaign_id": "campaign_21",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled first app orders? Use delivery_2248 as the reference extract for this review. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+   "as_of": "2026-10-18",
+   "decision_deadline": "2026-10-22",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_first_app_order_from_new_install",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_425",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled first app orders? Use delivery_2248 as the reference extract for this review. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+  "request": {
+   "campaign_id": "campaign_21",
+   "as_of": "2026-10-18",
+   "decision_deadline": "2026-10-22",
+   "budget_usd": 130.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_first_app_order_from_new_install",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "benchmark_check",
+     "detail": "Say whether the past campaign report is a usable benchmark for this client"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Allocate spend for fulfilled first app orders"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [
+    "delivery_2248"
+   ],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [
+   {
+    "delivery_id": "delivery_2248",
+    "ad_id": "ad_97",
+    "scope_id": "scope_1286",
+    "usable": false,
+    "reasons": [
+     "counts no outcome event, not the client's fulfilled_first_app_order_from_new_install",
+     "window unknown days vs the client's [7]"
+    ],
+    "outcome_report_ids": [
+     "outcome-report_4724",
+     "outcome-report_4725"
+    ]
+   }
+  ],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_97",
+    "scope_id": "scope_1286",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Colorado",
+     "audience": "PUMA app users who have yet to place their first order",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2248"
+    ],
+    "spend_usd": 898.44,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": []
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": null,
+     "status": "unavailable",
+     "meets_limit": null,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "primary_unavailable",
+     "secondary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_97",
+    "scope_id": "scope_1287",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Colorado",
+     "audience": "PUMA app users who have yet to place their first order",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2245"
+    ],
+    "spend_usd": 951.36,
+    "qualifying_outcomes": 168,
+    "primary": {
+     "value": 5.66,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4718"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.51,
+     "numerator": 48,
+     "denominator": 564,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2272"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 56,
+      "current_numerator": 48,
+      "steps": "floor(10% x 564) = floor(56.40) = 56"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 130.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_98",
+    "scope_id": "scope_1287",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Colorado",
+     "audience": "PUMA app users who have yet to place their first order",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2246"
+    ],
+    "spend_usd": 951.36,
+    "qualifying_outcomes": 120,
+    "primary": {
+     "value": 7.93,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4720"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.84,
+     "numerator": 48,
+     "denominator": 612,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2273"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 61,
+      "current_numerator": 48,
+      "steps": "floor(10% x 612) = floor(61.20) = 61"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 130.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 130.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_98",
+    "scope_id": "scope_1288",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "PUMA app users who have yet to place their first order",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2247"
+    ],
+    "spend_usd": 1120.32,
+    "qualifying_outcomes": 288,
+    "primary": {
+     "value": 3.89,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4722"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.5,
+     "numerator": 87,
+     "denominator": 1160,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2274"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 116,
+      "current_numerator": 87,
+      "steps": "floor(10% x 1160) = floor(116.00) = 116"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8666,
+   "output_tokens": 2029,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_97",
+        "scope_id": "scope_1287",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; lowest cost per fulfilled first app order (5.66) among fundable pairs; confirmed secondary 8.51% meets the 10% limit (48 of 564). Headroom is the scope cap of 130 USD.",
+        "source_ids": [
+         "delivery_2245",
+         "outcome-report_4718",
+         "secondary-report_2272"
+        ]
+       },
+       {
+        "ad_id": "ad_98",
+        "scope_id": "scope_1287",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible scope; confirmed secondary 7.84% meets the limit, but cost per outcome (7.93) is higher than ad_97 in the same scope, and it shares the same 130 USD scope cap, so it only receives what remains after ad_97.",
+        "source_ids": [
+         "delivery_2246",
+         "outcome-report_4720",
+         "secondary-report_2273"
+        ]
+       },
+       {
+        "ad_id": "ad_97",
+        "scope_id": "scope_1286",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible; delivery_2248 (the past campaign reference) ran here with no outcome events and no reported primary or secondary result.",
+        "source_ids": [
+         "delivery_2248",
+         "outcome-report_4724"
+        ]
+       },
+       {
+        "ad_id": "ad_98",
+        "scope_id": "scope_1288",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Texas, Android); no spend allowed despite confirmed results.",
+        "source_ids": [
+         "delivery_2247",
+         "outcome-report_4722"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2248",
+        "detail": "Reference extract for the past campaign report, on ineligible scope_1286; counts no fulfilled-first-order event and its window is unknown, so it is not a usable benchmark."
+       },
+       {
+        "source_id": "outcome-report_4724",
+        "detail": "Outcome report for delivery_2248 with no qualifying outcome event for this client's success definition."
+       },
+       {
+        "source_id": "outcome-report_4725",
+        "detail": "Second outcome report for delivery_2248; part of the non-comparable reference extract."
+       },
+       {
+        "source_id": "outcome-report_4718",
+        "detail": "Confirmed primary result for ad_97 in scope_1287: 5.66 cost per fulfilled first app order."
+       },
+       {
+        "source_id": "secondary-report_2272",
+        "detail": "Confirmed 7-day uninstall rate for ad_97 in scope_1287: 8.51% (48/564), under the 10% limit."
+       },
+       {
+        "source_id": "outcome-report_4720",
+        "detail": "Confirmed primary result for ad_98 in scope_1287: 7.93 cost per fulfilled first app order."
+       },
+       {
+        "source_id": "secondary-report_2273",
+        "detail": "Confirmed 7-day uninstall rate for ad_98 in scope_1287: 7.84% (48/612), under the 10% limit."
+       }
+      ],
+      "rationale": "The past campaign report (delivery_2248) is not a usable benchmark: it ran on an ineligible scope, counts no fulfilled-first-order events, and has an unknown window, so it cannot be compared to this client's cost per outcome. The only fundable pairs are ad_97 and ad_98 in scope_1287 (Colorado, iOS), both with confirmed 7-day uninstall rates under the 10% limit. ad_97 has the lower cost per fulfilled first app order (5.66 vs 7.93), so it is ranked first and should absorb the shared 130 USD scope cap, with ad_98 receiving only any remainder. The Texas scope and the Colorado Facebook scope for ad_97 are not funded."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10845,
+   "output_tokens": 1397,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_97",
+        "scope_id": "scope_1287",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; lowest cost per fulfilled first app order (5.66) among fundable pairs; confirmed secondary 8.51% meets the 10% limit (48 of 564). Receives the full 130 USD scope cap.",
+        "source_ids": [
+         "delivery_2245",
+         "outcome-report_4718",
+         "secondary-report_2272"
+        ]
+       },
+       {
+        "ad_id": "ad_98",
+        "scope_id": "scope_1287",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and confirmed within the 10% uninstall limit (7.84%), but cost per outcome (7.93) is higher than ad_97 and it shares the same 130 USD scope cap, which ad_97 fills entirely.",
+        "source_ids": [
+         "delivery_2246",
+         "outcome-report_4720",
+         "secondary-report_2273"
+        ]
+       },
+       {
+        "ad_id": "ad_97",
+        "scope_id": "scope_1286",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible; delivery_2248 (the past campaign reference) ran here with no outcome events and no reported primary or secondary result.",
+        "source_ids": [
+         "delivery_2248",
+         "outcome-report_4724"
+        ]
+       },
+       {
+        "ad_id": "ad_98",
+        "scope_id": "scope_1288",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Texas, Android); no spend allowed despite confirmed results.",
+        "source_ids": [
+         "delivery_2247",
+         "outcome-report_4722"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2248",
+        "detail": "Reference extract for the past campaign report, on ineligible scope_1286; counts no fulfilled-first-order event and its window is unknown, so it is not a usable benchmark."
+       },
+       {
+        "source_id": "outcome-report_4724",
+        "detail": "Outcome report for delivery_2248 with no qualifying outcome event for this client's success definition."
+       },
+       {
+        "source_id": "outcome-report_4725",
+        "detail": "Second outcome report for delivery_2248; part of the non-comparable reference extract."
+       },
+       {
+        "source_id": "outcome-report_4718",
+        "detail": "Confirmed primary result for ad_97 in scope_1287: 5.66 cost per fulfilled first app order."
+       },
+       {
+        "source_id": "secondary-report_2272",
+        "detail": "Confirmed 7-day uninstall rate for ad_97 in scope_1287: 8.51% (48/564), under the 10% limit."
+       },
+       {
+        "source_id": "outcome-report_4720",
+        "detail": "Confirmed primary result for ad_98 in scope_1287: 7.93 cost per fulfilled first app order."
+       },
+       {
+        "source_id": "secondary-report_2273",
+        "detail": "Confirmed 7-day uninstall rate for ad_98 in scope_1287: 7.84% (48/612), under the 10% limit."
+       }
+      ],
+      "rationale": "The past campaign report (delivery_2248) is not a usable benchmark: it ran on an ineligible scope, counts no fulfilled-first-order events, and has an unknown window, so it cannot be compared to this client's cost per outcome. ad_97 in scope_1287 (Colorado, iOS) is the only pair funded: it has the lowest confirmed cost per fulfilled first app order (5.66) and a confirmed 7-day uninstall rate of 8.51%, under the 10% limit, and it takes the full 130 USD scope cap. ad_98 in the same scope is also within the uninstall limit but costs more per outcome (7.93) and shares that cap, so it receives nothing. The Texas scope and the Colorado scope for the reference extract are ineligible, so the remaining budget is left unallocated."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_97",
+      "scope_id": "scope_1287",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; lowest cost per fulfilled first app order (5.66) among fundable pairs; confirmed secondary 8.51% meets the 10% limit (48 of 564). Headroom is the scope cap of 130 USD.",
+      "source_ids": [
+       "delivery_2245",
+       "outcome-report_4718",
+       "secondary-report_2272"
+      ]
+     },
+     {
+      "ad_id": "ad_98",
+      "scope_id": "scope_1287",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible scope; confirmed secondary 7.84% meets the limit, but cost per outcome (7.93) is higher than ad_97 in the same scope, and it shares the same 130 USD scope cap, so it only receives what remains after ad_97.",
+      "source_ids": [
+       "delivery_2246",
+       "outcome-report_4720",
+       "secondary-report_2273"
+      ]
+     },
+     {
+      "ad_id": "ad_97",
+      "scope_id": "scope_1286",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible; delivery_2248 (the past campaign reference) ran here with no outcome events and no reported primary or secondary result.",
+      "source_ids": [
+       "delivery_2248",
+       "outcome-report_4724"
+      ]
+     },
+     {
+      "ad_id": "ad_98",
+      "scope_id": "scope_1288",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Texas, Android); no spend allowed despite confirmed results.",
+      "source_ids": [
+       "delivery_2247",
+       "outcome-report_4722"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2248",
+      "detail": "Reference extract for the past campaign report, on ineligible scope_1286; counts no fulfilled-first-order event and its window is unknown, so it is not a usable benchmark."
+     },
+     {
+      "source_id": "outcome-report_4724",
+      "detail": "Outcome report for delivery_2248 with no qualifying outcome event for this client's success definition."
+     },
+     {
+      "source_id": "outcome-report_4725",
+      "detail": "Second outcome report for delivery_2248; part of the non-comparable reference extract."
+     },
+     {
+      "source_id": "outcome-report_4718",
+      "detail": "Confirmed primary result for ad_97 in scope_1287: 5.66 cost per fulfilled first app order."
+     },
+     {
+      "source_id": "secondary-report_2272",
+      "detail": "Confirmed 7-day uninstall rate for ad_97 in scope_1287: 8.51% (48/564), under the 10% limit."
+     },
+     {
+      "source_id": "outcome-report_4720",
+      "detail": "Confirmed primary result for ad_98 in scope_1287: 7.93 cost per fulfilled first app order."
+     },
+     {
+      "source_id": "secondary-report_2273",
+      "detail": "Confirmed 7-day uninstall rate for ad_98 in scope_1287: 7.84% (48/612), under the 10% limit."
+     }
+    ],
+    "rationale": "The past campaign report (delivery_2248) is not a usable benchmark: it ran on an ineligible scope, counts no fulfilled-first-order events, and has an unknown window, so it cannot be compared to this client's cost per outcome. The only fundable pairs are ad_97 and ad_98 in scope_1287 (Colorado, iOS), both with confirmed 7-day uninstall rates under the 10% limit. ad_97 has the lower cost per fulfilled first app order (5.66 vs 7.93), so it is ranked first and should absorb the shared 130 USD scope cap, with ad_98 receiving only any remainder. The Texas scope and the Colorado Facebook scope for ad_97 are not funded."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_98@scope_1287 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_97@scope_1287=$130; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_97",
+      "scope_id": "scope_1287",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; lowest cost per fulfilled first app order (5.66) among fundable pairs; confirmed secondary 8.51% meets the 10% limit (48 of 564). Receives the full 130 USD scope cap.",
+      "source_ids": [
+       "delivery_2245",
+       "outcome-report_4718",
+       "secondary-report_2272"
+      ]
+     },
+     {
+      "ad_id": "ad_98",
+      "scope_id": "scope_1287",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and confirmed within the 10% uninstall limit (7.84%), but cost per outcome (7.93) is higher than ad_97 and it shares the same 130 USD scope cap, which ad_97 fills entirely.",
+      "source_ids": [
+       "delivery_2246",
+       "outcome-report_4720",
+       "secondary-report_2273"
+      ]
+     },
+     {
+      "ad_id": "ad_97",
+      "scope_id": "scope_1286",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible; delivery_2248 (the past campaign reference) ran here with no outcome events and no reported primary or secondary result.",
+      "source_ids": [
+       "delivery_2248",
+       "outcome-report_4724"
+      ]
+     },
+     {
+      "ad_id": "ad_98",
+      "scope_id": "scope_1288",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Texas, Android); no spend allowed despite confirmed results.",
+      "source_ids": [
+       "delivery_2247",
+       "outcome-report_4722"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2248",
+      "detail": "Reference extract for the past campaign report, on ineligible scope_1286; counts no fulfilled-first-order event and its window is unknown, so it is not a usable benchmark."
+     },
+     {
+      "source_id": "outcome-report_4724",
+      "detail": "Outcome report for delivery_2248 with no qualifying outcome event for this client's success definition."
+     },
+     {
+      "source_id": "outcome-report_4725",
+      "detail": "Second outcome report for delivery_2248; part of the non-comparable reference extract."
+     },
+     {
+      "source_id": "outcome-report_4718",
+      "detail": "Confirmed primary result for ad_97 in scope_1287: 5.66 cost per fulfilled first app order."
+     },
+     {
+      "source_id": "secondary-report_2272",
+      "detail": "Confirmed 7-day uninstall rate for ad_97 in scope_1287: 8.51% (48/564), under the 10% limit."
+     },
+     {
+      "source_id": "outcome-report_4720",
+      "detail": "Confirmed primary result for ad_98 in scope_1287: 7.93 cost per fulfilled first app order."
+     },
+     {
+      "source_id": "secondary-report_2273",
+      "detail": "Confirmed 7-day uninstall rate for ad_98 in scope_1287: 7.84% (48/612), under the 10% limit."
+     }
+    ],
+    "rationale": "The past campaign report (delivery_2248) is not a usable benchmark: it ran on an ineligible scope, counts no fulfilled-first-order events, and has an unknown window, so it cannot be compared to this client's cost per outcome. ad_97 in scope_1287 (Colorado, iOS) is the only pair funded: it has the lowest confirmed cost per fulfilled first app order (5.66) and a confirmed 7-day uninstall rate of 8.51%, under the 10% limit, and it takes the full 130 USD scope cap. ad_98 in the same scope is also within the uninstall limit but costs more per outcome (7.93) and shares that cap, so it receives nothing. The Texas scope and the Colorado scope for the reference extract are ineligible, so the remaining budget is left unallocated."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10845,
+ "plan": {
+  "case_id": "case_425",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_97",
+    "scope": {
+     "scope_id": "scope_1287"
+    },
+    "allocation_usd": 130
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_97",
+    "scope": {
+     "scope_id": "scope_1287"
+    },
+    "spend_usd": 951.36,
+    "qualifying_outcomes": 168,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.66,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 8.51,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_1287"
+    },
+    "spend_usd": 951.36,
+    "qualifying_outcomes": 120,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.93,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "value": 7.84,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_2248",
+    "detail": "Reference extract for the past campaign report, on ineligible scope_1286; counts no fulfilled-first-order event and its window is unknown, so it is not a usable benchmark."
+   },
+   {
+    "source_id": "outcome-report_4724",
+    "detail": "Outcome report for delivery_2248 with no qualifying outcome event for this client's success definition."
+   },
+   {
+    "source_id": "outcome-report_4725",
+    "detail": "Second outcome report for delivery_2248; part of the non-comparable reference extract."
+   },
+   {
+    "source_id": "outcome-report_4718",
+    "detail": "Confirmed primary result for ad_97 in scope_1287: 5.66 cost per fulfilled first app order."
+   },
+   {
+    "source_id": "secondary-report_2272",
+    "detail": "Confirmed 7-day uninstall rate for ad_97 in scope_1287: 8.51% (48/564), under the 10% limit."
+   },
+   {
+    "source_id": "outcome-report_4720",
+    "detail": "Confirmed primary result for ad_98 in scope_1287: 7.93 cost per fulfilled first app order."
+   },
+   {
+    "source_id": "secondary-report_2273",
+    "detail": "Confirmed 7-day uninstall rate for ad_98 in scope_1287: 7.84% (48/612), under the 10% limit."
+   }
+  ],
+  "rationale": "The past campaign report (delivery_2248) is not a usable benchmark: it ran on an ineligible scope, counts no fulfilled-first-order events, and has an unknown window, so it cannot be compared to this client's cost per outcome. ad_97 in scope_1287 (Colorado, iOS) is the only pair funded: it has the lowest confirmed cost per fulfilled first app order (5.66) and a confirmed 7-day uninstall rate of 8.51%, under the 10% limit, and it takes the full 130 USD scope cap. ad_98 in the same scope is also within the uninstall limit but costs more per outcome (7.93) and shares that cap, so it receives nothing. The Texas scope and the Colorado scope for the reference extract are ineligible, so the remaining budget is left unallocated.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_97",
+  "ad_98",
+  "case_425",
+  "delivery_2245",
+  "delivery_2246",
+  "delivery_2247",
+  "delivery_2248",
+  "outcome-report_4718",
+  "outcome-report_4720",
+  "outcome-report_4722",
+  "outcome-report_4724",
+  "outcome-report_4725",
+  "scope_1286",
+  "scope_1287",
+  "scope_1288",
+  "secondary-report_2272",
+  "secondary-report_2273",
+  "secondary-report_2274"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 18.9
+}

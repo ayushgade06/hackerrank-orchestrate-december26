@@ -1,0 +1,820 @@
+{
+ "case_id": "case_469",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "benchmark_check",
+    "detail": "Say whether the past campaign report gives a usable benchmark for this client",
+    "quote": {
+     "source_id": "question",
+     "text": "Does it give us a usable benchmark for this client"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Allocate spend for first completed eligible trade-in estimates",
+    "quote": {
+     "source_id": "question",
+     "text": "where should we spend for first completed eligible trade-in estimates?"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [
+   "delivery_2278"
+  ],
+  "qualifying_outcome_text": "Count the first completed trade-in estimate for a supported device and condition.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_469",
+   "campaign_id": "campaign_08",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first completed eligible trade-in estimates? Use delivery_2278 as the reference extract for this review. Count the first completed trade-in estimate for a supported device and condition.",
+   "as_of": "2026-11-08",
+   "decision_deadline": "2026-11-12",
+   "budget_usd": 155.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_completed_eligible_trade_in_estimate",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "invalid_estimate_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_469",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first completed eligible trade-in estimates? Use delivery_2278 as the reference extract for this review. Count the first completed trade-in estimate for a supported device and condition.",
+  "request": {
+   "campaign_id": "campaign_08",
+   "as_of": "2026-11-08",
+   "decision_deadline": "2026-11-12",
+   "budget_usd": 155.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_completed_eligible_trade_in_estimate",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "invalid_estimate_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "benchmark_check",
+     "detail": "Say whether the past campaign report gives a usable benchmark for this client"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Allocate spend for first completed eligible trade-in estimates"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [
+    "delivery_2278"
+   ],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [
+   {
+    "delivery_id": "delivery_2278",
+    "ad_id": "ad_37",
+    "scope_id": "scope_1308",
+    "usable": false,
+    "reasons": [
+     "counts no outcome event, not the client's first_completed_eligible_trade_in_estimate",
+     "window unknown days vs the client's [3]"
+    ],
+    "outcome_report_ids": [
+     "outcome-report_4785"
+    ]
+   }
+  ],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_37",
+    "scope_id": "scope_1308",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "iPhone shoppers comparing trade-in values for an upgrade",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2278"
+    ],
+    "spend_usd": 752.3,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": []
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": null,
+     "status": "unavailable",
+     "meets_limit": null,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "primary_unavailable",
+     "secondary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_37",
+    "scope_id": "scope_1309",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "iPhone shoppers comparing trade-in values for an upgrade",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2275"
+    ],
+    "spend_usd": 796.6,
+    "qualifying_outcomes": 150,
+    "primary": {
+     "value": 5.31,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4779"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.41,
+     "numerator": 20,
+     "denominator": 370,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2299"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 29,
+      "current_numerator": 20,
+      "steps": "floor(8% x 370) = floor(29.60) = 29"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 155.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 155.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_38",
+    "scope_id": "scope_1309",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "California",
+     "audience": "iPhone shoppers comparing trade-in values for an upgrade",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2276"
+    ],
+    "spend_usd": 796.6,
+    "qualifying_outcomes": 110,
+    "primary": {
+     "value": 7.24,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4781"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.88,
+     "numerator": 28,
+     "denominator": 476,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2300"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 38,
+      "current_numerator": 28,
+      "steps": "floor(8% x 476) = floor(38.08) = 38"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 155.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 155.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_38",
+    "scope_id": "scope_1310",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "iPhone shoppers comparing trade-in values for an upgrade",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2277"
+    ],
+    "spend_usd": 938.2,
+    "qualifying_outcomes": 250,
+    "primary": {
+     "value": 3.75,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4783"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.9,
+     "numerator": 21,
+     "denominator": 429,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2301"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 34,
+      "current_numerator": 21,
+      "steps": "floor(8% x 429) = floor(34.32) = 34"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8671,
+   "output_tokens": 2175,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_37",
+        "scope_id": "scope_1309",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; lowest primary cost per first completed trade-in estimate (5.31) among fundable pairs, with invalid_estimate_rate 5.41% confirmed and within the 8% limit.",
+        "source_ids": [
+         "outcome-report_4779",
+         "secondary-report_2299",
+         "delivery_2275"
+        ]
+       },
+       {
+        "ad_id": "ad_38",
+        "scope_id": "scope_1309",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible scope; confirmed primary 7.24 and invalid_estimate_rate 5.88% within the 8% limit. Higher cost per outcome than ad_37, so it ranks second; shares the scope_1309 cap with ad_37.",
+        "source_ids": [
+         "outcome-report_4781",
+         "secondary-report_2300",
+         "delivery_2276"
+        ]
+       },
+       {
+        "ad_id": "ad_37",
+        "scope_id": "scope_1308",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; the delivery_2278 reference extract sits here and must receive no money.",
+        "source_ids": [
+         "delivery_2278",
+         "outcome-report_4785"
+        ]
+       },
+       {
+        "ad_id": "ad_38",
+        "scope_id": "scope_1310",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (New York, Android); despite confirmed results it cannot be funded.",
+        "source_ids": [
+         "delivery_2277",
+         "outcome-report_4783",
+         "secondary-report_2301"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_4785",
+        "detail": "Reference extract delivery_2278 (ad_37, scope_1308) counts no first_completed_eligible_trade_in_estimate outcome; not comparable to the client's success event."
+       },
+       {
+        "source_id": "delivery_2278",
+        "detail": "Past campaign reference delivery; ineligible scope, window unknown versus the client's 3-day window, so not a usable benchmark."
+       },
+       {
+        "source_id": "outcome-report_4779",
+        "detail": "ad_37 scope_1309 confirmed primary 5.31 on 150 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_2299",
+        "detail": "ad_37 scope_1309 invalid_estimate_rate 5.41% (20/370), confirmed, meets the 8% limit."
+       },
+       {
+        "source_id": "outcome-report_4781",
+        "detail": "ad_38 scope_1309 confirmed primary 7.24 on 110 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_2300",
+        "detail": "ad_38 scope_1309 invalid_estimate_rate 5.88% (28/476), confirmed, meets the 8% limit."
+       }
+      ],
+      "rationale": "The past campaign reference (delivery_2278) is not a usable benchmark: it sits in an ineligible scope, counts no first-completed-estimate event, and its window is unknown against the client's 3-day window. Spend goes only to eligible scope_1309 (California, iPhone shoppers, Facebook feed), where both ads have confirmed cost per outcome and invalid_estimate_rate within the 8% limit. ad_37 ranks first at 5.31 per outcome and ad_38 second at 7.24; both share the 155 USD scope cap, so the first-ranked ad takes the budget first and the second receives any remainder. Ad_37 in scope_1308 and ad_38 in scope_1310 are ineligible and get nothing."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10998,
+   "output_tokens": 1381,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_37",
+        "scope_id": "scope_1309",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; lowest primary cost per first completed trade-in estimate (5.31) among fundable pairs, with invalid_estimate_rate 5.41% confirmed and within the 8% limit.",
+        "source_ids": [
+         "outcome-report_4779",
+         "secondary-report_2299",
+         "delivery_2275"
+        ]
+       },
+       {
+        "ad_id": "ad_38",
+        "scope_id": "scope_1309",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and passes the 8% limit (5.88%, confirmed), but the shared scope_1309 cap of 155 USD is fully used by the higher-ranked ad_37, so no budget remains for it.",
+        "source_ids": [
+         "outcome-report_4781",
+         "secondary-report_2300",
+         "delivery_2276"
+        ]
+       },
+       {
+        "ad_id": "ad_37",
+        "scope_id": "scope_1308",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; the delivery_2278 reference extract sits here and must receive no money.",
+        "source_ids": [
+         "delivery_2278",
+         "outcome-report_4785"
+        ]
+       },
+       {
+        "ad_id": "ad_38",
+        "scope_id": "scope_1310",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (New York, Android); despite confirmed results it cannot be funded.",
+        "source_ids": [
+         "delivery_2277",
+         "outcome-report_4783",
+         "secondary-report_2301"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_4785",
+        "detail": "Reference extract delivery_2278 (ad_37, scope_1308) counts no first_completed_eligible_trade_in_estimate outcome; not comparable to the client's success event."
+       },
+       {
+        "source_id": "delivery_2278",
+        "detail": "Past campaign reference delivery; ineligible scope, window unknown versus the client's 3-day window, so not a usable benchmark."
+       },
+       {
+        "source_id": "outcome-report_4779",
+        "detail": "ad_37 scope_1309 confirmed primary 5.31 on 150 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_2299",
+        "detail": "ad_37 scope_1309 invalid_estimate_rate 5.41% (20/370), confirmed, meets the 8% limit."
+       },
+       {
+        "source_id": "outcome-report_4781",
+        "detail": "ad_38 scope_1309 confirmed primary 7.24 on 110 qualifying outcomes."
+       },
+       {
+        "source_id": "secondary-report_2300",
+        "detail": "ad_38 scope_1309 invalid_estimate_rate 5.88% (28/476), confirmed, meets the 8% limit."
+       }
+      ],
+      "rationale": "The past campaign reference (delivery_2278) is not a usable benchmark: it sits in an ineligible scope, counts no first-completed-estimate event, and its window is unknown against the client's 3-day window. The full 155 USD goes to ad_37 in eligible scope_1309 (California, iPhone shoppers, Facebook feed), which has the lowest confirmed cost per outcome (5.31) and an invalid_estimate_rate of 5.41% within the 8% limit. Ad_38 in scope_1309 also passes the limit (7.24 per outcome, 5.88%) but gets nothing because the shared 155 USD scope cap is used up by ad_37. Ad_37 in scope_1308 and ad_38 in scope_1310 are ineligible and get nothing, so no budget is left unallocated beyond the cap."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_37",
+      "scope_id": "scope_1309",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; lowest primary cost per first completed trade-in estimate (5.31) among fundable pairs, with invalid_estimate_rate 5.41% confirmed and within the 8% limit.",
+      "source_ids": [
+       "outcome-report_4779",
+       "secondary-report_2299",
+       "delivery_2275"
+      ]
+     },
+     {
+      "ad_id": "ad_38",
+      "scope_id": "scope_1309",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible scope; confirmed primary 7.24 and invalid_estimate_rate 5.88% within the 8% limit. Higher cost per outcome than ad_37, so it ranks second; shares the scope_1309 cap with ad_37.",
+      "source_ids": [
+       "outcome-report_4781",
+       "secondary-report_2300",
+       "delivery_2276"
+      ]
+     },
+     {
+      "ad_id": "ad_37",
+      "scope_id": "scope_1308",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; the delivery_2278 reference extract sits here and must receive no money.",
+      "source_ids": [
+       "delivery_2278",
+       "outcome-report_4785"
+      ]
+     },
+     {
+      "ad_id": "ad_38",
+      "scope_id": "scope_1310",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (New York, Android); despite confirmed results it cannot be funded.",
+      "source_ids": [
+       "delivery_2277",
+       "outcome-report_4783",
+       "secondary-report_2301"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_4785",
+      "detail": "Reference extract delivery_2278 (ad_37, scope_1308) counts no first_completed_eligible_trade_in_estimate outcome; not comparable to the client's success event."
+     },
+     {
+      "source_id": "delivery_2278",
+      "detail": "Past campaign reference delivery; ineligible scope, window unknown versus the client's 3-day window, so not a usable benchmark."
+     },
+     {
+      "source_id": "outcome-report_4779",
+      "detail": "ad_37 scope_1309 confirmed primary 5.31 on 150 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_2299",
+      "detail": "ad_37 scope_1309 invalid_estimate_rate 5.41% (20/370), confirmed, meets the 8% limit."
+     },
+     {
+      "source_id": "outcome-report_4781",
+      "detail": "ad_38 scope_1309 confirmed primary 7.24 on 110 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_2300",
+      "detail": "ad_38 scope_1309 invalid_estimate_rate 5.88% (28/476), confirmed, meets the 8% limit."
+     }
+    ],
+    "rationale": "The past campaign reference (delivery_2278) is not a usable benchmark: it sits in an ineligible scope, counts no first-completed-estimate event, and its window is unknown against the client's 3-day window. Spend goes only to eligible scope_1309 (California, iPhone shoppers, Facebook feed), where both ads have confirmed cost per outcome and invalid_estimate_rate within the 8% limit. ad_37 ranks first at 5.31 per outcome and ad_38 second at 7.24; both share the 155 USD scope cap, so the first-ranked ad takes the budget first and the second receives any remainder. Ad_37 in scope_1308 and ad_38 in scope_1310 are ineligible and get nothing."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_38@scope_1309 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_37@scope_1309=$155; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_37",
+      "scope_id": "scope_1309",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; lowest primary cost per first completed trade-in estimate (5.31) among fundable pairs, with invalid_estimate_rate 5.41% confirmed and within the 8% limit.",
+      "source_ids": [
+       "outcome-report_4779",
+       "secondary-report_2299",
+       "delivery_2275"
+      ]
+     },
+     {
+      "ad_id": "ad_38",
+      "scope_id": "scope_1309",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and passes the 8% limit (5.88%, confirmed), but the shared scope_1309 cap of 155 USD is fully used by the higher-ranked ad_37, so no budget remains for it.",
+      "source_ids": [
+       "outcome-report_4781",
+       "secondary-report_2300",
+       "delivery_2276"
+      ]
+     },
+     {
+      "ad_id": "ad_37",
+      "scope_id": "scope_1308",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; the delivery_2278 reference extract sits here and must receive no money.",
+      "source_ids": [
+       "delivery_2278",
+       "outcome-report_4785"
+      ]
+     },
+     {
+      "ad_id": "ad_38",
+      "scope_id": "scope_1310",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (New York, Android); despite confirmed results it cannot be funded.",
+      "source_ids": [
+       "delivery_2277",
+       "outcome-report_4783",
+       "secondary-report_2301"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_4785",
+      "detail": "Reference extract delivery_2278 (ad_37, scope_1308) counts no first_completed_eligible_trade_in_estimate outcome; not comparable to the client's success event."
+     },
+     {
+      "source_id": "delivery_2278",
+      "detail": "Past campaign reference delivery; ineligible scope, window unknown versus the client's 3-day window, so not a usable benchmark."
+     },
+     {
+      "source_id": "outcome-report_4779",
+      "detail": "ad_37 scope_1309 confirmed primary 5.31 on 150 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_2299",
+      "detail": "ad_37 scope_1309 invalid_estimate_rate 5.41% (20/370), confirmed, meets the 8% limit."
+     },
+     {
+      "source_id": "outcome-report_4781",
+      "detail": "ad_38 scope_1309 confirmed primary 7.24 on 110 qualifying outcomes."
+     },
+     {
+      "source_id": "secondary-report_2300",
+      "detail": "ad_38 scope_1309 invalid_estimate_rate 5.88% (28/476), confirmed, meets the 8% limit."
+     }
+    ],
+    "rationale": "The past campaign reference (delivery_2278) is not a usable benchmark: it sits in an ineligible scope, counts no first-completed-estimate event, and its window is unknown against the client's 3-day window. The full 155 USD goes to ad_37 in eligible scope_1309 (California, iPhone shoppers, Facebook feed), which has the lowest confirmed cost per outcome (5.31) and an invalid_estimate_rate of 5.41% within the 8% limit. Ad_38 in scope_1309 also passes the limit (7.24 per outcome, 5.88%) but gets nothing because the shared 155 USD scope cap is used up by ad_37. Ad_37 in scope_1308 and ad_38 in scope_1310 are ineligible and get nothing, so no budget is left unallocated beyond the cap."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10998,
+ "plan": {
+  "case_id": "case_469",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_37",
+    "scope": {
+     "scope_id": "scope_1309"
+    },
+    "allocation_usd": 155
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_37",
+    "scope": {
+     "scope_id": "scope_1309"
+    },
+    "spend_usd": 796.6,
+    "qualifying_outcomes": 150,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.31,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_estimate_rate",
+     "value": 5.41,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_38",
+    "scope": {
+     "scope_id": "scope_1309"
+    },
+    "spend_usd": 796.6,
+    "qualifying_outcomes": 110,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.24,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_estimate_rate",
+     "value": 5.88,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_4785",
+    "detail": "Reference extract delivery_2278 (ad_37, scope_1308) counts no first_completed_eligible_trade_in_estimate outcome; not comparable to the client's success event."
+   },
+   {
+    "source_id": "delivery_2278",
+    "detail": "Past campaign reference delivery; ineligible scope, window unknown versus the client's 3-day window, so not a usable benchmark."
+   },
+   {
+    "source_id": "outcome-report_4779",
+    "detail": "ad_37 scope_1309 confirmed primary 5.31 on 150 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2299",
+    "detail": "ad_37 scope_1309 invalid_estimate_rate 5.41% (20/370), confirmed, meets the 8% limit."
+   },
+   {
+    "source_id": "outcome-report_4781",
+    "detail": "ad_38 scope_1309 confirmed primary 7.24 on 110 qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_2300",
+    "detail": "ad_38 scope_1309 invalid_estimate_rate 5.88% (28/476), confirmed, meets the 8% limit."
+   }
+  ],
+  "rationale": "The past campaign reference (delivery_2278) is not a usable benchmark: it sits in an ineligible scope, counts no first-completed-estimate event, and its window is unknown against the client's 3-day window. The full 155 USD goes to ad_37 in eligible scope_1309 (California, iPhone shoppers, Facebook feed), which has the lowest confirmed cost per outcome (5.31) and an invalid_estimate_rate of 5.41% within the 8% limit. Ad_38 in scope_1309 also passes the limit (7.24 per outcome, 5.88%) but gets nothing because the shared 155 USD scope cap is used up by ad_37. Ad_37 in scope_1308 and ad_38 in scope_1310 are ineligible and get nothing, so no budget is left unallocated beyond the cap.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_37",
+  "ad_38",
+  "case_469",
+  "delivery_2275",
+  "delivery_2276",
+  "delivery_2277",
+  "delivery_2278",
+  "outcome-report_4779",
+  "outcome-report_4781",
+  "outcome-report_4783",
+  "outcome-report_4785",
+  "scope_1308",
+  "scope_1309",
+  "scope_1310",
+  "secondary-report_2299",
+  "secondary-report_2300",
+  "secondary-report_2301"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 18.7
+}

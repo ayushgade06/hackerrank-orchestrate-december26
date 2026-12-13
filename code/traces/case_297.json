@@ -1,0 +1,1115 @@
+{
+ "case_id": "case_297",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Say where the next spend should go, backed by the most efficient qualified delivery for retained orders with a featured Creme Bar",
+    "quote": {
+     "source_id": "question",
+     "text": "Where would the next spend be backed by the most efficient qualified delivery for retained orders containing a featured Creme Bar?"
+    }
+   },
+   {
+    "kind": "analyze_comparison",
+    "detail": "Explain which breakdown matters for the decision",
+    "quote": {
+     "source_id": "question",
+     "text": "Explain which breakdown matters."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_297",
+   "campaign_id": "campaign_27",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for retained orders containing a featured Creme Bar? Explain which breakdown matters. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+   "as_of": "2026-05-08",
+   "decision_deadline": "2026-05-12",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_297",
+  "question": "Where would the next spend be backed by the most efficient qualified delivery for retained orders containing a featured Creme Bar? Explain which breakdown matters. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+  "request": {
+   "campaign_id": "campaign_27",
+   "as_of": "2026-05-08",
+   "decision_deadline": "2026-05-12",
+   "budget_usd": 160.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Say where the next spend should go, backed by the most efficient qualified delivery for retained orders with a featured Creme Bar"
+    },
+    {
+     "kind": "analyze_comparison",
+     "detail": "Explain which breakdown matters for the decision"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_831",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Chocolate shoppers who used the Creme Bars store finder",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1592"
+    ],
+    "spend_usd": 1494.22,
+    "qualifying_outcomes": 238,
+    "primary": {
+     "value": 6.28,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3349"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.21,
+     "numerator": 154,
+     "denominator": 1876,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1661"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 187,
+      "current_numerator": 154,
+      "steps": "floor(10% x 1876) = floor(187.60) = 187"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_128",
+    "scope_id": "scope_831",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Chocolate shoppers who used the Creme Bars store finder",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1593"
+    ],
+    "spend_usd": 1494.22,
+    "qualifying_outcomes": 126,
+    "primary": {
+     "value": 11.86,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3351"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.14,
+     "numerator": 84,
+     "denominator": 1176,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1662"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 117,
+      "current_numerator": 84,
+      "steps": "floor(10% x 1176) = floor(117.60) = 117"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 160.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 160.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_832",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Chocolate shoppers who used the Creme Bars store finder",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1594"
+    ],
+    "spend_usd": 1494.22,
+    "qualifying_outcomes": 112,
+    "primary": {
+     "value": 13.34,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3353"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.94,
+     "numerator": 70,
+     "denominator": 1008,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1663"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 100,
+      "current_numerator": 70,
+      "steps": "floor(10% x 1008) = floor(100.80) = 100"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero"
+    ]
+   },
+   {
+    "ad_id": "ad_128",
+    "scope_id": "scope_832",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Northeast",
+     "audience": "Chocolate shoppers who used the Creme Bars store finder",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1595"
+    ],
+    "spend_usd": 1494.22,
+    "qualifying_outcomes": 294,
+    "primary": {
+     "value": 5.08,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3355"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.33,
+     "numerator": 98,
+     "denominator": 1176,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1664"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 117,
+      "current_numerator": 98,
+      "steps": "floor(10% x 1176) = floor(117.60) = 117"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero"
+    ]
+   },
+   {
+    "ad_id": "ad_127",
+    "scope_id": "scope_833",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Midwest",
+     "audience": "Chocolate shoppers who used the Creme Bars store finder",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1596"
+    ],
+    "spend_usd": 3984.82,
+    "qualifying_outcomes": 280,
+    "primary": {
+     "value": 14.23,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3357"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.45,
+     "numerator": 98,
+     "denominator": 1316,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1665"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 131,
+      "current_numerator": 98,
+      "steps": "floor(10% x 1316) = floor(131.60) = 131"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_128",
+    "scope_id": "scope_833",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Midwest",
+     "audience": "Chocolate shoppers who used the Creme Bars store finder",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "25-34"
+    },
+    "delivery_ids": [
+     "delivery_1597"
+    ],
+    "spend_usd": 2822.68,
+    "qualifying_outcomes": 406,
+    "primary": {
+     "value": 6.95,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3359"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.41,
+     "numerator": 28,
+     "denominator": 518,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1666"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 51,
+      "current_numerator": 28,
+      "steps": "floor(10% x 518) = floor(51.80) = 51"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 9584,
+   "output_tokens": 2599,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_831",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible US Northeast mobile iOS scope; confirmed primary at 6.28 cost per retained-featured-bar order, the lowest cost among fundable pairs; secondary substitution rate 8.21% is confirmed at or below the 10% limit. Takes the scope's remaining headroom first.",
+        "source_ids": [
+         "delivery_1592",
+         "outcome-report_3349",
+         "secondary-report_1661"
+        ]
+       },
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_831",
+        "fund": true,
+        "priority": 2,
+        "reason": "Same eligible scope; confirmed secondary 7.14% meets the 10% limit, but cost per outcome 11.86 is higher than ad_127 here, so it ranks second and receives money only if scope headroom remains after priority 1.",
+        "source_ids": [
+         "delivery_1593",
+         "outcome-report_3351",
+         "secondary-report_1662"
+        ]
+       },
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_832",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible desktop web scope has zero headroom (scope cap closed), so no money can go here despite confirmed 13.34 cost per outcome and a passing secondary.",
+        "source_ids": [
+         "delivery_1594",
+         "outcome-report_3353",
+         "secondary-report_1663"
+        ]
+       },
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_832",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible desktop web scope is closed (scope cap zero) despite the lowest confirmed cost among eligible rows (5.08) and a passing secondary of 8.33%.",
+        "source_ids": [
+         "delivery_1595",
+         "outcome-report_3355",
+         "secondary-report_1664"
+        ]
+       },
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_833",
+        "fund": false,
+        "priority": null,
+        "reason": "Midwest Android scope is ineligible; it receives no money regardless of its confirmed results.",
+        "source_ids": [
+         "delivery_1596",
+         "outcome-report_3357",
+         "secondary-report_1665"
+        ]
+       },
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_833",
+        "fund": false,
+        "priority": null,
+        "reason": "Midwest Android scope is ineligible; it receives no money regardless of its confirmed results.",
+        "source_ids": [
+         "delivery_1597",
+         "outcome-report_3359",
+         "secondary-report_1666"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3349",
+        "detail": "ad_127 scope_831 confirmed cost per retained featured-bar order 6.28 on 238 outcomes"
+       },
+       {
+        "source_id": "secondary-report_1661",
+        "detail": "ad_127 scope_831 substitution 154/1876 = 8.21%, confirmed, within 10% limit"
+       },
+       {
+        "source_id": "outcome-report_3351",
+        "detail": "ad_128 scope_831 confirmed cost per outcome 11.86 on 126 outcomes"
+       },
+       {
+        "source_id": "secondary-report_1662",
+        "detail": "ad_128 scope_831 substitution 84/1176 = 7.14%, confirmed, within 10% limit"
+       },
+       {
+        "source_id": "outcome-report_3353",
+        "detail": "ad_127 scope_832 confirmed 13.34 but scope cap is zero"
+       },
+       {
+        "source_id": "outcome-report_3355",
+        "detail": "ad_128 scope_832 confirmed 5.08 but scope cap is zero"
+       },
+       {
+        "source_id": "outcome-report_3357",
+        "detail": "ad_127 scope_833 is ineligible (Midwest Android)"
+       },
+       {
+        "source_id": "outcome-report_3359",
+        "detail": "ad_128 scope_833 is ineligible (Midwest Android)"
+       }
+      ],
+      "rationale": "The next spend should go to scope_831 (US Northeast, Facebook feed, mobile iOS, 25-34), the only eligible scope with open headroom, where ad_127 has the lowest confirmed cost per retained order with a featured Creme Bar (6.28) and both ads pass the 10% substitution limit. The breakdown that matters is the device/OS scope, because caps and eligibility are set per scope: the desktop scope_832 has zero headroom and the Midwest Android scope_833 is ineligible, so their cheaper results cannot be funded. Ad_128 in scope_831 is kept as a second-priority fill only, since its cost per outcome is higher; the $160 budget should be spent on ad_127 first and any residual left unallocated rather than pushed into closed or ineligible scopes."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 12389,
+   "output_tokens": 1692,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_831",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible US Northeast mobile iOS scope; confirmed primary at 6.28 cost per retained-featured-bar order, the lowest cost among fundable pairs; secondary substitution rate 8.21% is confirmed at or below the 10% limit. Takes the scope's full remaining headroom.",
+        "source_ids": [
+         "delivery_1592",
+         "outcome-report_3349",
+         "secondary-report_1661"
+        ]
+       },
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_831",
+        "fund": false,
+        "priority": null,
+        "reason": "Same eligible scope with a confirmed passing secondary (7.14%), but cost per outcome 11.86 is higher than ad_127 and the shared scope headroom is used up by priority 1, so it receives no money.",
+        "source_ids": [
+         "delivery_1593",
+         "outcome-report_3351",
+         "secondary-report_1662"
+        ]
+       },
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_832",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible desktop web scope has zero headroom (scope cap closed), so no money can go here despite confirmed 13.34 cost per outcome and a passing secondary.",
+        "source_ids": [
+         "delivery_1594",
+         "outcome-report_3353",
+         "secondary-report_1663"
+        ]
+       },
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_832",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible desktop web scope is closed (scope cap zero) despite the lowest confirmed cost among eligible rows (5.08) and a passing secondary of 8.33%.",
+        "source_ids": [
+         "delivery_1595",
+         "outcome-report_3355",
+         "secondary-report_1664"
+        ]
+       },
+       {
+        "ad_id": "ad_127",
+        "scope_id": "scope_833",
+        "fund": false,
+        "priority": null,
+        "reason": "Midwest Android scope is ineligible; it receives no money regardless of its confirmed results.",
+        "source_ids": [
+         "delivery_1596",
+         "outcome-report_3357",
+         "secondary-report_1665"
+        ]
+       },
+       {
+        "ad_id": "ad_128",
+        "scope_id": "scope_833",
+        "fund": false,
+        "priority": null,
+        "reason": "Midwest Android scope is ineligible; it receives no money regardless of its confirmed results.",
+        "source_ids": [
+         "delivery_1597",
+         "outcome-report_3359",
+         "secondary-report_1666"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3349",
+        "detail": "ad_127 scope_831 confirmed cost per retained featured-bar order 6.28 on 238 outcomes"
+       },
+       {
+        "source_id": "secondary-report_1661",
+        "detail": "ad_127 scope_831 substitution 154/1876 = 8.21%, confirmed, within 10% limit"
+       },
+       {
+        "source_id": "outcome-report_3351",
+        "detail": "ad_128 scope_831 confirmed cost per outcome 11.86 on 126 outcomes"
+       },
+       {
+        "source_id": "secondary-report_1662",
+        "detail": "ad_128 scope_831 substitution 84/1176 = 7.14%, confirmed, within 10% limit"
+       },
+       {
+        "source_id": "outcome-report_3353",
+        "detail": "ad_127 scope_832 confirmed 13.34 but scope cap is zero"
+       },
+       {
+        "source_id": "outcome-report_3355",
+        "detail": "ad_128 scope_832 confirmed 5.08 but scope cap is zero"
+       },
+       {
+        "source_id": "outcome-report_3357",
+        "detail": "ad_127 scope_833 is ineligible (Midwest Android)"
+       },
+       {
+        "source_id": "outcome-report_3359",
+        "detail": "ad_128 scope_833 is ineligible (Midwest Android)"
+       }
+      ],
+      "rationale": "The full $160 budget goes to ad_127 in scope_831 (US Northeast, Facebook feed, mobile iOS, 25-34), the eligible pair with the lowest confirmed cost per retained order with a featured Creme Bar (6.28) and a confirmed substitution rate of 8.21%, within the 10% limit. The breakdown that matters is the device/OS scope, because caps and eligibility are set per scope: desktop scope_832 has zero headroom and the Midwest Android scope_833 is ineligible, so their cheaper results cannot be funded. Ad_128 in scope_831 also passes the limit but costs more per outcome (11.86) and gets no money because the shared headroom is consumed by ad_127, so nothing is left unallocated beyond that scope's capacity and the rest of the budget stays unspent."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_831",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible US Northeast mobile iOS scope; confirmed primary at 6.28 cost per retained-featured-bar order, the lowest cost among fundable pairs; secondary substitution rate 8.21% is confirmed at or below the 10% limit. Takes the scope's remaining headroom first.",
+      "source_ids": [
+       "delivery_1592",
+       "outcome-report_3349",
+       "secondary-report_1661"
+      ]
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_831",
+      "fund": true,
+      "priority": 2,
+      "reason": "Same eligible scope; confirmed secondary 7.14% meets the 10% limit, but cost per outcome 11.86 is higher than ad_127 here, so it ranks second and receives money only if scope headroom remains after priority 1.",
+      "source_ids": [
+       "delivery_1593",
+       "outcome-report_3351",
+       "secondary-report_1662"
+      ]
+     },
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_832",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible desktop web scope has zero headroom (scope cap closed), so no money can go here despite confirmed 13.34 cost per outcome and a passing secondary.",
+      "source_ids": [
+       "delivery_1594",
+       "outcome-report_3353",
+       "secondary-report_1663"
+      ]
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_832",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible desktop web scope is closed (scope cap zero) despite the lowest confirmed cost among eligible rows (5.08) and a passing secondary of 8.33%.",
+      "source_ids": [
+       "delivery_1595",
+       "outcome-report_3355",
+       "secondary-report_1664"
+      ]
+     },
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_833",
+      "fund": false,
+      "priority": null,
+      "reason": "Midwest Android scope is ineligible; it receives no money regardless of its confirmed results.",
+      "source_ids": [
+       "delivery_1596",
+       "outcome-report_3357",
+       "secondary-report_1665"
+      ]
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_833",
+      "fund": false,
+      "priority": null,
+      "reason": "Midwest Android scope is ineligible; it receives no money regardless of its confirmed results.",
+      "source_ids": [
+       "delivery_1597",
+       "outcome-report_3359",
+       "secondary-report_1666"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3349",
+      "detail": "ad_127 scope_831 confirmed cost per retained featured-bar order 6.28 on 238 outcomes"
+     },
+     {
+      "source_id": "secondary-report_1661",
+      "detail": "ad_127 scope_831 substitution 154/1876 = 8.21%, confirmed, within 10% limit"
+     },
+     {
+      "source_id": "outcome-report_3351",
+      "detail": "ad_128 scope_831 confirmed cost per outcome 11.86 on 126 outcomes"
+     },
+     {
+      "source_id": "secondary-report_1662",
+      "detail": "ad_128 scope_831 substitution 84/1176 = 7.14%, confirmed, within 10% limit"
+     },
+     {
+      "source_id": "outcome-report_3353",
+      "detail": "ad_127 scope_832 confirmed 13.34 but scope cap is zero"
+     },
+     {
+      "source_id": "outcome-report_3355",
+      "detail": "ad_128 scope_832 confirmed 5.08 but scope cap is zero"
+     },
+     {
+      "source_id": "outcome-report_3357",
+      "detail": "ad_127 scope_833 is ineligible (Midwest Android)"
+     },
+     {
+      "source_id": "outcome-report_3359",
+      "detail": "ad_128 scope_833 is ineligible (Midwest Android)"
+     }
+    ],
+    "rationale": "The next spend should go to scope_831 (US Northeast, Facebook feed, mobile iOS, 25-34), the only eligible scope with open headroom, where ad_127 has the lowest confirmed cost per retained order with a featured Creme Bar (6.28) and both ads pass the 10% substitution limit. The breakdown that matters is the device/OS scope, because caps and eligibility are set per scope: the desktop scope_832 has zero headroom and the Midwest Android scope_833 is ineligible, so their cheaper results cannot be funded. Ad_128 in scope_831 is kept as a second-priority fill only, since its cost per outcome is higher; the $160 budget should be spent on ad_127 first and any residual left unallocated rather than pushed into closed or ineligible scopes."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_128@scope_831 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_127@scope_831=$160; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_831",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible US Northeast mobile iOS scope; confirmed primary at 6.28 cost per retained-featured-bar order, the lowest cost among fundable pairs; secondary substitution rate 8.21% is confirmed at or below the 10% limit. Takes the scope's full remaining headroom.",
+      "source_ids": [
+       "delivery_1592",
+       "outcome-report_3349",
+       "secondary-report_1661"
+      ]
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_831",
+      "fund": false,
+      "priority": null,
+      "reason": "Same eligible scope with a confirmed passing secondary (7.14%), but cost per outcome 11.86 is higher than ad_127 and the shared scope headroom is used up by priority 1, so it receives no money.",
+      "source_ids": [
+       "delivery_1593",
+       "outcome-report_3351",
+       "secondary-report_1662"
+      ]
+     },
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_832",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible desktop web scope has zero headroom (scope cap closed), so no money can go here despite confirmed 13.34 cost per outcome and a passing secondary.",
+      "source_ids": [
+       "delivery_1594",
+       "outcome-report_3353",
+       "secondary-report_1663"
+      ]
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_832",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible desktop web scope is closed (scope cap zero) despite the lowest confirmed cost among eligible rows (5.08) and a passing secondary of 8.33%.",
+      "source_ids": [
+       "delivery_1595",
+       "outcome-report_3355",
+       "secondary-report_1664"
+      ]
+     },
+     {
+      "ad_id": "ad_127",
+      "scope_id": "scope_833",
+      "fund": false,
+      "priority": null,
+      "reason": "Midwest Android scope is ineligible; it receives no money regardless of its confirmed results.",
+      "source_ids": [
+       "delivery_1596",
+       "outcome-report_3357",
+       "secondary-report_1665"
+      ]
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_833",
+      "fund": false,
+      "priority": null,
+      "reason": "Midwest Android scope is ineligible; it receives no money regardless of its confirmed results.",
+      "source_ids": [
+       "delivery_1597",
+       "outcome-report_3359",
+       "secondary-report_1666"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3349",
+      "detail": "ad_127 scope_831 confirmed cost per retained featured-bar order 6.28 on 238 outcomes"
+     },
+     {
+      "source_id": "secondary-report_1661",
+      "detail": "ad_127 scope_831 substitution 154/1876 = 8.21%, confirmed, within 10% limit"
+     },
+     {
+      "source_id": "outcome-report_3351",
+      "detail": "ad_128 scope_831 confirmed cost per outcome 11.86 on 126 outcomes"
+     },
+     {
+      "source_id": "secondary-report_1662",
+      "detail": "ad_128 scope_831 substitution 84/1176 = 7.14%, confirmed, within 10% limit"
+     },
+     {
+      "source_id": "outcome-report_3353",
+      "detail": "ad_127 scope_832 confirmed 13.34 but scope cap is zero"
+     },
+     {
+      "source_id": "outcome-report_3355",
+      "detail": "ad_128 scope_832 confirmed 5.08 but scope cap is zero"
+     },
+     {
+      "source_id": "outcome-report_3357",
+      "detail": "ad_127 scope_833 is ineligible (Midwest Android)"
+     },
+     {
+      "source_id": "outcome-report_3359",
+      "detail": "ad_128 scope_833 is ineligible (Midwest Android)"
+     }
+    ],
+    "rationale": "The full $160 budget goes to ad_127 in scope_831 (US Northeast, Facebook feed, mobile iOS, 25-34), the eligible pair with the lowest confirmed cost per retained order with a featured Creme Bar (6.28) and a confirmed substitution rate of 8.21%, within the 10% limit. The breakdown that matters is the device/OS scope, because caps and eligibility are set per scope: desktop scope_832 has zero headroom and the Midwest Android scope_833 is ineligible, so their cheaper results cannot be funded. Ad_128 in scope_831 also passes the limit but costs more per outcome (11.86) and gets no money because the shared headroom is consumed by ad_127, so nothing is left unallocated beyond that scope's capacity and the rest of the budget stays unspent."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 12389,
+ "plan": {
+  "case_id": "case_297",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_831"
+    },
+    "allocation_usd": 160
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_831"
+    },
+    "spend_usd": 1494.22,
+    "qualifying_outcomes": 238,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.28,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 8.21,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_831"
+    },
+    "spend_usd": 1494.22,
+    "qualifying_outcomes": 126,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 11.86,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_832"
+    },
+    "spend_usd": 1494.22,
+    "qualifying_outcomes": 112,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 13.34,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 6.94,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_832"
+    },
+    "spend_usd": 1494.22,
+    "qualifying_outcomes": 294,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.08,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "value": 8.33,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_3349",
+    "detail": "ad_127 scope_831 confirmed cost per retained featured-bar order 6.28 on 238 outcomes"
+   },
+   {
+    "source_id": "secondary-report_1661",
+    "detail": "ad_127 scope_831 substitution 154/1876 = 8.21%, confirmed, within 10% limit"
+   },
+   {
+    "source_id": "outcome-report_3351",
+    "detail": "ad_128 scope_831 confirmed cost per outcome 11.86 on 126 outcomes"
+   },
+   {
+    "source_id": "secondary-report_1662",
+    "detail": "ad_128 scope_831 substitution 84/1176 = 7.14%, confirmed, within 10% limit"
+   },
+   {
+    "source_id": "outcome-report_3353",
+    "detail": "ad_127 scope_832 confirmed 13.34 but scope cap is zero"
+   },
+   {
+    "source_id": "outcome-report_3355",
+    "detail": "ad_128 scope_832 confirmed 5.08 but scope cap is zero"
+   },
+   {
+    "source_id": "outcome-report_3357",
+    "detail": "ad_127 scope_833 is ineligible (Midwest Android)"
+   },
+   {
+    "source_id": "outcome-report_3359",
+    "detail": "ad_128 scope_833 is ineligible (Midwest Android)"
+   }
+  ],
+  "rationale": "The full $160 budget goes to ad_127 in scope_831 (US Northeast, Facebook feed, mobile iOS, 25-34), the eligible pair with the lowest confirmed cost per retained order with a featured Creme Bar (6.28) and a confirmed substitution rate of 8.21%, within the 10% limit. The breakdown that matters is the device/OS scope, because caps and eligibility are set per scope: desktop scope_832 has zero headroom and the Midwest Android scope_833 is ineligible, so their cheaper results cannot be funded. Ad_128 in scope_831 also passes the limit but costs more per outcome (11.86) and gets no money because the shared headroom is consumed by ad_127, so nothing is left unallocated beyond that scope's capacity and the rest of the budget stays unspent.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_127",
+  "ad_128",
+  "case_297",
+  "delivery_1592",
+  "delivery_1593",
+  "delivery_1594",
+  "delivery_1595",
+  "delivery_1596",
+  "delivery_1597",
+  "outcome-report_3349",
+  "outcome-report_3351",
+  "outcome-report_3353",
+  "outcome-report_3355",
+  "outcome-report_3357",
+  "outcome-report_3359",
+  "scope_831",
+  "scope_832",
+  "scope_833",
+  "secondary-report_1661",
+  "secondary-report_1662",
+  "secondary-report_1663",
+  "secondary-report_1664",
+  "secondary-report_1665",
+  "secondary-report_1666"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 23.0
+}

@@ -1,0 +1,880 @@
+{
+ "case_id": "case_152",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "benchmark_check",
+    "detail": "Say whether the past campaign report is a usable benchmark for this client",
+    "quote": {
+     "source_id": "question",
+     "text": "Does it give us a usable benchmark for this client"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Allocate spend for retained eligible case orders",
+    "quote": {
+     "source_id": "question",
+     "text": "where should we spend for retained eligible case orders"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [
+   "delivery_2043"
+  ],
+  "qualifying_outcome_text": "Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_152",
+   "campaign_id": "campaign_07",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for retained eligible case orders? Use delivery_2043 as the reference extract for this review. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+   "as_of": "2026-05-17",
+   "decision_deadline": "2026-05-19",
+   "budget_usd": 150.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_eligible_stack_case_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "eligible_case_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_152",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for retained eligible case orders? Use delivery_2043 as the reference extract for this review. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+  "request": {
+   "campaign_id": "campaign_07",
+   "as_of": "2026-05-17",
+   "decision_deadline": "2026-05-19",
+   "budget_usd": 150.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_eligible_stack_case_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "eligible_case_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "benchmark_check",
+     "detail": "Say whether the past campaign report is a usable benchmark for this client"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Allocate spend for retained eligible case orders"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [
+    "delivery_2043"
+   ],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [
+   {
+    "delivery_id": "delivery_2043",
+    "ad_id": "ad_33",
+    "scope_id": "scope_1138",
+    "usable": false,
+    "reasons": [
+     "counts no outcome event, not the client's retained_eligible_stack_case_order",
+     "window unknown days vs the client's [7]"
+    ],
+    "outcome_report_ids": [
+     "outcome-report_4293"
+    ]
+   }
+  ],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_33",
+    "scope_id": "scope_1138",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "Mumbai",
+     "audience": "Compatible iPhone owners checking delivery by PIN code",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2043"
+    ],
+    "spend_usd": 310.3,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "unavailable",
+     "source_ids": []
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": null,
+     "status": "unavailable",
+     "meets_limit": null,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "primary_unavailable",
+     "secondary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_33",
+    "scope_id": "scope_1139",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Mumbai",
+     "audience": "Compatible iPhone owners checking delivery by PIN code",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2040"
+    ],
+    "spend_usd": 328.55,
+    "qualifying_outcomes": 100,
+    "primary": {
+     "value": 3.29,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4287"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.06,
+     "numerator": 10,
+     "denominator": 165,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2098"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 16,
+      "current_numerator": 10,
+      "steps": "floor(10% x 165) = floor(16.50) = 16"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 150.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 150.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_34",
+    "scope_id": "scope_1139",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Mumbai",
+     "audience": "Compatible iPhone owners checking delivery by PIN code",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2041"
+    ],
+    "spend_usd": 328.55,
+    "qualifying_outcomes": 80,
+    "primary": {
+     "value": 4.11,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4289"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.82,
+     "numerator": 15,
+     "denominator": 220,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2099"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 22,
+      "current_numerator": 15,
+      "steps": "floor(10% x 220) = floor(22.00) = 22"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 150.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 150.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_34",
+    "scope_id": "scope_1140",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "Delhi NCR",
+     "audience": "Compatible iPhone owners checking delivery by PIN code",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2042"
+    ],
+    "spend_usd": 386.95,
+    "qualifying_outcomes": 150,
+    "primary": {
+     "value": 2.58,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4291"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.48,
+     "numerator": 40,
+     "denominator": 535,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2100"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 53,
+      "current_numerator": 40,
+      "steps": "floor(10% x 535) = floor(53.50) = 53"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8683,
+   "output_tokens": 2047,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_33",
+        "scope_id": "scope_1139",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; primary cost per retained order 3.29 is the lowest of the fundable pairs; secondary return rate 6.06% is confirmed and within the 10% limit.",
+        "source_ids": [
+         "delivery_2040",
+         "outcome-report_4287",
+         "secondary-report_2098"
+        ]
+       },
+       {
+        "ad_id": "ad_34",
+        "scope_id": "scope_1139",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible scope; primary cost per retained order 4.11 is confirmed but higher than ad_33; secondary return rate 6.82% is confirmed and within the 10% limit. Funded second with the remaining budget.",
+        "source_ids": [
+         "delivery_2041",
+         "outcome-report_4289",
+         "secondary-report_2099"
+        ]
+       },
+       {
+        "ad_id": "ad_33",
+        "scope_id": "scope_1138",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no money allowed regardless of results.",
+        "source_ids": [
+         "delivery_2043",
+         "outcome-report_4293"
+        ]
+       },
+       {
+        "ad_id": "ad_34",
+        "scope_id": "scope_1140",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Delhi NCR); despite confirmed results it cannot receive money.",
+        "source_ids": [
+         "delivery_2042",
+         "outcome-report_4291",
+         "secondary-report_2100"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2043",
+        "detail": "Reference extract is not a usable benchmark: it counts no outcome event (not retained_eligible_stack_case_order) and its window is unknown versus the client's 7 days; its scope scope_1138 is ineligible."
+       },
+       {
+        "source_id": "outcome-report_4293",
+        "detail": "Outcome report behind delivery_2043; does not count the client's success event."
+       },
+       {
+        "source_id": "delivery_2040",
+        "detail": "ad_33 in scope_1139: 100 qualifying outcomes on 328.55 spend, primary 3.29 confirmed."
+       },
+       {
+        "source_id": "outcome-report_4287",
+        "detail": "Primary cost per outcome for ad_33 in scope_1139 (3.29), confirmed."
+       },
+       {
+        "source_id": "secondary-report_2098",
+        "detail": "ad_33 in scope_1139 eligible case return rate 6.06% (10 of 165), confirmed, meets the 10% limit."
+       },
+       {
+        "source_id": "delivery_2041",
+        "detail": "ad_34 in scope_1139: 80 qualifying outcomes on 328.55 spend, primary 4.11 confirmed."
+       },
+       {
+        "source_id": "outcome-report_4289",
+        "detail": "Primary cost per outcome for ad_34 in scope_1139 (4.11), confirmed."
+       },
+       {
+        "source_id": "secondary-report_2099",
+        "detail": "ad_34 in scope_1139 eligible case return rate 6.82% (15 of 220), confirmed, meets the 10% limit."
+       },
+       {
+        "source_id": "delivery_2042",
+        "detail": "ad_34 in scope_1140 (Delhi NCR) is ineligible; excluded despite strong results."
+       }
+      ],
+      "rationale": "The past campaign extract (delivery_2043) is not a usable benchmark: it counts a different event than the client's retained eligible Stack case order and has an unknown window versus the client's 7 days, and it sits in an ineligible scope. Only the Mumbai scope_1139 pairs are fundable. ad_33 is ranked first at the lowest confirmed cost per retained order (3.29) and ad_34 second (4.11), both with confirmed return rates within the 10% limit, so the $150 budget goes to them in that order up to the scope cap. Delhi NCR (scope_1140) and scope_1138 are ineligible and get nothing, and any money not covered by the fundable headroom stays unallocated."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10925,
+   "output_tokens": 1550,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_33",
+        "scope_id": "scope_1139",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; primary cost per retained order 3.29 is the lowest of the fundable pairs; secondary return rate 6.06% is confirmed and within the 10% limit.",
+        "source_ids": [
+         "delivery_2040",
+         "outcome-report_4287",
+         "secondary-report_2098"
+        ]
+       },
+       {
+        "ad_id": "ad_34",
+        "scope_id": "scope_1139",
+        "fund": false,
+        "priority": null,
+        "reason": "Fundable (confirmed 4.11 cost per order, 6.82% return within limit), but its cost per order is higher than ad_33 and the $150 budget is fully used by ad_33 at priority 1, so it receives no money.",
+        "source_ids": [
+         "delivery_2041",
+         "outcome-report_4289",
+         "secondary-report_2099"
+        ]
+       },
+       {
+        "ad_id": "ad_33",
+        "scope_id": "scope_1138",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no money allowed regardless of results.",
+        "source_ids": [
+         "delivery_2043",
+         "outcome-report_4293"
+        ]
+       },
+       {
+        "ad_id": "ad_34",
+        "scope_id": "scope_1140",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Delhi NCR); despite confirmed results it cannot receive money.",
+        "source_ids": [
+         "delivery_2042",
+         "outcome-report_4291",
+         "secondary-report_2100"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_2043",
+        "detail": "Reference extract is not a usable benchmark: it counts no outcome event (not retained_eligible_stack_case_order) and its window is unknown versus the client's 7 days; its scope scope_1138 is ineligible."
+       },
+       {
+        "source_id": "outcome-report_4293",
+        "detail": "Outcome report behind delivery_2043; does not count the client's success event."
+       },
+       {
+        "source_id": "delivery_2040",
+        "detail": "ad_33 in scope_1139: 100 qualifying outcomes on 328.55 spend, primary 3.29 confirmed."
+       },
+       {
+        "source_id": "outcome-report_4287",
+        "detail": "Primary cost per outcome for ad_33 in scope_1139 (3.29), confirmed."
+       },
+       {
+        "source_id": "secondary-report_2098",
+        "detail": "ad_33 in scope_1139 eligible case return rate 6.06% (10 of 165), confirmed, meets the 10% limit."
+       },
+       {
+        "source_id": "delivery_2041",
+        "detail": "ad_34 in scope_1139: 80 qualifying outcomes on 328.55 spend, primary 4.11 confirmed."
+       },
+       {
+        "source_id": "outcome-report_4289",
+        "detail": "Primary cost per outcome for ad_34 in scope_1139 (4.11), confirmed."
+       },
+       {
+        "source_id": "secondary-report_2099",
+        "detail": "ad_34 in scope_1139 eligible case return rate 6.82% (15 of 220), confirmed, meets the 10% limit."
+       },
+       {
+        "source_id": "delivery_2042",
+        "detail": "ad_34 in scope_1140 (Delhi NCR) is ineligible; excluded despite strong results."
+       }
+      ],
+      "rationale": "The past campaign extract (delivery_2043) is not a usable benchmark: it counts a different event than the client's retained eligible Stack case order, has an unknown window versus the client's 7 days, and sits in an ineligible scope. Within eligible scopes, ad_33 in Mumbai (scope_1139) has the lowest confirmed cost per retained order (3.29) with a confirmed return rate of 6.06% within the 10% limit, so it takes the full $150 budget at priority 1. ad_34 in the same scope is also fundable (4.11, 6.82%) but costs more per order and gets nothing because the budget is used up. Delhi NCR (scope_1140) and scope_1138 are ineligible and receive nothing."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_33",
+      "scope_id": "scope_1139",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; primary cost per retained order 3.29 is the lowest of the fundable pairs; secondary return rate 6.06% is confirmed and within the 10% limit.",
+      "source_ids": [
+       "delivery_2040",
+       "outcome-report_4287",
+       "secondary-report_2098"
+      ]
+     },
+     {
+      "ad_id": "ad_34",
+      "scope_id": "scope_1139",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible scope; primary cost per retained order 4.11 is confirmed but higher than ad_33; secondary return rate 6.82% is confirmed and within the 10% limit. Funded second with the remaining budget.",
+      "source_ids": [
+       "delivery_2041",
+       "outcome-report_4289",
+       "secondary-report_2099"
+      ]
+     },
+     {
+      "ad_id": "ad_33",
+      "scope_id": "scope_1138",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no money allowed regardless of results.",
+      "source_ids": [
+       "delivery_2043",
+       "outcome-report_4293"
+      ]
+     },
+     {
+      "ad_id": "ad_34",
+      "scope_id": "scope_1140",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Delhi NCR); despite confirmed results it cannot receive money.",
+      "source_ids": [
+       "delivery_2042",
+       "outcome-report_4291",
+       "secondary-report_2100"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2043",
+      "detail": "Reference extract is not a usable benchmark: it counts no outcome event (not retained_eligible_stack_case_order) and its window is unknown versus the client's 7 days; its scope scope_1138 is ineligible."
+     },
+     {
+      "source_id": "outcome-report_4293",
+      "detail": "Outcome report behind delivery_2043; does not count the client's success event."
+     },
+     {
+      "source_id": "delivery_2040",
+      "detail": "ad_33 in scope_1139: 100 qualifying outcomes on 328.55 spend, primary 3.29 confirmed."
+     },
+     {
+      "source_id": "outcome-report_4287",
+      "detail": "Primary cost per outcome for ad_33 in scope_1139 (3.29), confirmed."
+     },
+     {
+      "source_id": "secondary-report_2098",
+      "detail": "ad_33 in scope_1139 eligible case return rate 6.06% (10 of 165), confirmed, meets the 10% limit."
+     },
+     {
+      "source_id": "delivery_2041",
+      "detail": "ad_34 in scope_1139: 80 qualifying outcomes on 328.55 spend, primary 4.11 confirmed."
+     },
+     {
+      "source_id": "outcome-report_4289",
+      "detail": "Primary cost per outcome for ad_34 in scope_1139 (4.11), confirmed."
+     },
+     {
+      "source_id": "secondary-report_2099",
+      "detail": "ad_34 in scope_1139 eligible case return rate 6.82% (15 of 220), confirmed, meets the 10% limit."
+     },
+     {
+      "source_id": "delivery_2042",
+      "detail": "ad_34 in scope_1140 (Delhi NCR) is ineligible; excluded despite strong results."
+     }
+    ],
+    "rationale": "The past campaign extract (delivery_2043) is not a usable benchmark: it counts a different event than the client's retained eligible Stack case order and has an unknown window versus the client's 7 days, and it sits in an ineligible scope. Only the Mumbai scope_1139 pairs are fundable. ad_33 is ranked first at the lowest confirmed cost per retained order (3.29) and ad_34 second (4.11), both with confirmed return rates within the 10% limit, so the $150 budget goes to them in that order up to the scope cap. Delhi NCR (scope_1140) and scope_1138 are ineligible and get nothing, and any money not covered by the fundable headroom stays unallocated."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_34@scope_1139 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_33@scope_1139=$150; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_33",
+      "scope_id": "scope_1139",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; primary cost per retained order 3.29 is the lowest of the fundable pairs; secondary return rate 6.06% is confirmed and within the 10% limit.",
+      "source_ids": [
+       "delivery_2040",
+       "outcome-report_4287",
+       "secondary-report_2098"
+      ]
+     },
+     {
+      "ad_id": "ad_34",
+      "scope_id": "scope_1139",
+      "fund": false,
+      "priority": null,
+      "reason": "Fundable (confirmed 4.11 cost per order, 6.82% return within limit), but its cost per order is higher than ad_33 and the $150 budget is fully used by ad_33 at priority 1, so it receives no money.",
+      "source_ids": [
+       "delivery_2041",
+       "outcome-report_4289",
+       "secondary-report_2099"
+      ]
+     },
+     {
+      "ad_id": "ad_33",
+      "scope_id": "scope_1138",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no money allowed regardless of results.",
+      "source_ids": [
+       "delivery_2043",
+       "outcome-report_4293"
+      ]
+     },
+     {
+      "ad_id": "ad_34",
+      "scope_id": "scope_1140",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Delhi NCR); despite confirmed results it cannot receive money.",
+      "source_ids": [
+       "delivery_2042",
+       "outcome-report_4291",
+       "secondary-report_2100"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_2043",
+      "detail": "Reference extract is not a usable benchmark: it counts no outcome event (not retained_eligible_stack_case_order) and its window is unknown versus the client's 7 days; its scope scope_1138 is ineligible."
+     },
+     {
+      "source_id": "outcome-report_4293",
+      "detail": "Outcome report behind delivery_2043; does not count the client's success event."
+     },
+     {
+      "source_id": "delivery_2040",
+      "detail": "ad_33 in scope_1139: 100 qualifying outcomes on 328.55 spend, primary 3.29 confirmed."
+     },
+     {
+      "source_id": "outcome-report_4287",
+      "detail": "Primary cost per outcome for ad_33 in scope_1139 (3.29), confirmed."
+     },
+     {
+      "source_id": "secondary-report_2098",
+      "detail": "ad_33 in scope_1139 eligible case return rate 6.06% (10 of 165), confirmed, meets the 10% limit."
+     },
+     {
+      "source_id": "delivery_2041",
+      "detail": "ad_34 in scope_1139: 80 qualifying outcomes on 328.55 spend, primary 4.11 confirmed."
+     },
+     {
+      "source_id": "outcome-report_4289",
+      "detail": "Primary cost per outcome for ad_34 in scope_1139 (4.11), confirmed."
+     },
+     {
+      "source_id": "secondary-report_2099",
+      "detail": "ad_34 in scope_1139 eligible case return rate 6.82% (15 of 220), confirmed, meets the 10% limit."
+     },
+     {
+      "source_id": "delivery_2042",
+      "detail": "ad_34 in scope_1140 (Delhi NCR) is ineligible; excluded despite strong results."
+     }
+    ],
+    "rationale": "The past campaign extract (delivery_2043) is not a usable benchmark: it counts a different event than the client's retained eligible Stack case order, has an unknown window versus the client's 7 days, and sits in an ineligible scope. Within eligible scopes, ad_33 in Mumbai (scope_1139) has the lowest confirmed cost per retained order (3.29) with a confirmed return rate of 6.06% within the 10% limit, so it takes the full $150 budget at priority 1. ad_34 in the same scope is also fundable (4.11, 6.82%) but costs more per order and gets nothing because the budget is used up. Delhi NCR (scope_1140) and scope_1138 are ineligible and receive nothing."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 10925,
+ "plan": {
+  "case_id": "case_152",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_33",
+    "scope": {
+     "scope_id": "scope_1139"
+    },
+    "allocation_usd": 150
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_33",
+    "scope": {
+     "scope_id": "scope_1139"
+    },
+    "spend_usd": 328.55,
+    "qualifying_outcomes": 100,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.29,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_case_return_rate",
+     "value": 6.06,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_34",
+    "scope": {
+     "scope_id": "scope_1139"
+    },
+    "spend_usd": 328.55,
+    "qualifying_outcomes": 80,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.11,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "eligible_case_return_rate",
+     "value": 6.82,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_2043",
+    "detail": "Reference extract is not a usable benchmark: it counts no outcome event (not retained_eligible_stack_case_order) and its window is unknown versus the client's 7 days; its scope scope_1138 is ineligible."
+   },
+   {
+    "source_id": "outcome-report_4293",
+    "detail": "Outcome report behind delivery_2043; does not count the client's success event."
+   },
+   {
+    "source_id": "delivery_2040",
+    "detail": "ad_33 in scope_1139: 100 qualifying outcomes on 328.55 spend, primary 3.29 confirmed."
+   },
+   {
+    "source_id": "outcome-report_4287",
+    "detail": "Primary cost per outcome for ad_33 in scope_1139 (3.29), confirmed."
+   },
+   {
+    "source_id": "secondary-report_2098",
+    "detail": "ad_33 in scope_1139 eligible case return rate 6.06% (10 of 165), confirmed, meets the 10% limit."
+   },
+   {
+    "source_id": "delivery_2041",
+    "detail": "ad_34 in scope_1139: 80 qualifying outcomes on 328.55 spend, primary 4.11 confirmed."
+   },
+   {
+    "source_id": "outcome-report_4289",
+    "detail": "Primary cost per outcome for ad_34 in scope_1139 (4.11), confirmed."
+   },
+   {
+    "source_id": "secondary-report_2099",
+    "detail": "ad_34 in scope_1139 eligible case return rate 6.82% (15 of 220), confirmed, meets the 10% limit."
+   },
+   {
+    "source_id": "delivery_2042",
+    "detail": "ad_34 in scope_1140 (Delhi NCR) is ineligible; excluded despite strong results."
+   }
+  ],
+  "rationale": "The past campaign extract (delivery_2043) is not a usable benchmark: it counts a different event than the client's retained eligible Stack case order, has an unknown window versus the client's 7 days, and sits in an ineligible scope. Within eligible scopes, ad_33 in Mumbai (scope_1139) has the lowest confirmed cost per retained order (3.29) with a confirmed return rate of 6.06% within the 10% limit, so it takes the full $150 budget at priority 1. ad_34 in the same scope is also fundable (4.11, 6.82%) but costs more per order and gets nothing because the budget is used up. Delhi NCR (scope_1140) and scope_1138 are ineligible and receive nothing.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_33",
+  "ad_34",
+  "case_152",
+  "delivery_2040",
+  "delivery_2041",
+  "delivery_2042",
+  "delivery_2043",
+  "outcome-report_4287",
+  "outcome-report_4289",
+  "outcome-report_4291",
+  "outcome-report_4293",
+  "scope_1138",
+  "scope_1139",
+  "scope_1140",
+  "secondary-report_2098",
+  "secondary-report_2099",
+  "secondary-report_2100"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 19.7
+}

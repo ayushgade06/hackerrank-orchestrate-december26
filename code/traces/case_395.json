@@ -1,0 +1,535 @@
+{
+ "case_id": "case_395",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Pick which creative earns the next $120 under the first-order delivery failure rate cap",
+    "quote": {
+     "source_id": "question",
+     "text": "Which creative earns the next $120"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_395",
+   "campaign_id": "campaign_19",
+   "question": "Which creative earns the next $120 when the client is optimizing for first paid delivered eligible app orders and caps the first-order delivery failure rate at 10%? A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+   "as_of": "2026-11-21",
+   "decision_deadline": "2026-11-24",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_paid_delivered_eligible_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_order_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_395",
+  "question": "Which creative earns the next $120 when the client is optimizing for first paid delivered eligible app orders and caps the first-order delivery failure rate at 10%? A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+  "request": {
+   "campaign_id": "campaign_19",
+   "as_of": "2026-11-21",
+   "decision_deadline": "2026-11-24",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "first_paid_delivered_eligible_app_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_order_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Pick which creative earns the next $120 under the first-order delivery failure rate cap"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_85",
+    "scope_id": "scope_530",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Hyderabad",
+     "audience": "First-time Flipkart customers checking the offer against their postcode",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1121"
+    ],
+    "spend_usd": 826.54,
+    "qualifying_outcomes": 221,
+    "primary": {
+     "value": 3.74,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2336"
+     ]
+    },
+    "secondary": {
+     "value_pct": 11.0,
+     "numerator": 143,
+     "denominator": 1300,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1190"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 130,
+      "current_numerator": 143,
+      "steps": "floor(10% x 1300) = floor(130.00) = 130"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_86",
+    "scope_id": "scope_530",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Hyderabad",
+     "audience": "First-time Flipkart customers checking the offer against their postcode",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1122"
+    ],
+    "spend_usd": 826.54,
+    "qualifying_outcomes": 156,
+    "primary": {
+     "value": 5.3,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2338"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.0,
+     "numerator": 104,
+     "denominator": 1300,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1191"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 130,
+      "current_numerator": 104,
+      "steps": "floor(10% x 1300) = floor(130.00) = 130"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_85",
+    "scope_id": "scope_531",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "Pune",
+     "audience": "First-time Flipkart customers checking the offer against their postcode",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_1123"
+    ],
+    "spend_usd": 1033.24,
+    "qualifying_outcomes": 299,
+    "primary": {
+     "value": 3.46,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_2340"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.0,
+     "numerator": 117,
+     "denominator": 1300,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1192"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 130,
+      "current_numerator": 117,
+      "steps": "floor(10% x 1300) = floor(130.00) = 130"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8113,
+   "output_tokens": 1392,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_86",
+        "scope_id": "scope_530",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only eligible pair that meets the 10% first-order delivery failure cap (confirmed 8%, limit 10%), with a confirmed cost per outcome of 5.3; it takes the full $120 scope headroom.",
+        "source_ids": [
+         "delivery_1122",
+         "outcome-report_2338",
+         "secondary-report_1191"
+        ]
+       },
+       {
+        "ad_id": "ad_85",
+        "scope_id": "scope_530",
+        "fund": false,
+        "priority": null,
+        "reason": "Fails the delivery failure cap: confirmed 11% (143 of 1300) against a 10% maximum, so it does not qualify despite its lower cost per outcome of 3.74.",
+        "source_ids": [
+         "delivery_1121",
+         "outcome-report_2336",
+         "secondary-report_1190"
+        ]
+       },
+       {
+        "ad_id": "ad_85",
+        "scope_id": "scope_531",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible, so no money can go there whatever its results.",
+        "source_ids": [
+         "delivery_1123",
+         "secondary-report_1192"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "delivery_1122",
+        "detail": "ad_86 in scope_530 delivered $826.54 with 156 qualifying outcomes."
+       },
+       {
+        "source_id": "outcome-report_2338",
+        "detail": "ad_86 primary cost per outcome 5.3, confirmed."
+       },
+       {
+        "source_id": "secondary-report_1191",
+        "detail": "ad_86 first-order delivery failure 8% (104 of 1300), confirmed, meets the 10% limit."
+       },
+       {
+        "source_id": "secondary-report_1190",
+        "detail": "ad_85 in scope_530 failure rate 11% (143 of 1300), confirmed, fails the 10% limit."
+       },
+       {
+        "source_id": "delivery_1121",
+        "detail": "ad_85 in scope_530 spend and outcomes record."
+       },
+       {
+        "source_id": "delivery_1123",
+        "detail": "ad_85 in scope_531 (Pune, Android) is ineligible."
+       }
+      ],
+      "rationale": "The objective is lowest cost per first paid delivered eligible app order, subject to a first-order delivery failure rate at or below 10%. ad_86 in scope_530 is the only eligible pair that meets that cap (confirmed 8%), so it takes the $120 at its full scope headroom. ad_85 in scope_530 has a lower cost per outcome but fails the cap at 11%, and its scope_531 placement is ineligible, so neither receives money. Any budget not covered by ad_86's headroom stays unallocated rather than being pushed to a pair that fails the limit."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_86",
+      "scope_id": "scope_530",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only eligible pair that meets the 10% first-order delivery failure cap (confirmed 8%, limit 10%), with a confirmed cost per outcome of 5.3; it takes the full $120 scope headroom.",
+      "source_ids": [
+       "delivery_1122",
+       "outcome-report_2338",
+       "secondary-report_1191"
+      ]
+     },
+     {
+      "ad_id": "ad_85",
+      "scope_id": "scope_530",
+      "fund": false,
+      "priority": null,
+      "reason": "Fails the delivery failure cap: confirmed 11% (143 of 1300) against a 10% maximum, so it does not qualify despite its lower cost per outcome of 3.74.",
+      "source_ids": [
+       "delivery_1121",
+       "outcome-report_2336",
+       "secondary-report_1190"
+      ]
+     },
+     {
+      "ad_id": "ad_85",
+      "scope_id": "scope_531",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible, so no money can go there whatever its results.",
+      "source_ids": [
+       "delivery_1123",
+       "secondary-report_1192"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "delivery_1122",
+      "detail": "ad_86 in scope_530 delivered $826.54 with 156 qualifying outcomes."
+     },
+     {
+      "source_id": "outcome-report_2338",
+      "detail": "ad_86 primary cost per outcome 5.3, confirmed."
+     },
+     {
+      "source_id": "secondary-report_1191",
+      "detail": "ad_86 first-order delivery failure 8% (104 of 1300), confirmed, meets the 10% limit."
+     },
+     {
+      "source_id": "secondary-report_1190",
+      "detail": "ad_85 in scope_530 failure rate 11% (143 of 1300), confirmed, fails the 10% limit."
+     },
+     {
+      "source_id": "delivery_1121",
+      "detail": "ad_85 in scope_530 spend and outcomes record."
+     },
+     {
+      "source_id": "delivery_1123",
+      "detail": "ad_85 in scope_531 (Pune, Android) is ineligible."
+     }
+    ],
+    "rationale": "The objective is lowest cost per first paid delivered eligible app order, subject to a first-order delivery failure rate at or below 10%. ad_86 in scope_530 is the only eligible pair that meets that cap (confirmed 8%), so it takes the $120 at its full scope headroom. ad_85 in scope_530 has a lower cost per outcome but fails the cap at 11%, and its scope_531 placement is ineligible, so neither receives money. Any budget not covered by ad_86's headroom stays unallocated rather than being pushed to a pair that fails the limit."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 8113,
+ "plan": {
+  "case_id": "case_395",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_86",
+    "scope": {
+     "scope_id": "scope_530"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope": {
+     "scope_id": "scope_530"
+    },
+    "spend_usd": 826.54,
+    "qualifying_outcomes": 221,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.74,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 11.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_86",
+    "scope": {
+     "scope_id": "scope_530"
+    },
+    "spend_usd": 826.54,
+    "qualifying_outcomes": 156,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.3,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "value": 8.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_1122",
+    "detail": "ad_86 in scope_530 delivered $826.54 with 156 qualifying outcomes."
+   },
+   {
+    "source_id": "outcome-report_2338",
+    "detail": "ad_86 primary cost per outcome 5.3, confirmed."
+   },
+   {
+    "source_id": "secondary-report_1191",
+    "detail": "ad_86 first-order delivery failure 8% (104 of 1300), confirmed, meets the 10% limit."
+   },
+   {
+    "source_id": "secondary-report_1190",
+    "detail": "ad_85 in scope_530 failure rate 11% (143 of 1300), confirmed, fails the 10% limit."
+   },
+   {
+    "source_id": "delivery_1121",
+    "detail": "ad_85 in scope_530 spend and outcomes record."
+   },
+   {
+    "source_id": "delivery_1123",
+    "detail": "ad_85 in scope_531 (Pune, Android) is ineligible."
+   }
+  ],
+  "rationale": "The objective is lowest cost per first paid delivered eligible app order, subject to a first-order delivery failure rate at or below 10%. ad_86 in scope_530 is the only eligible pair that meets that cap (confirmed 8%), so it takes the $120 at its full scope headroom. ad_85 in scope_530 has a lower cost per outcome but fails the cap at 11%, and its scope_531 placement is ineligible, so neither receives money. Any budget not covered by ad_86's headroom stays unallocated rather than being pushed to a pair that fails the limit.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_85",
+  "ad_86",
+  "case_395",
+  "delivery_1121",
+  "delivery_1122",
+  "delivery_1123",
+  "outcome-report_2336",
+  "outcome-report_2338",
+  "outcome-report_2340",
+  "scope_530",
+  "scope_531",
+  "secondary-report_1190",
+  "secondary-report_1191",
+  "secondary-report_1192"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 6.6
+}

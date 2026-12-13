@@ -1,0 +1,973 @@
+{
+ "case_id": "case_295",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Pick where the next spend goes, backed by the most efficient qualified delivery for verified eligible kit requests",
+    "quote": {
+     "source_id": "question",
+     "text": "Where would the next spend be backed by the most efficient qualified delivery for verified eligible kit requests?"
+    }
+   },
+   {
+    "kind": "funnel_vs_outcome",
+    "detail": "Explain which breakdown matters",
+    "quote": {
+     "source_id": "question",
+     "text": "Explain which breakdown matters."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_295",
+   "campaign_id": "campaign_01",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for verified eligible kit requests? Explain which breakdown matters. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+   "as_of": "2026-01-30",
+   "decision_deadline": "2026-02-02",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "confirmed_eligible_kit_request",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "kit_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_295",
+  "question": "Where would the next spend be backed by the most efficient qualified delivery for verified eligible kit requests? Explain which breakdown matters. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+  "request": {
+   "campaign_id": "campaign_01",
+   "as_of": "2026-01-30",
+   "decision_deadline": "2026-02-02",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "confirmed_eligible_kit_request",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "kit_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 12.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Pick where the next spend goes, backed by the most efficient qualified delivery for verified eligible kit requests"
+    },
+    {
+     "kind": "funnel_vs_outcome",
+     "detail": "Explain which breakdown matters"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_01",
+    "scope_id": "scope_828",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York City",
+     "audience": "Dresser owners who opened the model checker",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_1586"
+    ],
+    "spend_usd": 441.21,
+    "qualifying_outcomes": 119,
+    "primary": {
+     "value": 3.71,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3337"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.24,
+     "numerator": 77,
+     "denominator": 833,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1655"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 99,
+      "current_numerator": 77,
+      "steps": "floor(12% x 833) = floor(99.96) = 99"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_05",
+    "scope_id": "scope_828",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "New York City",
+     "audience": "Dresser owners who opened the model checker",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_1587"
+    ],
+    "spend_usd": 441.21,
+    "qualifying_outcomes": 63,
+    "primary": {
+     "value": 7.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3339"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.59,
+     "numerator": 49,
+     "denominator": 511,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1656"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 61,
+      "current_numerator": 49,
+      "steps": "floor(12% x 511) = floor(61.32) = 61"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_01",
+    "scope_id": "scope_829",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "New York City",
+     "audience": "Dresser owners who opened the model checker",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_1588"
+    ],
+    "spend_usd": 441.21,
+    "qualifying_outcomes": 56,
+    "primary": {
+     "value": 7.88,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3341"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.88,
+     "numerator": 119,
+     "denominator": 1204,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1657"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 144,
+      "current_numerator": 119,
+      "steps": "floor(12% x 1204) = floor(144.48) = 144"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_05",
+    "scope_id": "scope_829",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "New York City",
+     "audience": "Dresser owners who opened the model checker",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_1589"
+    ],
+    "spend_usd": 441.21,
+    "qualifying_outcomes": 147,
+    "primary": {
+     "value": 3.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3343"
+     ]
+    },
+    "secondary": {
+     "value_pct": 10.47,
+     "numerator": 63,
+     "denominator": 602,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1658"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 72,
+      "current_numerator": 63,
+      "steps": "floor(12% x 602) = floor(72.24) = 72"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_01",
+    "scope_id": "scope_830",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "Dresser owners who opened the model checker",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_1590"
+    ],
+    "spend_usd": 1176.56,
+    "qualifying_outcomes": 140,
+    "primary": {
+     "value": 8.4,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3345"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.52,
+     "numerator": 28,
+     "denominator": 294,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1659"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 35,
+      "current_numerator": 28,
+      "steps": "floor(12% x 294) = floor(35.28) = 35"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_05",
+    "scope_id": "scope_830",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Chicago",
+     "audience": "Dresser owners who opened the model checker",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "45-54"
+    },
+    "delivery_ids": [
+     "delivery_1591"
+    ],
+    "spend_usd": 833.35,
+    "qualifying_outcomes": 203,
+    "primary": {
+     "value": 4.11,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_3347"
+     ]
+    },
+    "secondary": {
+     "value_pct": 10.0,
+     "numerator": 35,
+     "denominator": 350,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1660"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 42,
+      "current_numerator": 35,
+      "steps": "floor(12% x 350) = floor(42.00) = 42"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 9492,
+   "output_tokens": 2010,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_828",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; lowest cost per confirmed eligible kit request among eligible pairs (3.71), secondary rejection rate 9.24% confirmed and within the 12% limit.",
+        "source_ids": [
+         "outcome-report_3337",
+         "secondary-report_1655",
+         "delivery_1586"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_828",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible scope; confirmed and within the rejection limit (9.59%), but cost per outcome is 7.00, roughly double ad_01 on the same scope, so it ranks second and takes only what remains after ad_01.",
+        "source_ids": [
+         "outcome-report_3339",
+         "secondary-report_1656",
+         "delivery_1587"
+        ]
+       },
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_829",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (desktop/web). Strong numbers do not change eligibility; receives no money.",
+        "source_ids": [
+         "outcome-report_3341",
+         "secondary-report_1657"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_829",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (desktop/web). Receives no money despite a low cost per outcome of 3.00.",
+        "source_ids": [
+         "outcome-report_3343",
+         "secondary-report_1658"
+        ]
+       },
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_830",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Chicago, Android). Receives no money despite a cost per outcome of 8.40 being the highest of the eligible-looking numbers; ineligible regardless.",
+        "source_ids": [
+         "outcome-report_3345",
+         "secondary-report_1659"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_830",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Chicago, Android). Receives no money.",
+        "source_ids": [
+         "outcome-report_3347",
+         "secondary-report_1660"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3337",
+        "detail": "ad_01 scope_828: 119 confirmed outcomes on 441.21 spend, cost per outcome 3.71"
+       },
+       {
+        "source_id": "secondary-report_1655",
+        "detail": "ad_01 scope_828 rejection rate 9.24% (77/833), confirmed, meets <=12%"
+       },
+       {
+        "source_id": "outcome-report_3339",
+        "detail": "ad_05 scope_828: 63 confirmed outcomes, cost per outcome 7.00"
+       },
+       {
+        "source_id": "secondary-report_1656",
+        "detail": "ad_05 scope_828 rejection rate 9.59% (49/511), confirmed, meets <=12%"
+       }
+      ],
+      "rationale": "Only the two scope_828 pairs are eligible, and both have confirmed rejection rates within the 12% limit. Ranked by cost per confirmed eligible kit request, ad_01 at 3.71 comes first and takes the $120 scope headroom, with ad_05 at 7.00 second for whatever remains. The four other pairs are on ineligible desktop or Chicago scopes and receive nothing regardless of their low cost per outcome. The breakdown that matters is the confirmed eligible kit request per dollar (outcome level, by ad and scope), not the funnel or the raw delivery volume, because only confirmed eligible requests are counted toward the objective."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 11698,
+   "output_tokens": 1369,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_828",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; lowest cost per confirmed eligible kit request among eligible pairs (3.71), secondary rejection rate 9.24% confirmed and within the 12% limit.",
+        "source_ids": [
+         "outcome-report_3337",
+         "secondary-report_1655",
+         "delivery_1586"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_828",
+        "fund": false,
+        "priority": null,
+        "reason": "Eligible and within the rejection limit (9.59%), but cost per outcome is 7.00, about double ad_01 on the same scope. The shared scope cap of 120 is fully used by ad_01, so nothing is left for this pair.",
+        "source_ids": [
+         "outcome-report_3339",
+         "secondary-report_1656",
+         "delivery_1587"
+        ]
+       },
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_829",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (desktop/web). Strong numbers do not change eligibility; receives no money.",
+        "source_ids": [
+         "outcome-report_3341",
+         "secondary-report_1657"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_829",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (desktop/web). Receives no money despite a low cost per outcome of 3.00.",
+        "source_ids": [
+         "outcome-report_3343",
+         "secondary-report_1658"
+        ]
+       },
+       {
+        "ad_id": "ad_01",
+        "scope_id": "scope_830",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Chicago, Android). Receives no money regardless of its results.",
+        "source_ids": [
+         "outcome-report_3345",
+         "secondary-report_1659"
+        ]
+       },
+       {
+        "ad_id": "ad_05",
+        "scope_id": "scope_830",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Chicago, Android). Receives no money.",
+        "source_ids": [
+         "outcome-report_3347",
+         "secondary-report_1660"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_3337",
+        "detail": "ad_01 scope_828: 119 confirmed outcomes on 441.21 spend, cost per outcome 3.71"
+       },
+       {
+        "source_id": "secondary-report_1655",
+        "detail": "ad_01 scope_828 rejection rate 9.24% (77/833), confirmed, meets <=12%"
+       },
+       {
+        "source_id": "outcome-report_3339",
+        "detail": "ad_05 scope_828: 63 confirmed outcomes, cost per outcome 7.00"
+       },
+       {
+        "source_id": "secondary-report_1656",
+        "detail": "ad_05 scope_828 rejection rate 9.59% (49/511), confirmed, meets <=12%"
+       }
+      ],
+      "rationale": "Only the two scope_828 pairs are eligible, and both have confirmed rejection rates within the 12% limit. Ranked by cost per confirmed eligible kit request, ad_01 at 3.71 is funded and takes the full $120 shared scope cap, which is the entire budget. ad_05 at 7.00 is not funded because no cap or budget remains after ad_01, and the four ineligible desktop and Chicago pairs receive nothing. The breakdown that matters is confirmed eligible kit requests per dollar at the ad-by-scope level, not the funnel or raw delivery volume, because only confirmed eligible requests count toward the objective."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_828",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; lowest cost per confirmed eligible kit request among eligible pairs (3.71), secondary rejection rate 9.24% confirmed and within the 12% limit.",
+      "source_ids": [
+       "outcome-report_3337",
+       "secondary-report_1655",
+       "delivery_1586"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_828",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible scope; confirmed and within the rejection limit (9.59%), but cost per outcome is 7.00, roughly double ad_01 on the same scope, so it ranks second and takes only what remains after ad_01.",
+      "source_ids": [
+       "outcome-report_3339",
+       "secondary-report_1656",
+       "delivery_1587"
+      ]
+     },
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_829",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (desktop/web). Strong numbers do not change eligibility; receives no money.",
+      "source_ids": [
+       "outcome-report_3341",
+       "secondary-report_1657"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_829",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (desktop/web). Receives no money despite a low cost per outcome of 3.00.",
+      "source_ids": [
+       "outcome-report_3343",
+       "secondary-report_1658"
+      ]
+     },
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_830",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Chicago, Android). Receives no money despite a cost per outcome of 8.40 being the highest of the eligible-looking numbers; ineligible regardless.",
+      "source_ids": [
+       "outcome-report_3345",
+       "secondary-report_1659"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_830",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Chicago, Android). Receives no money.",
+      "source_ids": [
+       "outcome-report_3347",
+       "secondary-report_1660"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3337",
+      "detail": "ad_01 scope_828: 119 confirmed outcomes on 441.21 spend, cost per outcome 3.71"
+     },
+     {
+      "source_id": "secondary-report_1655",
+      "detail": "ad_01 scope_828 rejection rate 9.24% (77/833), confirmed, meets <=12%"
+     },
+     {
+      "source_id": "outcome-report_3339",
+      "detail": "ad_05 scope_828: 63 confirmed outcomes, cost per outcome 7.00"
+     },
+     {
+      "source_id": "secondary-report_1656",
+      "detail": "ad_05 scope_828 rejection rate 9.59% (49/511), confirmed, meets <=12%"
+     }
+    ],
+    "rationale": "Only the two scope_828 pairs are eligible, and both have confirmed rejection rates within the 12% limit. Ranked by cost per confirmed eligible kit request, ad_01 at 3.71 comes first and takes the $120 scope headroom, with ad_05 at 7.00 second for whatever remains. The four other pairs are on ineligible desktop or Chicago scopes and receive nothing regardless of their low cost per outcome. The breakdown that matters is the confirmed eligible kit request per dollar (outcome level, by ad and scope), not the funnel or the raw delivery volume, because only confirmed eligible requests are counted toward the objective."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_05@scope_828 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_01@scope_828=$120; unallocated $0. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_828",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; lowest cost per confirmed eligible kit request among eligible pairs (3.71), secondary rejection rate 9.24% confirmed and within the 12% limit.",
+      "source_ids": [
+       "outcome-report_3337",
+       "secondary-report_1655",
+       "delivery_1586"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_828",
+      "fund": false,
+      "priority": null,
+      "reason": "Eligible and within the rejection limit (9.59%), but cost per outcome is 7.00, about double ad_01 on the same scope. The shared scope cap of 120 is fully used by ad_01, so nothing is left for this pair.",
+      "source_ids": [
+       "outcome-report_3339",
+       "secondary-report_1656",
+       "delivery_1587"
+      ]
+     },
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_829",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (desktop/web). Strong numbers do not change eligibility; receives no money.",
+      "source_ids": [
+       "outcome-report_3341",
+       "secondary-report_1657"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_829",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (desktop/web). Receives no money despite a low cost per outcome of 3.00.",
+      "source_ids": [
+       "outcome-report_3343",
+       "secondary-report_1658"
+      ]
+     },
+     {
+      "ad_id": "ad_01",
+      "scope_id": "scope_830",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Chicago, Android). Receives no money regardless of its results.",
+      "source_ids": [
+       "outcome-report_3345",
+       "secondary-report_1659"
+      ]
+     },
+     {
+      "ad_id": "ad_05",
+      "scope_id": "scope_830",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Chicago, Android). Receives no money.",
+      "source_ids": [
+       "outcome-report_3347",
+       "secondary-report_1660"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_3337",
+      "detail": "ad_01 scope_828: 119 confirmed outcomes on 441.21 spend, cost per outcome 3.71"
+     },
+     {
+      "source_id": "secondary-report_1655",
+      "detail": "ad_01 scope_828 rejection rate 9.24% (77/833), confirmed, meets <=12%"
+     },
+     {
+      "source_id": "outcome-report_3339",
+      "detail": "ad_05 scope_828: 63 confirmed outcomes, cost per outcome 7.00"
+     },
+     {
+      "source_id": "secondary-report_1656",
+      "detail": "ad_05 scope_828 rejection rate 9.59% (49/511), confirmed, meets <=12%"
+     }
+    ],
+    "rationale": "Only the two scope_828 pairs are eligible, and both have confirmed rejection rates within the 12% limit. Ranked by cost per confirmed eligible kit request, ad_01 at 3.71 is funded and takes the full $120 shared scope cap, which is the entire budget. ad_05 at 7.00 is not funded because no cap or budget remains after ad_01, and the four ineligible desktop and Chicago pairs receive nothing. The breakdown that matters is confirmed eligible kit requests per dollar at the ad-by-scope level, not the funnel or raw delivery volume, because only confirmed eligible requests count toward the objective."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 11698,
+ "plan": {
+  "case_id": "case_295",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_01",
+    "scope": {
+     "scope_id": "scope_828"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_01",
+    "scope": {
+     "scope_id": "scope_828"
+    },
+    "spend_usd": 441.21,
+    "qualifying_outcomes": 119,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.71,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 9.24,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_828"
+    },
+    "spend_usd": 441.21,
+    "qualifying_outcomes": 63,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "value": 9.59,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_3337",
+    "detail": "ad_01 scope_828: 119 confirmed outcomes on 441.21 spend, cost per outcome 3.71"
+   },
+   {
+    "source_id": "secondary-report_1655",
+    "detail": "ad_01 scope_828 rejection rate 9.24% (77/833), confirmed, meets <=12%"
+   },
+   {
+    "source_id": "outcome-report_3339",
+    "detail": "ad_05 scope_828: 63 confirmed outcomes, cost per outcome 7.00"
+   },
+   {
+    "source_id": "secondary-report_1656",
+    "detail": "ad_05 scope_828 rejection rate 9.59% (49/511), confirmed, meets <=12%"
+   }
+  ],
+  "rationale": "Only the two scope_828 pairs are eligible, and both have confirmed rejection rates within the 12% limit. Ranked by cost per confirmed eligible kit request, ad_01 at 3.71 is funded and takes the full $120 shared scope cap, which is the entire budget. ad_05 at 7.00 is not funded because no cap or budget remains after ad_01, and the four ineligible desktop and Chicago pairs receive nothing. The breakdown that matters is confirmed eligible kit requests per dollar at the ad-by-scope level, not the funnel or raw delivery volume, because only confirmed eligible requests count toward the objective.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_01",
+  "ad_05",
+  "case_295",
+  "delivery_1586",
+  "delivery_1587",
+  "delivery_1588",
+  "delivery_1589",
+  "delivery_1590",
+  "delivery_1591",
+  "outcome-report_3337",
+  "outcome-report_3339",
+  "outcome-report_3341",
+  "outcome-report_3343",
+  "outcome-report_3345",
+  "outcome-report_3347",
+  "scope_828",
+  "scope_829",
+  "scope_830",
+  "secondary-report_1655",
+  "secondary-report_1656",
+  "secondary-report_1657",
+  "secondary-report_1658",
+  "secondary-report_1659",
+  "secondary-report_1660"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 20.5
+}

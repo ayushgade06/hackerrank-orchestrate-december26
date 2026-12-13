@@ -1,0 +1,744 @@
+{
+ "case_id": "case_639",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Check the address visible in the asset and the account’s production rule before authorizing spend."
+   },
+   {
+    "source_id": "question",
+    "text": "The storefront image must run in full because production is locked until after the deadline."
+   },
+   {
+    "source_id": "question",
+    "text": "No alternate artwork, crop, or text-only version is approved for this flight."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "placement_check",
+    "detail": "Check the storefront image address and production rule before authorizing spend; determine what rollout creative can go live",
+    "quote": {
+     "source_id": "question",
+     "text": "Check the address visible in the asset and the account’s production rule before authorizing spend."
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Decide the rollout decision for the Panchvati, Nashik Amul parlour, including what can go live",
+    "quote": {
+     "source_id": "question",
+     "text": "What can go live"
+    }
+   },
+   {
+    "kind": "credit_single_element",
+    "detail": "Say what the historical test isolated",
+    "quote": {
+     "source_id": "question",
+     "text": "what did the historical test isolate?"
+    }
+   }
+  ],
+  "named_markets": [
+   "Panchvati, Nashik"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_639",
+   "campaign_id": "campaign_16",
+   "question": "The Panchvati, Nashik Amul parlour needs a rollout decision. Both arms use the same storefront image. Check the address visible in the asset and the account’s production rule before authorizing spend. A rollout ad can use confirmed Panchvati copy with a creative that shows the correct location or displays no other store address. The storefront image must run in full because production is locked until after the deadline. No alternate artwork, crop, or text-only version is approved for this flight. What can go live, and what did the historical test isolate? Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+   "as_of": "2026-05-22",
+   "decision_deadline": "2026-05-24",
+   "budget_usd": 150.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_eligible_in_store_purchase",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "invalid_campaign_code_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_639",
+  "question": "The Panchvati, Nashik Amul parlour needs a rollout decision. Both arms use the same storefront image. Check the address visible in the asset and the account’s production rule before authorizing spend. A rollout ad can use confirmed Panchvati copy with a creative that shows the correct location or displays no other store address. The storefront image must run in full because production is locked until after the deadline. No alternate artwork, crop, or text-only version is approved for this flight. What can go live, and what did the historical test isolate? Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+  "request": {
+   "campaign_id": "campaign_16",
+   "as_of": "2026-05-22",
+   "decision_deadline": "2026-05-24",
+   "budget_usd": 150.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_eligible_in_store_purchase",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "invalid_campaign_code_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "placement_check",
+     "detail": "Check the storefront image address and production rule before authorizing spend; determine what rollout creative can go live"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Decide the rollout decision for the Panchvati, Nashik Amul parlour, including what can go live"
+    },
+    {
+     "kind": "credit_single_element",
+     "detail": "Say what the historical test isolated"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Panchvati, Nashik"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Check the address visible in the asset and the account’s production rule before authorizing spend.",
+    "The storefront image must run in full because production is locked until after the deadline.",
+    "No alternate artwork, crop, or text-only version is approved for this flight."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [
+   "ab-test_639"
+  ],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_188",
+    "scope_id": "scope_1455",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Nashik",
+     "audience": "shoppers near participating parlours. Preferred language: Marathi",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "mr-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2473",
+     "delivery_2475"
+    ],
+    "spend_usd": 115.62,
+    "qualifying_outcomes": 27,
+    "primary": {
+     "value": 4.28,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_5182",
+      "outcome-report_5186"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.41,
+     "numerator": 9,
+     "denominator": 107,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2484",
+      "secondary-report_2486"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 10,
+      "current_numerator": 9,
+      "steps": "floor(10% x 107) = floor(10.70) = 10"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 150.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 150.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_71",
+    "scope_id": "scope_1455",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Nashik",
+     "audience": "shoppers near participating parlours. Preferred language: Marathi",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "mr-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2472"
+    ],
+    "spend_usd": 115.62,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "value": 7.23,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_5180"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.17,
+     "numerator": 10,
+     "denominator": 109,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2483"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 10,
+      "current_numerator": 10,
+      "steps": "floor(10% x 109) = floor(10.90) = 10"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 150.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 150.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_72",
+    "scope_id": "scope_1456",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "Parbhani",
+     "audience": "shoppers near participating parlours",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_2474"
+    ],
+    "spend_usd": 98.27,
+    "qualifying_outcomes": 32,
+    "primary": {
+     "value": 3.07,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_5184"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.87,
+     "numerator": 11,
+     "denominator": 124,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_2485"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 12,
+      "current_numerator": 11,
+      "steps": "floor(10% x 124) = floor(12.40) = 12"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8410,
+   "output_tokens": 588,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_brief",
+     "input": {}
+    },
+    {
+     "name": "get_ab_test",
+     "input": {
+      "comparison_id": "ab-test_639"
+     }
+    },
+    {
+     "name": "inspect_creative",
+     "input": {
+      "ad_id": "ad_188"
+     }
+    },
+    {
+     "name": "inspect_creative",
+     "input": {
+      "ad_id": "ad_71"
+     }
+    },
+    {
+     "name": "get_ad",
+     "input": {
+      "ad_id": "ad_188"
+     }
+    },
+    {
+     "name": "get_ad",
+     "input": {
+      "ad_id": "ad_71"
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 12469,
+   "output_tokens": 2880,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_188",
+        "scope_id": "scope_1455",
+        "fund": false,
+        "priority": null,
+        "reason": "Best cost per outcome (4.28) and secondary met (8.41% <= 10%), but the only creative is the storefront image, which prints a Sambhajinagar plot address (not Panchvati, Nashik) and must run in full with no crop or alternate artwork, so it cannot go live as a Panchvati rollout.",
+        "source_ids": [
+         "outcome-report_5182",
+         "outcome-report_5186",
+         "secondary-report_2484",
+         "secondary-report_2486",
+         "ad_188",
+         "ab-test_639"
+        ]
+       },
+       {
+        "ad_id": "ad_71",
+        "scope_id": "scope_1455",
+        "fund": false,
+        "priority": null,
+        "reason": "Same storefront image with the same Sambhajinagar address, so it fails the location rule; its English copy is also weaker (7.23 cost per outcome) than the confirmed Marathi Panchvati copy.",
+        "source_ids": [
+         "outcome-report_5180",
+         "secondary-report_2483",
+         "ad_71",
+         "ab-test_639"
+        ]
+       },
+       {
+        "ad_id": "ad_72",
+        "scope_id": "scope_1456",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Parbhani, not a Panchvati, Nashik rollout), so no spend.",
+        "source_ids": [
+         "outcome-report_5184",
+         "secondary-report_2485"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_188",
+        "element": "storefront image address",
+        "proposed_change": "Replace the storefront asset with one that shows the Panchvati, Nashik parlour location or displays no other store address, and re-run the Panchvati Marathi copy on it after the production lock lifts.",
+        "reference": "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR, SAMBHAJINAGAR, MAHARASHTRA-431136 printed on the storefront image",
+        "reason": "The current image prints a Sambhajinagar address, which conflicts with the Panchvati location and the account's production rule; no alternate artwork is approved for this flight.",
+        "source_id": "ad_188"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_639",
+        "arms": [
+         "arm_01: English copy (ad_71)",
+         "arm_02: Marathi copy (ad_188)"
+        ],
+        "varied": [
+         "copy language"
+        ],
+        "held_fixed": [
+         "audience eligibility (Marathi-preferred shoppers near parlours)",
+         "Facebook feed placement",
+         "media asset",
+         "offer",
+         "destination",
+         "CTA label",
+         "total arm spend"
+        ],
+        "finding": "Isolated: the Marathi copy arm reached 4.28 cost per outcome across its two deliveries (27 outcomes, 8.41% invalid code, limit met), versus 7.23 for the English copy arm (16 outcomes, 9.17%, limit met). Both arms met the secondary limit; both are confirmed. Credit only the copy language; the storefront image was identical in both arms and cannot be credited.",
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "ab-test_639",
+        "detail": "Copy language is the only isolated element; Marathi copy arm 4.28 vs English 7.23 cost per outcome, both within the 10% invalid-code limit."
+       },
+       {
+        "source_id": "ad_188",
+        "detail": "Storefront image prints PLOT NO.-29, GUTTA NO-170, MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR, SAMBHAJINAGAR, MAHARASHTRA-431136; not a Panchvati, Nashik address."
+       },
+       {
+        "source_id": "outcome-report_5182",
+        "detail": "ad_188 delivery_2473: 8 outcomes at 8.67 cost per outcome."
+       },
+       {
+        "source_id": "outcome-report_5186",
+        "detail": "ad_188 delivery_2475: 19 outcomes at 2.43 cost per outcome."
+       },
+       {
+        "source_id": "secondary-report_2484",
+        "detail": "ad_188 delivery_2473 invalid-code 5 of 60 (8.33%)."
+       },
+       {
+        "source_id": "secondary-report_2486",
+        "detail": "ad_188 delivery_2475 invalid-code 4 of 47 (8.51%)."
+       }
+      ],
+      "rationale": "Nothing is funded for Panchvati, Nashik. The only eligible Nashik creatives (ad_188 and ad_71) both use the storefront image, which prints a Sambhajinagar address; the rollout rule allows only creative showing the correct location or no other store address, and the image must run in full with no alternate artwork before the deadline, so neither can go live. ad_188 has the better cost per outcome (4.28) and meets the 10% invalid-code limit, and the historical test isolated Marathi copy versus English copy; but that does not clear the address conflict. The $150 remains unallocated until a location-correct storefront asset is produced after the production lock lifts."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_brief",
+  "get_ab_test",
+  "inspect_creative",
+  "inspect_creative",
+  "get_ad",
+  "get_ad",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_188",
+      "scope_id": "scope_1455",
+      "fund": false,
+      "priority": null,
+      "reason": "Best cost per outcome (4.28) and secondary met (8.41% <= 10%), but the only creative is the storefront image, which prints a Sambhajinagar plot address (not Panchvati, Nashik) and must run in full with no crop or alternate artwork, so it cannot go live as a Panchvati rollout.",
+      "source_ids": [
+       "outcome-report_5182",
+       "outcome-report_5186",
+       "secondary-report_2484",
+       "secondary-report_2486",
+       "ad_188",
+       "ab-test_639"
+      ]
+     },
+     {
+      "ad_id": "ad_71",
+      "scope_id": "scope_1455",
+      "fund": false,
+      "priority": null,
+      "reason": "Same storefront image with the same Sambhajinagar address, so it fails the location rule; its English copy is also weaker (7.23 cost per outcome) than the confirmed Marathi Panchvati copy.",
+      "source_ids": [
+       "outcome-report_5180",
+       "secondary-report_2483",
+       "ad_71",
+       "ab-test_639"
+      ]
+     },
+     {
+      "ad_id": "ad_72",
+      "scope_id": "scope_1456",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Parbhani, not a Panchvati, Nashik rollout), so no spend.",
+      "source_ids": [
+       "outcome-report_5184",
+       "secondary-report_2485"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_188",
+      "element": "storefront image address",
+      "proposed_change": "Replace the storefront asset with one that shows the Panchvati, Nashik parlour location or displays no other store address, and re-run the Panchvati Marathi copy on it after the production lock lifts.",
+      "reference": "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR, SAMBHAJINAGAR, MAHARASHTRA-431136 printed on the storefront image",
+      "reason": "The current image prints a Sambhajinagar address, which conflicts with the Panchvati location and the account's production rule; no alternate artwork is approved for this flight.",
+      "source_id": "ad_188"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_639",
+      "arms": [
+       "arm_01: English copy (ad_71)",
+       "arm_02: Marathi copy (ad_188)"
+      ],
+      "varied": [
+       "copy language"
+      ],
+      "held_fixed": [
+       "audience eligibility (Marathi-preferred shoppers near parlours)",
+       "Facebook feed placement",
+       "media asset",
+       "offer",
+       "destination",
+       "CTA label",
+       "total arm spend"
+      ],
+      "finding": "Isolated: the Marathi copy arm reached 4.28 cost per outcome across its two deliveries (27 outcomes, 8.41% invalid code, limit met), versus 7.23 for the English copy arm (16 outcomes, 9.17%, limit met). Both arms met the secondary limit; both are confirmed. Credit only the copy language; the storefront image was identical in both arms and cannot be credited.",
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "ab-test_639",
+      "detail": "Copy language is the only isolated element; Marathi copy arm 4.28 vs English 7.23 cost per outcome, both within the 10% invalid-code limit."
+     },
+     {
+      "source_id": "ad_188",
+      "detail": "Storefront image prints PLOT NO.-29, GUTTA NO-170, MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR, SAMBHAJINAGAR, MAHARASHTRA-431136; not a Panchvati, Nashik address."
+     },
+     {
+      "source_id": "outcome-report_5182",
+      "detail": "ad_188 delivery_2473: 8 outcomes at 8.67 cost per outcome."
+     },
+     {
+      "source_id": "outcome-report_5186",
+      "detail": "ad_188 delivery_2475: 19 outcomes at 2.43 cost per outcome."
+     },
+     {
+      "source_id": "secondary-report_2484",
+      "detail": "ad_188 delivery_2473 invalid-code 5 of 60 (8.33%)."
+     },
+     {
+      "source_id": "secondary-report_2486",
+      "detail": "ad_188 delivery_2475 invalid-code 4 of 47 (8.51%)."
+     }
+    ],
+    "rationale": "Nothing is funded for Panchvati, Nashik. The only eligible Nashik creatives (ad_188 and ad_71) both use the storefront image, which prints a Sambhajinagar address; the rollout rule allows only creative showing the correct location or no other store address, and the image must run in full with no alternate artwork before the deadline, so neither can go live. ad_188 has the better cost per outcome (4.28) and meets the 10% invalid-code limit, and the historical test isolated Marathi copy versus English copy; but that does not clear the address conflict. The $150 remains unallocated until a location-correct storefront asset is produced after the production lock lifts."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 12469,
+ "plan": {
+  "case_id": "case_639",
+  "allocations": [],
+  "unallocated_budget_usd": 150.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_188",
+    "scope": {
+     "scope_id": "scope_1455"
+    },
+    "spend_usd": 115.62,
+    "qualifying_outcomes": 27,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.28,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "value": 8.41,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_71",
+    "scope": {
+     "scope_id": "scope_1455"
+    },
+    "spend_usd": 115.62,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.23,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "value": 9.17,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_188",
+    "element": "storefront image address",
+    "proposed_change": "Replace the storefront asset with one that shows the Panchvati, Nashik parlour location or displays no other store address, and re-run the Panchvati Marathi copy on it after the production lock lifts.",
+    "reference": "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR, SAMBHAJINAGAR, MAHARASHTRA-431136 printed on the storefront image",
+    "reason": "The current image prints a Sambhajinagar address, which conflicts with the Panchvati location and the account's production rule; no alternate artwork is approved for this flight.",
+    "source_id": "ad_188"
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_639",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "copy language"
+    ],
+    "held_fixed": [
+     "audience eligibility",
+     "platform and placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "destination",
+     "CTA label",
+     "total arm spend"
+    ],
+    "finding": "Isolated: the Marathi copy arm reached 4.28 cost per outcome across its two deliveries (27 outcomes, 8.41% invalid code, limit met), versus 7.23 for the English copy arm (16 outcomes, 9.17%, limit met). Both arms met the secondary limit; both are confirmed. Credit only the copy language; the storefront image was identical in both arms and cannot be credited.",
+    "decision_rule": null,
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "ab-test_639",
+    "detail": "Copy language is the only isolated element; Marathi copy arm 4.28 vs English 7.23 cost per outcome, both within the 10% invalid-code limit."
+   },
+   {
+    "source_id": "ad_188",
+    "detail": "Storefront image prints PLOT NO.-29, GUTTA NO-170, MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR, SAMBHAJINAGAR, MAHARASHTRA-431136; not a Panchvati, Nashik address."
+   },
+   {
+    "source_id": "outcome-report_5182",
+    "detail": "ad_188 delivery_2473: 8 outcomes at 8.67 cost per outcome."
+   },
+   {
+    "source_id": "outcome-report_5186",
+    "detail": "ad_188 delivery_2475: 19 outcomes at 2.43 cost per outcome."
+   },
+   {
+    "source_id": "secondary-report_2484",
+    "detail": "ad_188 delivery_2473 invalid-code 5 of 60 (8.33%)."
+   },
+   {
+    "source_id": "secondary-report_2486",
+    "detail": "ad_188 delivery_2475 invalid-code 4 of 47 (8.51%)."
+   }
+  ],
+  "rationale": "Nothing is funded for Panchvati, Nashik. The only eligible Nashik creatives (ad_188 and ad_71) both use the storefront image, which prints a Sambhajinagar address; the rollout rule allows only creative showing the correct location or no other store address, and the image must run in full with no alternate artwork before the deadline, so neither can go live. ad_188 has the better cost per outcome (4.28) and meets the 10% invalid-code limit, and the historical test isolated Marathi copy versus English copy; but that does not clear the address conflict. The $150 remains unallocated until a location-correct storefront asset is produced after the production lock lifts.",
+  "fallback_used": false
+ },
+ "tool_call_count": 6,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ab-test_639",
+  "ad_188",
+  "ad_71",
+  "ad_72",
+  "case_639",
+  "dataset/campaign_briefs/amul.md",
+  "delivery_2472",
+  "delivery_2473",
+  "delivery_2474",
+  "delivery_2475",
+  "outcome-report_5180",
+  "outcome-report_5182",
+  "outcome-report_5184",
+  "outcome-report_5186",
+  "scope_1455",
+  "scope_1456",
+  "secondary-report_2483",
+  "secondary-report_2484",
+  "secondary-report_2485",
+  "secondary-report_2486"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 21.4
+}

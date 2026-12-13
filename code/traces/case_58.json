@@ -1,0 +1,1086 @@
+{
+ "case_id": "case_58",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide whether Texas should finance the newer LinkedIn sandbox ad for the next enrollment",
+    "quote": {
+     "source_id": "question",
+     "text": "Decide whether Texas should finance the newer LinkedIn sandbox ad for the next enrollment."
+    }
+   },
+   {
+    "kind": "analyze_comparison",
+    "detail": "Reconstruct the assigned-arm readout and verify what has passed the first-publication check",
+    "quote": {
+     "source_id": "question",
+     "text": "Reconstruct the assigned-arm readout and verify what has actually passed the first-publication check."
+    }
+   },
+   {
+    "kind": "propose_test",
+    "detail": "Say how to revise the comparison or what to wait for if the edit is not ready",
+    "quote": {
+     "source_id": "question",
+     "text": "Say how to revise the comparison or what to wait for if the edit is not ready."
+    }
+   }
+  ],
+  "named_markets": [
+   "Texas"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count one first sandbox campaign that passes publication verification per eligible marketer.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_58",
+   "campaign_id": "campaign_28",
+   "question": "Decide whether Texas should finance the newer LinkedIn sandbox ad for the next enrollment. Reconstruct the assigned-arm readout and verify what has actually passed the first-publication check. Say how to revise the comparison or what to wait for if the edit is not ready. Count one first sandbox campaign that passes publication verification per eligible marketer.",
+   "as_of": "2026-08-28",
+   "decision_deadline": "2026-08-31",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_sandbox_publish_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_58",
+  "question": "Decide whether Texas should finance the newer LinkedIn sandbox ad for the next enrollment. Reconstruct the assigned-arm readout and verify what has actually passed the first-publication check. Say how to revise the comparison or what to wait for if the edit is not ready. Count one first sandbox campaign that passes publication verification per eligible marketer.",
+  "request": {
+   "campaign_id": "campaign_28",
+   "as_of": "2026-08-28",
+   "decision_deadline": "2026-08-31",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_sandbox_publish_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide whether Texas should finance the newer LinkedIn sandbox ad for the next enrollment"
+    },
+    {
+     "kind": "analyze_comparison",
+     "detail": "Reconstruct the assigned-arm readout and verify what has passed the first-publication check"
+    },
+    {
+     "kind": "propose_test",
+     "detail": "Say how to revise the comparison or what to wait for if the edit is not ready"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Texas"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [
+   "ab-test_58"
+  ],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_241",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "B2B marketers building their first Campaign Manager draft",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_697"
+    ],
+    "spend_usd": 615.9,
+    "qualifying_outcomes": 55,
+    "primary": {
+     "value": 11.2,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1450"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.89,
+     "numerator": 28,
+     "denominator": 315,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_795"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 31,
+      "current_numerator": 28,
+      "steps": "floor(10% x 315) = floor(31.50) = 31"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_184",
+    "scope_id": "scope_241",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "B2B marketers building their first Campaign Manager draft",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_698",
+     "delivery_699"
+    ],
+    "spend_usd": 615.9,
+    "qualifying_outcomes": null,
+    "primary": {
+     "value": null,
+     "status": "pending",
+     "source_ids": [
+      "outcome-report_5213",
+      "outcome-report_5215"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.77,
+     "numerator": 50,
+     "denominator": 570,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_796",
+      "secondary-report_797"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 57,
+      "current_numerator": 50,
+      "steps": "floor(10% x 570) = floor(57.00) = 57"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "primary_unavailable"
+    ]
+   },
+   {
+    "ad_id": "ad_132",
+    "scope_id": "scope_242",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "B2B marketers building their first Campaign Manager draft",
+     "platform": "LinkedIn",
+     "channel": "linkedin_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "35-44"
+    },
+    "delivery_ids": [
+     "delivery_700"
+    ],
+    "spend_usd": 523.5,
+    "qualifying_outcomes": 135,
+    "primary": {
+     "value": 3.88,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1456"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.54,
+     "numerator": 35,
+     "denominator": 410,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_798"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 41,
+      "current_numerator": 35,
+      "steps": "floor(10% x 410) = floor(41.00) = 41"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8257,
+   "output_tokens": 342,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "get_ab_test",
+     "input": {
+      "comparison_id": "ab-test_58"
+     }
+    },
+    {
+     "name": "get_brief",
+     "input": {}
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 10035,
+   "output_tokens": 2454,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_241",
+        "fund": true,
+        "priority": 1,
+        "reason": "Texas eligible scope; primary cost per verified first sandbox campaign is confirmed at 11.2 USD and secondary publish-failure rate is confirmed at 8.89%, within the 10% limit (28 of 315, limit allows up to 31). Lowest-risk fundable pair; headroom is the scope cap of 120 USD.",
+        "source_ids": [
+         "delivery_697",
+         "outcome-report_1450",
+         "secondary-report_795"
+        ]
+       },
+       {
+        "ad_id": "ad_184",
+        "scope_id": "scope_241",
+        "fund": false,
+        "priority": null,
+        "reason": "Newer sandbox ad is not fundable yet: primary cost per outcome is pending because the publisher check for both treatment batches, including migrated draft IDs, is still open. Its secondary (8.77%, 50 of 570) is confirmed within the limit, but that cannot substitute for the primary. Its settlement date is not reported, so it will not settle by the 2026-08-31 deadline on current evidence.",
+        "source_ids": [
+         "delivery_698",
+         "delivery_699",
+         "outcome-report_5213",
+         "outcome-report_5215",
+         "secondary-report_796",
+         "secondary-report_797"
+        ]
+       },
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_242",
+        "fund": false,
+        "priority": null,
+        "reason": "New York scope is ineligible for this campaign, so it receives no funding regardless of its confirmed results.",
+        "source_ids": [
+         "delivery_700",
+         "outcome-report_1456",
+         "secondary-report_798"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_184",
+        "element": "caption opening sentence",
+        "proposed_change": "Do not credit the 'Create a draft in the sandbox, then publish your first test campaign.' opening line as the cause of any difference until the comparison is re-run cleanly; keep ad_131's caption as the funded version.",
+        "reference": "ab-test_58 catalog_diff ad_copy",
+        "reason": "The ab-test_58 comparison is not isolated: audience, placement and spend are not stated as held fixed, and the publish-verification and session-keyed dashboard are unresolved for both arms, so the copy change cannot be credited.",
+        "source_id": "ab-test_58"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_58",
+        "arms": [
+         "arm_01: ad_131 control (1 delivery, confirmed primary 11.2 USD, secondary 8.89% meets limit)",
+         "arm_02: ad_184 treatment (2 pooled deliveries, primary pending, secondary 8.77% meets limit)"
+        ],
+        "varied": [
+         "caption opening sentence"
+        ],
+        "held_fixed": [
+         "offer",
+         "CTA",
+         "media",
+         "body copy",
+         "market",
+         "channel",
+         "delivery dates",
+         "assignment roster",
+         "audit window"
+        ],
+        "finding": "Not isolated per code (audience, placement and spend not stated as held fixed). Control's primary is confirmed; treatment's primary is pending on the publisher check. Only the control meets the success condition today; no arm can be credited with the caption change. Waiting for the publisher check to settle on the treatment batches is required before any readout.",
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": false
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "ab-test_58",
+        "detail": "Assigned-arm readout: control ad_131 confirmed; treatment ad_184 primary pending, secondary confirmed within limit; comparison isolated=false."
+       },
+       {
+        "source_id": "outcome-report_1450",
+        "detail": "ad_131 Texas primary confirmed at 11.2 USD cost per outcome."
+       },
+       {
+        "source_id": "secondary-report_795",
+        "detail": "ad_131 publish-failure rate 8.89% (28/315), within 10% limit."
+       },
+       {
+        "source_id": "outcome-report_5213",
+        "detail": "ad_184 primary pending (first treatment delivery)."
+       },
+       {
+        "source_id": "outcome-report_5215",
+        "detail": "ad_184 primary pending (second treatment delivery)."
+       },
+       {
+        "source_id": "secondary-report_796",
+        "detail": "ad_184 secondary first delivery, 8.77% pooled with second."
+       },
+       {
+        "source_id": "secondary-report_797",
+        "detail": "ad_184 secondary second delivery."
+       },
+       {
+        "source_id": "dataset/campaign_briefs/linkedin.md",
+        "detail": "Primary is cost per verified first campaign published; decision deadline after publishing outcomes settle."
+       }
+      ],
+      "rationale": "Fund ad_131 in the Texas scope first, since its primary is confirmed at 11.2 USD per verified first campaign and its publish-failure rate of 8.89% is within the 10% limit; its headroom is the 120 USD scope cap. Do not finance the newer ad_184 yet: its primary is pending on the publisher check for migrated draft IDs, and its confirmed secondary cannot stand in for the primary. The ab-test_58 readout is not isolated (audience, placement and spend not held fixed, and the dashboard keys completions to browser sessions), so the caption change gets no credit. Before the next enrollment, re-run the comparison with verified sandbox campaign IDs as the completion key, reconcile migrated draft IDs, hold audience, placement and spend fixed across single-delivery arms, and wait for the publisher check to settle; if it does not settle by 2026-08-31, leave the remaining money unallocated."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 12641,
+   "output_tokens": 2351,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_241",
+        "fund": true,
+        "priority": 1,
+        "reason": "Texas eligible scope; primary cost per verified first sandbox campaign is confirmed at 11.2 USD and secondary publish-failure rate is confirmed at 8.89%, within the 10% limit (28 of 315, limit allows up to 31). Lowest-risk fundable pair; headroom is the scope cap of 120 USD.",
+        "source_ids": [
+         "delivery_697",
+         "outcome-report_1450",
+         "secondary-report_795"
+        ]
+       },
+       {
+        "ad_id": "ad_184",
+        "scope_id": "scope_241",
+        "fund": false,
+        "priority": null,
+        "reason": "Newer sandbox ad is not fundable yet: primary cost per outcome is pending because the publisher check for both treatment batches, including migrated draft IDs, is still open. Its secondary (8.77%, 50 of 570) is confirmed within the limit, but that cannot substitute for the primary. Its settlement date is not reported, so it will not settle by the 2026-08-31 deadline on current evidence.",
+        "source_ids": [
+         "delivery_698",
+         "delivery_699",
+         "outcome-report_5213",
+         "outcome-report_5215",
+         "secondary-report_796",
+         "secondary-report_797"
+        ]
+       },
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_242",
+        "fund": false,
+        "priority": null,
+        "reason": "New York scope is ineligible for this campaign, so it receives no funding regardless of its confirmed results.",
+        "source_ids": [
+         "delivery_700",
+         "outcome-report_1456",
+         "secondary-report_798"
+        ]
+       }
+      ],
+      "creative_recommendations": [
+       {
+        "ad_variant_id": "ad_184",
+        "element": "caption opening sentence",
+        "proposed_change": "Do not credit the 'Create a draft in the sandbox, then publish your first test campaign.' opening line as the cause of any difference until the comparison is re-run cleanly; keep ad_131's caption as the funded version.",
+        "reference": "ab-test_58 catalog_diff ad_copy",
+        "reason": "The ab-test_58 comparison is not isolated: audience, placement and spend are not stated as held fixed, and the publish-verification and session-keyed dashboard are unresolved for both arms, so the copy change cannot be credited.",
+        "source_id": "ab-test_58"
+       }
+      ],
+      "comparisons": [
+       {
+        "status": "analyzed",
+        "comparison_id": "ab-test_58",
+        "arms": [
+         "arm_01: ad_131 control (1 delivery, confirmed primary 11.2 USD, secondary 8.89% meets limit)",
+         "arm_02: ad_184 treatment (2 pooled deliveries, primary pending, secondary 8.77% meets limit)"
+        ],
+        "varied": [
+         "caption opening sentence"
+        ],
+        "held_fixed": [
+         "offer",
+         "CTA",
+         "media",
+         "body copy",
+         "market",
+         "channel",
+         "delivery dates",
+         "assignment roster",
+         "audit window"
+        ],
+        "finding": "Not isolated per code (audience, placement and spend not stated as held fixed). Control's primary is confirmed; treatment's primary is pending on the publisher check. Only the control meets the success condition today; no arm can be credited with the caption change. Waiting for the publisher check to settle on the treatment batches is required before any readout.",
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": false
+       },
+       {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+         "current ad_131 caption (control)",
+         "ad_184 caption with opening sentence (treatment)"
+        ],
+        "varied": [
+         "caption opening sentence"
+        ],
+        "held_fixed": [
+         "audience",
+         "placement",
+         "device",
+         "offer",
+         "CTA",
+         "media",
+         "body copy",
+         "market (Texas)",
+         "channel",
+         "spend per arm",
+         "delivery dates",
+         "completion key (verified sandbox campaign ID, not browser session)",
+         "migrated draft ID reconciliation"
+        ],
+        "decision_rule": "Switch to the treatment caption if cost per verified first sandbox campaign published falls versus the control and the publish-failure rate stays at or below 10%.",
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null
+       }
+      ],
+      "evidence_refs": [
+       {
+        "source_id": "ab-test_58",
+        "detail": "Assigned-arm readout: control ad_131 confirmed; treatment ad_184 primary pending, secondary confirmed within limit; comparison isolated=false."
+       },
+       {
+        "source_id": "outcome-report_1450",
+        "detail": "ad_131 Texas primary confirmed at 11.2 USD cost per outcome."
+       },
+       {
+        "source_id": "secondary-report_795",
+        "detail": "ad_131 publish-failure rate 8.89% (28/315), within 10% limit."
+       },
+       {
+        "source_id": "outcome-report_5213",
+        "detail": "ad_184 primary pending (first treatment delivery)."
+       },
+       {
+        "source_id": "outcome-report_5215",
+        "detail": "ad_184 primary pending (second treatment delivery)."
+       },
+       {
+        "source_id": "secondary-report_796",
+        "detail": "ad_184 secondary first delivery, 8.77% pooled with second."
+       },
+       {
+        "source_id": "secondary-report_797",
+        "detail": "ad_184 secondary second delivery."
+       },
+       {
+        "source_id": "dataset/campaign_briefs/linkedin.md",
+        "detail": "Primary is cost per verified first campaign published; decision deadline after publishing outcomes settle."
+       }
+      ],
+      "rationale": "Fund ad_131 in the Texas scope, since its primary is confirmed at 11.2 USD per verified first campaign and its publish-failure rate of 8.89% is within the 10% limit; its headroom is the 120 USD scope cap. Do not finance the newer ad_184 yet: its primary is pending on the publisher check for migrated draft IDs, and its confirmed secondary cannot stand in for the primary. The ab-test_58 readout is not isolated (audience, placement and spend not held fixed, and the dashboard keys completions to browser sessions), so the caption change gets no credit. Re-run the caption test with verified sandbox campaign IDs as the completion key, reconciled migrated draft IDs, and audience, placement and spend held fixed; until the publisher check settles, leave the remaining Texas money unallocated."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "get_ab_test",
+  "get_brief",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_241",
+      "fund": true,
+      "priority": 1,
+      "reason": "Texas eligible scope; primary cost per verified first sandbox campaign is confirmed at 11.2 USD and secondary publish-failure rate is confirmed at 8.89%, within the 10% limit (28 of 315, limit allows up to 31). Lowest-risk fundable pair; headroom is the scope cap of 120 USD.",
+      "source_ids": [
+       "delivery_697",
+       "outcome-report_1450",
+       "secondary-report_795"
+      ]
+     },
+     {
+      "ad_id": "ad_184",
+      "scope_id": "scope_241",
+      "fund": false,
+      "priority": null,
+      "reason": "Newer sandbox ad is not fundable yet: primary cost per outcome is pending because the publisher check for both treatment batches, including migrated draft IDs, is still open. Its secondary (8.77%, 50 of 570) is confirmed within the limit, but that cannot substitute for the primary. Its settlement date is not reported, so it will not settle by the 2026-08-31 deadline on current evidence.",
+      "source_ids": [
+       "delivery_698",
+       "delivery_699",
+       "outcome-report_5213",
+       "outcome-report_5215",
+       "secondary-report_796",
+       "secondary-report_797"
+      ]
+     },
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_242",
+      "fund": false,
+      "priority": null,
+      "reason": "New York scope is ineligible for this campaign, so it receives no funding regardless of its confirmed results.",
+      "source_ids": [
+       "delivery_700",
+       "outcome-report_1456",
+       "secondary-report_798"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_184",
+      "element": "caption opening sentence",
+      "proposed_change": "Do not credit the 'Create a draft in the sandbox, then publish your first test campaign.' opening line as the cause of any difference until the comparison is re-run cleanly; keep ad_131's caption as the funded version.",
+      "reference": "ab-test_58 catalog_diff ad_copy",
+      "reason": "The ab-test_58 comparison is not isolated: audience, placement and spend are not stated as held fixed, and the publish-verification and session-keyed dashboard are unresolved for both arms, so the copy change cannot be credited.",
+      "source_id": "ab-test_58"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_58",
+      "arms": [
+       "arm_01: ad_131 control (1 delivery, confirmed primary 11.2 USD, secondary 8.89% meets limit)",
+       "arm_02: ad_184 treatment (2 pooled deliveries, primary pending, secondary 8.77% meets limit)"
+      ],
+      "varied": [
+       "caption opening sentence"
+      ],
+      "held_fixed": [
+       "offer",
+       "CTA",
+       "media",
+       "body copy",
+       "market",
+       "channel",
+       "delivery dates",
+       "assignment roster",
+       "audit window"
+      ],
+      "finding": "Not isolated per code (audience, placement and spend not stated as held fixed). Control's primary is confirmed; treatment's primary is pending on the publisher check. Only the control meets the success condition today; no arm can be credited with the caption change. Waiting for the publisher check to settle on the treatment batches is required before any readout.",
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": false
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "ab-test_58",
+      "detail": "Assigned-arm readout: control ad_131 confirmed; treatment ad_184 primary pending, secondary confirmed within limit; comparison isolated=false."
+     },
+     {
+      "source_id": "outcome-report_1450",
+      "detail": "ad_131 Texas primary confirmed at 11.2 USD cost per outcome."
+     },
+     {
+      "source_id": "secondary-report_795",
+      "detail": "ad_131 publish-failure rate 8.89% (28/315), within 10% limit."
+     },
+     {
+      "source_id": "outcome-report_5213",
+      "detail": "ad_184 primary pending (first treatment delivery)."
+     },
+     {
+      "source_id": "outcome-report_5215",
+      "detail": "ad_184 primary pending (second treatment delivery)."
+     },
+     {
+      "source_id": "secondary-report_796",
+      "detail": "ad_184 secondary first delivery, 8.77% pooled with second."
+     },
+     {
+      "source_id": "secondary-report_797",
+      "detail": "ad_184 secondary second delivery."
+     },
+     {
+      "source_id": "dataset/campaign_briefs/linkedin.md",
+      "detail": "Primary is cost per verified first campaign published; decision deadline after publishing outcomes settle."
+     }
+    ],
+    "rationale": "Fund ad_131 in the Texas scope first, since its primary is confirmed at 11.2 USD per verified first campaign and its publish-failure rate of 8.89% is within the 10% limit; its headroom is the 120 USD scope cap. Do not finance the newer ad_184 yet: its primary is pending on the publisher check for migrated draft IDs, and its confirmed secondary cannot stand in for the primary. The ab-test_58 readout is not isolated (audience, placement and spend not held fixed, and the dashboard keys completions to browser sessions), so the caption change gets no credit. Before the next enrollment, re-run the comparison with verified sandbox campaign IDs as the completion key, reconcile migrated draft IDs, hold audience, placement and spend fixed across single-delivery arms, and wait for the publisher check to settle; if it does not settle by 2026-08-31, leave the remaining money unallocated."
+   },
+   "errors": [
+    "the request involves a test (asked for, or priced in the request or its notes): add a comparison with status 'proposed' that answers whether it can run; code fills its cost and timing"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_241",
+      "fund": true,
+      "priority": 1,
+      "reason": "Texas eligible scope; primary cost per verified first sandbox campaign is confirmed at 11.2 USD and secondary publish-failure rate is confirmed at 8.89%, within the 10% limit (28 of 315, limit allows up to 31). Lowest-risk fundable pair; headroom is the scope cap of 120 USD.",
+      "source_ids": [
+       "delivery_697",
+       "outcome-report_1450",
+       "secondary-report_795"
+      ]
+     },
+     {
+      "ad_id": "ad_184",
+      "scope_id": "scope_241",
+      "fund": false,
+      "priority": null,
+      "reason": "Newer sandbox ad is not fundable yet: primary cost per outcome is pending because the publisher check for both treatment batches, including migrated draft IDs, is still open. Its secondary (8.77%, 50 of 570) is confirmed within the limit, but that cannot substitute for the primary. Its settlement date is not reported, so it will not settle by the 2026-08-31 deadline on current evidence.",
+      "source_ids": [
+       "delivery_698",
+       "delivery_699",
+       "outcome-report_5213",
+       "outcome-report_5215",
+       "secondary-report_796",
+       "secondary-report_797"
+      ]
+     },
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_242",
+      "fund": false,
+      "priority": null,
+      "reason": "New York scope is ineligible for this campaign, so it receives no funding regardless of its confirmed results.",
+      "source_ids": [
+       "delivery_700",
+       "outcome-report_1456",
+       "secondary-report_798"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [
+     {
+      "ad_variant_id": "ad_184",
+      "element": "caption opening sentence",
+      "proposed_change": "Do not credit the 'Create a draft in the sandbox, then publish your first test campaign.' opening line as the cause of any difference until the comparison is re-run cleanly; keep ad_131's caption as the funded version.",
+      "reference": "ab-test_58 catalog_diff ad_copy",
+      "reason": "The ab-test_58 comparison is not isolated: audience, placement and spend are not stated as held fixed, and the publish-verification and session-keyed dashboard are unresolved for both arms, so the copy change cannot be credited.",
+      "source_id": "ab-test_58"
+     }
+    ],
+    "comparisons": [
+     {
+      "status": "analyzed",
+      "comparison_id": "ab-test_58",
+      "arms": [
+       "arm_01: ad_131 control (1 delivery, confirmed primary 11.2 USD, secondary 8.89% meets limit)",
+       "arm_02: ad_184 treatment (2 pooled deliveries, primary pending, secondary 8.77% meets limit)"
+      ],
+      "varied": [
+       "caption opening sentence"
+      ],
+      "held_fixed": [
+       "offer",
+       "CTA",
+       "media",
+       "body copy",
+       "market",
+       "channel",
+       "delivery dates",
+       "assignment roster",
+       "audit window"
+      ],
+      "finding": "Not isolated per code (audience, placement and spend not stated as held fixed). Control's primary is confirmed; treatment's primary is pending on the publisher check. Only the control meets the success condition today; no arm can be credited with the caption change. Waiting for the publisher check to settle on the treatment batches is required before any readout.",
+      "decision_rule": null,
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": false
+     },
+     {
+      "status": "proposed",
+      "comparison_id": null,
+      "arms": [
+       "current ad_131 caption (control)",
+       "ad_184 caption with opening sentence (treatment)"
+      ],
+      "varied": [
+       "caption opening sentence"
+      ],
+      "held_fixed": [
+       "audience",
+       "placement",
+       "device",
+       "offer",
+       "CTA",
+       "media",
+       "body copy",
+       "market (Texas)",
+       "channel",
+       "spend per arm",
+       "delivery dates",
+       "completion key (verified sandbox campaign ID, not browser session)",
+       "migrated draft ID reconciliation"
+      ],
+      "finding": null,
+      "decision_rule": "Switch to the treatment caption if cost per verified first sandbox campaign published falls versus the control and the publish-failure rate stays at or below 10%.",
+      "estimated_cost_usd": null,
+      "available_for_test_usd": null,
+      "fits_budget": null,
+      "fits_deadline": null
+     }
+    ],
+    "evidence_refs": [
+     {
+      "source_id": "ab-test_58",
+      "detail": "Assigned-arm readout: control ad_131 confirmed; treatment ad_184 primary pending, secondary confirmed within limit; comparison isolated=false."
+     },
+     {
+      "source_id": "outcome-report_1450",
+      "detail": "ad_131 Texas primary confirmed at 11.2 USD cost per outcome."
+     },
+     {
+      "source_id": "secondary-report_795",
+      "detail": "ad_131 publish-failure rate 8.89% (28/315), within 10% limit."
+     },
+     {
+      "source_id": "outcome-report_5213",
+      "detail": "ad_184 primary pending (first treatment delivery)."
+     },
+     {
+      "source_id": "outcome-report_5215",
+      "detail": "ad_184 primary pending (second treatment delivery)."
+     },
+     {
+      "source_id": "secondary-report_796",
+      "detail": "ad_184 secondary first delivery, 8.77% pooled with second."
+     },
+     {
+      "source_id": "secondary-report_797",
+      "detail": "ad_184 secondary second delivery."
+     },
+     {
+      "source_id": "dataset/campaign_briefs/linkedin.md",
+      "detail": "Primary is cost per verified first campaign published; decision deadline after publishing outcomes settle."
+     }
+    ],
+    "rationale": "Fund ad_131 in the Texas scope, since its primary is confirmed at 11.2 USD per verified first campaign and its publish-failure rate of 8.89% is within the 10% limit; its headroom is the 120 USD scope cap. Do not finance the newer ad_184 yet: its primary is pending on the publisher check for migrated draft IDs, and its confirmed secondary cannot stand in for the primary. The ab-test_58 readout is not isolated (audience, placement and spend not held fixed, and the dashboard keys completions to browser sessions), so the caption change gets no credit. Re-run the caption test with verified sandbox campaign IDs as the completion key, reconciled migrated draft IDs, and audience, placement and spend held fixed; until the publisher check settles, leave the remaining Texas money unallocated."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 12641,
+ "plan": {
+  "case_id": "case_58",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_241"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_241"
+    },
+    "spend_usd": 615.9,
+    "qualifying_outcomes": 55,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 11.2,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 8.89,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_184",
+    "scope": {
+     "scope_id": "scope_241"
+    },
+    "spend_usd": 615.9,
+    "qualifying_outcomes": null,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": null,
+     "unit": "USD",
+     "status": "pending"
+    },
+    "secondary": {
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 8.77,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_184",
+    "element": "caption opening sentence",
+    "proposed_change": "Do not credit the 'Create a draft in the sandbox, then publish your first test campaign.' opening line as the cause of any difference until the comparison is re-run cleanly; keep ad_131's caption as the funded version.",
+    "reference": "ab-test_58 catalog_diff ad_copy",
+    "reason": "The ab-test_58 comparison is not isolated: audience, placement and spend are not stated as held fixed, and the publish-verification and session-keyed dashboard are unresolved for both arms, so the copy change cannot be credited.",
+    "source_id": "ab-test_58"
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_58",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "caption opening sentence"
+    ],
+    "held_fixed": [
+     "offer",
+     "CTA",
+     "media",
+     "body copy",
+     "market",
+     "channel",
+     "delivery dates",
+     "assignment roster",
+     "audit window"
+    ],
+    "finding": "Not isolated per code (audience, placement and spend not stated as held fixed). Control's primary is confirmed; treatment's primary is pending on the publisher check. Only the control meets the success condition today; no arm can be credited with the caption change. Waiting for the publisher check to settle on the treatment batches is required before any readout.",
+    "decision_rule": null,
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": false
+   },
+   {
+    "status": "proposed",
+    "comparison_id": null,
+    "arms": [
+     "current ad_131 caption (control)",
+     "ad_184 caption with opening sentence (treatment)"
+    ],
+    "varied": [
+     "caption opening sentence"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "device",
+     "offer",
+     "CTA",
+     "media",
+     "body copy",
+     "market (Texas)",
+     "channel",
+     "spend per arm",
+     "delivery dates",
+     "completion key (verified sandbox campaign ID, not browser session)",
+     "migrated draft ID reconciliation"
+    ],
+    "finding": null,
+    "decision_rule": "Switch to the treatment caption if cost per verified first sandbox campaign published falls versus the control and the publish-failure rate stays at or below 10%.",
+    "estimated_cost_usd": null,
+    "available_for_test_usd": null,
+    "fits_budget": null,
+    "fits_deadline": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "ab-test_58",
+    "detail": "Assigned-arm readout: control ad_131 confirmed; treatment ad_184 primary pending, secondary confirmed within limit; comparison isolated=false."
+   },
+   {
+    "source_id": "outcome-report_1450",
+    "detail": "ad_131 Texas primary confirmed at 11.2 USD cost per outcome."
+   },
+   {
+    "source_id": "secondary-report_795",
+    "detail": "ad_131 publish-failure rate 8.89% (28/315), within 10% limit."
+   },
+   {
+    "source_id": "outcome-report_5213",
+    "detail": "ad_184 primary pending (first treatment delivery)."
+   },
+   {
+    "source_id": "outcome-report_5215",
+    "detail": "ad_184 primary pending (second treatment delivery)."
+   },
+   {
+    "source_id": "secondary-report_796",
+    "detail": "ad_184 secondary first delivery, 8.77% pooled with second."
+   },
+   {
+    "source_id": "secondary-report_797",
+    "detail": "ad_184 secondary second delivery."
+   },
+   {
+    "source_id": "dataset/campaign_briefs/linkedin.md",
+    "detail": "Primary is cost per verified first campaign published; decision deadline after publishing outcomes settle."
+   }
+  ],
+  "rationale": "Fund ad_131 in the Texas scope, since its primary is confirmed at 11.2 USD per verified first campaign and its publish-failure rate of 8.89% is within the 10% limit; its headroom is the 120 USD scope cap. Do not finance the newer ad_184 yet: its primary is pending on the publisher check for migrated draft IDs, and its confirmed secondary cannot stand in for the primary. The ab-test_58 readout is not isolated (audience, placement and spend not held fixed, and the dashboard keys completions to browser sessions), so the caption change gets no credit. Re-run the caption test with verified sandbox campaign IDs as the completion key, reconciled migrated draft IDs, and audience, placement and spend held fixed; until the publisher check settles, leave the remaining Texas money unallocated.",
+  "fallback_used": false
+ },
+ "tool_call_count": 2,
+ "repairs": 1,
+ "block_prices": [],
+ "seen_ids": [
+  "ab-test_58",
+  "ad_131",
+  "ad_132",
+  "ad_184",
+  "case_58",
+  "dataset/campaign_briefs/linkedin.md",
+  "delivery_697",
+  "delivery_698",
+  "delivery_699",
+  "delivery_700",
+  "outcome-report_1450",
+  "outcome-report_1456",
+  "outcome-report_5213",
+  "outcome-report_5215",
+  "scope_241",
+  "scope_242",
+  "secondary-report_795",
+  "secondary-report_796",
+  "secondary-report_797",
+  "secondary-report_798"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 22.2
+}

@@ -1,0 +1,525 @@
+{
+ "case_id": "case_141",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Pick which creative earns the next $135 under the paid pickup cancellation cap",
+    "quote": {
+     "source_id": "question",
+     "text": "Which creative earns the next $135"
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_141",
+   "campaign_id": "campaign_22",
+   "question": "Which creative earns the next $135 when the client is optimizing for fulfilled paid featured-drink orders and caps the paid pickup cancellation rate at 8%? Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+   "as_of": "2026-07-26",
+   "decision_deadline": "2026-07-28",
+   "budget_usd": 135.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "paid_pickup_cancellation_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_141",
+  "question": "Which creative earns the next $135 when the client is optimizing for fulfilled paid featured-drink orders and caps the paid pickup cancellation rate at 8%? Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+  "request": {
+   "campaign_id": "campaign_22",
+   "as_of": "2026-07-26",
+   "decision_deadline": "2026-07-28",
+   "budget_usd": 135.0,
+   "objective": "cost_per_outcome",
+   "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "paid_pickup_cancellation_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 8.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Pick which creative earns the next $135 under the paid pickup cancellation cap"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_101",
+    "scope_id": "scope_387",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Los Angeles",
+     "audience": "Customers who viewed tiramisu tea at a participating shop",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "tablet",
+     "os": "iPadOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_904"
+    ],
+    "spend_usd": 898.7,
+    "qualifying_outcomes": 160,
+    "primary": {
+     "value": 5.62,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1837"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.0,
+     "numerator": 45,
+     "denominator": 750,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_973"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 60,
+      "current_numerator": 45,
+      "steps": "floor(8% x 750) = floor(60.00) = 60"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 135.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 135.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_387",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Los Angeles",
+     "audience": "Customers who viewed tiramisu tea at a participating shop",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "tablet",
+     "os": "iPadOS",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_903"
+    ],
+    "spend_usd": 898.7,
+    "qualifying_outcomes": 210,
+    "primary": {
+     "value": 4.28,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1835"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.0,
+     "numerator": 45,
+     "denominator": 500,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_972"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 40,
+      "current_numerator": 45,
+      "steps": "floor(8% x 500) = floor(40.00) = 40"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 135.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 135.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_102",
+    "scope_id": "scope_388",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Orange County",
+     "audience": "Customers who viewed tiramisu tea at a participating shop",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-US",
+     "age_band": "18-24"
+    },
+    "delivery_ids": [
+     "delivery_905"
+    ],
+    "spend_usd": 1123.4,
+    "qualifying_outcomes": 270,
+    "primary": {
+     "value": 4.16,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1839"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.0,
+     "numerator": 56,
+     "denominator": 800,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_974"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 64,
+      "current_numerator": 56,
+      "steps": "floor(8% x 800) = floor(64.00) = 64"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 8115,
+   "output_tokens": 1482,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_101",
+        "scope_id": "scope_387",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible scope; confirmed secondary 6.0% (45/750) meets the paid pickup cancellation limit of <=8%; lowest confirmed cost per outcome among eligible pairs at 5.62; headroom is the $135 scope cap.",
+        "source_ids": [
+         "outcome-report_1837",
+         "secondary-report_973",
+         "delivery_904"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_387",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed secondary 9.0% (45/500) exceeds the 8% cap; limit_boundary allows at most 40 cancellations, so it fails and is not funded despite a cost per outcome of 4.28.",
+        "source_ids": [
+         "secondary-report_972",
+         "outcome-report_1835",
+         "delivery_903"
+        ]
+       },
+       {
+        "ad_id": "ad_102",
+        "scope_id": "scope_388",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope is ineligible (Orange County); it gets no money whatever its results, even though its secondary 7.0% meets the limit.",
+        "source_ids": [
+         "secondary-report_974",
+         "outcome-report_1839",
+         "delivery_905"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_1837",
+        "detail": "ad_101 in scope_387: 160 qualifying outcomes, cost per outcome 5.62 confirmed."
+       },
+       {
+        "source_id": "secondary-report_973",
+        "detail": "ad_101 in scope_387: paid pickup cancellation 6.0% (45/750), confirmed, meets the <=8% limit."
+       },
+       {
+        "source_id": "secondary-report_972",
+        "detail": "ad_102 in scope_387: cancellation 9.0% (45/500), confirmed, fails the <=8% limit."
+       },
+       {
+        "source_id": "outcome-report_1835",
+        "detail": "ad_102 in scope_387: cost per outcome 4.28, but cannot be funded because of the failed secondary."
+       },
+       {
+        "source_id": "secondary-report_974",
+        "detail": "ad_102 in scope_388: cancellation 7.0% meets the limit, but the scope is ineligible."
+       }
+      ],
+      "rationale": "Only ad_101 in scope_387 is both eligible and confirmed to meet the paid pickup cancellation cap (6.0% against 8%), so it takes the next $135 at a confirmed cost per outcome of 5.62, bounded by the scope cap. ad_102 in scope_387 has a lower cost per outcome (4.28) but its confirmed cancellation rate of 9.0% breaks the cap, and ad_102 in scope_388 is ineligible, so both are withheld. The rest of the budget is left unallocated because no other eligible pair meets the secondary limit."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_101",
+      "scope_id": "scope_387",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible scope; confirmed secondary 6.0% (45/750) meets the paid pickup cancellation limit of <=8%; lowest confirmed cost per outcome among eligible pairs at 5.62; headroom is the $135 scope cap.",
+      "source_ids": [
+       "outcome-report_1837",
+       "secondary-report_973",
+       "delivery_904"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_387",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed secondary 9.0% (45/500) exceeds the 8% cap; limit_boundary allows at most 40 cancellations, so it fails and is not funded despite a cost per outcome of 4.28.",
+      "source_ids": [
+       "secondary-report_972",
+       "outcome-report_1835",
+       "delivery_903"
+      ]
+     },
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_388",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope is ineligible (Orange County); it gets no money whatever its results, even though its secondary 7.0% meets the limit.",
+      "source_ids": [
+       "secondary-report_974",
+       "outcome-report_1839",
+       "delivery_905"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_1837",
+      "detail": "ad_101 in scope_387: 160 qualifying outcomes, cost per outcome 5.62 confirmed."
+     },
+     {
+      "source_id": "secondary-report_973",
+      "detail": "ad_101 in scope_387: paid pickup cancellation 6.0% (45/750), confirmed, meets the <=8% limit."
+     },
+     {
+      "source_id": "secondary-report_972",
+      "detail": "ad_102 in scope_387: cancellation 9.0% (45/500), confirmed, fails the <=8% limit."
+     },
+     {
+      "source_id": "outcome-report_1835",
+      "detail": "ad_102 in scope_387: cost per outcome 4.28, but cannot be funded because of the failed secondary."
+     },
+     {
+      "source_id": "secondary-report_974",
+      "detail": "ad_102 in scope_388: cancellation 7.0% meets the limit, but the scope is ineligible."
+     }
+    ],
+    "rationale": "Only ad_101 in scope_387 is both eligible and confirmed to meet the paid pickup cancellation cap (6.0% against 8%), so it takes the next $135 at a confirmed cost per outcome of 5.62, bounded by the scope cap. ad_102 in scope_387 has a lower cost per outcome (4.28) but its confirmed cancellation rate of 9.0% breaks the cap, and ad_102 in scope_388 is ineligible, so both are withheld. The rest of the budget is left unallocated because no other eligible pair meets the secondary limit."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 8115,
+ "plan": {
+  "case_id": "case_141",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_387"
+    },
+    "allocation_usd": 135
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_387"
+    },
+    "spend_usd": 898.7,
+    "qualifying_outcomes": 160,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.62,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 6.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_387"
+    },
+    "spend_usd": 898.7,
+    "qualifying_outcomes": 210,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.28,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 9.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8.0,
+     "meets_limit": false
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_1837",
+    "detail": "ad_101 in scope_387: 160 qualifying outcomes, cost per outcome 5.62 confirmed."
+   },
+   {
+    "source_id": "secondary-report_973",
+    "detail": "ad_101 in scope_387: paid pickup cancellation 6.0% (45/750), confirmed, meets the <=8% limit."
+   },
+   {
+    "source_id": "secondary-report_972",
+    "detail": "ad_102 in scope_387: cancellation 9.0% (45/500), confirmed, fails the <=8% limit."
+   },
+   {
+    "source_id": "outcome-report_1835",
+    "detail": "ad_102 in scope_387: cost per outcome 4.28, but cannot be funded because of the failed secondary."
+   },
+   {
+    "source_id": "secondary-report_974",
+    "detail": "ad_102 in scope_388: cancellation 7.0% meets the limit, but the scope is ineligible."
+   }
+  ],
+  "rationale": "Only ad_101 in scope_387 is both eligible and confirmed to meet the paid pickup cancellation cap (6.0% against 8%), so it takes the next $135 at a confirmed cost per outcome of 5.62, bounded by the scope cap. ad_102 in scope_387 has a lower cost per outcome (4.28) but its confirmed cancellation rate of 9.0% breaks the cap, and ad_102 in scope_388 is ineligible, so both are withheld. The rest of the budget is left unallocated because no other eligible pair meets the secondary limit.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_101",
+  "ad_102",
+  "case_141",
+  "delivery_903",
+  "delivery_904",
+  "delivery_905",
+  "outcome-report_1835",
+  "outcome-report_1837",
+  "outcome-report_1839",
+  "scope_387",
+  "scope_388",
+  "secondary-report_972",
+  "secondary-report_973",
+  "secondary-report_974"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 9.5
+}

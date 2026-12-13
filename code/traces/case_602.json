@@ -1,0 +1,800 @@
+{
+ "case_id": "case_602",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Pick where the next spend goes, backed by the most efficient qualified delivery for verified first sandbox campaigns published",
+    "quote": {
+     "source_id": "question",
+     "text": "Where would the next spend be backed by the most efficient qualified delivery for verified first sandbox campaigns published?"
+    }
+   },
+   {
+    "kind": "explain_blocker",
+    "detail": "Explain which breakdown matters for the allocation",
+    "quote": {
+     "source_id": "question",
+     "text": "Explain which breakdown matters."
+    }
+   }
+  ],
+  "named_markets": [],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_602",
+   "campaign_id": "campaign_28",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for verified first sandbox campaigns published? Explain which breakdown matters. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+   "as_of": "2026-08-28",
+   "decision_deadline": "2026-08-31",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_sandbox_publish_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_602",
+  "question": "Where would the next spend be backed by the most efficient qualified delivery for verified first sandbox campaigns published? Explain which breakdown matters. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+  "request": {
+   "campaign_id": "campaign_28",
+   "as_of": "2026-08-28",
+   "decision_deadline": "2026-08-31",
+   "budget_usd": 120.0,
+   "objective": "cost_per_outcome",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "first_sandbox_publish_failure_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 10.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Pick where the next spend goes, backed by the most efficient qualified delivery for verified first sandbox campaigns published"
+    },
+    {
+     "kind": "explain_blocker",
+     "detail": "Explain which breakdown matters for the allocation"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_1047",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "Marketing leads who have yet to publish their first sandbox ad",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1905"
+    ],
+    "spend_usd": 384.1,
+    "qualifying_outcomes": 110,
+    "primary": {
+     "value": 3.49,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4006"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.88,
+     "numerator": 10,
+     "denominator": 205,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1974"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 20,
+      "current_numerator": 10,
+      "steps": "floor(10% x 205) = floor(20.50) = 20"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_132",
+    "scope_id": "scope_1047",
+    "eligible": true,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "Marketing leads who have yet to publish their first sandbox ad",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1906"
+    ],
+    "spend_usd": 384.1,
+    "qualifying_outcomes": 70,
+    "primary": {
+     "value": 5.49,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4008"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.53,
+     "numerator": 44,
+     "denominator": 584,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1975"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 58,
+      "current_numerator": 44,
+      "steps": "floor(10% x 584) = floor(58.40) = 58"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 120.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 120.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_1048",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "Marketing leads who have yet to publish their first sandbox ad",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1907"
+    ],
+    "spend_usd": 384.1,
+    "qualifying_outcomes": 65,
+    "primary": {
+     "value": 5.91,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4010"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.85,
+     "numerator": 60,
+     "denominator": 764,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1976"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 76,
+      "current_numerator": 60,
+      "steps": "floor(10% x 764) = floor(76.40) = 76"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_132",
+    "scope_id": "scope_1048",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "Texas",
+     "audience": "Marketing leads who have yet to publish their first sandbox ad",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1908"
+    ],
+    "spend_usd": 384.1,
+    "qualifying_outcomes": 130,
+    "primary": {
+     "value": 2.95,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4012"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.14,
+     "numerator": 10,
+     "denominator": 140,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1977"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 14,
+      "current_numerator": 10,
+      "steps": "floor(10% x 140) = floor(14.00) = 14"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_1049",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Marketing leads who have yet to publish their first sandbox ad",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1909"
+    ],
+    "spend_usd": 1024.25,
+    "qualifying_outcomes": 125,
+    "primary": {
+     "value": 8.19,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4014"
+     ]
+    },
+    "secondary": {
+     "value_pct": 8.09,
+     "numerator": 70,
+     "denominator": 865,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1978"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 86,
+      "current_numerator": 70,
+      "steps": "floor(10% x 865) = floor(86.50) = 86"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_132",
+    "scope_id": "scope_1049",
+    "eligible": false,
+    "scope": {
+     "country": "US",
+     "region": "New York",
+     "audience": "Marketing leads who have yet to publish their first sandbox ad",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "desktop",
+     "os": "web",
+     "language": "en-US",
+     "age_band": "25-44"
+    },
+    "delivery_ids": [
+     "delivery_1910"
+    ],
+    "spend_usd": 725.5,
+    "qualifying_outcomes": 170,
+    "primary": {
+     "value": 4.27,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_4016"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.05,
+     "numerator": 55,
+     "denominator": 780,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_1979"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 78,
+      "current_numerator": 55,
+      "steps": "floor(10% x 780) = floor(78.00) = 78"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 9546,
+   "output_tokens": 2327,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_1047",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible US Texas mobile iOS scope with the lowest cost per verified first sandbox publish (3.49, 110 outcomes), confirmed secondary 4.88% <= 10% limit. Takes the scope's 120 USD cap.",
+        "source_ids": [
+         "outcome-report_4006",
+         "secondary-report_1974",
+         "delivery_1905"
+        ]
+       },
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_1047",
+        "fund": false,
+        "priority": null,
+        "reason": "Same eligible scope and shared 120 USD cap as ad_131, but costlier per outcome (5.49 vs 3.49, 70 outcomes); the cap is already used by the cheaper ad, so no money goes here.",
+        "source_ids": [
+         "outcome-report_4008",
+         "secondary-report_1975",
+         "delivery_1906"
+        ]
+       },
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_1048",
+        "fund": false,
+        "priority": null,
+        "reason": "Desktop/web scope is ineligible; its strong results (5.91 cost per outcome) cannot be funded.",
+        "source_ids": [
+         "outcome-report_4010",
+         "secondary-report_1976",
+         "delivery_1907"
+        ]
+       },
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_1048",
+        "fund": false,
+        "priority": null,
+        "reason": "Desktop/web scope is ineligible; not funded regardless of its results.",
+        "source_ids": [
+         "outcome-report_4012",
+         "secondary-report_1977",
+         "delivery_1908"
+        ]
+       },
+       {
+        "ad_id": "ad_131",
+        "scope_id": "scope_1049",
+        "fund": false,
+        "priority": null,
+        "reason": "New York scope is ineligible; not funded despite confirmed secondary 8.09% within limit.",
+        "source_ids": [
+         "outcome-report_4014",
+         "secondary-report_1978",
+         "delivery_1909"
+        ]
+       },
+       {
+        "ad_id": "ad_132",
+        "scope_id": "scope_1049",
+        "fund": false,
+        "priority": null,
+        "reason": "New York scope is ineligible; not funded regardless of its results.",
+        "source_ids": [
+         "outcome-report_4016",
+         "secondary-report_1979",
+         "delivery_1910"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "outcome-report_4006",
+        "detail": "ad_131 in scope_1047: 110 qualifying outcomes on 384.1 USD, primary 3.49 confirmed."
+       },
+       {
+        "source_id": "secondary-report_1974",
+        "detail": "ad_131 scope_1047 failure rate 4.88% (10 of 205), confirmed, meets <=10% limit."
+       },
+       {
+        "source_id": "outcome-report_4008",
+        "detail": "ad_132 in scope_1047: 70 outcomes, primary 5.49 confirmed; not funded because the shared cap goes to ad_131."
+       },
+       {
+        "source_id": "secondary-report_1975",
+        "detail": "ad_132 scope_1047 failure rate 7.53%, confirmed, within limit."
+       },
+       {
+        "source_id": "outcome-report_4010",
+        "detail": "ad_131 scope_1048 (desktop, ineligible) primary 5.91."
+       },
+       {
+        "source_id": "outcome-report_4014",
+        "detail": "ad_131 scope_1049 (New York, ineligible) primary 8.19."
+       }
+      ],
+      "rationale": "Only the US Texas mobile iOS scope (scope_1047) is eligible, and both its ads meet the 10% failure limit on confirmed data. ad_131 is the most efficient there at 3.49 per verified first sandbox publish versus 5.49 for ad_132, so it takes the scope's full 120 USD cap, and ad_132 gets nothing because the cap is shared. The desktop and New York breakdowns look cheaper or strong but are ineligible, so they receive no money. The breakdown that governs the allocation is scope eligibility (market and device), and the remaining budget beyond the 120 USD scope cap stays unallocated."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_1047",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible US Texas mobile iOS scope with the lowest cost per verified first sandbox publish (3.49, 110 outcomes), confirmed secondary 4.88% <= 10% limit. Takes the scope's 120 USD cap.",
+      "source_ids": [
+       "outcome-report_4006",
+       "secondary-report_1974",
+       "delivery_1905"
+      ]
+     },
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_1047",
+      "fund": false,
+      "priority": null,
+      "reason": "Same eligible scope and shared 120 USD cap as ad_131, but costlier per outcome (5.49 vs 3.49, 70 outcomes); the cap is already used by the cheaper ad, so no money goes here.",
+      "source_ids": [
+       "outcome-report_4008",
+       "secondary-report_1975",
+       "delivery_1906"
+      ]
+     },
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_1048",
+      "fund": false,
+      "priority": null,
+      "reason": "Desktop/web scope is ineligible; its strong results (5.91 cost per outcome) cannot be funded.",
+      "source_ids": [
+       "outcome-report_4010",
+       "secondary-report_1976",
+       "delivery_1907"
+      ]
+     },
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_1048",
+      "fund": false,
+      "priority": null,
+      "reason": "Desktop/web scope is ineligible; not funded regardless of its results.",
+      "source_ids": [
+       "outcome-report_4012",
+       "secondary-report_1977",
+       "delivery_1908"
+      ]
+     },
+     {
+      "ad_id": "ad_131",
+      "scope_id": "scope_1049",
+      "fund": false,
+      "priority": null,
+      "reason": "New York scope is ineligible; not funded despite confirmed secondary 8.09% within limit.",
+      "source_ids": [
+       "outcome-report_4014",
+       "secondary-report_1978",
+       "delivery_1909"
+      ]
+     },
+     {
+      "ad_id": "ad_132",
+      "scope_id": "scope_1049",
+      "fund": false,
+      "priority": null,
+      "reason": "New York scope is ineligible; not funded regardless of its results.",
+      "source_ids": [
+       "outcome-report_4016",
+       "secondary-report_1979",
+       "delivery_1910"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "outcome-report_4006",
+      "detail": "ad_131 in scope_1047: 110 qualifying outcomes on 384.1 USD, primary 3.49 confirmed."
+     },
+     {
+      "source_id": "secondary-report_1974",
+      "detail": "ad_131 scope_1047 failure rate 4.88% (10 of 205), confirmed, meets <=10% limit."
+     },
+     {
+      "source_id": "outcome-report_4008",
+      "detail": "ad_132 in scope_1047: 70 outcomes, primary 5.49 confirmed; not funded because the shared cap goes to ad_131."
+     },
+     {
+      "source_id": "secondary-report_1975",
+      "detail": "ad_132 scope_1047 failure rate 7.53%, confirmed, within limit."
+     },
+     {
+      "source_id": "outcome-report_4010",
+      "detail": "ad_131 scope_1048 (desktop, ineligible) primary 5.91."
+     },
+     {
+      "source_id": "outcome-report_4014",
+      "detail": "ad_131 scope_1049 (New York, ineligible) primary 8.19."
+     }
+    ],
+    "rationale": "Only the US Texas mobile iOS scope (scope_1047) is eligible, and both its ads meet the 10% failure limit on confirmed data. ad_131 is the most efficient there at 3.49 per verified first sandbox publish versus 5.49 for ad_132, so it takes the scope's full 120 USD cap, and ad_132 gets nothing because the cap is shared. The desktop and New York breakdowns look cheaper or strong but are ineligible, so they receive no money. The breakdown that governs the allocation is scope eligibility (market and device), and the remaining budget beyond the 120 USD scope cap stays unallocated."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 9546,
+ "plan": {
+  "case_id": "case_602",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_1047"
+    },
+    "allocation_usd": 120
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_1047"
+    },
+    "spend_usd": 384.1,
+    "qualifying_outcomes": 110,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.49,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 4.88,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_132",
+    "scope": {
+     "scope_id": "scope_1047"
+    },
+    "spend_usd": 384.1,
+    "qualifying_outcomes": 70,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.49,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 7.53,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_4006",
+    "detail": "ad_131 in scope_1047: 110 qualifying outcomes on 384.1 USD, primary 3.49 confirmed."
+   },
+   {
+    "source_id": "secondary-report_1974",
+    "detail": "ad_131 scope_1047 failure rate 4.88% (10 of 205), confirmed, meets <=10% limit."
+   },
+   {
+    "source_id": "outcome-report_4008",
+    "detail": "ad_132 in scope_1047: 70 outcomes, primary 5.49 confirmed; not funded because the shared cap goes to ad_131."
+   },
+   {
+    "source_id": "secondary-report_1975",
+    "detail": "ad_132 scope_1047 failure rate 7.53%, confirmed, within limit."
+   },
+   {
+    "source_id": "outcome-report_4010",
+    "detail": "ad_131 scope_1048 (desktop, ineligible) primary 5.91."
+   },
+   {
+    "source_id": "outcome-report_4014",
+    "detail": "ad_131 scope_1049 (New York, ineligible) primary 8.19."
+   }
+  ],
+  "rationale": "Only the US Texas mobile iOS scope (scope_1047) is eligible, and both its ads meet the 10% failure limit on confirmed data. ad_131 is the most efficient there at 3.49 per verified first sandbox publish versus 5.49 for ad_132, so it takes the scope's full 120 USD cap, and ad_132 gets nothing because the cap is shared. The desktop and New York breakdowns look cheaper or strong but are ineligible, so they receive no money. The breakdown that governs the allocation is scope eligibility (market and device), and the remaining budget beyond the 120 USD scope cap stays unallocated.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_131",
+  "ad_132",
+  "case_602",
+  "delivery_1905",
+  "delivery_1906",
+  "delivery_1907",
+  "delivery_1908",
+  "delivery_1909",
+  "delivery_1910",
+  "outcome-report_4006",
+  "outcome-report_4008",
+  "outcome-report_4010",
+  "outcome-report_4012",
+  "outcome-report_4014",
+  "outcome-report_4016",
+  "scope_1047",
+  "scope_1048",
+  "scope_1049",
+  "secondary-report_1974",
+  "secondary-report_1975",
+  "secondary-report_1976",
+  "secondary-report_1977",
+  "secondary-report_1978",
+  "secondary-report_1979"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 9.8
+}

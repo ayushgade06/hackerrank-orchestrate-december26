@@ -1,0 +1,507 @@
+{
+ "case_id": "case_35",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "The cheaper West Midlands Renault dealer has stopped taking appointments."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Place today's $70 across the two signed ad limits",
+    "quote": {
+     "source_id": "question",
+     "text": "Use the two signed ad limits to place today's $70."
+    }
+   },
+   {
+    "kind": "explain_blocker",
+    "detail": "Explain the route to ask the dealer to reopen so the unused money can be absorbed",
+    "quote": {
+     "source_id": "question",
+     "text": "tell the dealer which route you would ask to reopen to absorb the unused money"
+    }
+   },
+   {
+    "kind": "funnel_vs_outcome",
+    "detail": "Support the reopen request with historical cost per attended drive for both ads",
+    "quote": {
+     "source_id": "question",
+     "text": "support that request with the historical cost per attended drive for both ads"
+    }
+   }
+  ],
+  "named_markets": [
+   "West Midlands"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Treat an attended drive in the featured trim as one result per eligible business.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_35",
+   "campaign_id": "campaign_17",
+   "question": "The cheaper West Midlands Renault dealer has stopped taking appointments. Use the two signed ad limits to place today's $70. Then tell the dealer which route you would ask to reopen to absorb the unused money and support that request with the historical cost per attended drive for both ads. Treat an attended drive in the featured trim as one result per eligible business.",
+   "as_of": "2026-04-15",
+   "decision_deadline": "2026-04-19",
+   "budget_usd": 70.0,
+   "objective": "cost_per_outcome",
+   "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "dealer_no_show_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 18.0
+  },
+  "grounding_errors": [],
+  "note_terms": [
+   {
+    "limit_id": "ad-limit_08",
+    "ad_id": "ad_76",
+    "term_type": "cap",
+    "amount": 50.0,
+    "status": "informational",
+    "indivisible": false,
+    "quote": {
+     "source_id": "ad-limit_08",
+     "text": "$50 of additional spend"
+    },
+    "scope_id": "scope_126",
+    "reported_on": "2026-04-15",
+    "effective_on": "2026-04-15",
+    "grounding_errors": []
+   }
+  ],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_35",
+  "question": "The cheaper West Midlands Renault dealer has stopped taking appointments. Use the two signed ad limits to place today's $70. Then tell the dealer which route you would ask to reopen to absorb the unused money and support that request with the historical cost per attended drive for both ads. Treat an attended drive in the featured trim as one result per eligible business.",
+  "request": {
+   "campaign_id": "campaign_17",
+   "as_of": "2026-04-15",
+   "decision_deadline": "2026-04-19",
+   "budget_usd": 70.0,
+   "objective": "cost_per_outcome",
+   "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "dealer_no_show_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 18.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Place today's $70 across the two signed ad limits"
+    },
+    {
+     "kind": "explain_blocker",
+     "detail": "Explain the route to ask the dealer to reopen so the unused money can be absorbed"
+    },
+    {
+     "kind": "funnel_vs_outcome",
+     "detail": "Support the reopen request with historical cost per attended drive for both ads"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "West Midlands"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "The cheaper West Midlands Renault dealer has stopped taking appointments."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_75",
+    "scope_id": "scope_126",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "West Midlands",
+     "audience": "eligible owner-operators and small fleets",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_521"
+    ],
+    "spend_usd": 45.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "value": 3.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1042"
+     ]
+    },
+    "secondary": {
+     "value_pct": 10.0,
+     "numerator": 2,
+     "denominator": 20,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_582"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 2,
+      "steps": "floor(18% x 20) = floor(3.60) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 70.0,
+     "ad_limit_usd": 0.0,
+     "ad_limit_id": "ad-limit_07",
+     "block_usd": null
+    },
+    "blockers": [
+     "ad_limit_zero"
+    ]
+   },
+   {
+    "ad_id": "ad_76",
+    "scope_id": "scope_126",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "West Midlands",
+     "audience": "eligible owner-operators and small fleets",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_522"
+    ],
+    "spend_usd": 60.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "value": 5.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_1044"
+     ]
+    },
+    "secondary": {
+     "value_pct": 10.0,
+     "numerator": 2,
+     "denominator": 20,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_583"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 2,
+      "steps": "floor(18% x 20) = floor(3.60) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 50.0,
+     "binding": "ad_limit",
+     "scope_cap_usd": 70.0,
+     "ad_limit_usd": 50.0,
+     "ad_limit_id": "ad-limit_08",
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 7649,
+   "output_tokens": 2189,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_76",
+        "scope_id": "scope_126",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only open route: ad-limit_08 has $50 headroom, its secondary no-show rate is confirmed at 10% (2 of 20) within the 18% limit, and its primary cost per attended drive is $5.00 (60/12).",
+        "source_ids": [
+         "delivery_522",
+         "outcome-report_1044",
+         "secondary-report_583",
+         "ad-limit_08"
+        ]
+       },
+       {
+        "ad_id": "ad_75",
+        "scope_id": "scope_126",
+        "fund": false,
+        "priority": null,
+        "reason": "Cheaper route at $3.00 per attended drive (45/15) with a confirmed no-show rate of 10% within limit, but ad-limit_07 is zero and the dealer has stopped taking appointments, so no money can go here today.",
+        "source_ids": [
+         "delivery_521",
+         "outcome-report_1042",
+         "secondary-report_582",
+         "ad-limit_07"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "ad-limit_07",
+        "detail": "ad_75 in scope_126 has an ad limit of $0, which blocks all spend there today."
+       },
+       {
+        "source_id": "ad-limit_08",
+        "detail": "ad_76 in scope_126 has an ad limit of $50, the only headroom available today."
+       },
+       {
+        "source_id": "outcome-report_1042",
+        "detail": "ad_75 historical result: 15 attended eligible drives on $45, cost per attended drive $3.00."
+       },
+       {
+        "source_id": "outcome-report_1044",
+        "detail": "ad_76 historical result: 12 attended eligible drives on $60, cost per attended drive $5.00."
+       },
+       {
+        "source_id": "secondary-report_582",
+        "detail": "ad_75 no-show rate confirmed at 2 of 20 (10%), within the 18% limit."
+       },
+       {
+        "source_id": "secondary-report_583",
+        "detail": "ad_76 no-show rate confirmed at 2 of 20 (10%), within the 18% limit."
+       }
+      ],
+      "rationale": "Only ad_76 in West Midlands can take money today: its $50 ad limit is the only open headroom, and its confirmed 10% no-show rate meets the 18% limit, so $50 of the $70 is funded and the remaining $20 stays unallocated because no other open route exists. The cheaper route, ad_75, has $3.00 per attended drive against $5.00 for ad_76 but its ad limit is zero and the dealer has stopped taking appointments, so it is not funded. To absorb the unused $20, ask the dealer to reopen ad-limit_07 (ad_75) first, since its historical cost per attended drive is lower and its no-show rate is already confirmed within limit; ad_76 is the fallback route with headroom."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_76",
+      "scope_id": "scope_126",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only open route: ad-limit_08 has $50 headroom, its secondary no-show rate is confirmed at 10% (2 of 20) within the 18% limit, and its primary cost per attended drive is $5.00 (60/12).",
+      "source_ids": [
+       "delivery_522",
+       "outcome-report_1044",
+       "secondary-report_583",
+       "ad-limit_08"
+      ]
+     },
+     {
+      "ad_id": "ad_75",
+      "scope_id": "scope_126",
+      "fund": false,
+      "priority": null,
+      "reason": "Cheaper route at $3.00 per attended drive (45/15) with a confirmed no-show rate of 10% within limit, but ad-limit_07 is zero and the dealer has stopped taking appointments, so no money can go here today.",
+      "source_ids": [
+       "delivery_521",
+       "outcome-report_1042",
+       "secondary-report_582",
+       "ad-limit_07"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "ad-limit_07",
+      "detail": "ad_75 in scope_126 has an ad limit of $0, which blocks all spend there today."
+     },
+     {
+      "source_id": "ad-limit_08",
+      "detail": "ad_76 in scope_126 has an ad limit of $50, the only headroom available today."
+     },
+     {
+      "source_id": "outcome-report_1042",
+      "detail": "ad_75 historical result: 15 attended eligible drives on $45, cost per attended drive $3.00."
+     },
+     {
+      "source_id": "outcome-report_1044",
+      "detail": "ad_76 historical result: 12 attended eligible drives on $60, cost per attended drive $5.00."
+     },
+     {
+      "source_id": "secondary-report_582",
+      "detail": "ad_75 no-show rate confirmed at 2 of 20 (10%), within the 18% limit."
+     },
+     {
+      "source_id": "secondary-report_583",
+      "detail": "ad_76 no-show rate confirmed at 2 of 20 (10%), within the 18% limit."
+     }
+    ],
+    "rationale": "Only ad_76 in West Midlands can take money today: its $50 ad limit is the only open headroom, and its confirmed 10% no-show rate meets the 18% limit, so $50 of the $70 is funded and the remaining $20 stays unallocated because no other open route exists. The cheaper route, ad_75, has $3.00 per attended drive against $5.00 for ad_76 but its ad limit is zero and the dealer has stopped taking appointments, so it is not funded. To absorb the unused $20, ask the dealer to reopen ad-limit_07 (ad_75) first, since its historical cost per attended drive is lower and its no-show rate is already confirmed within limit; ad_76 is the fallback route with headroom."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 7649,
+ "plan": {
+  "case_id": "case_35",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_76",
+    "scope": {
+     "scope_id": "scope_126"
+    },
+    "allocation_usd": 50
+   }
+  ],
+  "unallocated_budget_usd": 20.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_75",
+    "scope": {
+     "scope_id": "scope_126"
+    },
+    "spend_usd": 45.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "dealer_no_show_rate",
+     "value": 10.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 18.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_76",
+    "scope": {
+     "scope_id": "scope_126"
+    },
+    "spend_usd": 60.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "dealer_no_show_rate",
+     "value": 10.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 18.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "ad-limit_07",
+    "detail": "ad_75 in scope_126 has an ad limit of $0, which blocks all spend there today."
+   },
+   {
+    "source_id": "ad-limit_08",
+    "detail": "ad_76 in scope_126 has an ad limit of $50, the only headroom available today."
+   },
+   {
+    "source_id": "outcome-report_1042",
+    "detail": "ad_75 historical result: 15 attended eligible drives on $45, cost per attended drive $3.00."
+   },
+   {
+    "source_id": "outcome-report_1044",
+    "detail": "ad_76 historical result: 12 attended eligible drives on $60, cost per attended drive $5.00."
+   },
+   {
+    "source_id": "secondary-report_582",
+    "detail": "ad_75 no-show rate confirmed at 2 of 20 (10%), within the 18% limit."
+   },
+   {
+    "source_id": "secondary-report_583",
+    "detail": "ad_76 no-show rate confirmed at 2 of 20 (10%), within the 18% limit."
+   }
+  ],
+  "rationale": "Only ad_76 in West Midlands can take money today: its $50 ad limit is the only open headroom, and its confirmed 10% no-show rate meets the 18% limit, so $50 of the $70 is funded and the remaining $20 stays unallocated because no other open route exists. The cheaper route, ad_75, has $3.00 per attended drive against $5.00 for ad_76 but its ad limit is zero and the dealer has stopped taking appointments, so it is not funded. To absorb the unused $20, ask the dealer to reopen ad-limit_07 (ad_75) first, since its historical cost per attended drive is lower and its no-show rate is already confirmed within limit; ad_76 is the fallback route with headroom.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad-limit_07",
+  "ad-limit_08",
+  "ad_75",
+  "ad_76",
+  "case_35",
+  "delivery_521",
+  "delivery_522",
+  "outcome-report_1042",
+  "outcome-report_1044",
+  "scope_126",
+  "secondary-report_582",
+  "secondary-report_583"
+ ],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 18.8
+}

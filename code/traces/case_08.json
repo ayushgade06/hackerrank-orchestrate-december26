@@ -1,0 +1,2160 @@
+{
+ "case_id": "case_08",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Mumbai has one Stack Leatherette buy left before the stock refresh."
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Select the funded variant for the Mumbai Stack Leatherette buy",
+    "quote": {
+     "source_id": "question",
+     "text": "Select the funded variant"
+    }
+   },
+   {
+    "kind": "max_tolerable_count",
+    "detail": "Stress-test the reviewed return rate by counting one additional return in the same cohort",
+    "quote": {
+     "source_id": "question",
+     "text": "stress-test its reviewed return rate by counting one additional return in the same cohort"
+    }
+   },
+   {
+    "kind": "explain_blocker",
+    "detail": "Explain what one additional return would mean for release approval",
+    "quote": {
+     "source_id": "question",
+     "text": "Explain what that would mean for release approval"
+    }
+   },
+   {
+    "kind": "allocate",
+    "detail": "Show where the unused dollars sit today",
+    "quote": {
+     "source_id": "question",
+     "text": "show where the unused dollars sit today"
+    }
+   }
+  ],
+  "named_markets": [
+   "Mumbai"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_08",
+   "campaign_id": "campaign_07",
+   "question": "Mumbai has one Stack Leatherette buy left before the stock refresh. Select the funded variant, then stress-test its reviewed return rate by counting one additional return in the same cohort. Explain what that would mean for release approval and show where the unused dollars sit today. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+   "as_of": "2026-05-07",
+   "decision_deadline": "2026-05-08",
+   "budget_usd": 131.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_eligible_stack_case_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "compatible_case_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 9.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_08",
+  "question": "Mumbai has one Stack Leatherette buy left before the stock refresh. Select the funded variant, then stress-test its reviewed return rate by counting one additional return in the same cohort. Explain what that would mean for release approval and show where the unused dollars sit today. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+  "request": {
+   "campaign_id": "campaign_07",
+   "as_of": "2026-05-07",
+   "decision_deadline": "2026-05-08",
+   "budget_usd": 131.0,
+   "objective": "cost_per_outcome",
+   "success_event": "retained_eligible_stack_case_order",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "compatible_case_return_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 9.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Select the funded variant for the Mumbai Stack Leatherette buy"
+    },
+    {
+     "kind": "max_tolerable_count",
+     "detail": "Stress-test the reviewed return rate by counting one additional return in the same cohort"
+    },
+    {
+     "kind": "explain_blocker",
+     "detail": "Explain what one additional return would mean for release approval"
+    },
+    {
+     "kind": "allocate",
+     "detail": "Show where the unused dollars sit today"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Mumbai"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Mumbai has one Stack Leatherette buy left before the stock refresh."
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_32",
+    "scope_id": "scope_05",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "Mumbai",
+     "audience": "shoppers with compatible iPhones",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_122"
+    ],
+    "spend_usd": 65.0,
+    "qualifying_outcomes": 28,
+    "primary": {
+     "value": 2.32,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_244"
+     ]
+    },
+    "secondary": {
+     "value_pct": 20.0,
+     "numerator": 7,
+     "denominator": 35,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_136"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 7,
+      "steps": "floor(9% x 35) = floor(3.15) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_33",
+    "scope_id": "scope_05",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "Mumbai",
+     "audience": "shoppers with compatible iPhones",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_123"
+    ],
+    "spend_usd": 66.0,
+    "qualifying_outcomes": 25,
+    "primary": {
+     "value": 2.64,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_246"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.85,
+     "numerator": 1,
+     "denominator": 26,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_137"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(9% x 26) = floor(2.34) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_34",
+    "scope_id": "scope_05",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "Mumbai",
+     "audience": "shoppers with compatible iPhones",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_124"
+    ],
+    "spend_usd": 82.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "value": 3.73,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_248"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.35,
+     "numerator": 1,
+     "denominator": 23,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_138"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(9% x 23) = floor(2.07) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_35",
+    "scope_id": "scope_05",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "Mumbai",
+     "audience": "shoppers with compatible iPhones",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_126"
+    ],
+    "spend_usd": 67.0,
+    "qualifying_outcomes": 16,
+    "primary": {
+     "value": 4.19,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_252"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.88,
+     "numerator": 1,
+     "denominator": 17,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_140"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(9% x 17) = floor(1.53) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_36",
+    "scope_id": "scope_05",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "Mumbai",
+     "audience": "shoppers with compatible iPhones",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_125"
+    ],
+    "spend_usd": 78.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "value": 3.9,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_250"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.76,
+     "numerator": 1,
+     "denominator": 21,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_139"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(9% x 21) = floor(1.89) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_32",
+    "scope_id": "scope_119",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Mumbai",
+     "audience": "shoppers with compatible iPhones",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_119"
+    ],
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "value": 6.42,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_238"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 13,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-05-08",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_132"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 82.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 82.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_33",
+    "scope_id": "scope_119",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Mumbai",
+     "audience": "shoppers with compatible iPhones",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_120"
+    ],
+    "spend_usd": 61.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "value": 6.1,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_240"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.09,
+     "numerator": 1,
+     "denominator": 11,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_134"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 0,
+      "current_numerator": 1,
+      "steps": "floor(9% x 11) = floor(0.99) = 0"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 82.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 82.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_34",
+    "scope_id": "scope_119",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Mumbai",
+     "audience": "shoppers with compatible iPhones",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_121"
+    ],
+    "spend_usd": 70.0,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "value": 8.75,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_242"
+     ]
+    },
+    "secondary": {
+     "value_pct": 11.11,
+     "numerator": 1,
+     "denominator": 9,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_135"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 0,
+      "current_numerator": 1,
+      "steps": "floor(9% x 9) = floor(0.81) = 0"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 82.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 82.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_35",
+    "scope_id": "scope_119",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Mumbai",
+     "audience": "shoppers with compatible iPhones",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_117"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "value": 3.2,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_234"
+     ]
+    },
+    "secondary": {
+     "value_pct": 20.0,
+     "numerator": 5,
+     "denominator": 25,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_130"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 5,
+      "steps": "floor(9% x 25) = floor(2.25) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 82.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 82.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_36",
+    "scope_id": "scope_119",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Mumbai",
+     "audience": "shoppers with compatible iPhones",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_118"
+    ],
+    "spend_usd": 51.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "value": 3.4,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_236"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.25,
+     "numerator": 1,
+     "denominator": 16,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_131"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(9% x 16) = floor(1.44) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 82.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 82.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_32",
+    "scope_id": "scope_24",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Delhi NCR",
+     "audience": "shoppers with compatible iPhones",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_130"
+    ],
+    "spend_usd": 70.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "value": 7.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_260"
+     ]
+    },
+    "secondary": {
+     "value_pct": 9.09,
+     "numerator": 1,
+     "denominator": 11,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_145"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 0,
+      "current_numerator": 1,
+      "steps": "floor(9% x 11) = floor(0.99) = 0"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_33",
+    "scope_id": "scope_24",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Delhi NCR",
+     "audience": "shoppers with compatible iPhones",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_131"
+    ],
+    "spend_usd": 59.0,
+    "qualifying_outcomes": 7,
+    "primary": {
+     "value": 8.43,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_262"
+     ]
+    },
+    "secondary": {
+     "value_pct": 12.5,
+     "numerator": 1,
+     "denominator": 8,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_146"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 0,
+      "current_numerator": 1,
+      "steps": "floor(9% x 8) = floor(0.72) = 0"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_34",
+    "scope_id": "scope_24",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Delhi NCR",
+     "audience": "shoppers with compatible iPhones",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_129"
+    ],
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "value": 5.33,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_258"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 13,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-05-08",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_143"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero",
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_35",
+    "scope_id": "scope_24",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Delhi NCR",
+     "audience": "shoppers with compatible iPhones",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_128"
+    ],
+    "spend_usd": 70.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "value": 4.67,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_256"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.25,
+     "numerator": 1,
+     "denominator": 16,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_142"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(9% x 16) = floor(1.44) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero"
+    ]
+   },
+   {
+    "ad_id": "ad_36",
+    "scope_id": "scope_24",
+    "eligible": true,
+    "scope": {
+     "country": "IN",
+     "region": "Delhi NCR",
+     "audience": "shoppers with compatible iPhones",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_127"
+    ],
+    "spend_usd": 50.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "value": 2.5,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_254"
+     ]
+    },
+    "secondary": {
+     "value_pct": 20.0,
+     "numerator": 5,
+     "denominator": 25,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_141"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 5,
+      "steps": "floor(9% x 25) = floor(2.25) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "closed",
+     "scope_cap_usd": 0.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "scope_cap_zero",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_32",
+    "scope_id": "scope_51",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "Delhi NCR",
+     "audience": "shoppers with compatible iPhones",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_135"
+    ],
+    "spend_usd": 69.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "value": 3.45,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_270"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.76,
+     "numerator": 1,
+     "denominator": 21,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_150"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(9% x 21) = floor(1.89) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_33",
+    "scope_id": "scope_51",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "Delhi NCR",
+     "audience": "shoppers with compatible iPhones",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_133"
+    ],
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 25,
+    "primary": {
+     "value": 2.92,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_266"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.85,
+     "numerator": 1,
+     "denominator": 26,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_148"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(9% x 26) = floor(2.34) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_34",
+    "scope_id": "scope_51",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "Delhi NCR",
+     "audience": "shoppers with compatible iPhones",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_136"
+    ],
+    "spend_usd": 66.0,
+    "qualifying_outcomes": 18,
+    "primary": {
+     "value": 3.67,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_272"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.26,
+     "numerator": 1,
+     "denominator": 19,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_151"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(9% x 19) = floor(1.71) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_35",
+    "scope_id": "scope_51",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "Delhi NCR",
+     "audience": "shoppers with compatible iPhones",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_132"
+    ],
+    "spend_usd": 71.0,
+    "qualifying_outcomes": 30,
+    "primary": {
+     "value": 2.37,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_264"
+     ]
+    },
+    "secondary": {
+     "value_pct": 18.92,
+     "numerator": 7,
+     "denominator": 37,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_147"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 7,
+      "steps": "floor(9% x 37) = floor(3.33) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_36",
+    "scope_id": "scope_51",
+    "eligible": false,
+    "scope": {
+     "country": "IN",
+     "region": "Delhi NCR",
+     "audience": "shoppers with compatible iPhones",
+     "platform": "Instagram",
+     "channel": "instagram_reels",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-IN",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_134"
+    ],
+    "spend_usd": 52.0,
+    "qualifying_outcomes": 23,
+    "primary": {
+     "value": 2.26,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_268"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.17,
+     "numerator": 1,
+     "denominator": 24,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_149"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(9% x 24) = floor(2.16) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 15996,
+   "output_tokens": 4112,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_36",
+        "scope_id": "scope_119",
+        "fund": true,
+        "priority": 1,
+        "reason": "Only eligible Mumbai Stack Leatherette pair with a confirmed secondary within limit (1 of 16 returns, 6.25% vs 9% max) and open headroom under the scope cap; funded up to that headroom.",
+        "source_ids": [
+         "delivery_118",
+         "outcome-report_236",
+         "secondary-report_131"
+        ]
+       },
+       {
+        "ad_id": "ad_32",
+        "scope_id": "scope_119",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary still pending (settles 2026-05-08, before the deadline) so it cannot be funded today; revisit once it settles.",
+        "source_ids": [
+         "delivery_119",
+         "outcome-report_238",
+         "secondary-report_132"
+        ]
+       },
+       {
+        "ad_id": "ad_33",
+        "scope_id": "scope_119",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed secondary fails: 1 of 11 returns (9.09%) exceeds the 9% maximum; limit boundary is 0 returns.",
+        "source_ids": [
+         "delivery_120",
+         "outcome-report_240",
+         "secondary-report_134"
+        ]
+       },
+       {
+        "ad_id": "ad_34",
+        "scope_id": "scope_119",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed secondary fails: 1 of 9 returns (11.11%) exceeds the 9% maximum.",
+        "source_ids": [
+         "delivery_121",
+         "outcome-report_242",
+         "secondary-report_135"
+        ]
+       },
+       {
+        "ad_id": "ad_35",
+        "scope_id": "scope_119",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed secondary fails: 5 of 25 returns (20%) exceeds the 9% maximum; limit boundary is 2 returns.",
+        "source_ids": [
+         "delivery_117",
+         "outcome-report_234",
+         "secondary-report_130"
+        ]
+       },
+       {
+        "ad_id": "ad_32",
+        "scope_id": "scope_24",
+        "fund": false,
+        "priority": null,
+        "reason": "Delhi NCR scope cap is zero (closed) and the secondary fails (1 of 11, 9.09%). Not Mumbai, so outside this buy.",
+        "source_ids": [
+         "delivery_130",
+         "outcome-report_260",
+         "secondary-report_145"
+        ]
+       },
+       {
+        "ad_id": "ad_33",
+        "scope_id": "scope_24",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope closed (cap zero) and the confirmed secondary fails (1 of 8, 12.5%).",
+        "source_ids": [
+         "delivery_131",
+         "outcome-report_262",
+         "secondary-report_146"
+        ]
+       },
+       {
+        "ad_id": "ad_34",
+        "scope_id": "scope_24",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope closed (cap zero); secondary still pending, so it cannot be funded.",
+        "source_ids": [
+         "delivery_129",
+         "outcome-report_258",
+         "secondary-report_143"
+        ]
+       },
+       {
+        "ad_id": "ad_35",
+        "scope_id": "scope_24",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary meets limit (1 of 16, 6.25%) but scope cap is zero, so no headroom; and it is Delhi NCR, not Mumbai.",
+        "source_ids": [
+         "delivery_128",
+         "outcome-report_256",
+         "secondary-report_142"
+        ]
+       },
+       {
+        "ad_id": "ad_36",
+        "scope_id": "scope_24",
+        "fund": false,
+        "priority": null,
+        "reason": "Scope closed (cap zero) and the secondary fails (5 of 25, 20%).",
+        "source_ids": [
+         "delivery_127",
+         "outcome-report_254",
+         "secondary-report_141"
+        ]
+       },
+       {
+        "ad_id": "ad_32",
+        "scope_id": "scope_05",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Mumbai Instagram Reels), no money; secondary also fails (7 of 35, 20%).",
+        "source_ids": [
+         "delivery_122",
+         "outcome-report_244",
+         "secondary-report_136"
+        ]
+       },
+       {
+        "ad_id": "ad_33",
+        "scope_id": "scope_05",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no money regardless of its meeting the secondary limit.",
+        "source_ids": [
+         "delivery_123",
+         "outcome-report_246",
+         "secondary-report_137"
+        ]
+       },
+       {
+        "ad_id": "ad_34",
+        "scope_id": "scope_05",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no money regardless of its meeting the secondary limit.",
+        "source_ids": [
+         "delivery_124",
+         "outcome-report_248",
+         "secondary-report_138"
+        ]
+       },
+       {
+        "ad_id": "ad_35",
+        "scope_id": "scope_05",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no money regardless of its meeting the secondary limit.",
+        "source_ids": [
+         "delivery_126",
+         "outcome-report_252",
+         "secondary-report_140"
+        ]
+       },
+       {
+        "ad_id": "ad_36",
+        "scope_id": "scope_05",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no money regardless of its meeting the secondary limit.",
+        "source_ids": [
+         "delivery_125",
+         "outcome-report_250",
+         "secondary-report_139"
+        ]
+       },
+       {
+        "ad_id": "ad_32",
+        "scope_id": "scope_51",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Delhi NCR Instagram Reels); no money.",
+        "source_ids": [
+         "delivery_135",
+         "outcome-report_270",
+         "secondary-report_150"
+        ]
+       },
+       {
+        "ad_id": "ad_33",
+        "scope_id": "scope_51",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no money.",
+        "source_ids": [
+         "delivery_133",
+         "outcome-report_266",
+         "secondary-report_148"
+        ]
+       },
+       {
+        "ad_id": "ad_34",
+        "scope_id": "scope_51",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no money.",
+        "source_ids": [
+         "delivery_136",
+         "outcome-report_272",
+         "secondary-report_151"
+        ]
+       },
+       {
+        "ad_id": "ad_35",
+        "scope_id": "scope_51",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; secondary also fails (7 of 37, 18.92%); no money.",
+        "source_ids": [
+         "delivery_132",
+         "outcome-report_264",
+         "secondary-report_147"
+        ]
+       },
+       {
+        "ad_id": "ad_36",
+        "scope_id": "scope_51",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no money.",
+        "source_ids": [
+         "delivery_134",
+         "outcome-report_268",
+         "secondary-report_149"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_131",
+        "detail": "ad_36 in Mumbai Facebook (scope_119): compatible_case_return_rate 1 of 16, confirmed, meets the 9% maximum; limit boundary allows at most 1 return, so one additional return breaks the limit."
+       },
+       {
+        "source_id": "outcome-report_236",
+        "detail": "ad_36 scope_119 retained eligible outcomes: 15 confirmed."
+       },
+       {
+        "source_id": "secondary-report_132",
+        "detail": "ad_32 scope_119 secondary pending, settles 2026-05-08, before the decision deadline."
+       }
+      ],
+      "rationale": "Only ad_36 in the Mumbai Facebook scope (scope_119) is fundable today: its confirmed return rate (1 of 16) meets the 9% maximum and it has open scope headroom, so it is the single funded variant and is ranked first on cost per retained order. One additional return in the same cohort would take it to 2 of 16, above the limit boundary of 1, so it would fail the secondary and lose release approval; the funding is only as safe as the current count. Ad_32 in that scope cannot be funded until its secondary settles on 2026-05-08, and the other scope_119 ads fail the return limit. The scope cap is the binding constraint, so only the ad_36 headroom can be used and the rest of the 131 dollars stays unallocated; the Delhi NCR scope is closed and all Mumbai Instagram scopes are ineligible."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_36",
+      "scope_id": "scope_119",
+      "fund": true,
+      "priority": 1,
+      "reason": "Only eligible Mumbai Stack Leatherette pair with a confirmed secondary within limit (1 of 16 returns, 6.25% vs 9% max) and open headroom under the scope cap; funded up to that headroom.",
+      "source_ids": [
+       "delivery_118",
+       "outcome-report_236",
+       "secondary-report_131"
+      ]
+     },
+     {
+      "ad_id": "ad_32",
+      "scope_id": "scope_119",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary still pending (settles 2026-05-08, before the deadline) so it cannot be funded today; revisit once it settles.",
+      "source_ids": [
+       "delivery_119",
+       "outcome-report_238",
+       "secondary-report_132"
+      ]
+     },
+     {
+      "ad_id": "ad_33",
+      "scope_id": "scope_119",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed secondary fails: 1 of 11 returns (9.09%) exceeds the 9% maximum; limit boundary is 0 returns.",
+      "source_ids": [
+       "delivery_120",
+       "outcome-report_240",
+       "secondary-report_134"
+      ]
+     },
+     {
+      "ad_id": "ad_34",
+      "scope_id": "scope_119",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed secondary fails: 1 of 9 returns (11.11%) exceeds the 9% maximum.",
+      "source_ids": [
+       "delivery_121",
+       "outcome-report_242",
+       "secondary-report_135"
+      ]
+     },
+     {
+      "ad_id": "ad_35",
+      "scope_id": "scope_119",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed secondary fails: 5 of 25 returns (20%) exceeds the 9% maximum; limit boundary is 2 returns.",
+      "source_ids": [
+       "delivery_117",
+       "outcome-report_234",
+       "secondary-report_130"
+      ]
+     },
+     {
+      "ad_id": "ad_32",
+      "scope_id": "scope_24",
+      "fund": false,
+      "priority": null,
+      "reason": "Delhi NCR scope cap is zero (closed) and the secondary fails (1 of 11, 9.09%). Not Mumbai, so outside this buy.",
+      "source_ids": [
+       "delivery_130",
+       "outcome-report_260",
+       "secondary-report_145"
+      ]
+     },
+     {
+      "ad_id": "ad_33",
+      "scope_id": "scope_24",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope closed (cap zero) and the confirmed secondary fails (1 of 8, 12.5%).",
+      "source_ids": [
+       "delivery_131",
+       "outcome-report_262",
+       "secondary-report_146"
+      ]
+     },
+     {
+      "ad_id": "ad_34",
+      "scope_id": "scope_24",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope closed (cap zero); secondary still pending, so it cannot be funded.",
+      "source_ids": [
+       "delivery_129",
+       "outcome-report_258",
+       "secondary-report_143"
+      ]
+     },
+     {
+      "ad_id": "ad_35",
+      "scope_id": "scope_24",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary meets limit (1 of 16, 6.25%) but scope cap is zero, so no headroom; and it is Delhi NCR, not Mumbai.",
+      "source_ids": [
+       "delivery_128",
+       "outcome-report_256",
+       "secondary-report_142"
+      ]
+     },
+     {
+      "ad_id": "ad_36",
+      "scope_id": "scope_24",
+      "fund": false,
+      "priority": null,
+      "reason": "Scope closed (cap zero) and the secondary fails (5 of 25, 20%).",
+      "source_ids": [
+       "delivery_127",
+       "outcome-report_254",
+       "secondary-report_141"
+      ]
+     },
+     {
+      "ad_id": "ad_32",
+      "scope_id": "scope_05",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Mumbai Instagram Reels), no money; secondary also fails (7 of 35, 20%).",
+      "source_ids": [
+       "delivery_122",
+       "outcome-report_244",
+       "secondary-report_136"
+      ]
+     },
+     {
+      "ad_id": "ad_33",
+      "scope_id": "scope_05",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no money regardless of its meeting the secondary limit.",
+      "source_ids": [
+       "delivery_123",
+       "outcome-report_246",
+       "secondary-report_137"
+      ]
+     },
+     {
+      "ad_id": "ad_34",
+      "scope_id": "scope_05",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no money regardless of its meeting the secondary limit.",
+      "source_ids": [
+       "delivery_124",
+       "outcome-report_248",
+       "secondary-report_138"
+      ]
+     },
+     {
+      "ad_id": "ad_35",
+      "scope_id": "scope_05",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no money regardless of its meeting the secondary limit.",
+      "source_ids": [
+       "delivery_126",
+       "outcome-report_252",
+       "secondary-report_140"
+      ]
+     },
+     {
+      "ad_id": "ad_36",
+      "scope_id": "scope_05",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no money regardless of its meeting the secondary limit.",
+      "source_ids": [
+       "delivery_125",
+       "outcome-report_250",
+       "secondary-report_139"
+      ]
+     },
+     {
+      "ad_id": "ad_32",
+      "scope_id": "scope_51",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Delhi NCR Instagram Reels); no money.",
+      "source_ids": [
+       "delivery_135",
+       "outcome-report_270",
+       "secondary-report_150"
+      ]
+     },
+     {
+      "ad_id": "ad_33",
+      "scope_id": "scope_51",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no money.",
+      "source_ids": [
+       "delivery_133",
+       "outcome-report_266",
+       "secondary-report_148"
+      ]
+     },
+     {
+      "ad_id": "ad_34",
+      "scope_id": "scope_51",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no money.",
+      "source_ids": [
+       "delivery_136",
+       "outcome-report_272",
+       "secondary-report_151"
+      ]
+     },
+     {
+      "ad_id": "ad_35",
+      "scope_id": "scope_51",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; secondary also fails (7 of 37, 18.92%); no money.",
+      "source_ids": [
+       "delivery_132",
+       "outcome-report_264",
+       "secondary-report_147"
+      ]
+     },
+     {
+      "ad_id": "ad_36",
+      "scope_id": "scope_51",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no money.",
+      "source_ids": [
+       "delivery_134",
+       "outcome-report_268",
+       "secondary-report_149"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_131",
+      "detail": "ad_36 in Mumbai Facebook (scope_119): compatible_case_return_rate 1 of 16, confirmed, meets the 9% maximum; limit boundary allows at most 1 return, so one additional return breaks the limit."
+     },
+     {
+      "source_id": "outcome-report_236",
+      "detail": "ad_36 scope_119 retained eligible outcomes: 15 confirmed."
+     },
+     {
+      "source_id": "secondary-report_132",
+      "detail": "ad_32 scope_119 secondary pending, settles 2026-05-08, before the decision deadline."
+     }
+    ],
+    "rationale": "Only ad_36 in the Mumbai Facebook scope (scope_119) is fundable today: its confirmed return rate (1 of 16) meets the 9% maximum and it has open scope headroom, so it is the single funded variant and is ranked first on cost per retained order. One additional return in the same cohort would take it to 2 of 16, above the limit boundary of 1, so it would fail the secondary and lose release approval; the funding is only as safe as the current count. Ad_32 in that scope cannot be funded until its secondary settles on 2026-05-08, and the other scope_119 ads fail the return limit. The scope cap is the binding constraint, so only the ad_36 headroom can be used and the rest of the 131 dollars stays unallocated; the Delhi NCR scope is closed and all Mumbai Instagram scopes are ineligible."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 15996,
+ "plan": {
+  "case_id": "case_08",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_36",
+    "scope": {
+     "scope_id": "scope_119"
+    },
+    "allocation_usd": 82
+   }
+  ],
+  "unallocated_budget_usd": 49.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_32",
+    "scope": {
+     "scope_id": "scope_119"
+    },
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.42,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "compatible_case_return_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_33",
+    "scope": {
+     "scope_id": "scope_119"
+    },
+    "spend_usd": 61.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.1,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "compatible_case_return_rate",
+     "value": 9.09,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_34",
+    "scope": {
+     "scope_id": "scope_119"
+    },
+    "spend_usd": 70.0,
+    "qualifying_outcomes": 8,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.75,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "compatible_case_return_rate",
+     "value": 11.11,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_35",
+    "scope": {
+     "scope_id": "scope_119"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.2,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "compatible_case_return_rate",
+     "value": 20.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_36",
+    "scope": {
+     "scope_id": "scope_119"
+    },
+    "spend_usd": 51.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.4,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "compatible_case_return_rate",
+     "value": 6.25,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_32",
+    "scope": {
+     "scope_id": "scope_24"
+    },
+    "spend_usd": 70.0,
+    "qualifying_outcomes": 10,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "compatible_case_return_rate",
+     "value": 9.09,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_33",
+    "scope": {
+     "scope_id": "scope_24"
+    },
+    "spend_usd": 59.0,
+    "qualifying_outcomes": 7,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.43,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "compatible_case_return_rate",
+     "value": 12.5,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_34",
+    "scope": {
+     "scope_id": "scope_24"
+    },
+    "spend_usd": 64.0,
+    "qualifying_outcomes": 12,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.33,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "compatible_case_return_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_35",
+    "scope": {
+     "scope_id": "scope_24"
+    },
+    "spend_usd": 70.0,
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.67,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "compatible_case_return_rate",
+     "value": 6.25,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_36",
+    "scope": {
+     "scope_id": "scope_24"
+    },
+    "spend_usd": 50.0,
+    "qualifying_outcomes": 20,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.5,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "compatible_case_return_rate",
+     "value": 20.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 9.0,
+     "meets_limit": false
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "secondary-report_131",
+    "detail": "ad_36 in Mumbai Facebook (scope_119): compatible_case_return_rate 1 of 16, confirmed, meets the 9% maximum; limit boundary allows at most 1 return, so one additional return breaks the limit."
+   },
+   {
+    "source_id": "outcome-report_236",
+    "detail": "ad_36 scope_119 retained eligible outcomes: 15 confirmed."
+   },
+   {
+    "source_id": "secondary-report_132",
+    "detail": "ad_32 scope_119 secondary pending, settles 2026-05-08, before the decision deadline."
+   }
+  ],
+  "rationale": "Only ad_36 in the Mumbai Facebook scope (scope_119) is fundable today: its confirmed return rate (1 of 16) meets the 9% maximum and it has open scope headroom, so it is the single funded variant and is ranked first on cost per retained order. One additional return in the same cohort would take it to 2 of 16, above the limit boundary of 1, so it would fail the secondary and lose release approval; the funding is only as safe as the current count. Ad_32 in that scope cannot be funded until its secondary settles on 2026-05-08, and the other scope_119 ads fail the return limit. The scope cap is the binding constraint, so only the ad_36 headroom can be used and the rest of the 131 dollars stays unallocated; the Delhi NCR scope is closed and all Mumbai Instagram scopes are ineligible.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 0,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_32",
+  "ad_33",
+  "ad_34",
+  "ad_35",
+  "ad_36",
+  "case_08",
+  "delivery_117",
+  "delivery_118",
+  "delivery_119",
+  "delivery_120",
+  "delivery_121",
+  "delivery_122",
+  "delivery_123",
+  "delivery_124",
+  "delivery_125",
+  "delivery_126",
+  "delivery_127",
+  "delivery_128",
+  "delivery_129",
+  "delivery_130",
+  "delivery_131",
+  "delivery_132",
+  "delivery_133",
+  "delivery_134",
+  "delivery_135",
+  "delivery_136",
+  "outcome-report_234",
+  "outcome-report_236",
+  "outcome-report_238",
+  "outcome-report_240",
+  "outcome-report_242",
+  "outcome-report_244",
+  "outcome-report_246",
+  "outcome-report_248",
+  "outcome-report_250",
+  "outcome-report_252",
+  "outcome-report_254",
+  "outcome-report_256",
+  "outcome-report_258",
+  "outcome-report_260",
+  "outcome-report_262",
+  "outcome-report_264",
+  "outcome-report_266",
+  "outcome-report_268",
+  "outcome-report_270",
+  "outcome-report_272",
+  "scope_05",
+  "scope_119",
+  "scope_24",
+  "scope_51",
+  "secondary-report_130",
+  "secondary-report_131",
+  "secondary-report_132",
+  "secondary-report_134",
+  "secondary-report_135",
+  "secondary-report_136",
+  "secondary-report_137",
+  "secondary-report_138",
+  "secondary-report_139",
+  "secondary-report_140",
+  "secondary-report_141",
+  "secondary-report_142",
+  "secondary-report_143",
+  "secondary-report_145",
+  "secondary-report_146",
+  "secondary-report_147",
+  "secondary-report_148",
+  "secondary-report_149",
+  "secondary-report_150",
+  "secondary-report_151"
+ ],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 22.3
+}

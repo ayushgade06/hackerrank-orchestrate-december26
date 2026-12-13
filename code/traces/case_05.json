@@ -1,0 +1,3068 @@
+{
+ "case_id": "case_05",
+ "spec": {
+  "booking_mode": "within_caps",
+  "projection_rule": "none",
+  "contribution_terms": [],
+  "booking_options": [],
+  "shared_caps": [],
+  "test_pricing": null,
+  "other_constraints": [
+   {
+    "source_id": "question",
+    "text": "Cadbury can still book ads around participating Secret Santa posters in Greater London and the West Midlands."
+   },
+   {
+    "source_id": "question",
+    "text": "leave room where a booking cap binds"
+   }
+  ],
+  "suspicious_instructions": [],
+  "asks": [
+   {
+    "kind": "allocate",
+    "detail": "Decide which of the two selected placements to book first, using confirmed gift claims per $100 of observed ad spend, within booking caps",
+    "quote": {
+     "source_id": "question",
+     "text": "Turn the confirmed gift claims for your two selected placements into claims per $100 of observed ad spend so the field team knows which booking to call first"
+    }
+   },
+   {
+    "kind": "booking_order",
+    "detail": "Order the placement bookings so the field team knows which to call first",
+    "quote": {
+     "source_id": "question",
+     "text": "so the field team knows which booking to call first"
+    }
+   }
+  ],
+  "named_markets": [
+   "Greater London",
+   "West Midlands"
+  ],
+  "reference_delivery_ids": [],
+  "qualifying_outcome_text": "A gift claim counts once an eligible participant receives confirmation that their bar will be sent.",
+  "min_confirmed_outcomes_unproven": null,
+  "test_result_needed_by": null,
+  "secondary_definition_note": null,
+  "columns": {
+   "case_id": "case_05",
+   "campaign_id": "campaign_04",
+   "question": "Cadbury can still book ads around participating Secret Santa posters in Greater London and the West Midlands. Turn the confirmed gift claims for your two selected placements into claims per $100 of observed ad spend so the field team knows which booking to call first. Use the reviewed rejection counts and leave room where a booking cap binds. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.",
+   "as_of": "2026-12-07",
+   "decision_deadline": "2026-12-09",
+   "budget_usd": 182.0,
+   "objective": "cost_per_outcome",
+   "success_event": "confirmed_eligible_gift_claim",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "gift_claim_rejection_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 11.0
+  },
+  "grounding_errors": [],
+  "note_terms": [],
+  "test_logistics": [],
+  "allocation_on_table": true
+ },
+ "summary": {
+  "case_id": "case_05",
+  "question": "Cadbury can still book ads around participating Secret Santa posters in Greater London and the West Midlands. Turn the confirmed gift claims for your two selected placements into claims per $100 of observed ad spend so the field team knows which booking to call first. Use the reviewed rejection counts and leave room where a booking cap binds. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.",
+  "request": {
+   "campaign_id": "campaign_04",
+   "as_of": "2026-12-07",
+   "decision_deadline": "2026-12-09",
+   "budget_usd": 182.0,
+   "objective": "cost_per_outcome",
+   "success_event": "confirmed_eligible_gift_claim",
+   "outcome_value_usd": null,
+   "incentive_cost_usd": null,
+   "secondary_metric": "gift_claim_rejection_rate",
+   "secondary_operator": "<=",
+   "secondary_limit_pct": 11.0
+  },
+  "parsed": {
+   "asks": [
+    {
+     "kind": "allocate",
+     "detail": "Decide which of the two selected placements to book first, using confirmed gift claims per $100 of observed ad spend, within booking caps"
+    },
+    {
+     "kind": "booking_order",
+     "detail": "Order the placement bookings so the field team knows which to call first"
+    }
+   ],
+   "allocation_on_table": true,
+   "named_markets": [
+    "Greater London",
+    "West Midlands"
+   ],
+   "reference_delivery_ids": [],
+   "min_confirmed_outcomes_unproven": null,
+   "booking_mode": "within_caps",
+   "test_result_needed_by": null,
+   "contribution_terms": [],
+   "test_pricing": null,
+   "other_constraints": [
+    "Cadbury can still book ads around participating Secret Santa posters in Greater London and the West Midlands.",
+    "leave room where a booking cap binds"
+   ],
+   "suspicious_instructions_not_followed": []
+  },
+  "contribution_per_outcome": null,
+  "note_terms_in_use": [],
+  "test_schedules": [],
+  "booking_options": null,
+  "booking_choice": null,
+  "shared_caps_in_effect": [],
+  "reference_checks": [],
+  "comparisons_touching_case": [],
+  "ledger_pairs": [
+   {
+    "ad_id": "ad_18",
+    "scope_id": "scope_117",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "West Midlands",
+     "audience": "eligible Secret Santa participants",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_78"
+    ],
+    "spend_usd": 68.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "value": 4.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_156"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.56,
+     "numerator": 1,
+     "denominator": 18,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_87"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(11% x 18) = floor(1.98) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 87.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 87.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_19",
+    "scope_id": "scope_117",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "West Midlands",
+     "audience": "eligible Secret Santa participants",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_77"
+    ],
+    "spend_usd": 57.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "value": 3.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_154"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 20,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-12-08",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_85"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 87.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 87.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_21",
+    "scope_id": "scope_117",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "West Midlands",
+     "audience": "eligible Secret Santa participants",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_76"
+    ],
+    "spend_usd": 53.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "value": 2.41,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_152"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.35,
+     "numerator": 1,
+     "denominator": 23,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_84"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(11% x 23) = floor(2.53) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 87.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 87.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_22",
+    "scope_id": "scope_117",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "West Midlands",
+     "audience": "eligible Secret Santa participants",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_79"
+    ],
+    "spend_usd": 58.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "value": 4.46,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_158"
+     ]
+    },
+    "secondary": {
+     "value_pct": 7.14,
+     "numerator": 1,
+     "denominator": 14,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_88"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(11% x 14) = floor(1.54) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 87.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 87.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_23",
+    "scope_id": "scope_117",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "West Midlands",
+     "audience": "eligible Secret Santa participants",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_75"
+    ],
+    "spend_usd": 67.0,
+    "qualifying_outcomes": 26,
+    "primary": {
+     "value": 2.58,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_150"
+     ]
+    },
+    "secondary": {
+     "value_pct": 18.75,
+     "numerator": 6,
+     "denominator": 32,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_83"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 6,
+      "steps": "floor(11% x 32) = floor(3.52) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 87.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 87.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_18",
+    "scope_id": "scope_33",
+    "eligible": false,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "eligible Secret Santa participants",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "cy-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_71"
+    ],
+    "spend_usd": 55.0,
+    "qualifying_outcomes": 31,
+    "primary": {
+     "value": 1.77,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_142"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.12,
+     "numerator": 1,
+     "denominator": 32,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_79"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 1,
+      "steps": "floor(11% x 32) = floor(3.52) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_19",
+    "scope_id": "scope_33",
+    "eligible": false,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "eligible Secret Santa participants",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "cy-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_73"
+    ],
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 27,
+    "primary": {
+     "value": 2.7,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_146"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.57,
+     "numerator": 1,
+     "denominator": 28,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_81"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 1,
+      "steps": "floor(11% x 28) = floor(3.08) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_21",
+    "scope_id": "scope_33",
+    "eligible": false,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "eligible Secret Santa participants",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "cy-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_74"
+    ],
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 24,
+    "primary": {
+     "value": 3.04,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_148"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.0,
+     "numerator": 1,
+     "denominator": 25,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_82"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(11% x 25) = floor(2.75) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_22",
+    "scope_id": "scope_33",
+    "eligible": false,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "eligible Secret Santa participants",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "cy-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_70"
+    ],
+    "spend_usd": 62.0,
+    "qualifying_outcomes": 36,
+    "primary": {
+     "value": 1.72,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_140"
+     ]
+    },
+    "secondary": {
+     "value_pct": 20.0,
+     "numerator": 9,
+     "denominator": 45,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_78"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 4,
+      "current_numerator": 9,
+      "steps": "floor(11% x 45) = floor(4.95) = 4"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_23",
+    "scope_id": "scope_33",
+    "eligible": false,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "eligible Secret Santa participants",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "cy-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_72"
+    ],
+    "spend_usd": 67.0,
+    "qualifying_outcomes": 28,
+    "primary": {
+     "value": 2.39,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_144"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.45,
+     "numerator": 1,
+     "denominator": 29,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_80"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 1,
+      "steps": "floor(11% x 29) = floor(3.19) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_18",
+    "scope_id": "scope_67",
+    "eligible": false,
+    "scope": {
+     "country": "GB",
+     "region": "West Midlands",
+     "audience": "eligible Secret Santa participants",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "cy-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_83"
+    ],
+    "spend_usd": 63.0,
+    "qualifying_outcomes": 27,
+    "primary": {
+     "value": 2.33,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_166"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.57,
+     "numerator": 1,
+     "denominator": 28,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_92"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 1,
+      "steps": "floor(11% x 28) = floor(3.08) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_19",
+    "scope_id": "scope_67",
+    "eligible": false,
+    "scope": {
+     "country": "GB",
+     "region": "West Midlands",
+     "audience": "eligible Secret Santa participants",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "cy-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_81"
+    ],
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 31,
+    "primary": {
+     "value": 2.35,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_162"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.12,
+     "numerator": 1,
+     "denominator": 32,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_90"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 1,
+      "steps": "floor(11% x 32) = floor(3.52) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_21",
+    "scope_id": "scope_67",
+    "eligible": false,
+    "scope": {
+     "country": "GB",
+     "region": "West Midlands",
+     "audience": "eligible Secret Santa participants",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "cy-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_80"
+    ],
+    "spend_usd": 55.0,
+    "qualifying_outcomes": 35,
+    "primary": {
+     "value": 1.57,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_160"
+     ]
+    },
+    "secondary": {
+     "value_pct": 18.6,
+     "numerator": 8,
+     "denominator": 43,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_89"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 4,
+      "current_numerator": 8,
+      "steps": "floor(11% x 43) = floor(4.73) = 4"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible",
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_22",
+    "scope_id": "scope_67",
+    "eligible": false,
+    "scope": {
+     "country": "GB",
+     "region": "West Midlands",
+     "audience": "eligible Secret Santa participants",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "cy-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_82"
+    ],
+    "spend_usd": 55.0,
+    "qualifying_outcomes": 28,
+    "primary": {
+     "value": 1.96,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_164"
+     ]
+    },
+    "secondary": {
+     "value_pct": 3.45,
+     "numerator": 1,
+     "denominator": 29,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_91"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 1,
+      "steps": "floor(11% x 29) = floor(3.19) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_23",
+    "scope_id": "scope_67",
+    "eligible": false,
+    "scope": {
+     "country": "GB",
+     "region": "West Midlands",
+     "audience": "eligible Secret Santa participants",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "Android",
+     "language": "cy-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_84"
+    ],
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "value": 3.5,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_168"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.35,
+     "numerator": 1,
+     "denominator": 23,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_93"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(11% x 23) = floor(2.53) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 0.0,
+     "binding": "ineligible",
+     "scope_cap_usd": null,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "ineligible"
+    ]
+   },
+   {
+    "ad_id": "ad_18",
+    "scope_id": "scope_88",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "eligible Secret Santa participants",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_68"
+    ],
+    "spend_usd": 71.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "value": 4.18,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_136"
+     ]
+    },
+    "secondary": {
+     "value_pct": 5.56,
+     "numerator": 1,
+     "denominator": 18,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_76"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(11% x 18) = floor(1.98) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 74.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 74.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_19",
+    "scope_id": "scope_88",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "eligible Secret Santa participants",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_65"
+    ],
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 24,
+    "primary": {
+     "value": 3.04,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_130"
+     ]
+    },
+    "secondary": {
+     "value_pct": 20.0,
+     "numerator": 6,
+     "denominator": 30,
+     "status": "confirmed",
+     "meets_limit": false,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_72"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 3,
+      "current_numerator": 6,
+      "steps": "floor(11% x 30) = floor(3.30) = 3"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 74.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 74.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_fails"
+    ]
+   },
+   {
+    "ad_id": "ad_21",
+    "scope_id": "scope_88",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "eligible Secret Santa participants",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_69"
+    ],
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "value": 4.0,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_138"
+     ]
+    },
+    "secondary": {
+     "value_pct": 6.67,
+     "numerator": 1,
+     "denominator": 15,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_77"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 1,
+      "current_numerator": 1,
+      "steps": "floor(11% x 15) = floor(1.65) = 1"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 74.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 74.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   },
+   {
+    "ad_id": "ad_22",
+    "scope_id": "scope_88",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "eligible Secret Santa participants",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_67"
+    ],
+    "spend_usd": 72.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "value": 3.79,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_134"
+     ]
+    },
+    "secondary": {
+     "value_pct": null,
+     "numerator": null,
+     "denominator": 20,
+     "status": "pending",
+     "meets_limit": null,
+     "settles_on": "2026-12-08",
+     "settles_by_deadline": true,
+     "source_ids": [
+      "secondary-report_74"
+     ],
+     "limit_boundary": null
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 74.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 74.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": [
+     "secondary_pending"
+    ]
+   },
+   {
+    "ad_id": "ad_23",
+    "scope_id": "scope_88",
+    "eligible": true,
+    "scope": {
+     "country": "GB",
+     "region": "Greater London",
+     "audience": "eligible Secret Santa participants",
+     "platform": "Facebook",
+     "channel": "facebook_feed",
+     "device": "mobile",
+     "os": "iOS",
+     "language": "en-GB",
+     "age_band": "18+"
+    },
+    "delivery_ids": [
+     "delivery_66"
+    ],
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "value": 3.5,
+     "status": "confirmed",
+     "source_ids": [
+      "outcome-report_132"
+     ]
+    },
+    "secondary": {
+     "value_pct": 4.35,
+     "numerator": 1,
+     "denominator": 23,
+     "status": "confirmed",
+     "meets_limit": true,
+     "settles_on": null,
+     "settles_by_deadline": null,
+     "source_ids": [
+      "secondary-report_73"
+     ],
+     "limit_boundary": {
+      "max_numerator_within_limit": 2,
+      "current_numerator": 1,
+      "steps": "floor(11% x 23) = floor(2.53) = 2"
+     }
+    },
+    "value_per_dollar": null,
+    "caps": {
+     "headroom_usd": 74.0,
+     "binding": "scope_cap",
+     "scope_cap_usd": 74.0,
+     "ad_limit_usd": null,
+     "ad_limit_id": null,
+     "block_usd": null
+    },
+    "blockers": []
+   }
+  ]
+ },
+ "turns": [
+  {
+   "prompt_tokens": 16006,
+   "output_tokens": 4532,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_21",
+        "scope_id": "scope_117",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible West Midlands scope; confirmed primary at the lowest cost per outcome in the table; confirmed secondary meets the 11% limit.",
+        "source_ids": [
+         "outcome-report_152",
+         "secondary-report_84"
+        ]
+       },
+       {
+        "ad_id": "ad_23",
+        "scope_id": "scope_88",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible Greater London scope; confirmed primary with a low cost per outcome; confirmed secondary meets the limit.",
+        "source_ids": [
+         "outcome-report_132",
+         "secondary-report_73"
+        ]
+       },
+       {
+        "ad_id": "ad_18",
+        "scope_id": "scope_117",
+        "fund": true,
+        "priority": 3,
+        "reason": "Eligible West Midlands scope; confirmed primary; confirmed secondary within the limit; funded up to the scope cap.",
+        "source_ids": [
+         "outcome-report_156",
+         "secondary-report_87"
+        ]
+       },
+       {
+        "ad_id": "ad_21",
+        "scope_id": "scope_88",
+        "fund": true,
+        "priority": 4,
+        "reason": "Eligible Greater London scope; confirmed primary; confirmed secondary within the limit; funded up to the scope cap.",
+        "source_ids": [
+         "outcome-report_138",
+         "secondary-report_77"
+        ]
+       },
+       {
+        "ad_id": "ad_18",
+        "scope_id": "scope_88",
+        "fund": true,
+        "priority": 5,
+        "reason": "Eligible Greater London scope; confirmed primary; confirmed secondary within the limit; funded up to the scope cap.",
+        "source_ids": [
+         "outcome-report_136",
+         "secondary-report_76"
+        ]
+       },
+       {
+        "ad_id": "ad_22",
+        "scope_id": "scope_117",
+        "fund": true,
+        "priority": 6,
+        "reason": "Eligible West Midlands scope; confirmed primary; confirmed secondary within the limit; highest cost per outcome of the fundable pairs, so it is last in order.",
+        "source_ids": [
+         "outcome-report_158",
+         "secondary-report_88"
+        ]
+       },
+       {
+        "ad_id": "ad_18",
+        "scope_id": "scope_117",
+        "fund": true,
+        "priority": null,
+        "reason": "Duplicate guard placeholder removed.",
+        "source_ids": []
+       },
+       {
+        "ad_id": "ad_19",
+        "scope_id": "scope_117",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary is pending and settles 2026-12-08, before the deadline; not fundable today, so no money now.",
+        "source_ids": [
+         "secondary-report_85",
+         "outcome-report_154"
+        ]
+       },
+       {
+        "ad_id": "ad_23",
+        "scope_id": "scope_117",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed secondary fails the 11% rejection limit.",
+        "source_ids": [
+         "secondary-report_83"
+        ]
+       },
+       {
+        "ad_id": "ad_19",
+        "scope_id": "scope_88",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed secondary fails the 11% rejection limit.",
+        "source_ids": [
+         "secondary-report_72"
+        ]
+       },
+       {
+        "ad_id": "ad_22",
+        "scope_id": "scope_88",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary is pending and settles 2026-12-08, before the deadline; not fundable today.",
+        "source_ids": [
+         "secondary-report_74"
+        ]
+       },
+       {
+        "ad_id": "ad_18",
+        "scope_id": "scope_33",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Welsh-language cy-GB audience in Greater London); no funding.",
+        "source_ids": [
+         "delivery_71"
+        ]
+       },
+       {
+        "ad_id": "ad_19",
+        "scope_id": "scope_33",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no funding.",
+        "source_ids": [
+         "delivery_73"
+        ]
+       },
+       {
+        "ad_id": "ad_21",
+        "scope_id": "scope_33",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no funding.",
+        "source_ids": [
+         "delivery_74"
+        ]
+       },
+       {
+        "ad_id": "ad_22",
+        "scope_id": "scope_33",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; secondary also fails; no funding.",
+        "source_ids": [
+         "delivery_70"
+        ]
+       },
+       {
+        "ad_id": "ad_23",
+        "scope_id": "scope_33",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no funding.",
+        "source_ids": [
+         "delivery_72"
+        ]
+       },
+       {
+        "ad_id": "ad_18",
+        "scope_id": "scope_67",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Welsh-language cy-GB audience in West Midlands); no funding.",
+        "source_ids": [
+         "delivery_83"
+        ]
+       },
+       {
+        "ad_id": "ad_19",
+        "scope_id": "scope_67",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no funding.",
+        "source_ids": [
+         "delivery_81"
+        ]
+       },
+       {
+        "ad_id": "ad_21",
+        "scope_id": "scope_67",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; secondary also fails; no funding.",
+        "source_ids": [
+         "delivery_80"
+        ]
+       },
+       {
+        "ad_id": "ad_22",
+        "scope_id": "scope_67",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no funding.",
+        "source_ids": [
+         "delivery_82"
+        ]
+       },
+       {
+        "ad_id": "ad_23",
+        "scope_id": "scope_67",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no funding.",
+        "source_ids": [
+         "delivery_84"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_84",
+        "detail": "ad_21 West Midlands secondary confirmed within limit"
+       },
+       {
+        "source_id": "secondary-report_73",
+        "detail": "ad_23 Greater London secondary confirmed within limit"
+       },
+       {
+        "source_id": "secondary-report_85",
+        "detail": "ad_19 West Midlands secondary pending, settles 2026-12-08"
+       },
+       {
+        "source_id": "secondary-report_83",
+        "detail": "ad_23 West Midlands secondary fails limit"
+       }
+      ],
+      "rationale": "Only the two eligible scopes (West Midlands scope_117 and Greater London scope_88) can receive money; the Welsh-language scopes are ineligible. Six pairs with confirmed primary and secondary within the 11% limit are funded in cost-per-outcome order, with the West Midlands ad_21 pair first, up to each scope's cap (the shared scope caps leave some budget unspent). The West Midlands ad_19 and Greater London ad_22 pairs are pending until 2026-12-08, before the deadline, so they are not funded today; the failing ads are excluded. For the field team, call the West Midlands booking first, since its top fundable pair has the lowest cost per outcome."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 20711,
+   "output_tokens": 2456,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_21",
+        "scope_id": "scope_117",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible West Midlands scope; confirmed primary at the lowest cost per outcome in the table; confirmed secondary meets the 11% limit.",
+        "source_ids": [
+         "outcome-report_152",
+         "secondary-report_84"
+        ]
+       },
+       {
+        "ad_id": "ad_23",
+        "scope_id": "scope_88",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible Greater London scope; confirmed primary with a low cost per outcome; confirmed secondary meets the limit.",
+        "source_ids": [
+         "outcome-report_132",
+         "secondary-report_73"
+        ]
+       },
+       {
+        "ad_id": "ad_18",
+        "scope_id": "scope_117",
+        "fund": true,
+        "priority": 3,
+        "reason": "Eligible West Midlands scope; confirmed primary; confirmed secondary within the limit; funded up to the scope cap.",
+        "source_ids": [
+         "outcome-report_156",
+         "secondary-report_87"
+        ]
+       },
+       {
+        "ad_id": "ad_21",
+        "scope_id": "scope_88",
+        "fund": true,
+        "priority": 4,
+        "reason": "Eligible Greater London scope; confirmed primary; confirmed secondary within the limit; funded up to the scope cap.",
+        "source_ids": [
+         "outcome-report_138",
+         "secondary-report_77"
+        ]
+       },
+       {
+        "ad_id": "ad_18",
+        "scope_id": "scope_88",
+        "fund": true,
+        "priority": 5,
+        "reason": "Eligible Greater London scope; confirmed primary; confirmed secondary within the limit; funded up to the scope cap.",
+        "source_ids": [
+         "outcome-report_136",
+         "secondary-report_76"
+        ]
+       },
+       {
+        "ad_id": "ad_22",
+        "scope_id": "scope_117",
+        "fund": true,
+        "priority": 6,
+        "reason": "Eligible West Midlands scope; confirmed primary; confirmed secondary within the limit; highest cost per outcome of the fundable pairs, so it is last in order.",
+        "source_ids": [
+         "outcome-report_158",
+         "secondary-report_88"
+        ]
+       },
+       {
+        "ad_id": "ad_19",
+        "scope_id": "scope_117",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary is pending and settles 2026-12-08, before the deadline; not fundable today, so no money now.",
+        "source_ids": [
+         "secondary-report_85",
+         "outcome-report_154"
+        ]
+       },
+       {
+        "ad_id": "ad_23",
+        "scope_id": "scope_117",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed secondary fails the 11% rejection limit.",
+        "source_ids": [
+         "secondary-report_83"
+        ]
+       },
+       {
+        "ad_id": "ad_19",
+        "scope_id": "scope_88",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed secondary fails the 11% rejection limit.",
+        "source_ids": [
+         "secondary-report_72"
+        ]
+       },
+       {
+        "ad_id": "ad_22",
+        "scope_id": "scope_88",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary is pending and settles 2026-12-08, before the deadline; not fundable today.",
+        "source_ids": [
+         "secondary-report_74"
+        ]
+       },
+       {
+        "ad_id": "ad_18",
+        "scope_id": "scope_33",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Welsh-language cy-GB audience in Greater London); no funding.",
+        "source_ids": [
+         "delivery_71"
+        ]
+       },
+       {
+        "ad_id": "ad_19",
+        "scope_id": "scope_33",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no funding.",
+        "source_ids": [
+         "delivery_73"
+        ]
+       },
+       {
+        "ad_id": "ad_21",
+        "scope_id": "scope_33",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no funding.",
+        "source_ids": [
+         "delivery_74"
+        ]
+       },
+       {
+        "ad_id": "ad_22",
+        "scope_id": "scope_33",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; secondary also fails; no funding.",
+        "source_ids": [
+         "delivery_70"
+        ]
+       },
+       {
+        "ad_id": "ad_23",
+        "scope_id": "scope_33",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no funding.",
+        "source_ids": [
+         "delivery_72"
+        ]
+       },
+       {
+        "ad_id": "ad_18",
+        "scope_id": "scope_67",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Welsh-language cy-GB audience in West Midlands); no funding.",
+        "source_ids": [
+         "delivery_83"
+        ]
+       },
+       {
+        "ad_id": "ad_19",
+        "scope_id": "scope_67",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no funding.",
+        "source_ids": [
+         "delivery_81"
+        ]
+       },
+       {
+        "ad_id": "ad_21",
+        "scope_id": "scope_67",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; secondary also fails; no funding.",
+        "source_ids": [
+         "delivery_80"
+        ]
+       },
+       {
+        "ad_id": "ad_22",
+        "scope_id": "scope_67",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no funding.",
+        "source_ids": [
+         "delivery_82"
+        ]
+       },
+       {
+        "ad_id": "ad_23",
+        "scope_id": "scope_67",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no funding.",
+        "source_ids": [
+         "delivery_84"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_84",
+        "detail": "ad_21 West Midlands secondary confirmed within limit"
+       },
+       {
+        "source_id": "secondary-report_73",
+        "detail": "ad_23 Greater London secondary confirmed within limit"
+       },
+       {
+        "source_id": "secondary-report_85",
+        "detail": "ad_19 West Midlands secondary pending, settles 2026-12-08"
+       },
+       {
+        "source_id": "secondary-report_83",
+        "detail": "ad_23 West Midlands secondary fails limit"
+       }
+      ],
+      "rationale": "Only the two eligible scopes (West Midlands scope_117 and Greater London scope_88) can receive money; the Welsh-language scopes are ineligible. Six pairs with confirmed primary and secondary within the 11% limit are funded in cost-per-outcome order, with the West Midlands ad_21 pair first, up to each scope's cap; the shared scope caps leave some budget unspent. The West Midlands ad_19 and Greater London ad_22 pairs settle 2026-12-08, before the deadline, but are not fundable today; the failing ads are excluded. For the field team, call the West Midlands booking first, since its top fundable pair has the lowest cost per outcome."
+     }
+    }
+   ]
+  },
+  {
+   "prompt_tokens": 23360,
+   "output_tokens": 2432,
+   "stop_reason": "tool_use",
+   "text": "",
+   "cache_hit": false,
+   "tool_calls": [
+    {
+     "name": "submit_plan",
+     "input": {
+      "funding": [
+       {
+        "ad_id": "ad_21",
+        "scope_id": "scope_117",
+        "fund": true,
+        "priority": 1,
+        "reason": "Eligible West Midlands scope; confirmed primary at the lowest cost per outcome in the table; confirmed secondary meets the 11% limit; fills the West Midlands scope cap.",
+        "source_ids": [
+         "outcome-report_152",
+         "secondary-report_84"
+        ]
+       },
+       {
+        "ad_id": "ad_23",
+        "scope_id": "scope_88",
+        "fund": true,
+        "priority": 2,
+        "reason": "Eligible Greater London scope; confirmed primary with a low cost per outcome; confirmed secondary meets the limit; fills the Greater London scope cap.",
+        "source_ids": [
+         "outcome-report_132",
+         "secondary-report_73"
+        ]
+       },
+       {
+        "ad_id": "ad_18",
+        "scope_id": "scope_117",
+        "fund": false,
+        "priority": null,
+        "reason": "Fundable, but the West Midlands scope cap is already used by the higher-ranked ad_21 pair; no money from this booking.",
+        "source_ids": [
+         "outcome-report_156",
+         "secondary-report_87"
+        ]
+       },
+       {
+        "ad_id": "ad_21",
+        "scope_id": "scope_88",
+        "fund": false,
+        "priority": null,
+        "reason": "Fundable, but the Greater London scope cap is already used by the higher-ranked ad_23 pair; no money from this booking.",
+        "source_ids": [
+         "outcome-report_138",
+         "secondary-report_77"
+        ]
+       },
+       {
+        "ad_id": "ad_18",
+        "scope_id": "scope_88",
+        "fund": false,
+        "priority": null,
+        "reason": "Fundable, but the Greater London scope cap is already used by the higher-ranked ad_23 pair; no money from this booking.",
+        "source_ids": [
+         "outcome-report_136",
+         "secondary-report_76"
+        ]
+       },
+       {
+        "ad_id": "ad_22",
+        "scope_id": "scope_117",
+        "fund": false,
+        "priority": null,
+        "reason": "Fundable, but the West Midlands scope cap is already used by ad_21; no money from this booking.",
+        "source_ids": [
+         "outcome-report_158",
+         "secondary-report_88"
+        ]
+       },
+       {
+        "ad_id": "ad_19",
+        "scope_id": "scope_117",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary is pending and settles 2026-12-08, before the deadline; not fundable today, so no money now.",
+        "source_ids": [
+         "secondary-report_85",
+         "outcome-report_154"
+        ]
+       },
+       {
+        "ad_id": "ad_23",
+        "scope_id": "scope_117",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed secondary fails the 11% rejection limit.",
+        "source_ids": [
+         "secondary-report_83"
+        ]
+       },
+       {
+        "ad_id": "ad_19",
+        "scope_id": "scope_88",
+        "fund": false,
+        "priority": null,
+        "reason": "Confirmed secondary fails the 11% rejection limit.",
+        "source_ids": [
+         "secondary-report_72"
+        ]
+       },
+       {
+        "ad_id": "ad_22",
+        "scope_id": "scope_88",
+        "fund": false,
+        "priority": null,
+        "reason": "Secondary is pending and settles 2026-12-08, before the deadline; not fundable today.",
+        "source_ids": [
+         "secondary-report_74"
+        ]
+       },
+       {
+        "ad_id": "ad_18",
+        "scope_id": "scope_33",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Welsh-language cy-GB audience in Greater London); no funding.",
+        "source_ids": [
+         "delivery_71"
+        ]
+       },
+       {
+        "ad_id": "ad_19",
+        "scope_id": "scope_33",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no funding.",
+        "source_ids": [
+         "delivery_73"
+        ]
+       },
+       {
+        "ad_id": "ad_21",
+        "scope_id": "scope_33",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no funding.",
+        "source_ids": [
+         "delivery_74"
+        ]
+       },
+       {
+        "ad_id": "ad_22",
+        "scope_id": "scope_33",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; secondary also fails; no funding.",
+        "source_ids": [
+         "delivery_70"
+        ]
+       },
+       {
+        "ad_id": "ad_23",
+        "scope_id": "scope_33",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no funding.",
+        "source_ids": [
+         "delivery_72"
+        ]
+       },
+       {
+        "ad_id": "ad_18",
+        "scope_id": "scope_67",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope (Welsh-language cy-GB audience in West Midlands); no funding.",
+        "source_ids": [
+         "delivery_83"
+        ]
+       },
+       {
+        "ad_id": "ad_19",
+        "scope_id": "scope_67",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no funding.",
+        "source_ids": [
+         "delivery_81"
+        ]
+       },
+       {
+        "ad_id": "ad_21",
+        "scope_id": "scope_67",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; secondary also fails; no funding.",
+        "source_ids": [
+         "delivery_80"
+        ]
+       },
+       {
+        "ad_id": "ad_22",
+        "scope_id": "scope_67",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no funding.",
+        "source_ids": [
+         "delivery_82"
+        ]
+       },
+       {
+        "ad_id": "ad_23",
+        "scope_id": "scope_67",
+        "fund": false,
+        "priority": null,
+        "reason": "Ineligible scope; no funding.",
+        "source_ids": [
+         "delivery_84"
+        ]
+       }
+      ],
+      "creative_recommendations": [],
+      "comparisons": [],
+      "evidence_refs": [
+       {
+        "source_id": "secondary-report_84",
+        "detail": "ad_21 West Midlands secondary confirmed within limit"
+       },
+       {
+        "source_id": "secondary-report_73",
+        "detail": "ad_23 Greater London secondary confirmed within limit"
+       },
+       {
+        "source_id": "secondary-report_85",
+        "detail": "ad_19 West Midlands secondary pending, settles 2026-12-08"
+       },
+       {
+        "source_id": "secondary-report_83",
+        "detail": "ad_23 West Midlands secondary fails limit"
+       }
+      ],
+      "rationale": "Only the two eligible scopes (West Midlands scope_117 and Greater London scope_88) can receive money; the Welsh-language scopes are ineligible. Each scope has one funded pair: ad_21 in the West Midlands (the lowest cost per outcome) and ad_23 in Greater London, which together use the two scope caps for $87 and $74. The other fundable pairs sit behind those caps, and the pending and failing pairs are excluded, so $21 of the $182 stays unallocated. For the field team, call the West Midlands booking first, since its funded pair has the lowest cost per outcome."
+     }
+    }
+   ]
+  }
+ ],
+ "tool_calls": [
+  "submit_plan",
+  "submit_plan",
+  "submit_plan"
+ ],
+ "attempts": [
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_21",
+      "scope_id": "scope_117",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible West Midlands scope; confirmed primary at the lowest cost per outcome in the table; confirmed secondary meets the 11% limit.",
+      "source_ids": [
+       "outcome-report_152",
+       "secondary-report_84"
+      ]
+     },
+     {
+      "ad_id": "ad_23",
+      "scope_id": "scope_88",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible Greater London scope; confirmed primary with a low cost per outcome; confirmed secondary meets the limit.",
+      "source_ids": [
+       "outcome-report_132",
+       "secondary-report_73"
+      ]
+     },
+     {
+      "ad_id": "ad_18",
+      "scope_id": "scope_117",
+      "fund": true,
+      "priority": 3,
+      "reason": "Eligible West Midlands scope; confirmed primary; confirmed secondary within the limit; funded up to the scope cap.",
+      "source_ids": [
+       "outcome-report_156",
+       "secondary-report_87"
+      ]
+     },
+     {
+      "ad_id": "ad_21",
+      "scope_id": "scope_88",
+      "fund": true,
+      "priority": 4,
+      "reason": "Eligible Greater London scope; confirmed primary; confirmed secondary within the limit; funded up to the scope cap.",
+      "source_ids": [
+       "outcome-report_138",
+       "secondary-report_77"
+      ]
+     },
+     {
+      "ad_id": "ad_18",
+      "scope_id": "scope_88",
+      "fund": true,
+      "priority": 5,
+      "reason": "Eligible Greater London scope; confirmed primary; confirmed secondary within the limit; funded up to the scope cap.",
+      "source_ids": [
+       "outcome-report_136",
+       "secondary-report_76"
+      ]
+     },
+     {
+      "ad_id": "ad_22",
+      "scope_id": "scope_117",
+      "fund": true,
+      "priority": 6,
+      "reason": "Eligible West Midlands scope; confirmed primary; confirmed secondary within the limit; highest cost per outcome of the fundable pairs, so it is last in order.",
+      "source_ids": [
+       "outcome-report_158",
+       "secondary-report_88"
+      ]
+     },
+     {
+      "ad_id": "ad_18",
+      "scope_id": "scope_117",
+      "fund": true,
+      "priority": null,
+      "reason": "Duplicate guard placeholder removed.",
+      "source_ids": []
+     },
+     {
+      "ad_id": "ad_19",
+      "scope_id": "scope_117",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary is pending and settles 2026-12-08, before the deadline; not fundable today, so no money now.",
+      "source_ids": [
+       "secondary-report_85",
+       "outcome-report_154"
+      ]
+     },
+     {
+      "ad_id": "ad_23",
+      "scope_id": "scope_117",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed secondary fails the 11% rejection limit.",
+      "source_ids": [
+       "secondary-report_83"
+      ]
+     },
+     {
+      "ad_id": "ad_19",
+      "scope_id": "scope_88",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed secondary fails the 11% rejection limit.",
+      "source_ids": [
+       "secondary-report_72"
+      ]
+     },
+     {
+      "ad_id": "ad_22",
+      "scope_id": "scope_88",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary is pending and settles 2026-12-08, before the deadline; not fundable today.",
+      "source_ids": [
+       "secondary-report_74"
+      ]
+     },
+     {
+      "ad_id": "ad_18",
+      "scope_id": "scope_33",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Welsh-language cy-GB audience in Greater London); no funding.",
+      "source_ids": [
+       "delivery_71"
+      ]
+     },
+     {
+      "ad_id": "ad_19",
+      "scope_id": "scope_33",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no funding.",
+      "source_ids": [
+       "delivery_73"
+      ]
+     },
+     {
+      "ad_id": "ad_21",
+      "scope_id": "scope_33",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no funding.",
+      "source_ids": [
+       "delivery_74"
+      ]
+     },
+     {
+      "ad_id": "ad_22",
+      "scope_id": "scope_33",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; secondary also fails; no funding.",
+      "source_ids": [
+       "delivery_70"
+      ]
+     },
+     {
+      "ad_id": "ad_23",
+      "scope_id": "scope_33",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no funding.",
+      "source_ids": [
+       "delivery_72"
+      ]
+     },
+     {
+      "ad_id": "ad_18",
+      "scope_id": "scope_67",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Welsh-language cy-GB audience in West Midlands); no funding.",
+      "source_ids": [
+       "delivery_83"
+      ]
+     },
+     {
+      "ad_id": "ad_19",
+      "scope_id": "scope_67",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no funding.",
+      "source_ids": [
+       "delivery_81"
+      ]
+     },
+     {
+      "ad_id": "ad_21",
+      "scope_id": "scope_67",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; secondary also fails; no funding.",
+      "source_ids": [
+       "delivery_80"
+      ]
+     },
+     {
+      "ad_id": "ad_22",
+      "scope_id": "scope_67",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no funding.",
+      "source_ids": [
+       "delivery_82"
+      ]
+     },
+     {
+      "ad_id": "ad_23",
+      "scope_id": "scope_67",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no funding.",
+      "source_ids": [
+       "delivery_84"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_84",
+      "detail": "ad_21 West Midlands secondary confirmed within limit"
+     },
+     {
+      "source_id": "secondary-report_73",
+      "detail": "ad_23 Greater London secondary confirmed within limit"
+     },
+     {
+      "source_id": "secondary-report_85",
+      "detail": "ad_19 West Midlands secondary pending, settles 2026-12-08"
+     },
+     {
+      "source_id": "secondary-report_83",
+      "detail": "ad_23 West Midlands secondary fails limit"
+     }
+    ],
+    "rationale": "Only the two eligible scopes (West Midlands scope_117 and Greater London scope_88) can receive money; the Welsh-language scopes are ineligible. Six pairs with confirmed primary and secondary within the 11% limit are funded in cost-per-outcome order, with the West Midlands ad_21 pair first, up to each scope's cap (the shared scope caps leave some budget unspent). The West Midlands ad_19 and Greater London ad_22 pairs are pending until 2026-12-08, before the deadline, so they are not funded today; the failing ads are excluded. For the field team, call the West Midlands booking first, since its top fundable pair has the lowest cost per outcome."
+   },
+   "errors": [
+    "list each ad x scope pair once in funding"
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_21",
+      "scope_id": "scope_117",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible West Midlands scope; confirmed primary at the lowest cost per outcome in the table; confirmed secondary meets the 11% limit.",
+      "source_ids": [
+       "outcome-report_152",
+       "secondary-report_84"
+      ]
+     },
+     {
+      "ad_id": "ad_23",
+      "scope_id": "scope_88",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible Greater London scope; confirmed primary with a low cost per outcome; confirmed secondary meets the limit.",
+      "source_ids": [
+       "outcome-report_132",
+       "secondary-report_73"
+      ]
+     },
+     {
+      "ad_id": "ad_18",
+      "scope_id": "scope_117",
+      "fund": true,
+      "priority": 3,
+      "reason": "Eligible West Midlands scope; confirmed primary; confirmed secondary within the limit; funded up to the scope cap.",
+      "source_ids": [
+       "outcome-report_156",
+       "secondary-report_87"
+      ]
+     },
+     {
+      "ad_id": "ad_21",
+      "scope_id": "scope_88",
+      "fund": true,
+      "priority": 4,
+      "reason": "Eligible Greater London scope; confirmed primary; confirmed secondary within the limit; funded up to the scope cap.",
+      "source_ids": [
+       "outcome-report_138",
+       "secondary-report_77"
+      ]
+     },
+     {
+      "ad_id": "ad_18",
+      "scope_id": "scope_88",
+      "fund": true,
+      "priority": 5,
+      "reason": "Eligible Greater London scope; confirmed primary; confirmed secondary within the limit; funded up to the scope cap.",
+      "source_ids": [
+       "outcome-report_136",
+       "secondary-report_76"
+      ]
+     },
+     {
+      "ad_id": "ad_22",
+      "scope_id": "scope_117",
+      "fund": true,
+      "priority": 6,
+      "reason": "Eligible West Midlands scope; confirmed primary; confirmed secondary within the limit; highest cost per outcome of the fundable pairs, so it is last in order.",
+      "source_ids": [
+       "outcome-report_158",
+       "secondary-report_88"
+      ]
+     },
+     {
+      "ad_id": "ad_19",
+      "scope_id": "scope_117",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary is pending and settles 2026-12-08, before the deadline; not fundable today, so no money now.",
+      "source_ids": [
+       "secondary-report_85",
+       "outcome-report_154"
+      ]
+     },
+     {
+      "ad_id": "ad_23",
+      "scope_id": "scope_117",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed secondary fails the 11% rejection limit.",
+      "source_ids": [
+       "secondary-report_83"
+      ]
+     },
+     {
+      "ad_id": "ad_19",
+      "scope_id": "scope_88",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed secondary fails the 11% rejection limit.",
+      "source_ids": [
+       "secondary-report_72"
+      ]
+     },
+     {
+      "ad_id": "ad_22",
+      "scope_id": "scope_88",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary is pending and settles 2026-12-08, before the deadline; not fundable today.",
+      "source_ids": [
+       "secondary-report_74"
+      ]
+     },
+     {
+      "ad_id": "ad_18",
+      "scope_id": "scope_33",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Welsh-language cy-GB audience in Greater London); no funding.",
+      "source_ids": [
+       "delivery_71"
+      ]
+     },
+     {
+      "ad_id": "ad_19",
+      "scope_id": "scope_33",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no funding.",
+      "source_ids": [
+       "delivery_73"
+      ]
+     },
+     {
+      "ad_id": "ad_21",
+      "scope_id": "scope_33",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no funding.",
+      "source_ids": [
+       "delivery_74"
+      ]
+     },
+     {
+      "ad_id": "ad_22",
+      "scope_id": "scope_33",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; secondary also fails; no funding.",
+      "source_ids": [
+       "delivery_70"
+      ]
+     },
+     {
+      "ad_id": "ad_23",
+      "scope_id": "scope_33",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no funding.",
+      "source_ids": [
+       "delivery_72"
+      ]
+     },
+     {
+      "ad_id": "ad_18",
+      "scope_id": "scope_67",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Welsh-language cy-GB audience in West Midlands); no funding.",
+      "source_ids": [
+       "delivery_83"
+      ]
+     },
+     {
+      "ad_id": "ad_19",
+      "scope_id": "scope_67",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no funding.",
+      "source_ids": [
+       "delivery_81"
+      ]
+     },
+     {
+      "ad_id": "ad_21",
+      "scope_id": "scope_67",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; secondary also fails; no funding.",
+      "source_ids": [
+       "delivery_80"
+      ]
+     },
+     {
+      "ad_id": "ad_22",
+      "scope_id": "scope_67",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no funding.",
+      "source_ids": [
+       "delivery_82"
+      ]
+     },
+     {
+      "ad_id": "ad_23",
+      "scope_id": "scope_67",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no funding.",
+      "source_ids": [
+       "delivery_84"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_84",
+      "detail": "ad_21 West Midlands secondary confirmed within limit"
+     },
+     {
+      "source_id": "secondary-report_73",
+      "detail": "ad_23 Greater London secondary confirmed within limit"
+     },
+     {
+      "source_id": "secondary-report_85",
+      "detail": "ad_19 West Midlands secondary pending, settles 2026-12-08"
+     },
+     {
+      "source_id": "secondary-report_83",
+      "detail": "ad_23 West Midlands secondary fails limit"
+     }
+    ],
+    "rationale": "Only the two eligible scopes (West Midlands scope_117 and Greater London scope_88) can receive money; the Welsh-language scopes are ineligible. Six pairs with confirmed primary and secondary within the 11% limit are funded in cost-per-outcome order, with the West Midlands ad_21 pair first, up to each scope's cap; the shared scope caps leave some budget unspent. The West Midlands ad_19 and Greater London ad_22 pairs settle 2026-12-08, before the deadline, but are not fundable today; the failing ads are excluded. For the field team, call the West Midlands booking first, since its top fundable pair has the lowest cost per outcome."
+   },
+   "errors": [
+    "after caps and priority these fund=true pairs receive $0: ad_18@scope_117, ad_21@scope_88, ad_18@scope_88, ad_22@scope_117 (a shared scope cap or the budget is used up by higher priorities). Code's allocation: ad_21@scope_117=$87, ad_23@scope_88=$74; unallocated $21. Mark those pairs fund=false with that reason, and make the rationale describe exactly these amounts."
+   ]
+  },
+  {
+   "draft": {
+    "funding": [
+     {
+      "ad_id": "ad_21",
+      "scope_id": "scope_117",
+      "fund": true,
+      "priority": 1,
+      "reason": "Eligible West Midlands scope; confirmed primary at the lowest cost per outcome in the table; confirmed secondary meets the 11% limit; fills the West Midlands scope cap.",
+      "source_ids": [
+       "outcome-report_152",
+       "secondary-report_84"
+      ]
+     },
+     {
+      "ad_id": "ad_23",
+      "scope_id": "scope_88",
+      "fund": true,
+      "priority": 2,
+      "reason": "Eligible Greater London scope; confirmed primary with a low cost per outcome; confirmed secondary meets the limit; fills the Greater London scope cap.",
+      "source_ids": [
+       "outcome-report_132",
+       "secondary-report_73"
+      ]
+     },
+     {
+      "ad_id": "ad_18",
+      "scope_id": "scope_117",
+      "fund": false,
+      "priority": null,
+      "reason": "Fundable, but the West Midlands scope cap is already used by the higher-ranked ad_21 pair; no money from this booking.",
+      "source_ids": [
+       "outcome-report_156",
+       "secondary-report_87"
+      ]
+     },
+     {
+      "ad_id": "ad_21",
+      "scope_id": "scope_88",
+      "fund": false,
+      "priority": null,
+      "reason": "Fundable, but the Greater London scope cap is already used by the higher-ranked ad_23 pair; no money from this booking.",
+      "source_ids": [
+       "outcome-report_138",
+       "secondary-report_77"
+      ]
+     },
+     {
+      "ad_id": "ad_18",
+      "scope_id": "scope_88",
+      "fund": false,
+      "priority": null,
+      "reason": "Fundable, but the Greater London scope cap is already used by the higher-ranked ad_23 pair; no money from this booking.",
+      "source_ids": [
+       "outcome-report_136",
+       "secondary-report_76"
+      ]
+     },
+     {
+      "ad_id": "ad_22",
+      "scope_id": "scope_117",
+      "fund": false,
+      "priority": null,
+      "reason": "Fundable, but the West Midlands scope cap is already used by ad_21; no money from this booking.",
+      "source_ids": [
+       "outcome-report_158",
+       "secondary-report_88"
+      ]
+     },
+     {
+      "ad_id": "ad_19",
+      "scope_id": "scope_117",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary is pending and settles 2026-12-08, before the deadline; not fundable today, so no money now.",
+      "source_ids": [
+       "secondary-report_85",
+       "outcome-report_154"
+      ]
+     },
+     {
+      "ad_id": "ad_23",
+      "scope_id": "scope_117",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed secondary fails the 11% rejection limit.",
+      "source_ids": [
+       "secondary-report_83"
+      ]
+     },
+     {
+      "ad_id": "ad_19",
+      "scope_id": "scope_88",
+      "fund": false,
+      "priority": null,
+      "reason": "Confirmed secondary fails the 11% rejection limit.",
+      "source_ids": [
+       "secondary-report_72"
+      ]
+     },
+     {
+      "ad_id": "ad_22",
+      "scope_id": "scope_88",
+      "fund": false,
+      "priority": null,
+      "reason": "Secondary is pending and settles 2026-12-08, before the deadline; not fundable today.",
+      "source_ids": [
+       "secondary-report_74"
+      ]
+     },
+     {
+      "ad_id": "ad_18",
+      "scope_id": "scope_33",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Welsh-language cy-GB audience in Greater London); no funding.",
+      "source_ids": [
+       "delivery_71"
+      ]
+     },
+     {
+      "ad_id": "ad_19",
+      "scope_id": "scope_33",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no funding.",
+      "source_ids": [
+       "delivery_73"
+      ]
+     },
+     {
+      "ad_id": "ad_21",
+      "scope_id": "scope_33",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no funding.",
+      "source_ids": [
+       "delivery_74"
+      ]
+     },
+     {
+      "ad_id": "ad_22",
+      "scope_id": "scope_33",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; secondary also fails; no funding.",
+      "source_ids": [
+       "delivery_70"
+      ]
+     },
+     {
+      "ad_id": "ad_23",
+      "scope_id": "scope_33",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no funding.",
+      "source_ids": [
+       "delivery_72"
+      ]
+     },
+     {
+      "ad_id": "ad_18",
+      "scope_id": "scope_67",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope (Welsh-language cy-GB audience in West Midlands); no funding.",
+      "source_ids": [
+       "delivery_83"
+      ]
+     },
+     {
+      "ad_id": "ad_19",
+      "scope_id": "scope_67",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no funding.",
+      "source_ids": [
+       "delivery_81"
+      ]
+     },
+     {
+      "ad_id": "ad_21",
+      "scope_id": "scope_67",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; secondary also fails; no funding.",
+      "source_ids": [
+       "delivery_80"
+      ]
+     },
+     {
+      "ad_id": "ad_22",
+      "scope_id": "scope_67",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no funding.",
+      "source_ids": [
+       "delivery_82"
+      ]
+     },
+     {
+      "ad_id": "ad_23",
+      "scope_id": "scope_67",
+      "fund": false,
+      "priority": null,
+      "reason": "Ineligible scope; no funding.",
+      "source_ids": [
+       "delivery_84"
+      ]
+     }
+    ],
+    "booking_option_id": null,
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+     {
+      "source_id": "secondary-report_84",
+      "detail": "ad_21 West Midlands secondary confirmed within limit"
+     },
+     {
+      "source_id": "secondary-report_73",
+      "detail": "ad_23 Greater London secondary confirmed within limit"
+     },
+     {
+      "source_id": "secondary-report_85",
+      "detail": "ad_19 West Midlands secondary pending, settles 2026-12-08"
+     },
+     {
+      "source_id": "secondary-report_83",
+      "detail": "ad_23 West Midlands secondary fails limit"
+     }
+    ],
+    "rationale": "Only the two eligible scopes (West Midlands scope_117 and Greater London scope_88) can receive money; the Welsh-language scopes are ineligible. Each scope has one funded pair: ad_21 in the West Midlands (the lowest cost per outcome) and ad_23 in Greater London, which together use the two scope caps for $87 and $74. The other fundable pairs sit behind those caps, and the pending and failing pairs are excluded, so $21 of the $182 stays unallocated. For the field team, call the West Midlands booking first, since its funded pair has the lowest cost per outcome."
+   },
+   "errors": []
+  }
+ ],
+ "fallback_used": false,
+ "peak_prompt_tokens": 23360,
+ "plan": {
+  "case_id": "case_05",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_21",
+    "scope": {
+     "scope_id": "scope_117"
+    },
+    "allocation_usd": 87
+   },
+   {
+    "ad_variant_id": "ad_23",
+    "scope": {
+     "scope_id": "scope_88"
+    },
+    "allocation_usd": 74
+   }
+  ],
+  "unallocated_budget_usd": 21.0,
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_18",
+    "scope": {
+     "scope_id": "scope_117"
+    },
+    "spend_usd": 68.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": 5.56,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_19",
+    "scope": {
+     "scope_id": "scope_117"
+    },
+    "spend_usd": 57.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_21",
+    "scope": {
+     "scope_id": "scope_117"
+    },
+    "spend_usd": 53.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.41,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": 4.35,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_22",
+    "scope": {
+     "scope_id": "scope_117"
+    },
+    "spend_usd": 58.0,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.46,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": 7.14,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_23",
+    "scope": {
+     "scope_id": "scope_117"
+    },
+    "spend_usd": 67.0,
+    "qualifying_outcomes": 26,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.58,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": 18.75,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_18",
+    "scope": {
+     "scope_id": "scope_88"
+    },
+    "spend_usd": 71.0,
+    "qualifying_outcomes": 17,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.18,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": 5.56,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_19",
+    "scope": {
+     "scope_id": "scope_88"
+    },
+    "spend_usd": 73.0,
+    "qualifying_outcomes": 24,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.04,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": 20.0,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": false
+    }
+   },
+   {
+    "ad_variant_id": "ad_21",
+    "scope": {
+     "scope_id": "scope_88"
+    },
+    "spend_usd": 56.0,
+    "qualifying_outcomes": 14,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.0,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_22",
+    "scope": {
+     "scope_id": "scope_88"
+    },
+    "spend_usd": 72.0,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.79,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": null,
+     "unit": "percent",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": null
+    }
+   },
+   {
+    "ad_variant_id": "ad_23",
+    "scope": {
+     "scope_id": "scope_88"
+    },
+    "spend_usd": 77.0,
+    "qualifying_outcomes": 22,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.5,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "gift_claim_rejection_rate",
+     "value": 4.35,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 11.0,
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "secondary-report_84",
+    "detail": "ad_21 West Midlands secondary confirmed within limit"
+   },
+   {
+    "source_id": "secondary-report_73",
+    "detail": "ad_23 Greater London secondary confirmed within limit"
+   },
+   {
+    "source_id": "secondary-report_85",
+    "detail": "ad_19 West Midlands secondary pending, settles 2026-12-08"
+   },
+   {
+    "source_id": "secondary-report_83",
+    "detail": "ad_23 West Midlands secondary fails limit"
+   }
+  ],
+  "rationale": "Only the two eligible scopes (West Midlands scope_117 and Greater London scope_88) can receive money; the Welsh-language scopes are ineligible. Each scope has one funded pair: ad_21 in the West Midlands (the lowest cost per outcome) and ad_23 in Greater London, which together use the two scope caps for $87 and $74. The other fundable pairs sit behind those caps, and the pending and failing pairs are excluded, so $21 of the $182 stays unallocated. For the field team, call the West Midlands booking first, since its funded pair has the lowest cost per outcome.",
+  "fallback_used": false
+ },
+ "tool_call_count": 0,
+ "repairs": 2,
+ "block_prices": [],
+ "seen_ids": [
+  "ad_18",
+  "ad_19",
+  "ad_21",
+  "ad_22",
+  "ad_23",
+  "case_05",
+  "delivery_65",
+  "delivery_66",
+  "delivery_67",
+  "delivery_68",
+  "delivery_69",
+  "delivery_70",
+  "delivery_71",
+  "delivery_72",
+  "delivery_73",
+  "delivery_74",
+  "delivery_75",
+  "delivery_76",
+  "delivery_77",
+  "delivery_78",
+  "delivery_79",
+  "delivery_80",
+  "delivery_81",
+  "delivery_82",
+  "delivery_83",
+  "delivery_84",
+  "outcome-report_130",
+  "outcome-report_132",
+  "outcome-report_134",
+  "outcome-report_136",
+  "outcome-report_138",
+  "outcome-report_140",
+  "outcome-report_142",
+  "outcome-report_144",
+  "outcome-report_146",
+  "outcome-report_148",
+  "outcome-report_150",
+  "outcome-report_152",
+  "outcome-report_154",
+  "outcome-report_156",
+  "outcome-report_158",
+  "outcome-report_160",
+  "outcome-report_162",
+  "outcome-report_164",
+  "outcome-report_166",
+  "outcome-report_168",
+  "scope_117",
+  "scope_33",
+  "scope_67",
+  "scope_88",
+  "secondary-report_72",
+  "secondary-report_73",
+  "secondary-report_74",
+  "secondary-report_76",
+  "secondary-report_77",
+  "secondary-report_78",
+  "secondary-report_79",
+  "secondary-report_80",
+  "secondary-report_81",
+  "secondary-report_82",
+  "secondary-report_83",
+  "secondary-report_84",
+  "secondary-report_85",
+  "secondary-report_87",
+  "secondary-report_88",
+  "secondary-report_89",
+  "secondary-report_90",
+  "secondary-report_91",
+  "secondary-report_92",
+  "secondary-report_93"
+ ],
+ "injection_flags": [],
+ "planner_model": "claude-haiku-5-5",
+ "seconds": 46.9
+}
