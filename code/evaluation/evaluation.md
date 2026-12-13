@@ -1,0 +1,2554 @@
+# Evaluation: output.csv
+
+Planner model: `claude-haiku-5-5`. Requests: 500. Judge: on. Generated 2026-12-13 05:19 UTC.
+
+## Aggregate
+
+| Measure | Value |
+| --- | --- |
+| PASS / WARN / FAIL | 451 / 48 / 1 |
+| Layer 1 cases with evidence problems | 0 |
+| Layer 1 cases with numbers problems | 0 |
+| Layer 1 cases with decision problems | 0 |
+| Layer 1 cases with warnings problems | 0 |
+| Layer 3 judge evidence (mean, 1-5) | 4.98 |
+| Layer 3 judge reasoning (mean, 1-5) | 4.21 |
+| Layer 3 judge decision (mean, 1-5) | 4.78 |
+| Layer 3 judge consistency (mean, 1-5) | 4.14 |
+| Layer 3 judge overall (mean, 1-5) | 4.29 |
+| Evaluator model calls this invocation (real / replayed from cache) / est. cost | 0 / 500 / $0.0000 |
+
+## By question family
+
+Family = the reporting regexes of docs/data_notes.md section 6 (the agent never routes on them). Leakage = cited IDs reported after as_of (layer 1). Peak = largest planner prompt in the case.
+
+| Family | n | PASS | WARN | FAIL | FAIL % | Fallbacks | Repair turns | Leakage hits | Injection flags | Peak tokens |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| placement review / creative must match handoff (what stays visible) | 59 | 48 | 11 | 0 | 0% | 0 | 41 | 0 | 0 | 26,492 |
+| peer reference-extract benchmark | 57 | 57 | 0 | 0 | 0% | 0 | 61 | 0 | 0 | 18,183 |
+| which breakdown matters (delivery dimensions) | 44 | 38 | 6 | 0 | 0% | 0 | 40 | 0 | 0 | 13,503 |
+| commit the last $N today: require at least N confirmed outcomes | 40 | 40 | 0 | 0 | 0% | 0 | 21 | 0 | 0 | 10,587 |
+| which creative earns the next $N | 36 | 36 | 0 | 0 | 0% | 0 | 19 | 0 | 0 | 10,973 |
+| planning deck credits one creative | 34 | 32 | 2 | 0 | 0% | 0 | 41 | 0 | 0 | 12,763 |
+| additional spend before operating cutoff | 34 | 32 | 2 | 0 | 0% | 0 | 19 | 0 | 0 | 10,560 |
+| credits a single creative edit | 30 | 30 | 0 | 0 | 0% | 0 | 39 | 0 | 0 | 15,734 |
+| test priced with quote/fees and a result date | 21 | 17 | 4 | 0 | 0% | 0 | 17 | 0 | 0 | 18,751 |
+| disappointing launch / settled count of zero | 20 | 14 | 6 | 0 | 0% | 0 | 21 | 0 | 0 | 12,402 |
+| A/B report review | 18 | 18 | 0 | 0 | 0% | 0 | 15 | 0 | 0 | 18,239 |
+| client has $N left + shared cap snapshots | 18 | 13 | 5 | 0 | 0% | 0 | 9 | 0 | 0 | 13,598 |
+| split budget across approved markets + draft test | 16 | 13 | 3 | 0 | 0% | 0 | 10 | 0 | 0 | 14,089 |
+| full-budget reservations / signed contribution (net value) | 16 | 10 | 6 | 0 | 0% | 0 | 3 | 0 | 0 | 11,116 |
+| signed blocks / projected outcomes (no partial blocks) | 12 | 10 | 1 | 1 | 8% | 0 | 6 | 0 | 0 | 13,188 |
+| funnel vs outcome disagreement | 12 | 12 | 0 | 0 | 0% | 0 | 13 | 0 | 0 | 12,137 |
+| audited minimum share (>= secondary) | 10 | 9 | 1 | 0 | 0% | 0 | 2 | 0 | 0 | 12,878 |
+| reconstruct an arm readout / assignment audit | 8 | 8 | 0 | 0 | 0% | 0 | 12 | 0 | 0 | 16,232 |
+| completed comparison, other wording | 6 | 6 | 0 | 0 | 0% | 0 | 6 | 0 | 0 | 22,856 |
+| language / translation comparison | 6 | 5 | 1 | 0 | 0% | 0 | 6 | 0 | 0 | 16,284 |
+| dashboard result vs signed reconciliation | 2 | 2 | 0 | 0 | 0% | 0 | 1 | 0 | 0 | 10,713 |
+| new creative brief from own + peer ads | 1 | 1 | 0 | 0 | 0% | 0 | 0 | 0 | 0 | 13,639 |
+| **All** | 500 | 451 | 48 | 1 | 0% | 0 | 402 | 0 | 0 | 26,492 |
+
+## Verdicts
+
+One verdict per case. Evidence, Reasoning and Decision give the layer 1 result (recomputed from the raw tables) and the judge's 1-5 score for that lens. `test` checks that a requested test is proposed with its cost, budget fit and deadline fit. Steps are the planner's tool calls, repairs and outcome from the trace.
+
+- `case_36` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_36.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_37` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_37.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_38` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_38.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_41` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_41.json`: get_ab_test, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_43` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_43.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_44` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_44.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_46` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_46.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_47` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_47.json`: get_ab_test, inspect_creative x2, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_48` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_48.json`: get_ab_test, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_49` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_49.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_50` **PASS** (judge 4/5): all checks passed
+  - Evidence: 10 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): est. $50, fits_budget True, fits_deadline True (needed by 2026-01-31)
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_50.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_52` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_52.json`: get_brief, get_ab_test, inspect_creative x2, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_54` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_54.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_55` **WARN** (judge 3/5): judge overall 3: The plan says ad_46 scope_338 has "0 outcomes, not a settled zero" and so recommends no follow-up test. The pack shows ad_46 with outcomes 0, a settled secondar; The plan cites outcome-report_1663 for ad_46 scope_339 as an ineligible market with 10 outcomes at 13.34 USD. The pack lists no scope_339 pair, so this detail c
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 4/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 3/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_55.json`: get_scope_performance, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_57` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_57.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_58` **PASS** (judge 5/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_58.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_59` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 3/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_59.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_60` **PASS** (judge 4/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_60.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_61` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_61.json`: inspect_creative x2, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_62` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_62.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_63` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_63.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_64` **PASS** (judge 5/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_64.json`: get_brief, inspect_creative x2, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_65` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_65.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_67` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_67.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_68` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_68.json`: inspect_creative, get_video_segments, get_ad, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_70` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_70.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_71` **PASS** (judge 4/5): all checks passed
+  - Evidence: 9 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_71.json`: get_brief, get_ab_test, inspect_creative x2, get_ad x2, get_video_segments x2, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_72` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_72.json`: lookup_peer_benchmark, inspect_creative, get_ad, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_73` **PASS** (judge 4/5): all checks passed
+  - Evidence: 3 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_73.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_74` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_74.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_75` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_75.json`: get_brief, inspect_creative x2, get_ad x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_76` **PASS** (judge 4/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_76.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_77` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_77.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_78` **PASS** (judge 5/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_78.json`: get_brief, get_ab_test, get_ad x2, inspect_creative x2, get_scope_performance, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_80` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_80.json`: get_ab_test, get_brief, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_81` **PASS** (judge 4/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_81.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_82` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_82.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_83` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_83.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_85` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_85.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_86` **PASS** (judge 5/5): all checks passed
+  - Evidence: 11 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_86.json`: get_ab_test, get_brief, get_scope_performance, get_video_segments x2, inspect_creative x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_87` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_87.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_88` **PASS** (judge 4/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): est. $50, fits_budget False, fits_deadline True (needed by 2026-01-31)
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_88.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_89` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_89.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_90` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_90.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_91` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 5/5; test: 1 proposed test(s): est. $48, fits_budget False
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_91.json`: get_brief, get_ab_test, get_video_segments, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_93` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_93.json`: get_brief, get_ab_test, inspect_creative x2, get_ad x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_94` **PASS** (judge 4/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_94.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_99` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_99.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_100` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_100.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_101` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_101.json`: get_brief, inspect_creative x2, get_ad x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_102` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_102.json`: submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_103` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_103.json`: get_brief, get_ad x2, inspect_creative x2, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_106` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_106.json`: lookup_peer_benchmark, get_brief, inspect_creative x2, get_ad x2, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_107` **PASS** (judge 5/5): all checks passed
+  - Evidence: 9 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_107.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_109` **WARN** (judge 3/5): judge overall 3: Rationale says the ad_58 follow-up test condition 'a settled zero count' is not met, yet the pack shows ad_58 in scope_366 has 0 outcomes with a settled seconda; The plan's comparisons_json is inconsistent with its rationale: it lists a 'proposed' comparison with a rule 'Run only if the cohort settles at zero', while the
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_109.json`: get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_111` **PASS** (judge 4/5): all checks passed
+  - Evidence: 3 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_111.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_112` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_112.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_113` **WARN** (judge 2/5): judge overall 2: Test slot is internally inconsistent: comparisons_json sets fits_budget true with available_for_test_usd 65, but rationale says the $101 US Eastern scope cap is; Rationale says 'not committing its money until a schedule is confirmed', yet the comparison is marked fits_budget true with estimated cost $48 and 'proposed' st
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): est. $48, fits_budget True
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 3/5
+  - Steps: `traces/case_113.json`: list_scopes, get_brief, get_scope_performance, get_ad x2, get_ab_test, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_114` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_114.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_115` **WARN** (judge 3/5): judge overall 3: Decision: ad_11 in scope_705 is eligible, settled and passes the 6% limit (2.53%), with a 62 USD ad limit, but it is left unfunded. ad_09's ad limit is 125 USD,; Rationale: it says ad_09 gives 'more confirmed outcomes per dollar (128 vs 80)', but those are raw outcome counts. Cost per outcome from the pack is 6.26 vs 10.
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 3/5
+  - Steps: `traces/case_115.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_116` **PASS** (judge 5/5): all checks passed
+  - Evidence: 9 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_116.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_117` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 4 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_117.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_118` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_118.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_119` **WARN** (judge 3/5): judge overall 3: The ad_54 scope_377 cohort shows outcomes 0 in the pack, and the plan describes this as 'not settled' and 'unavailable'. The pack does not say the primary count; The rationale says the creative test is held and no ad_54 test launches now, yet comparisons_json still contains a 'proposed' comparison. The plan is ambivalent
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_119.json`: get_scope_performance, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_121` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): est. $60, fits_budget True
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_121.json`: get_brief, list_scopes, inspect_creative, get_video_segments, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_122` **PASS** (judge 4/5): all checks passed
+  - Evidence: 10 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): est. $54, fits_budget False
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_122.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_123` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_123.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_124` **WARN** (judge 2/5): judge overall 2: Rationale and evidence_refs say ad_113's zero count is 'not settled' / primary 'unavailable', but the pack shows ad_113 scope_381 with outcomes=0 and a settled ; The plan says the follow-up test 'should not start until the primary settles at zero', which conflicts with the pack showing a settled zero count; creative_reco
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 3/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_124.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_126` **PASS** (judge 4/5): all checks passed
+  - Evidence: 9 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_126.json`: get_ab_test, get_brief, inspect_creative x2, get_video_segments x2, get_ad x2, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_127` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_127.json`: get_brief, get_ab_test, get_scope_performance, inspect_creative x2, get_video_segments x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_128` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_128.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_129` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_129.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_131` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_131.json`: lookup_peer_benchmark, inspect_creative, get_video_segments, get_ad, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_132` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_132.json`: inspect_creative x2, get_brief, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_133` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_133.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_134` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_134.json`: get_ab_test, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_135` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_135.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_138` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 4/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): est. $46, fits_budget True, fits_deadline True (needed by 2026-12-13)
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_138.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_139` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_139.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_140` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_140.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_141` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_141.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_142` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_142.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_143` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_143.json`: get_video_segments, inspect_creative, get_ad, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_145` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_145.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_147` **PASS** (judge 4/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_147.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_148` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_148.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_149` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_149.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_150` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_150.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_151` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_151.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_152` **PASS** (judge 5/5): all checks passed
+  - Evidence: 9 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_152.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_153` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): est. $60, fits_budget False
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_153.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_155` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_155.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_156` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_156.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_157` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_157.json`: get_brief, inspect_creative x2, get_ad x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_158` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_158.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_160` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_160.json`: lookup_peer_benchmark, inspect_creative, get_video_segments, get_ad, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_161` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_161.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_162` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_162.json`: inspect_creative x2, get_brief, get_ad, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_164` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_164.json`: get_scope_performance, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_165` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_165.json`: inspect_creative, get_ab_test, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_166` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_166.json`: get_ab_test, list_scopes, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_168` **WARN** (judge 3/5): judge overall 3: Rationale says the account condition (settled count of zero) is not met, but the pack shows ad_28 scope_404 with outcomes 0 and a settled secondary (20/254). Th; The comparison is listed with status 'proposed' but its rule says it is not launched now. The rationale says the test is 'held'. The plan does not say clearly w
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 4/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 3/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_168.json`: get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_169` **WARN** (judge 3/5): judge overall 3: Rationale and evidence_refs describe scope_733 as 'US Northeast, desktop/web' and scope_732 as 'mobile iOS', and scope_734 as 'West Coast, Android'. The pack sh; scope_734 appears in the evidence refs as ineligible but is absent from the pack's pairs, so that claim cannot be verified. The claim 'despite good numbers' for
+  - Evidence: 10 cited IDs exist, belong to the case and were reported by as_of; judge 4/5
+  - Reasoning: 4 metric rows match the recomputation from the raw tables; judge 3/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_169.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_170` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_170.json`: lookup_peer_benchmark, inspect_creative, get_ad, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_171` **WARN** (judge 3/5): judge overall 3: Rationale says ad_70 is ineligible, but ad_70 is not in the pack and no cited record supports this; it is unverified.; Rationale and evidence_refs say ad_67's copy fails the placement review or is a generic holiday line, but the pack has no copy for ad_67, so this cannot be veri
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 3/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_171.json`: inspect_creative x2, get_brief, get_ad x2, get_video_segments, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_172` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_172.json`: inspect_creative, get_video_segments, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_173` **WARN** (judge 3/5): judge overall 3: rationale says 'Only the desktop scope_736 pairs are eligible; all mobile scopes (iOS and Android) are ineligible' and 'the device breakdown is the one that mat; rationale says 'The other four pairs are ineligible', but the pack lists only two pairs (ad_67 and ad_68 on scope_736), so the count of four other pairs is unve
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 3/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_173.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_175` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_175.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_176` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_176.json`: lookup_peer_benchmark, inspect_creative, get_ad, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_177` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_177.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_178` **WARN** (judge 3/5): judge overall 3: Rationale describes scope_744 as 'US Northeast, mobile iOS' and ad_47's scope_745 as 'desktop', but the pack shows scope_744 and scope_745 are both Northeast fa; Rationale says scope_746 is the 'Android West Coast scope' and ineligible; scope_746 does not appear in the pack's pairs, so this is unverified. The citations o
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 4 metric rows match the recomputation from the raw tables; judge 3/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_178.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_179` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_179.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_180` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_180.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_182` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): est. $60, fits_budget True
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_182.json`: get_ad x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_183` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 4 metric rows match the recomputation from the raw tables; judge 3/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_183.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_184` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_184.json`: get_ab_test, get_brief, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_188` **PASS** (judge 4/5): all checks passed
+  - Evidence: 10 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_188.json`: get_brief, inspect_creative x2, get_ab_test, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_189` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_189.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_190` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_190.json`: lookup_peer_benchmark, inspect_creative, get_ad, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_191` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_191.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_192` **PASS** (judge 4/5): all checks passed
+  - Evidence: 9 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_192.json`: get_brief, get_ab_test, inspect_creative x2, get_video_segments, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_193` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_193.json`: lookup_peer_benchmark, get_brief, inspect_creative, get_ad, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_195` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_195.json`: get_brief, inspect_creative, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_196` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_196.json`: get_ab_test, get_brief, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_197` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_197.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_198` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_198.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_199` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_199.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_200` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_200.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_201` **PASS** (judge 5/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_201.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_202` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_202.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_205` **WARN** (judge 2/5): judge overall 2: Allocation for ad_64 is $55, but the pack gives ad_64 an ad_limit_usd of 80 and no scope cap. The rationale says it takes the remaining budget up to its own lim; Funding order is correct: ad_63 (3.13) is first at its $85 limit, and ad_164 is excluded because its 9.57% rejection rate fails the 5% limit. However, scope_139
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 2/5
+  - Steps: `traces/case_205.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_207` **WARN** (judge 3/5): judge overall 3: allocations_json funds ad_132 at $35 although ad_132's ad_limit_usd is $50, and the plan's own rationale says ad_132 takes the rest of the shared cap. With ad_1; The rationale says 'at most $105 of the remaining $120' goes to next week's budget, yet the evidence_refs detail says 'shared scope cap 85 USD' for ad_132. That
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 3/5
+  - Steps: `traces/case_207.json`: inspect_creative x2, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_208` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 4 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_208.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_209` **PASS** (judge 5/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_209.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_210` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_210.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_211` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 4 metric rows match the recomputation from the raw tables; judge 3/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_211.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_212` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_212.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_213` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_213.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_214` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_214.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_215` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_215.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_216` **PASS** (judge 4/5): all checks passed
+  - Evidence: 11 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_216.json`: get_brief, get_ab_test, get_video_segments x2, get_scope_performance, inspect_creative x2, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_217` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_217.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_218` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_218.json`: submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_219` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_219.json`: get_ab_test, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_221` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_221.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_222` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_222.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_224` **PASS** (judge 4/5): all checks passed
+  - Evidence: 9 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_224.json`: get_video_segments, inspect_creative, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_225` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_225.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_226` **PASS** (judge 4/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_226.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_227` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_227.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_228` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_228.json`: get_ab_test, get_brief, inspect_creative x2, get_video_segments x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_229` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_229.json`: lookup_peer_benchmark, inspect_creative, get_ad, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_231` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_231.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_232` **PASS** (judge 5/5): all checks passed
+  - Evidence: 9 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_232.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_233` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): est. $64, fits_budget False
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_233.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_234` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 4 metric rows match the recomputation from the raw tables; judge 3/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_234.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_235` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_235.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_236` **PASS** (judge 4/5): all checks passed
+  - Evidence: 9 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_236.json`: inspect_creative x2, get_video_segments x2, get_brief, get_ad x2, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_237` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_237.json`: get_brief, inspect_creative x2, get_video_segments x2, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_238` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_238.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_240` **PASS** (judge 4/5): all checks passed
+  - Evidence: 9 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_240.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_241` **WARN** (judge 3/5): judge overall 3: Decision: ad_210 has a lower cost per outcome (6.07 vs 8.21), is eligible, settled, and meets the 8% limit (5.88%), and its cap is 140. The plan funds only ad_2; Consistency: The comparison finding says the cheaper arm is the finserv edition, 'which does not match this audience'. The rationale then says ad_211 'matches t
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 3/5
+  - Steps: `traces/case_241.json`: get_ab_test, inspect_creative x2, get_ad x2, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_242` **PASS** (judge 4/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_242.json`: get_brief, inspect_creative x2, get_ad x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_243` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_243.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_244` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_244.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_245` **WARN** (judge 3/5): judge overall 3: Rationale says "The rest of the Mumbai budget stays unallocated" but unallocated_budget_usd is 0 and the full 150 is allocated to ad_33, so the statement disagr; decision_metrics_json cites net_value 216.25 for ad_33 and 70.25 for ad_34. The pack has no contribution data to verify these values. The pack shows only histor
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 3/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_245.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_246` **PASS** (judge 4/5): all checks passed
+  - Evidence: 10 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_246.json`: get_ab_test, get_brief, get_scope_performance, inspect_creative x2, get_video_segments x2, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_247` **FAIL** (judge 1/5): judge overall 1: Decision picks ad_132 ($107 block) projecting 17 outcomes, but pack shows ad_131 projects floor(53/590.1*140)=12 and ad_132 floor(107/590.1*98)=17. Recomputing:; Correction: the funding choice (ad_132, $107, within $120 budget and scope cap 120) matches the pack; both pairs pass the secondary limit (7.04% and 7.92% vs 10
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 1/5
+  - Steps: `traces/case_247.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_249` **PASS** (judge 4/5): all checks passed
+  - Evidence: 10 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_249.json`: get_brief, get_ab_test, inspect_creative x2, get_video_segments x2, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_250` **PASS** (judge 5/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_250.json`: get_ab_test, get_brief, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_251` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_251.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_253` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_253.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_254` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_254.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_255` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_255.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_256` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_256.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_257` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_257.json`: inspect_creative x2, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_258` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_258.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_260` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_260.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_261` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_261.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_263` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_263.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_264` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_264.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_265` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_265.json`: submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_266` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_266.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_267` **PASS** (judge 4/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_267.json`: get_brief, inspect_creative x2, get_ad x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_268` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_268.json`: get_brief, get_ab_test, inspect_creative x2, get_ad, get_video_segments, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_270` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 4 metric rows match the recomputation from the raw tables; judge 3/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_270.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_272` **PASS** (judge 5/5): all checks passed
+  - Evidence: 9 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_272.json`: submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_273` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_273.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_274` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_274.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_275` **PASS** (judge 4/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_275.json`: get_brief, inspect_creative x4, lookup_peer_benchmark, get_ad x2, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_276` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_276.json`: get_brief, inspect_creative x2, get_ad x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_277` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_277.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_281` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_281.json`: get_scope_performance, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_282` **WARN** (judge 3/5): judge overall 3: decision_metrics_json reports net_value 144.48 (ad_33) and 443.38 (ad_34), using historical outcomes and historical spend. The request requires projecting at th; decision_metrics_json lists qualifying_outcomes 196 and 154 and spend_usd 904.12, which are historical values. The projected outcomes at the reservation price a
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 3/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_282.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_283` **PASS** (judge 5/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_283.json`: lookup_peer_benchmark, inspect_creative, get_ad, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_285` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_285.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_287` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_287.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_288` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_288.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_289` **WARN** (judge 3/5): judge overall 3: Rationale and evidence_refs say scope_823 (West Coast) is ineligible and one of the cheapest pairs, and cite outcome-report_3325 for 'ad_135 in scope_823 is ine; Rationale calls scope_822 'US Northeast, desktop web' and scope_821 'mobile', but the pack lists all pairs as Northeast / facebook_feed with no device split; th
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 4/5
+  - Reasoning: 4 metric rows match the recomputation from the raw tables; judge 3/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_289.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_290` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_290.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_291` **WARN** (judge 3/5): judge overall 3: decision_metrics_json reports historical spend_usd 1059.52 and historical outcomes (308/242) as if they were projected values. The request asks for projection o; decision_metrics_json primary net_value 341.88 (ad_127) and 610.28 (ad_128) conflict with the pack-recomputed projected net values of 49.30 and 88.40, which are
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 3/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_291.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_293` **WARN** (judge 3/5): judge overall 3: Rationale says Seattle video alone fails at 15% (3/20), which is correct arithmetic; Boston alone is 1/20=5%. Combined option is 4/40=10.00%, which meets <=10 (; Rationale says 'Ad_12 in Seattle is not funded because its confirmed 12.07% fails the limit', but the bundle (which the plan rejects) is on Boston and Seattle a
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 3/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_293.json`: submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_294` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_294.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_295` **PASS** (judge 4/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_295.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_296` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_296.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_297` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 4 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_297.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_298` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_298.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_299` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_299.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_300` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_300.json`: lookup_peer_benchmark, inspect_creative, get_ad, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_302` **PASS** (judge 5/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_302.json`: get_ab_test, get_brief, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_303` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_303.json`: get_brief, inspect_creative x2, get_ad x2, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_304` **PASS** (judge 4/5): all checks passed
+  - Evidence: 3 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_304.json`: get_brief, inspect_creative x2, get_ad x2, get_video_segments, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_305` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_305.json`: get_brief, get_ab_test, inspect_creative x2, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_306` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_306.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_307` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_307.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_308` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_308.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_309` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_309.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_311` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_311.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_312` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_312.json`: submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_313` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_313.json`: inspect_creative, get_ab_test, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_314` **PASS** (judge 4/5): all checks passed
+  - Evidence: 9 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_314.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_315` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_315.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_316` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_316.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_317` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_317.json`: get_ab_test, get_brief, list_scopes, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_318` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_318.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_319` **WARN** (judge 2/5): judge overall 2: Allocation to ad_38 in scope_1406 is $63, but the pack's ad_limit_usd for ad_38 is 88.0, so $63 is within the cap. However, $155 is fully allocated to 92+63; th; Rationale says 'each capped at its ad-limit headroom', yet ad_38 receives $63 against an $88 limit, so it is not at its cap. The statement disagrees with the al
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 2/5
+  - Steps: `traces/case_319.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_320` **PASS** (judge 5/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 5/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_320.json`: get_ab_test, inspect_creative, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_322` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_322.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_323` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_323.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_325` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_325.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_326` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_326.json`: get_brief, inspect_creative x2, get_ad x2, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_327` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_327.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_328` **PASS** (judge 5/5): all checks passed
+  - Evidence: 9 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_328.json`: inspect_creative, get_video_segments, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_329` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_329.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_330` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_330.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_331` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_331.json`: lookup_peer_benchmark, get_ad, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_332` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_332.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_333` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_333.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_334` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_334.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_335` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_335.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_336` **PASS** (judge 5/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_336.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_337` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_337.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_339` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_339.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_340` **PASS** (judge 4/5): all checks passed
+  - Evidence: 10 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 4 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_340.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_342` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 4 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_342.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_343` **WARN** (judge 3/5): judge overall 3: decision_metrics_json reports qualifying_outcomes 176 (ad_81) and 128 (ad_82). These are historical outcomes, not the projected whole outcomes for the $160 rese; decision_metrics_json net_value is 249.76 for ad_81 and 417.76 for ad_82. These come from historical spend of 683.04 used as the price. The rationale's 57.30 an
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 2/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_343.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_346` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 4/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_346.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_347` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_347.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_348` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_348.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_349` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 4/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_349.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_350` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_350.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_351` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_351.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_352` **WARN** (judge 3/5): judge overall 3: comparisons_json says status 'proposed' with fits_budget true and an estimated cost of 64, but the rationale and allocations say the test is not funded now. Thi; Rationale says the test fits the 71 balance, yet 'enough Dallas-Fort Worth cap room' is flagged as missing. The pack shows ad_28 has an ad limit of 69, and scop
+  - Evidence: 9 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): est. $64, fits_budget True
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_352.json`: get_brief, inspect_creative, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_353` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_353.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_354` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_354.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_355` **PASS** (judge 5/5): all checks passed
+  - Evidence: 10 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_355.json`: get_ab_test, get_brief, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_358` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_358.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_359` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_359.json`: lookup_peer_benchmark, inspect_creative, get_ad, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_360` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_360.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_361` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_361.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_362` **PASS** (judge 4/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_362.json`: submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_364` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_364.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_365` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_365.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_366` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_366.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_367` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_367.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_370` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_370.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_371` **PASS** (judge 5/5): all checks passed
+  - Evidence: 9 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_371.json`: lookup_peer_benchmark, inspect_creative, get_ad, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_372` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_372.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_374` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): est. $56, fits_budget False
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_374.json`: get_brief, list_scopes, get_ab_test, get_ad x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_375` **WARN** (judge 2/5): judge overall 2: Allocations total 82 + 48 = 130, which equals the shared cap of $130 published 2026-02-03. The shared cap is not in the pack, so it is unverified, but it is pla; The pack lists ad_113 and ad_114 in different scopes (scope_1415 max 110, scope_1416 max 90). The request says one shared cap covers both ads. The plan does not
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 2/5
+  - Steps: `traces/case_375.json`: get_video_segments, inspect_creative, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_376` **PASS** (judge 4/5): all checks passed
+  - Evidence: 9 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_376.json`: get_ab_test, get_brief, inspect_creative x2, get_ad x2, get_video_segments x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_377` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_377.json`: lookup_peer_benchmark, inspect_creative, get_ad, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_378` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_378.json`: get_ab_test, get_ad x2, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_379` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_379.json`: get_ab_test, get_video_segments x2, inspect_creative x2, get_brief, get_ad x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_380` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_380.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_382` **WARN** (judge 3/5): judge overall 3: Rationale says 'the Brazil scope is ineligible', but the pack lists only scope_525 (US Eastern) and no Brazil scope, so this claim is unverified.; Rationale says 'the $140 scope headroom stays unallocated', while the plan's unallocated_budget_usd is 140 against a 140 budget; wording is slightly confusing b
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_382.json`: get_brief, get_scope_performance, inspect_creative, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_383` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_383.json`: inspect_creative x2, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_384` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_384.json`: lookup_peer_benchmark, inspect_creative, get_ad, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_385` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_385.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_386` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_386.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_387` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 3/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_387.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_388` **PASS** (judge 5/5): all checks passed
+  - Evidence: 9 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_388.json`: get_ab_test, get_brief, inspect_creative x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_389` **PASS** (judge 4/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_389.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_390` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_390.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_391` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_391.json`: get_ab_test, get_brief, inspect_creative x2, get_video_segments, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_392` **WARN** (judge 2/5): judge overall 2: The pack shows different scopes: ad_24 is in scope_1421 with scope_max 115 and ad_25 is in scope_1422 with scope_max 140. The request calls the cap shared by ad; Allocation of $80 + $45 = $125 respects the stated shared cap. But ad_24 scope_max is 115 and ad_25 ad_limit is 60. Rationale says ad_25 'takes the rest of the 
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 4/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 3/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 3/5
+  - Steps: `traces/case_392.json`: inspect_creative x2, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_393` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_393.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_394` **PASS** (judge 4/5): all checks passed
+  - Evidence: 10 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_394.json`: get_ab_test, get_brief, get_scope_performance, get_video_segments x2, inspect_creative x2, get_ad x2, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_395` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_395.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_396` **PASS** (judge 5/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_396.json`: submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_397` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_397.json`: get_ab_test, get_brief, inspect_creative x2, get_video_segments x2, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_398` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_398.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_399` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_399.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_400` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_400.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_401` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_401.json`: inspect_creative, get_ad, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_402` **PASS** (judge 5/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_402.json`: get_brief, inspect_creative x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_404` **PASS** (judge 5/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 5/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_404.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_406` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_406.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_407` **WARN** (judge 3/5): judge overall 3: Rationale says ad_50 'shows Cozy Cottage and fails placement' and ad_53 is 'in an ineligible scope', but the pack shows ad_50 as in_case and eligible, and the p; decision_metrics_json lists ad_50 and ad_51 with identical spend 686.49, 77 outcomes and net_value 1315.51. The pack confirms 686.49 and 77 for each. The second
+  - Evidence: 3 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_407.json`: get_brief, inspect_creative x2, get_ad x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_408` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_408.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_409` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_409.json`: get_brief, get_ab_test, inspect_creative x2, list_scopes, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_411` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_411.json`: get_ab_test, get_ad x2, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_412` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_412.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_413` **PASS** (judge 5/5): all checks passed
+  - Evidence: 9 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_413.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_414` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): est. $60, fits_budget False
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_414.json`: get_brief, inspect_creative x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_415` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_415.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_416` **WARN** (judge 3/5): judge overall 3: Rationale says $125 is the most that can go across ad_107 and ad_108 and that ad_108 gets only what remains under the shared cap, but allocations total 80+45=12; Rationale does not mention ad-level limits (80 and 60) in its reasoning, though they are cited in evidence_refs; minor omission.
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_416.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_417` **PASS** (judge 4/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_417.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_418` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_418.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_419` **WARN** (judge 3/5): judge overall 3: Decision: ad_01 in scope_906 gets 60 USD, which matches the pack cap (60). ad_05 in scope_907 gets 35 USD, which is its scope cap, so both are within caps. Howe; Rationale: it says 'the validator gives ad_05 in NYC 0 USD', which the pack does not show. The real reason is that the 60 USD scope cap is already used by ad_01
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 3/5
+  - Steps: `traces/case_419.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_421` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_421.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_422` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_422.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_423` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_423.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_424` **PASS** (judge 5/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_424.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_425` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_425.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_426` **PASS** (judge 4/5): all checks passed
+  - Evidence: 2 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): est. $46, fits_budget True, fits_deadline False (needed by 2026-12-13)
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_426.json`: submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_427` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_427.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_429` **PASS** (judge 5/5): all checks passed
+  - Evidence: 3 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_429.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_430` **PASS** (judge 4/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_430.json`: list_scopes, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_431` **PASS** (judge 4/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_431.json`: get_ad x2, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_432` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_432.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_433` **WARN** (judge 4/5): a result is needed by 2026-02-25 but fits_deadline is missing
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 1 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_433.json`: submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_434` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 3/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_434.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_435` **PASS** (judge 4/5): all checks passed
+  - Evidence: 9 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_435.json`: get_ab_test, get_brief, get_video_segments x2, inspect_creative x2, get_scope_performance, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_436` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_436.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_437` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_437.json`: get_ab_test, get_brief, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_438` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_438.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_440` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_440.json`: get_brief, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_441` **PASS** (judge 5/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_441.json`: submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_442` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_442.json`: submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_443` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_443.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_444` **PASS** (judge 5/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_444.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_446` **PASS** (judge 5/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 5/5; test: 1 proposed test(s): est. $54, fits_budget True
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_446.json`: get_brief, get_scope_performance, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_447` **PASS** (judge 4/5): all checks passed
+  - Evidence: 12 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_447.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_448` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_448.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_449` **PASS** (judge 4/5): all checks passed
+  - Evidence: 9 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_449.json`: get_ab_test, get_brief, get_scope_performance, get_ad x2, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_450` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 4 metric rows match the recomputation from the raw tables; judge 3/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_450.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_451` **WARN** (judge 3/5): judge overall 3: Rationale mentions ad_53 as ineligible, but ad_53 does not appear in the pack or in the plan's metrics, so the claim cannot be verified.; The plan's metrics list ad_51 as fundable by numbers (4.92%, same net value), and it is excluded only on creative grounds (Country Home asset). The pack does no
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_451.json`: get_brief, inspect_creative x2, get_ad x2, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_452` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_452.json`: inspect_creative, get_ad, get_ab_test, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_453` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_453.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_454` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_454.json`: get_brief, get_ab_test, inspect_creative x2, get_ad x2, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_455` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_455.json`: get_brief, get_ab_test, inspect_creative x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_456` **PASS** (judge 4/5): all checks passed
+  - Evidence: 11 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_456.json`: get_brief, get_ab_test, get_video_segments x2, inspect_creative x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_457` **WARN** (judge 3/5): judge overall 3: Plan funds the full 150 USD on ad_167 while the rationale and creative recommendation say the next booking should not be funded until the Sambhajinagar artwork ; The rationale says ad_71 gets nothing because the shared budget is used up. This is consistent with the scope cap of 150 USD, but the clearance caveat weakens t
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 3/5
+  - Steps: `traces/case_457.json`: get_brief, get_ab_test, inspect_creative x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_458` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_458.json`: get_ab_test, get_brief, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_459` **WARN** (judge 4/5): a result is needed by 2026-02-25 but fits_deadline is missing
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_459.json`: get_ad x2, get_ab_test, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_460` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 4 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_460.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_461` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_461.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_462` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_462.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_463` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_463.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_464` **PASS** (judge 4/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_464.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_465` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_465.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_466` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_466.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_467` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_467.json`: submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_468` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_468.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_469` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_469.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_470` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_470.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_471` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_471.json`: get_ab_test, get_brief, inspect_creative, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_472` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_472.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_473` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_473.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_474` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_474.json`: get_ab_test, get_brief, get_ad x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_477` **PASS** (judge 5/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_477.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_479` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_479.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_480` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_480.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_481` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_481.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_482` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_482.json`: submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_483` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_483.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_484` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_484.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_485` **PASS** (judge 5/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_485.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_486` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_486.json`: get_ab_test, get_brief, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_487` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_487.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_488` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_488.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_490` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 5/5; test: 1 proposed test(s): est. $56, fits_budget False
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_490.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_491` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 3/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_491.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_492` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_492.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_494` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_494.json`: lookup_peer_benchmark, get_brief, get_video_segments, inspect_creative, get_ad, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_495` **PASS** (judge 4/5): all checks passed
+  - Evidence: 2 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_495.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_497` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_497.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_498` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_498.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_499` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_499.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_500` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_500.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_501` **PASS** (judge 5/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_501.json`: get_ab_test, get_brief, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_502` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_502.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_503` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_503.json`: get_ab_test, get_brief, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_505` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_505.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_507` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_507.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_510` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_510.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_512` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_512.json`: get_brief, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_513` **PASS** (judge 4/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_513.json`: get_brief, inspect_creative x2, get_ad x2, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_514` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_514.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_515` **PASS** (judge 4/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_515.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_516` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_516.json`: get_brief, inspect_creative x2, get_ad x2, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_517` **PASS** (judge 4/5): all checks passed
+  - Evidence: 9 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_517.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_518` **WARN** (judge 3/5): judge overall 3: decision_metrics_json lists primary net_value 308.56 for ad_127 and 201.46 for ad_128. These do not match the projected nets of 70.95 and 50.60 that the rationa; decision_metrics_json reports qualifying_outcomes of 126 and 154. These are the historical outcome counts, not the projected whole outcomes of 31 and 39 at the 
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 2/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_518.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_519` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_519.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_520` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_520.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_521` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_521.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_522` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_522.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_523` **WARN** (judge 2/5): judge overall 2: Allocation to ad_86 is $35, but the pack caps ad_86 at $50, so this is under the ad limit. The shared cap of $105 (from the request) allows $70+$35=$105. This i; The rationale says the $70 to ad_85 is 'lower cost per outcome' and the cap 'binds', but ad_85's $70 is its ad limit, so ad_85 is correctly capped. ad_86 could 
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 2/5
+  - Steps: `traces/case_523.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_525` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_525.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_526` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_526.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_528` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_528.json`: get_ab_test, get_brief, inspect_creative, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_529` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_529.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_531` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_531.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_532` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_532.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_533` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_533.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_534` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 4/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_534.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_535` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_535.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_536` **WARN** (judge 3/5): judge overall 3: Decision: ad_205 is eligible, settled, and passes the 2% secondary limit with the lower cost per outcome (7.87 vs 10.65), yet the plan funds only ad_204. The ex; Reasoning: the segment timing is inconsistent. video-segment_590 is cited as 24.4-25.8 s in evidence_refs, while the creative recommendation says the captions a
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 3/5
+  - Steps: `traces/case_536.json`: get_ab_test, get_brief, get_ad x2, get_video_segments x2, inspect_creative x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_537` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_537.json`: submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_538` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 4 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_538.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_539` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_539.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_541` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 3/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_541.json`: get_ab_test, get_brief, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_542` **PASS** (judge 4/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_542.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_543` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_543.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_544` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_544.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_545` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_545.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_546` **PASS** (judge 5/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_546.json`: get_scope_performance, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_547` **WARN** (judge 2/5): judge overall 2: Rationale says scope_1011 is the 'desktop/web New York scope' and mentions a 'strong Massachusetts Android figure'. The pack shows scope_1011 as New York facebo; Rationale says ad_124 and ad_123 on scope_1012 are in an ineligible market. The pack lists no scope_1012 pair. Outcome-report_3903 is cited for this and is not 
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 4 metric rows match the recomputation from the raw tables; judge 2/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_547.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_548` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_548.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_550` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_550.json`: get_ab_test, get_brief, get_video_segments, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_551` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_551.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_552` **WARN** (judge 3/5): judge overall 3: Decision: ad_64 in scope_1013 ($8.88 CPO) is skipped, though it passes the secondary limit. Scope_1013's shared cap is $70 and ad_63 already takes all of it, so; Consistency: the rationale says ad_64 in scope_1013 is not funded 'because the budget is used up', yet $35 is left unallocated. The actual reason is that the sc
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 3/5
+  - Steps: `traces/case_552.json`: submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_553` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_553.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_554` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_554.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_555` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_555.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_556` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_556.json`: submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_557` **PASS** (judge 4/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_557.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_559` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_559.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_561` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_561.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_562` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_562.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_565` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_565.json`: get_brief, get_ab_test, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_567` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_567.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_568` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_568.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_569` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_569.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_570` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 3/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_570.json`: get_brief, inspect_creative x2, get_ad x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_571` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_571.json`: submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_572` **WARN** (judge 3/5): judge overall 3: rationale mentions ad_134 in an ineligible New York scope, but the pack has no ad_134 pair, so the claim is unverified and not in the cited records.; comparisons_json is empty even though the rationale compares ad_131 and ad_132 on primary and failure rate.
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_572.json`: inspect_creative x2, get_brief, get_ad x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_573` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_573.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_574` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_574.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_575` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_575.json`: submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_576` **PASS** (judge 5/5): all checks passed
+  - Evidence: 3 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_576.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_577` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_577.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_578` **WARN** (judge 2/5): judge overall 2: Rationale says ad_107's zero count 'is not a settled result' and so the account condition is unmet, but the pack shows ad_107 scope_632 with outcomes 0, seconda; The plan lists a comparison with status 'proposed', yet the rationale says the comparison is 'held rather than launched'. The two statements conflict.
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 3/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_578.json`: get_scope_performance, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_579` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_579.json`: get_ab_test, inspect_creative x2, get_brief, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_580` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_580.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_581` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_581.json`: get_brief, inspect_creative x2, get_ad x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_582` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_582.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_584` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_584.json`: list_scopes, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_585` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_585.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_586` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_586.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_587` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_587.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_588` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_588.json`: get_brief, get_ab_test, get_ad x2, inspect_creative x2, get_scope_performance, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_589` **WARN** (judge 3/5): judge overall 3: Allocation: ad_50 gets the full 125 USD and ad_51 gets 0, though ad_51 passes eligibility and the secondary limit (5.56% <= 8%) and has 62 USD of ad-limit headr; Rationale: ad_50 net value per dollar is stated as 4.56 (7505.12/1646.88), which matches the pack. The 3.04 for ad_51 (5009.12/1646.88) also matches. Outcome va
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 3/5
+  - Steps: `traces/case_589.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_590` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_590.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_591` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_591.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_592` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): est. $56, fits_budget True
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_592.json`: list_scopes, get_scope_performance, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_593` **PASS** (judge 4/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_593.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_595` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_595.json`: get_brief, inspect_creative x2, get_ad, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_596` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_596.json`: get_ab_test, list_scopes, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_597` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_597.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_598` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): est. $56, fits_budget True
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_598.json`: get_brief, inspect_creative x2, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_599` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_599.json`: inspect_creative x2, get_brief, get_ad x2, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_600` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_600.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_601` **PASS** (judge 5/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_601.json`: get_scope_performance, lookup_peer_benchmark, get_brief, inspect_creative, get_video_segments, get_ad, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_602` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_602.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_603` **PASS** (judge 4/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_603.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_604` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_604.json`: get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_605` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_605.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_606` **PASS** (judge 4/5): all checks passed
+  - Evidence: 9 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_606.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_607` **PASS** (judge 4/5): all checks passed
+  - Evidence: 12 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_607.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_608` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 4 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_608.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_609` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_609.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_610` **WARN** (judge 3/5): judge overall 3: Rationale says ad_126 is in an ineligible scope, but the pack has no ad_126 and the plan's own metrics do not mention it; this claim is unsupported.; Rationale says ad_124 shows over-ear QuietComfort headphones and fails placement; the pack shows no ad_124 creative detail and the plan cites no record for it (
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 3/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_610.json`: inspect_creative x2, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_611` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 4 metric rows match the recomputation from the raw tables; judge 3/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_611.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_612` **PASS** (judge 4/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_612.json`: get_brief, get_ab_test, inspect_creative x2, get_video_segments x2, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_613` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_613.json`: get_ab_test, get_ad x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_614` **WARN** (judge 3/5): judge overall 3: The pack lists ad_23 as eligible with ad_limit_usd 135 and a settled secondary of 4.55%, which passes the 8% limit. The plan excludes it only on a text claim fr; The plan allocates 116 to ad_21 and leaves 19 unallocated. Both ads have identical cost per outcome (5.35). If ad_23 is eligible, the 19 could be funded there, 
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 3/5
+  - Steps: `traces/case_614.json`: get_brief, inspect_creative x2, get_ad x2, get_video_segments x2, get_scope_performance, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_617` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_617.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_618` **WARN** (judge 3/5): judge overall 3: Allocation to ad_42 is $65, but the rationale says both pairs are 'held by their ad limits ($95 and $90), so the budget is used'. ad_42's limit of $90 does not ; The rationale says 'ad_41 in California first, with the lowest cost per retained order (5.43)'. That is true only among eligible pairs, since ad_45 has 3.98 but
+  - Evidence: 9 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 3/5
+  - Steps: `traces/case_618.json`: get_video_segments, inspect_creative, get_ab_test, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_619` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_619.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_620` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_620.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_621` **PASS** (judge 5/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_621.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_622` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_622.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_624` **WARN** (judge 3/5): judge overall 3: Rationale says the desktop and Florida scopes 'show lower or comparable raw costs but are ineligible'; the pack lists only scope_1074 and no desktop or Florida ; Evidence details label the scope 'California mobile iOS', but the pack shows only region California and channel facebook_feed, so the device/iOS label is unveri
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 3/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_624.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_625` **WARN** (judge 3/5): judge overall 3: rationale says ad_76 is the unit to reserve and ad_75's artwork lacks the electric cue (KANGOO VAN only), yet allocations_json funds ad_75 with 27 USD, so the p; ad_75 is funded despite the creative claim that its artwork does not name the featured electric trim; the question asked which single unit can be reserved
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_625.json`: get_brief, inspect_creative x2, get_ad x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_626` **WARN** (judge 3/5): judge overall 3: decision_metrics_json lists ad_81 with qualifying_outcomes 96 and net_value 404.0. These are historical outcomes, not the projection. The rationale and recomput; decision_metrics_json lists ad_82 with qualifying_outcomes 128 and net_value 114.4. The correct projection is 34 outcomes and a net of $27.00, which is what the
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 4/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 3/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_626.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_627` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_627.json`: get_brief, get_ab_test, get_ad x2, inspect_creative x2, get_video_segments x2, submit_plan x3; 2 repair turn(s); planner plan accepted
+- `case_628` **PASS** (judge 4/5): all checks passed
+  - Evidence: 7 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_628.json`: get_ab_test, inspect_creative, get_brief, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_629` **PASS** (judge 5/5): all checks passed
+  - Evidence: 4 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_629.json`: submit_plan; 0 repair turn(s); planner plan accepted
+- `case_631` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 3 metric rows match the recomputation from the raw tables; judge 4/5; test: 1 proposed test(s): no price in the request
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_631.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_632` **PASS** (judge 4/5): all checks passed
+  - Evidence: 8 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_632.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_634` **PASS** (judge 5/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_634.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_635` **PASS** (judge 4/5): all checks passed
+  - Evidence: 5 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_635.json`: submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_638` **WARN** (judge 3/5): judge overall 3: Plan funds nothing (allocations_json [] and 150 unallocated) although the request says a signed 76% placement crop can ship before the deadline, and the pack sh; The plan says the crop cannot be verified because the address's vertical position is unknown, but the plan itself does not show that the address position was ch
+  - Evidence: 9 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 3/5
+  - Steps: `traces/case_638.json`: get_brief, get_ab_test, inspect_creative x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_639` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_639.json`: get_brief, get_ab_test, inspect_creative x2, get_ad x2, submit_plan; 0 repair turn(s); planner plan accepted
+- `case_640` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_640.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_641` **PASS** (judge 5/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 5/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 5/5
+  - Steps: `traces/case_641.json`: get_ab_test, get_brief, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_642` **WARN** (judge 3/5): judge overall 3: Rationale says ad_191's secondary is pending 'until 2026-10-26, after the no-new-reports cutoff', but the pack shows secondary_settles_on null/empty for ad_191;; Rationale says the option 'tolerates 2 misroutes in total and none beyond the unresolved pair', yet the request's audit handoff reports 0 misroutes among 98 adj
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 4/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 3/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_642.json`: get_ab_test, get_ad x2, submit_plan x2; 1 repair turn(s); planner plan accepted
+- `case_643` **PASS** (judge 4/5): all checks passed
+  - Evidence: 6 cited IDs exist, belong to the case and were reported by as_of; judge 5/5
+  - Reasoning: 2 metric rows match the recomputation from the raw tables; judge 4/5; test: no test requested
+  - Decision: budget reconciles; eligible scopes, caps, ad limits and the secondary limit hold; judge 4/5
+  - Steps: `traces/case_643.json`: get_ab_test, submit_plan x2; 1 repair turn(s); planner plan accepted
